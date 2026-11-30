@@ -54,11 +54,11 @@
     "awaiting_exit": false
   },
   "last_block": {
-    "number": 52505952,
-    "timestamp": 1795902269,
-    "hash": "0xed54d829cc769399fabd39a7d150307dfe3eb0c0693b79964f3fadc1f793e2ee"
+    "number": 52593792,
+    "timestamp": 1795988669,
+    "hash": "0xd03ebc6a8a047076b209e708611c366492dcd3064466d8b548ed23d6f2582b61"
   },
-  "next_at": 1795988669,
+  "next_at": 1796075069,
   "streak_target": 3,
   "streak": 0,
   "observations": [
@@ -191,6 +191,32 @@
       "entry": null,
       "paper_pnl_if_redeemed_usdc": "-10.601407982",
       "cash_excess_if_redeemed_usdc": "-11.676236779193490501404576"
+    },
+    {
+      "target_utc": "2026-11-29T21:44:29+00:00",
+      "block": {
+        "number": 52593792,
+        "timestamp": 1795988669,
+        "hash": "0xd03ebc6a8a047076b209e708611c366492dcd3064466d8b548ed23d6f2582b61"
+      },
+      "providers": [
+        "https://hyperliquid.drpc.org",
+        "https://hyperliquid-rpc.publicnode.com"
+      ],
+      "captured_at_utc": "2026-11-29T21:45:10+00:00",
+      "observation": "contemporaneous",
+      "price_per_share_usdc": "1.048022961556212211417438546",
+      "liquidity_provider": "0x14b1a46c82579506c461f6ae915af1350d2b2d66",
+      "spendable_reserve_micro_usdc": 420430971445,
+      "fee_bps": 30,
+      "quote": {
+        "gross_micro_usdc": 1999090137,
+        "net_micro_usdc": 1993092867,
+        "reason": null
+      },
+      "entry": null,
+      "paper_pnl_if_redeemed_usdc": "-8.900225867",
+      "cash_excess_if_redeemed_usdc": "-10.190089729117559330441680"
     }
   ],
   "results": []
