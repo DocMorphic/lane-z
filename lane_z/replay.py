@@ -75,6 +75,7 @@ class ReplayResult:
     delayed_exits: int = 0
     unresolved_positions: int = 0
     funding_crossings: int = 0
+    unknown_entries: int = 0
 
 
 def markout(session: Session, execution: Execution) -> np.ndarray:
@@ -118,85 +119,114 @@ def exit_delay_steps(execution: Execution) -> int:
     return (execution.hold_ms + execution.delay_ms + GRID_MS - 1) // GRID_MS
 
 
-def replay(session: Session, direction: np.ndarray, execution: Execution) -> ReplayResult:
-    result = ReplayResult([])
-    grid = session.grid
-    step = GRID_MS * US_PER_MS
-    delay = execution.delay_ms * US_PER_MS
-    arrival = grid + delay
-    lot_size = execution.lot_size
-    holding_steps = exit_delay_steps(execution)
-    venue_quotes, venue_valid = session.venue.asof(arrival, execution.max_venue_age_ms * US_PER_MS)
-    observed = session.features.quote
-    available_after = int(grid[0]) - step
+class IocReplay:
+    """Share the same fill mechanics between independent labels and position replay."""
 
-    for index in np.flatnonzero((direction != 0) & session.can_signal):
-        decision = int(grid[index])
-        if decision < available_after or not np.isfinite(session.features.mid[index]):
-            continue
-        side = int(direction[index])
-        result.attempts += 1
-        entry_time = int(arrival[index])
-        available_after = entry_time + delay
-        entry_reference = observed["ask"][index] if side > 0 else observed["bid"][index]
-        requested = int(execution.notional_usd / entry_reference / lot_size)
-        entry_limit = price_limit(entry_reference, side, ENTRY_LIMIT_BPS)
-        if requested == 0 or requested * lot_size * entry_limit < execution.min_order_usd:
-            result.missed_entries += 1
-            continue
-        lots, entry_px = fill(venue_quotes[index], venue_valid[index], side, entry_limit, requested, lot_size)
-        if not lots:
-            result.missed_entries += 1
-            continue
-        result.partial_entries += int(lots < requested)
+    def __init__(self, session, execution, *, exit_retry_ms=None, require_capture=False):
+        self.session = session
+        self.execution = execution
+        self.exit_retry_ms = exit_retry_ms
+        self.delay = execution.delay_ms * US_PER_MS
+        self.arrival = session.grid + self.delay
+        self.quotes, self.valid = session.venue.asof(
+            self.arrival, execution.max_venue_age_ms * US_PER_MS,
+        )
+        if require_capture:
+            self.valid &= self.arrival <= session.venue.clock[-1]
+        self.observed = session.features.quote
+        self.holding_steps = exit_delay_steps(execution)
+        self.retry_step = max(1, int(np.ceil(2 * execution.delay_ms / GRID_MS)))
 
+    def enter(self, index, side):
+        execution = self.execution
+        reference = self.observed["ask"][index] if side > 0 else self.observed["bid"][index]
+        requested = int(execution.notional_usd / reference / execution.lot_size)
+        limit = price_limit(reference, side, ENTRY_LIMIT_BPS)
+        if requested == 0 or requested * execution.lot_size * limit < execution.min_order_usd:
+            return requested, 0, 0.0
+        lots, price = fill(
+            self.quotes[index], self.valid[index], side, limit, requested, execution.lot_size,
+        )
+        return requested, lots, price
+
+    def close(self, index, side, lots, entry_px):
+        execution = self.execution
+        grid = self.session.grid
         remains = lots
         exit_usd = 0.0
         exit_midpoint_usd = 0.0
         last_consumed = None
-        first_exit = index + holding_steps
-        retry_step = max(1, int(np.ceil(2 * execution.delay_ms / GRID_MS)))
-        for cursor in range(first_exit, len(grid), retry_step):
+        first_exit = index + self.holding_steps
+        end = len(grid)
+        if self.exit_retry_ms is not None:
+            end = min(end, first_exit + self.exit_retry_ms // GRID_MS + 1)
+        for cursor in range(first_exit, end, self.retry_step):
             # Each retry is a new order using only the quote visible when sent.
-            if arrival[cursor] >= grid[-1] or not np.isfinite(session.features.mid[cursor]):
+            if self.arrival[cursor] >= grid[-1] or not np.isfinite(self.session.features.mid[cursor]):
                 continue
-            quote = venue_quotes[cursor]
+            quote = self.quotes[cursor]
             if quote["venue"] == last_consumed:
                 continue
-            reference = observed["bid"][cursor] if side > 0 else observed["ask"][cursor]
+            reference = self.observed["bid"][cursor] if side > 0 else self.observed["ask"][cursor]
             limit = price_limit(reference, -side, EXIT_LIMIT_BPS)
-            exited, exit_px = fill(quote, venue_valid[cursor], -side, limit, remains, lot_size)
+            exited, exit_px = fill(quote, self.valid[cursor], -side, limit, remains, execution.lot_size)
             if exited:
                 last_consumed = quote["venue"]
                 remains -= exited
-                exited_quantity = exited * lot_size
+                exited_quantity = exited * execution.lot_size
                 exit_usd += exited_quantity * exit_px
                 exit_midpoint_usd += exited_quantity * (quote["bid"] + quote["ask"]) / 2
             if not remains:
                 break
 
         if remains:
-            result.unresolved_positions += 1
-            break
+            return None
 
-        exit_time = int(arrival[cursor])
-        result.delayed_exits += int(cursor > first_exit)
-        available_after = exit_time + delay
-        if entry_time // US_PER_HOUR != exit_time // US_PER_HOUR:
-            result.funding_crossings += 1
-
-        quantity = lots * lot_size
+        quantity = lots * execution.lot_size
         entry_usd = quantity * entry_px
-        entry_midpoint_usd = quantity * (venue_quotes[index]["bid"] + venue_quotes[index]["ask"]) / 2
+        entry_midpoint_usd = quantity * (self.quotes[index]["bid"] + self.quotes[index]["ask"]) / 2
         turnover = entry_usd + exit_usd
-        result.trades.append(Trade(
-            decision, entry_time, exit_time, side, quantity, entry_usd,
+        return Trade(
+            int(grid[index]), int(self.arrival[index]), int(self.arrival[cursor]), side, quantity, entry_usd,
             side * (exit_usd - entry_usd),
             side * (exit_midpoint_usd - entry_midpoint_usd),
             turnover * execution.fee_bps / BPS + 2 * quantity * execution.fee_per_unit_usd,
             turnover * execution.slippage_bps / BPS,
-        ))
-    return result
+        )
+
+    def run(self, direction):
+        result = ReplayResult([])
+        session = self.session
+        grid = session.grid
+        available_after = int(grid[0]) - GRID_MS * US_PER_MS
+
+        for index in np.flatnonzero((direction != 0) & session.can_signal):
+            if grid[index] < available_after or not np.isfinite(session.features.mid[index]):
+                continue
+            side = int(direction[index])
+            result.attempts += 1
+            available_after = self.arrival[index] + self.delay
+            result.unknown_entries += int(not self.valid[index])
+            requested, lots, entry_px = self.enter(index, side)
+            if not lots:
+                result.missed_entries += 1
+                continue
+            result.partial_entries += int(lots < requested)
+
+            trade = self.close(index, side, lots, entry_px)
+            if trade is None:
+                result.unresolved_positions += 1
+                break
+            result.delayed_exits += int(trade.exit_time > self.arrival[index + self.holding_steps])
+            available_after = trade.exit_time + self.delay
+            if trade.entry_time // US_PER_HOUR != trade.exit_time // US_PER_HOUR:
+                result.funding_crossings += 1
+            result.trades.append(trade)
+        return result
+
+
+def replay(session: Session, direction: np.ndarray, execution: Execution) -> ReplayResult:
+    return IocReplay(session, execution).run(direction)
 
 
 def summarize(reports: list[ReplayResult]) -> dict:

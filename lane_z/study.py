@@ -46,7 +46,7 @@ STUDIES = {
 
 
 def load_sessions(
-    root: Path, days: tuple[str, ...], regime: str, source_delay_ms: int = 0, window=None,
+    root: Path, days: tuple[str, ...], regime: str, source_delay_ms: int = 0, window=None, *, targets=TARGETS,
 ):
     sessions = {}
     audit = []
@@ -56,13 +56,15 @@ def load_sessions(
         target_books = {}
         observed = {}
         for symbol in SYMBOLS:
+            if symbol in TARGETS and symbol not in targets:
+                continue
             path = sample_path(root, day, symbol)
             rows = read_quotes(path, symbol)
             audit.append(quote_audit(path, rows, day, symbol, window=window))
             observed[symbol] = local_features(Book.observed(rows), grid)
-            if symbol in TARGETS:
+            if symbol in targets:
                 target_books[symbol] = Book.executed(rows)
-        for symbol in TARGETS:
+        for symbol in targets:
             if regime == "internal":
                 matrix = index_features(observed[symbol], observed["XYZ100"])
             else:

@@ -24,12 +24,12 @@ In the first two windows, median receipt-minus-venue quote ages for the targets 
 
 A retrospective widening of the entry cushion from 2 to 25 bps tested the cost of chasing the missed quotes. The five-second arm lost at every delay. The 30-second arm closed two trades at 250 ms for +0.013 USDC, and lost at 500 ms and 900 ms. The wider limit was selected after the primary outcomes. [Wider-limit diagnostic](../results/follow-up/hip3-fresh-fast-wide-limit-2026-11-24.json)
 
-The replay CLI reruns both rules on a retained November 24 capture. The aggregate contains the data file digests, event and receipt clock diagnostics, posted limits and observed arrival prices.
+The replay CLI reruns both rules on a retained November 24 capture. Its default five-second entry gate now uses the same 0.5 bp slippage reserve per side as the replay. Use `--legacy-gate` to reproduce the archived five-second runs, which used 0.25 bp per side at entry. The aggregate contains the data file digests, event and receipt clock diagnostics, posted limits and observed arrival prices.
 
 ```sh
 python -m lane_z.equity_fast data/agent-equity-fast-today/premarket-01 \
   --start 2026-11-24T09:24:02+00:00 --end 2026-11-24T09:26:22.500+00:00 \
-  --output data/agent-equity-fast-today/replicate-premarket-01.json
+  --legacy-gate --output data/agent-equity-fast-today/replicate-premarket-01.json
 ```
 
 ## Regular-session clock recovery
@@ -56,7 +56,7 @@ python scripts/split_quote_capture.py "$capture" "$parts" \
   2026-11-24T14:46:13+00:00 2026-11-24T14:46:14+00:00
 for part in before after; do
   python -m lane_z.equity_fast "$parts/$part" --start 2026-11-24T14:35:00+00:00 \
-    --end 2026-11-24T15:05:00+00:00 --output "$parts/$part/replay.json"
+    --end 2026-11-24T15:05:00+00:00 --legacy-gate --output "$parts/$part/replay.json"
 done
 ```
 
@@ -67,7 +67,7 @@ The November 25 regular-session follow-up uses a new 600-second capture with the
 ```sh
 followup=data/equity-fast/2026-11-25-regular
 node scripts/capture.mjs "$followup" 600
-python -m lane_z.equity_fast "$followup" --day 2026-11-25 --output "$followup/replay.json"
+python -m lane_z.equity_fast "$followup" --day 2026-11-25 --legacy-gate --output "$followup/replay.json"
 ```
 
 The first November 25 tape had zero usable decisions in the primary replay. More than 269,000 Binance rows in its scoring window had exchange timestamps later than their recorded receipt times. Read-only Apple and Google time probes both placed the host clock about 301 ms behind their clocks. Preserve the original tape and treat this replay as a clock diagnostic.

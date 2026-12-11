@@ -70,6 +70,8 @@ done
 
 ## Replay a fresh paper session
 
+The TSLA execution model predicts whether a capped paper order fills at 500 ms and what it earns after costs if it closes. It improved fill forecasts on saved tapes and took no trades on validation or later samples. [Rules, results, and replay commands](docs/tsla-execution-500ms.md)
+
 The public recorder uses Node.js 22.4+ and records both exchanges from a common local clock. Start a session capture around 09:30 New York time and keep it running through 15:57. Use a new output directory per capture. The command takes the output directory and the capture duration in seconds.
 
 ```sh

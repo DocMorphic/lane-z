@@ -77,26 +77,30 @@ def handwritten(quotes, start, signal_end, last, delay, source_delay, day):
     return {"coverage": frequencies, "performance": breakdown(output)}
 
 
-def published(root, start, end, report, delay, source_delay, day):
+def published(root, start, end, report, delay, source_delay, day, *, legacy_gate=False):
     sessions, _ = load_sessions(root, (day,), "binance", source_delay_ms=source_delay, window=(start, end))
     execution = replace(Execution(**report["execution_assumptions"]["cross_base"]), delay_ms=delay, fee_bps=.9, slippage_bps=.5)
     scores = predictions(sessions, (day,), execution.hold_ms, frozen_models(report, execution.hold_ms))
+    margin = report["reference_policy"]["margin_bps"]
     output, coverage = {}, {}
     for key, session in sessions.items():
         predicted = scores[key]["cross"]
-        signal = sides(session, predicted, report["reference_policy"]["margin_bps"])
+        matched_signal = sides(session, predicted, margin, fee_bps=execution.fee_bps,
+                               slippage_bps=execution.slippage_bps)
+        signal = matched_signal
+        if legacy_gate:
+            signal = sides(session, predicted, margin, fee_bps=execution.fee_bps, slippage_bps=.25)
         result = replay(session, signal, execution)
         output[key] = result
         coverage[key[1]] = {
             "rows": int(session.can_signal.sum()), "usable": int(np.count_nonzero(session.can_signal & np.isfinite(predicted))),
             "eligible_rows": int(np.count_nonzero(signal)),
-            "entries_clearing_actual_cost_gate": int(np.count_nonzero(sides(
-                session, predicted, report["reference_policy"]["margin_bps"], fee_bps=.9, slippage_bps=.5))),
+            "entries_clearing_actual_cost_gate": int(np.count_nonzero(matched_signal)),
         }
     return {"coverage": coverage, "performance": breakdown(output)}
 
 
-def run(root, evaluation_start=None, evaluation_end=None, *, day=DEFAULT_DAY):
+def run(root, evaluation_start=None, evaluation_end=None, *, day=DEFAULT_DAY, legacy_gate=False):
     market_pairs = [(a, "hyperliquid") for a in SYMBOLS] + [(a, BINANCE) for a in TARGETS]
     paths = {key: sample_path(root, day, *key) for key in market_pairs}
     quotes = {key: read_quotes(path, *key) for key, path in paths.items()}
@@ -121,7 +125,8 @@ def run(root, evaluation_start=None, evaluation_end=None, *, day=DEFAULT_DAY):
         del label["url"]
     for delay, source_delay in PASSES:
         results["tests"][f"{delay}ms-plus-{source_delay}ms-source"] = {
-            "published_5s": published(root, start, end, report, delay, source_delay, day),
+            "published_5s": published(root, start, end, report, delay, source_delay, day,
+                                      legacy_gate=legacy_gate),
             "binance_divergence_30s": handwritten(quotes, start, end, last, delay, source_delay, day),
         }
     return results
@@ -133,9 +138,11 @@ def main():
     parser.add_argument("--day", type=date.fromisoformat, default=DEFAULT_DAY, help="UTC date of the quote files")
     parser.add_argument("--start", help="Earliest decision time as an ISO 8601 timestamp")
     parser.add_argument("--end", help="Last decision boundary as an ISO 8601 timestamp")
+    parser.add_argument("--legacy-gate", action="store_true",
+                        help="reproduce archived five-second results with a 0.25 bp entry slippage reserve")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    report = run(args.data, args.start, args.end, day=args.day.isoformat())
+    report = run(args.data, args.start, args.end, day=args.day.isoformat(), legacy_gate=args.legacy_gate)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as output:
         json.dump(report, output, indent=2, default=lambda value: value.item(), allow_nan=False)
