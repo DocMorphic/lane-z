@@ -1,0 +1,148 @@
+import csv
+import gzip
+import unittest
+from dataclasses import replace
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import numpy as np
+
+from lane_z.replay import summarize
+from lane_z.tsla_depth import DepthReplay, top_quote
+from lane_z.tsla_depth_data import (
+    BOOK_FIELDS, CLOCK_FIELDS, SNAPSHOT_FIELDS, TRADE_FIELDS, AggressiveTrade, DepthState, load_tape,
+)
+from lane_z.tsla_execution import EXECUTION, labels
+from test_replay import START, STEP, make_session, quote
+
+
+def depth(offset, bids, asks):
+    time = START + offset
+    return DepthState(time, time, tuple(bids), tuple(asks))
+
+
+class TslaDepthReplayTest(unittest.TestCase):
+    def setUp(self):
+        self.grid = START + np.arange(81) * STEP
+        self.direction = np.zeros(len(self.grid), dtype=np.int8)
+        self.direction[0] = 1
+
+    def simulator(self, states, trades=(), execution=EXECUTION, observed_before=()):
+        observed = [*observed_before, *(top_quote(state) for state in states)]
+        session = replace(make_session(observed, self.grid), symbol="TSLA")
+        return DepthReplay(session, execution, states, trades)
+
+    def test_sweep_uses_price_cap_and_only_intervening_prints_on_same_side_and_price(self):
+        bids = [(249.90, 600)]
+        asks = [(250.00, 120), (250.025, 250), (250.035, 700)]
+        states = [depth(0, bids, asks), depth(750_000, bids, asks)]
+        trades = [
+            AggressiveTrade(START, START, 1, 250.00, 100),
+            AggressiveTrade(START + 100_000, START + 100_000, -1, 250.00, 90),
+            AggressiveTrade(START + 200_000, START + 200_000, 1, 250.00, 20),
+            AggressiveTrade(START + 300_000, START + 300_000, 1, 250.025, 50),
+            AggressiveTrade(START + 400_000, START + 400_000, 1, 250.01, 500),
+            AggressiveTrade(START + 500_000, START + 600_000, 1, 250.025, 10),
+            AggressiveTrade(START + 500_001, START + 600_001, 1, 250.025, 200),
+        ]
+        sim = self.simulator(states, trades)
+
+        lots, price = sim.cross(0, 1, 250.03, 400)
+        self.assertEqual(lots, 290)
+        self.assertAlmostEqual(price, (100 * 250 + 190 * 250.025) / 290)
+
+    def test_exit_retry_does_not_reuse_depth_and_charges_both_legs_on_actual_notional(self):
+        states = [
+            depth(0, [(249.90, 600)], [(250.00, 400)]),
+            depth(500_000, [(249.90, 600)], [(250.01, 150), (250.04, 250)]),
+            depth(5_500_000, [(250.20, 200)], [(250.23, 400)]),
+            depth(6_000_000, [(250.20, 200)], [(250.23, 400)]),
+            depth(7_000_000, [(250.20, 200)], [(250.23, 400)]),
+            depth(8_000_000, [(250.20, 200), (250.15, 200)], [(250.23, 400)]),
+        ]
+        sim = self.simulator(states)
+        result = sim.run(self.direction)
+        self.assertEqual(result.delayed_exits, 1)
+        self.assertEqual(result.unresolved_positions, 0)
+        self.assertEqual(len(result.trades), 1)
+        trade = result.trades[0]
+        self.assertEqual(trade.exit_time, START + 8_000_000)
+        self.assertAlmostEqual(trade.size, 0.4)
+
+        entry = .15 * 250.01 + .25 * 250.04
+        exit_proceeds = .2 * 250.20 + .2 * 250.15
+        turnover = entry + exit_proceeds
+        result_summary = summarize([result])
+        self.assertAlmostEqual(trade.entry_usd, entry)
+        self.assertAlmostEqual(result_summary["gross_before_fees_usd"], exit_proceeds - entry)
+        self.assertAlmostEqual(result_summary["fees_usd"], turnover * 0.9 / 10_000)
+        self.assertAlmostEqual(result_summary["slippage_reserve_usd"], turnover * 0.5 / 10_000)
+        filled, net = labels(sim, np.array([0]), self.direction)
+        self.assertEqual(filled[0], 1)
+        self.assertAlmostEqual(net[0], result_summary["net_usd"])
+
+    def test_uncovered_or_stale_arrivals_are_unknown(self):
+        bids, asks = [(249.90, 600)], [(250.00, 400)]
+        states = [depth(600_000, bids, asks), depth(3_000_000, bids, asks)]
+        execution = replace(EXECUTION, max_venue_age_ms=250)
+        observed_before = [quote(START, START, bid=249.90, ask=250.00)]
+        sim = self.simulator(states, execution=execution, observed_before=observed_before)
+
+        indices = np.array([0, 3, 10, 11])
+        np.testing.assert_array_equal(sim.valid[indices], [False, False, True, False])
+        directions = np.ones(len(self.grid), dtype=np.int8)
+        filled, net = labels(sim, indices, directions)
+        self.assertTrue(np.all(np.isnan(filled[[0, 1, 3]])))
+        self.assertTrue(np.all(np.isnan(net[[0, 1, 3]])))
+        self.assertEqual(filled[2], 1)
+        result = sim.run(self.direction)
+        self.assertEqual(result.unknown_entries, 1)
+        self.assertEqual(result.missed_entries, 1)
+
+
+class TslaDepthTapeTest(unittest.TestCase):
+    day = "2026-09-01"
+
+    def write(self, root, kind, fields, records):
+        path = root / f"{self.day}-XYZ-TSLA-{kind}.csv.gz"
+        with gzip.open(path, "wt", newline="") as handle:
+            writer = csv.writer(handle)
+            writer.writerow(CLOCK_FIELDS + fields)
+            writer.writerows(("hyperliquid", "XYZ:TSLA", *record) for record in records)
+
+    def snapshot(self, venue, receipt, ask):
+        return venue, receipt, *ask, 249.90, .60, *(("",) * 16)
+
+    def test_loader_reconciles_verified_snapshots_removes_size_and_deduplicates_trade(self):
+        update = START + 100_000
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            self.write(root, "incremental_book_L2", BOOK_FIELDS, [
+                (START, START + 10, "true", "bid", 249.90, .60),
+                (START, START + 10, "true", "ask", 250, .20),
+                (update, update + 10, "false", "ask", 250, 0),
+                (update, update + 10, "false", "ask", 250.02, .25),
+            ])
+            self.write(root, "book_snapshot_5", SNAPSHOT_FIELDS, [
+                self.snapshot(START, START + 10, (250, .20)),
+                self.snapshot(update, update + 10, (250.02, .25)),
+            ])
+            self.write(root, "trades", TRADE_FIELDS, [
+                (update, update + 11, "a", "buy", 250, .10),
+                (update, update + 12, "a", "buy", 250, .10),
+                (update, update + 13, "b", "sell", 249.90, .03),
+            ])
+            states, trades, audit = load_tape(root, self.day)
+
+        self.assertEqual(len(states), 2)
+        self.assertEqual(states[1].asks, ((250.02, 250),))
+        self.assertEqual(audit["depth"]["snapshots_verified"], 2)
+        self.assertEqual(audit["trades"]["duplicate_prints"], 1)
+        self.assertEqual(trades, [
+            AggressiveTrade(update, update + 11, 1, 250, 100),
+            AggressiveTrade(update, update + 13, -1, 249.90, 30),
+        ])
+
+
+if __name__ == "__main__":
+    unittest.main()

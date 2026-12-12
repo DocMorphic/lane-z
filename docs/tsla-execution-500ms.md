@@ -13,6 +13,8 @@ The TSLA model estimates two quantities for the existing Binance-to-Hyperliquid 
 
 ## Saved-tape results
 
+The same frozen TSLA signals are also scored against [sampled depth and public trades at 500 ms](tsla-depth-500ms.md).
+
 | Sample | Fill Brier, model / baseline | Net RMSE per closed fill, model / baseline | Model attempts | Net paper P&L |
 |---|---:|---:|---:|---:|
 | July 1 validation | 0.188 / 0.220 | 0.0492 / 0.0491 USDC | 0 | 0 USDC |

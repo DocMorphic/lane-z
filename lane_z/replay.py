@@ -144,10 +144,11 @@ class IocReplay:
         limit = price_limit(reference, side, ENTRY_LIMIT_BPS)
         if requested == 0 or requested * execution.lot_size * limit < execution.min_order_usd:
             return requested, 0, 0.0
-        lots, price = fill(
-            self.quotes[index], self.valid[index], side, limit, requested, execution.lot_size,
-        )
+        lots, price = self.cross(index, side, limit, requested)
         return requested, lots, price
+
+    def cross(self, index, side, limit, requested, debits=None):
+        return fill(self.quotes[index], self.valid[index], side, limit, requested, self.execution.lot_size)
 
     def close(self, index, side, lots, entry_px):
         execution = self.execution
@@ -156,6 +157,7 @@ class IocReplay:
         exit_usd = 0.0
         exit_midpoint_usd = 0.0
         last_consumed = None
+        debits = {}
         first_exit = index + self.holding_steps
         end = len(grid)
         if self.exit_retry_ms is not None:
@@ -169,7 +171,7 @@ class IocReplay:
                 continue
             reference = self.observed["bid"][cursor] if side > 0 else self.observed["ask"][cursor]
             limit = price_limit(reference, -side, EXIT_LIMIT_BPS)
-            exited, exit_px = fill(quote, self.valid[cursor], -side, limit, remains, execution.lot_size)
+            exited, exit_px = self.cross(cursor, -side, limit, remains, debits)
             if exited:
                 last_consumed = quote["venue"]
                 remains -= exited

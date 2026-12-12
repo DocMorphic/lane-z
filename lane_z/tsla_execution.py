@@ -148,7 +148,7 @@ def fit(candidates):
     )
 
 
-def measure(model, candidates, *, include_predictions=False):
+def measure(model, candidates, *, include_predictions=False, include_trades=False):
     executions, baseline, daily = [], [], {}
     predictions = []
     errors, base_errors, pnl_errors, base_pnl_errors = [], [], [], []
@@ -182,6 +182,11 @@ def measure(model, candidates, *, include_predictions=False):
             "model": execution_summary([result]),
             "matched_cost_midpoint_baseline": execution_summary([original]),
         }
+        if include_trades:
+            daily[session.day]["closed_trades"] = {
+                name: [dict(asdict(trade), net_usd=trade.net_usd) for trade in replay_result.trades]
+                for name, replay_result in (("model", result), ("matched_cost_midpoint_baseline", original))
+            }
         if include_predictions:
             for index, p, net, score, eligible in zip(tape.indices, probability, conditional, expected, selected):
                 predictions.append({
@@ -277,11 +282,9 @@ def history(data, reference_path):
     }
 
 
-def new_tape(data, day, window, report):
+def published_model(report):
     if report["version"] != VERSION or tuple(report["features"]) != FEATURES or report["symbol"] != SYMBOL:
         raise ValueError("unsupported TSLA execution model format")
-    if day <= max(report["holdout_dates"]):
-        raise ValueError("paper replay date must be later than the historical holdout")
     execution = Execution(**report["execution"])
     if execution != EXECUTION:
         raise ValueError("paper replay must use the model's frozen 500 ms execution settings")
@@ -291,6 +294,13 @@ def new_tape(data, day, window, report):
         unpack(parameters["fill_logit"]), unpack(parameters["closed_pnl"]),
         parameters["training_fill_rate"], parameters["training_closed_pnl_usd"],
     )
+    return execution, reference, model
+
+
+def new_tape(data, day, window, report):
+    execution, reference, model = published_model(report)
+    if day <= max(report["holdout_dates"]):
+        raise ValueError("paper replay date must be later than the historical holdout")
     sessions, audit = load_sessions(data, (day,), "binance", window=window, targets=(SYMBOL,))
     check_quote_clocks(audit)
     for row in audit:
