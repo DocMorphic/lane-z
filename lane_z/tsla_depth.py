@@ -5,13 +5,14 @@ import hashlib
 import json
 from collections import Counter
 from dataclasses import replace
+from datetime import date
 from pathlib import Path
 
 import numpy as np
 
-from .data import QUOTE_DTYPE, US_PER_HOUR, US_PER_MS
-from .model import GRID_MS
-from .replay import IocReplay, exit_delay_steps, sides
+from .data import QUOTE_DTYPE, US_PER_HOUR, US_PER_MS, Book, timestamp
+from .model import GRID_MS, binance_features, features, local_features
+from .replay import EXIT_BUFFER_MS, IocReplay, Session, exit_delay_steps, sides
 from .study import load_sessions
 from .tsla_depth_data import LOTS_PER_UNIT, load_tape
 from .tsla_execution import (
@@ -130,9 +131,9 @@ def hold_comparison_mask(session, execution, last_depth):
     )
 
 
-def compare_exit_holds(model, tape, states, prints):
+def compare_exit_holds(model, tape, states, prints, holds=HOLD_COMPARISON_MS):
     session, execution = tape.simulator.session, tape.simulator.execution
-    longest = replace(execution, hold_ms=max(HOLD_COMPARISON_MS))
+    longest = replace(execution, hold_ms=max(holds))
     eligible = hold_comparison_mask(session, longest, states[-1].venue)
     keep = eligible[tape.indices]
     original = sides(
@@ -146,7 +147,7 @@ def compare_exit_holds(model, tape, states, prints):
         midpoint_forecast=np.where(eligible, tape.midpoint_forecast, np.nan),
     )
     variants = {}
-    for hold in HOLD_COMPARISON_MS:
+    for hold in holds:
         trial = reprice(restricted, states, prints, execution=replace(execution, hold_ms=hold))
         summary = results(model, trial)
         variants[str(hold)] = {
@@ -163,17 +164,37 @@ def compare_exit_holds(model, tape, states, prints):
     }
 
 
-def run(quotes, depth, raw_model, *, compare_holds=False):
+def score_fresh_30s(session, execution, reference, model, states, prints):
+    tape = prepare(session, reference, execution)
+    usable = session.can_signal & np.isfinite(tape.midpoint_forecast)
+    return {
+        "decision_grid_rows": int(session.can_signal.sum()),
+        "usable_forecast_rows": int(usable.sum()),
+        **compare_exit_holds(model, tape, states, prints, (30_000,)),
+    }
+
+
+def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=()):
     publication = json.loads(raw_model)
     execution, reference, model = published_model(publication)
-    days = tuple(publication["holdout_dates"])
+    holdout = tuple(publication["holdout_dates"])
+    days = fresh_sessions or holdout
+    if fresh_sessions and min(fresh_sessions) <= max(holdout):
+        raise ValueError("fresh session dates must be later than the historical holdout")
     sessions, quote_audit = load_sessions(quotes, days, "binance", targets=(SYMBOL,))
     check_quote_clocks(quote_audit)
 
     by_day = {}
     for day in days:
         states, prints, audit = load_tape(depth, day)
-        tape = prepare(sessions[day, SYMBOL], reference, execution)
+        session = sessions[day, SYMBOL]
+        if fresh_sessions:
+            by_day[day] = {
+                "depth_and_trades_audit": audit,
+                **score_fresh_30s(session, execution, reference, model, states, prints),
+            }
+            continue
+        tape = prepare(session, reference, execution)
         if compare_holds:
             by_day[day] = {"depth_and_trades_audit": audit, **compare_exit_holds(model, tape, states, prints)}
             continue
@@ -194,7 +215,7 @@ def run(quotes, depth, raw_model, *, compare_holds=False):
         "execution_coverage": "sampled_five_level_depth_with_public_aggressor_prints",
         "frozen_model_sha256": hashlib.sha256(raw_model).hexdigest(),
         "frozen_model_qualified": publication["validation_qualified"],
-        "historical_reused_holdout_dates": days,
+        "historical_reused_holdout_dates": holdout,
         "quote_audit": quote_audit,
         "by_day": by_day,
     }
@@ -202,18 +223,71 @@ def run(quotes, depth, raw_model, *, compare_holds=False):
         report["hold_comparison_ms"] = HOLD_COMPARISON_MS
         report["execution_coverage"] += "_with_intervening_prints_debited"
         report["comparison"] = "fixed_five_second_model_and_entry_rules_vary_only_exit_hold"
+    if fresh_sessions:
+        report["fresh_archival_sessions"] = days
+        report["exit_hold_ms"] = 30_000
+        report["data_source"] = "tardis_bbo_depth_and_trades"
+        report["execution_coverage"] += "_with_intervening_prints_debited"
     return report
+
+
+def run_cryptohft(root, raw_model, days):
+    from .tsla_cryptohft import load_archive
+
+    publication = json.loads(raw_model)
+    execution, reference, model = published_model(publication)
+    holdout = tuple(publication["holdout_dates"])
+    if not days or min(days) <= max(holdout):
+        raise ValueError("CryptoHFTData replay requires session dates later than the historical holdout")
+    by_day = {}
+    for day in days:
+        rows, states, prints, audit = load_archive(root, day)
+        start, end = timestamp(day, 9, 35), timestamp(day, 15, 55)
+        grid = np.arange(start, end + EXIT_BUFFER_MS * US_PER_MS, GRID_MS * US_PER_MS)
+        observed = {symbol: local_features(Book.observed(quotes), grid) for symbol, quotes in rows.items()}
+        local = features(observed[SYMBOL], observed["XYZ100"], [observed["AAPL"], observed["MSFT"]])
+        cross = binance_features(local, observed["TSLAUSDT"])
+        session = Session(day, SYMBOL, grid, end, cross, Book.executed(rows[SYMBOL]))
+        by_day[day] = {
+            "depth_and_trades_audit": audit,
+            **score_fresh_30s(session, execution, reference, model, states, prints),
+        }
+    return {
+        "mode": "paper_only",
+        "symbol": SYMBOL,
+        "data_source": "cryptohft_depth_derived_quotes_and_trades",
+        "execution": publication["execution"],
+        "exit_hold_ms": 30_000,
+        "execution_coverage": "sampled_five_level_depth_with_intervening_prints_debited",
+        "frozen_model_sha256": hashlib.sha256(raw_model).hexdigest(),
+        "frozen_model_qualified": publication["validation_qualified"],
+        "historical_reused_holdout_dates": holdout,
+        "fresh_archival_sessions": days,
+        "by_day": by_day,
+    }
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--quotes", type=Path, required=True)
-    parser.add_argument("--depth", type=Path, required=True)
+    parser.add_argument("--quotes", type=Path, help="directory of Tardis best quotes")
+    parser.add_argument("--depth", type=Path, help="directory of Tardis depth and trade files")
+    parser.add_argument("--cryptohft", type=Path, help="root of the CryptoHFTData hourly Parquet files")
     parser.add_argument("--model", type=Path, default=Path("results/tsla-execution-500ms.json"))
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--compare-holds", action="store_true", help="compare 5, 15 and 30 second paper exits")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--compare-holds", action="store_true", help="compare 5, 15 and 30 second paper exits")
+    mode.add_argument("--fresh-30s", nargs="+", type=date.fromisoformat, metavar="DATE",
+                      help="replay later dates with the frozen entry rules and a 30 second exit")
     args = parser.parse_args()
-    report = run(args.quotes, args.depth, args.model.read_bytes(), compare_holds=args.compare_holds)
+    days = tuple(sorted({day.isoformat() for day in args.fresh_30s or ()}))
+    if args.cryptohft:
+        if not days or args.quotes or args.depth:
+            parser.error("--cryptohft requires --fresh-30s and replaces --quotes and --depth")
+        report = run_cryptohft(args.cryptohft, args.model.read_bytes(), days)
+    else:
+        if not args.quotes or not args.depth:
+            parser.error("--quotes and --depth are required for Tardis replay")
+        report = run(args.quotes, args.depth, args.model.read_bytes(), compare_holds=args.compare_holds, fresh_sessions=days)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

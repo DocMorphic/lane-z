@@ -1,0 +1,286 @@
+{
+  "mode": "paper_only",
+  "symbol": "TSLA",
+  "execution": {
+    "hold_ms": 5000,
+    "delay_ms": 500,
+    "fee_bps": 0.9,
+    "slippage_bps": 0.5,
+    "notional_usd": 100.0,
+    "max_venue_age_ms": 2000,
+    "lot_size": 0.001,
+    "min_order_usd": 10.0,
+    "fee_per_unit_usd": 0.0
+  },
+  "execution_coverage": "sampled_five_level_depth_with_public_aggressor_prints_with_intervening_prints_debited",
+  "frozen_model_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "frozen_model_qualified": false,
+  "historical_reused_holdout_dates": [
+    "2026-09-01",
+    "2026-10-01"
+  ],
+  "quote_audit": [
+    {
+      "day": "2026-12-01",
+      "symbol": "TSLA",
+      "exchange": "hyperliquid",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/book_ticker/2026/12/01/XYZ-TSLA.csv.gz",
+      "sha256": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+      "bytes": 3299360,
+      "rows": 235900,
+      "session_rows": 106276,
+      "arrival_spacing_ms_p50": 126.527,
+      "arrival_spacing_ms_p90": 445.439,
+      "observation_age_ms_p50": 238.8305,
+      "observation_age_ms_p90": 338.7005,
+      "venue_out_of_order": 0,
+      "negative_observation_age": 0
+    },
+    {
+      "day": "2026-12-01",
+      "symbol": "XYZ100",
+      "exchange": "hyperliquid",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/book_ticker/2026/12/01/XYZ-XYZ100.csv.gz",
+      "sha256": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+      "bytes": 7175395,
+      "rows": 503024,
+      "session_rows": 170699,
+      "arrival_spacing_ms_p50": 96.973,
+      "arrival_spacing_ms_p90": 271.39510000000047,
+      "observation_age_ms_p50": 230.473,
+      "observation_age_ms_p90": 327.125,
+      "venue_out_of_order": 0,
+      "negative_observation_age": 0
+    },
+    {
+      "day": "2026-12-01",
+      "symbol": "AAPL",
+      "exchange": "hyperliquid",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/book_ticker/2026/12/01/XYZ-AAPL.csv.gz",
+      "sha256": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+      "bytes": 1441596,
+      "rows": 104279,
+      "session_rows": 54968,
+      "arrival_spacing_ms_p50": 185.041,
+      "arrival_spacing_ms_p90": 936.4520000000002,
+      "observation_age_ms_p50": 254.1005,
+      "observation_age_ms_p90": 357.74730000000005,
+      "venue_out_of_order": 0,
+      "negative_observation_age": 0
+    },
+    {
+      "day": "2026-12-01",
+      "symbol": "MSFT",
+      "exchange": "hyperliquid",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/book_ticker/2026/12/01/XYZ-MSFT.csv.gz",
+      "sha256": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+      "bytes": 2321495,
+      "rows": 167181,
+      "session_rows": 90405,
+      "arrival_spacing_ms_p50": 144.5825,
+      "arrival_spacing_ms_p90": 526.8489999999998,
+      "observation_age_ms_p50": 235.999,
+      "observation_age_ms_p90": 337.10300000000007,
+      "venue_out_of_order": 0,
+      "negative_observation_age": 0
+    },
+    {
+      "day": "2026-12-01",
+      "symbol": "TSLA",
+      "exchange": "binance-futures",
+      "url": "https://datasets.tardis.dev/v1/binance-futures/book_ticker/2026/12/01/TSLAUSDT.csv.gz",
+      "sha256": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+      "bytes": 25600778,
+      "rows": 3038674,
+      "session_rows": 1640922,
+      "arrival_spacing_ms_p50": 0.655,
+      "arrival_spacing_ms_p90": 30.715,
+      "observation_age_ms_p50": 2.305,
+      "observation_age_ms_p90": 2.984,
+      "venue_out_of_order": 0,
+      "negative_observation_age": 0
+    }
+  ],
+  "by_day": {
+    "2026-12-01": {
+      "depth_and_trades_audit": {
+        "day": "2026-12-01",
+        "files": {
+          "incremental_book_L2": {
+            "file": "2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz",
+            "url": "https://datasets.tardis.dev/v1/hyperliquid/incremental_book_L2/2026/12/01/XYZ-TSLA.csv.gz",
+            "sha256": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892"
+          },
+          "book_snapshot_5": {
+            "file": "2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz",
+            "url": "https://datasets.tardis.dev/v1/hyperliquid/book_snapshot_5/2026/12/01/XYZ-TSLA.csv.gz",
+            "sha256": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45"
+          },
+          "trades": {
+            "file": "2026-12-01-XYZ-TSLA-trades.csv.gz",
+            "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/12/01/XYZ-TSLA.csv.gz",
+            "sha256": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+          }
+        },
+        "depth": {
+          "rows": 1594090,
+          "messages": 159409,
+          "snapshot_resets": 159409,
+          "updates_before_snapshot": 0,
+          "snapshots_verified": 115407,
+          "backwards_venue": 0,
+          "backwards_receipt": 0,
+          "negative_age": 0
+        },
+        "trades": {
+          "rows": 28557,
+          "duplicate_prints": 0,
+          "backwards_venue": 0,
+          "backwards_receipt": 0,
+          "negative_age": 0
+        }
+      },
+      "decision_grid_rows": 89760,
+      "usable_forecast_rows": 45278,
+      "common_candidates": 2787,
+      "candidates_excluded_by_common_window": 7,
+      "midpoint_signals_excluded_by_common_window": 0,
+      "by_hold_ms": {
+        "30000": {
+          "frozen_model": {
+            "attempts": 0,
+            "missed_entries": 0,
+            "partial_entries": 0,
+            "delayed_exits": 0,
+            "unresolved_positions": 0,
+            "funding_crossings": 0,
+            "round_trips": 0,
+            "entry_notional_usd": 0,
+            "midpoint_move_usd": 0,
+            "spread_cost_usd": 0,
+            "gross_before_fees_usd": 0,
+            "fees_usd": 0,
+            "slippage_reserve_usd": 0,
+            "net_usd": 0,
+            "net_bps_per_entry_notional": null,
+            "win_rate": null,
+            "realized_drawdown_usd": 0.0,
+            "hold_ms_p50": null,
+            "complete": true,
+            "unknown_entry_attempts": 0,
+            "scoreable": true
+          },
+          "matched_cost_midpoint_baseline": {
+            "attempts": 61,
+            "missed_entries": 57,
+            "partial_entries": 0,
+            "delayed_exits": 0,
+            "unresolved_positions": 0,
+            "funding_crossings": 0,
+            "round_trips": 4,
+            "entry_notional_usd": 398.81164,
+            "midpoint_move_usd": 0.18377000000000976,
+            "spread_cost_usd": 0.035510000000044784,
+            "gross_before_fees_usd": 0.14825999999996498,
+            "fees_usd": 0.0717678162,
+            "slippage_reserve_usd": 0.039871009000000006,
+            "net_usd": 0.03662117479996497,
+            "net_bps_per_entry_notional": 0.9182574209710872,
+            "win_rate": 0.75,
+            "realized_drawdown_usd": 0.11723407400002281,
+            "hold_ms_p50": 30500.0,
+            "complete": true,
+            "unknown_entry_attempts": 0,
+            "scoreable": true
+          },
+          "ungated_candidate_diagnostic": {
+            "attempts": 439,
+            "missed_entries": 238,
+            "partial_entries": 22,
+            "delayed_exits": 1,
+            "unresolved_positions": 0,
+            "funding_crossings": 0,
+            "round_trips": 201,
+            "entry_notional_usd": 18760.188560000002,
+            "midpoint_move_usd": 4.178880000000003,
+            "spread_cost_usd": 2.099350000000012,
+            "gross_before_fees_usd": 2.079529999999991,
+            "fees_usd": 3.3768938025,
+            "slippage_reserve_usd": 1.8760521125,
+            "net_usd": -3.173415915000009,
+            "net_bps_per_entry_notional": -1.6915693063801533,
+            "win_rate": 0.373134328358209,
+            "realized_drawdown_usd": 4.882169585199935,
+            "hold_ms_p50": 30500.0,
+            "complete": true,
+            "unknown_entry_attempts": 0,
+            "scoreable": true,
+            "entry_fills": 201
+          },
+          "closed_trades": {
+            "model": [],
+            "matched_cost_midpoint_baseline": [
+              {
+                "decision": 1796136422250000,
+                "entry_time": 1796136422750000,
+                "exit_time": 1796136453250000,
+                "side": -1,
+                "size": 0.23800000000000002,
+                "entry_usd": 99.6149,
+                "gross_usd": 0.07139999999999702,
+                "midpoint_move_usd": 0.08567999999999643,
+                "fees_usd": 0.017924256000000003,
+                "slippage_usd": 0.009957920000000002,
+                "net_usd": 0.04351782399999702
+              },
+              {
+                "decision": 1796136811250000,
+                "entry_time": 1796136811750000,
+                "exit_time": 1796136842250000,
+                "side": 1,
+                "size": 0.23800000000000002,
+                "entry_usd": 99.70534,
+                "gross_usd": 0.061880000000002156,
+                "midpoint_move_usd": 0.0666400000000067,
+                "fees_usd": 0.0179525304,
+                "slippage_usd": 0.009973628,
+                "net_usd": 0.03395384160000216
+              },
+              {
+                "decision": 1796140883500000,
+                "entry_time": 1796140884000000,
+                "exit_time": 1796140914500000,
+                "side": -1,
+                "size": 0.23700000000000002,
+                "entry_usd": 99.68220000000001,
+                "gross_usd": 0.1042799999999886,
+                "midpoint_move_usd": 0.10665000000001612,
+                "fees_usd": 0.017933410800000004,
+                "slippage_usd": 0.009963006000000002,
+                "net_usd": 0.0763835831999886
+              },
+              {
+                "decision": 1796158342750000,
+                "entry_time": 1796158343250000,
+                "exit_time": 1796158373750000,
+                "side": 1,
+                "size": 0.23500000000000001,
+                "entry_usd": 99.80920000000002,
+                "gross_usd": -0.0893000000000228,
+                "midpoint_move_usd": -0.07520000000000948,
+                "fees_usd": 0.017957619,
+                "slippage_usd": 0.009976455000000002,
+                "net_usd": -0.11723407400002281
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "fresh_archival_sessions": [
+    "2026-12-01"
+  ],
+  "exit_hold_ms": 30000,
+  "data_source": "tardis_bbo_depth_and_trades"
+}
