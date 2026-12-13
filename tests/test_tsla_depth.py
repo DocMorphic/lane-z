@@ -7,8 +7,9 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
+from lane_z.data import US_PER_HOUR
 from lane_z.replay import summarize
-from lane_z.tsla_depth import DepthReplay, top_quote
+from lane_z.tsla_depth import DepthReplay, hold_comparison_mask, top_quote
 from lane_z.tsla_depth_data import (
     BOOK_FIELDS, CLOCK_FIELDS, SNAPSHOT_FIELDS, TRADE_FIELDS, AggressiveTrade, DepthState, load_tape,
 )
@@ -98,6 +99,38 @@ class TslaDepthReplayTest(unittest.TestCase):
         result = sim.run(self.direction)
         self.assertEqual(result.unknown_entries, 1)
         self.assertEqual(result.missed_entries, 1)
+
+    def test_longer_holds_keep_the_entry_and_move_the_exit(self):
+        self.grid = START + np.arange(180) * STEP
+        direction = np.zeros(len(self.grid), dtype=np.int8)
+        direction[0] = 1
+        states = [
+            depth(0, [(249.90, 600)], [(250.00, 400)]),
+            depth(500_000, [(249.90, 600)], [(250.00, 400)]),
+            depth(15_500_000, [(250.10, 600)], [(250.13, 400)]),
+            depth(16_000_000, [(250.10, 600)], [(250.13, 400)]),
+            depth(30_500_000, [(250.30, 600)], [(250.33, 400)]),
+            depth(31_000_000, [(250.30, 600)], [(250.33, 400)]),
+        ]
+        trades = [
+            self.simulator(states, execution=replace(EXECUTION, hold_ms=hold)).run(direction).trades[0]
+            for hold in (15_000, 30_000)
+        ]
+        self.assertEqual([trade.entry_time for trade in trades], [START + 500_000] * 2)
+        self.assertEqual([trade.exit_time for trade in trades], [START + 16_000_000, START + 31_000_000])
+        self.assertAlmostEqual(trades[1].gross_usd - trades[0].gross_usd, .4 * .2)
+
+    def test_common_window_keeps_final_retry_before_funding_and_inside_depth(self):
+        boundary = 3 * US_PER_HOUR
+        start = boundary - 42_000_000
+        grid = start + np.arange(200) * STEP
+        session = make_session([quote(start, start)], grid)
+        execution = replace(EXECUTION, hold_ms=30_000)
+
+        funded = hold_comparison_mask(session, execution, int(grid[-1]))
+        covered = hold_comparison_mask(session, execution, boundary - 500_000)
+        np.testing.assert_array_equal(funded[:5], [True, True, True, True, False])
+        np.testing.assert_array_equal(covered[:5], [True, True, True, False, False])
 
 
 class TslaDepthTapeTest(unittest.TestCase):

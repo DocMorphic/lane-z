@@ -28,6 +28,18 @@ For the 4,054 candidate decisions with covered arrivals, adding intervening prin
 
 A separate stress submitted the existing **1 bp candidate screen** without the model's fill and economic gates. With depth and the trade adjustment, it made **1,372 attempts**, closed **832 round trips**, and netted **−14.79 USDC**. Those fills earned **6.61 USDC gross** before **13.76 USDC of fees** and **7.64 USDC of slippage reserve**. It lost money on each date. The wider screen helps diagnose execution and is distinct from the frozen policy, which made zero attempts. Every replay closed its simulated positions. [Full diagnostics and input hashes](../results/follow-up/tsla-depth-500ms.json)
 
+## Longer paper holds
+
+The exit comparison uses the same tapes, five-second forecast for entries, depth with the trade adjustment, and 500 ms per order. It sends exits after holding for 5, 15, or 30 seconds from entry. All three runs require enough time for the last possible 30-second exit retry, 41 seconds from the entry decision, before the next hourly funding boundary and inside recorded depth. The common window removed 11 wider-screen decisions and zero midpoint entry signals.
+
+| Hold | Midpoint attempts | Closed trades | September net USDC | October net USDC | Total net USDC |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 5 s | 64 | 10 | −0.11240 | +0.11217 | −0.00022 |
+| 15 s | 62 | 10 | −0.00648 | +0.06808 | +0.06160 |
+| 30 s | 60 | 10 | +0.04377 | +0.09850 | +0.14227 |
+
+All three midpoint runs closed the same ten entries at the same prices and sizes. The longer holds skipped a few subsequent attempts that would have missed in the five-second run. The 30-second exit earned 0.40696 USDC gross and retained 0.14227 USDC after 0.17016 USDC of fees and 0.09453 USDC of slippage reserve. The frozen fill-and-profit model stayed flat at every hold. The wider screen lost money even before the slippage reserve at both longer holds. Its after-cost losses were 8.16 USDC at 15 seconds and 6.37 USDC at 30 seconds. All runs closed their inventory within the budget and stayed clear of funding. This comparison reuses two dates and ten midpoint fills. It measures the impact of extending exits and leaves profitability on fresh sessions unverified. [Per-trade ledger and full diagnostics](../results/follow-up/tsla-depth-hold-comparison.json)
+
 ## Reproduction
 
 Use the public best-quote files and the frozen model from the [TSLA study](tsla-execution-500ms.md). Keep the underlying depth and trade files in the ignored data directory.
@@ -43,4 +55,6 @@ for day in 2026-09-01 2026-10-01; do
 done
 python -m lane_z.tsla_depth --quotes data/tardis --depth data/tsla-depth \
   --output data/tsla-depth-500ms-reproduction.json
+python -m lane_z.tsla_depth --quotes data/tardis --depth data/tsla-depth \
+  --compare-holds --output data/tsla-depth-hold-comparison-reproduction.json
 ```

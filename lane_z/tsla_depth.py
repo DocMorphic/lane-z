@@ -9,13 +9,17 @@ from pathlib import Path
 
 import numpy as np
 
-from .data import QUOTE_DTYPE, US_PER_MS
-from .replay import IocReplay
+from .data import QUOTE_DTYPE, US_PER_HOUR, US_PER_MS
+from .model import GRID_MS
+from .replay import IocReplay, exit_delay_steps, sides
 from .study import load_sessions
 from .tsla_depth_data import LOTS_PER_UNIT, load_tape
 from .tsla_execution import (
     EXIT_RETRY_MS, SYMBOL, check_quote_clocks, execution_summary, labels, measure, prepare, published_model,
 )
+
+
+HOLD_COMPARISON_MS = (5_000, 15_000, 30_000)
 
 
 class DepthReplay(IocReplay):
@@ -77,8 +81,8 @@ def top_quote(state):
     return state.venue, state.receipt, bid, ask, bid_lots / LOTS_PER_UNIT, ask_lots / LOTS_PER_UNIT
 
 
-def reprice(tape, states, trades):
-    simulator = DepthReplay(tape.simulator.session, tape.simulator.execution, states, trades)
+def reprice(tape, states, trades, *, execution=None):
+    simulator = DepthReplay(tape.simulator.session, execution or tape.simulator.execution, states, trades)
     filled, net = labels(simulator, tape.indices, tape.direction)
     return replace(tape, simulator=simulator, filled=filled, net=net)
 
@@ -116,7 +120,50 @@ def results(model, tape):
     return report
 
 
-def run(quotes, depth, raw_model):
+def hold_comparison_mask(session, execution, last_depth):
+    """Keep enough time for the longest exit and retry before funding and tape end."""
+    horizon = (exit_delay_steps(execution) * GRID_MS + execution.delay_ms + EXIT_RETRY_MS) * US_PER_MS
+    latest = session.grid + horizon
+    return (
+        session.can_signal & (latest < session.grid[-1]) & (latest <= last_depth)
+        & (session.grid // US_PER_HOUR == latest // US_PER_HOUR)
+    )
+
+
+def compare_exit_holds(model, tape, states, prints):
+    session, execution = tape.simulator.session, tape.simulator.execution
+    longest = replace(execution, hold_ms=max(HOLD_COMPARISON_MS))
+    eligible = hold_comparison_mask(session, longest, states[-1].venue)
+    keep = eligible[tape.indices]
+    original = sides(
+        session, tape.midpoint_forecast, 0.0,
+        fee_bps=execution.fee_bps, slippage_bps=execution.slippage_bps,
+    )
+    restricted = replace(
+        tape, indices=tape.indices[keep], matrix=tape.matrix[keep],
+        filled=tape.filled[keep], net=tape.net[keep],
+        direction=np.where(eligible, tape.direction, 0),
+        midpoint_forecast=np.where(eligible, tape.midpoint_forecast, np.nan),
+    )
+    variants = {}
+    for hold in HOLD_COMPARISON_MS:
+        trial = reprice(restricted, states, prints, execution=replace(execution, hold_ms=hold))
+        summary = results(model, trial)
+        variants[str(hold)] = {
+            "frozen_model": summary["model"],
+            "matched_cost_midpoint_baseline": summary["matched_cost_midpoint_baseline"],
+            "ungated_candidate_diagnostic": summary["ungated_candidate_diagnostic"],
+            "closed_trades": summary["by_day"][session.day]["closed_trades"],
+        }
+    return {
+        "common_candidates": len(restricted.indices),
+        "candidates_excluded_by_common_window": int((~keep).sum()),
+        "midpoint_signals_excluded_by_common_window": int(np.count_nonzero(original[~eligible])),
+        "by_hold_ms": variants,
+    }
+
+
+def run(quotes, depth, raw_model, *, compare_holds=False):
     publication = json.loads(raw_model)
     execution, reference, model = published_model(publication)
     days = tuple(publication["holdout_dates"])
@@ -127,6 +174,9 @@ def run(quotes, depth, raw_model):
     for day in days:
         states, prints, audit = load_tape(depth, day)
         tape = prepare(sessions[day, SYMBOL], reference, execution)
+        if compare_holds:
+            by_day[day] = {"depth_and_trades_audit": audit, **compare_exit_holds(model, tape, states, prints)}
+            continue
         book = reprice(tape, states, ())
         book_and_prints = reprice(tape, states, prints)
         by_day[day] = {
@@ -137,7 +187,7 @@ def run(quotes, depth, raw_model):
             "matched_candidates_bbo_to_depth": paired_entries(tape, book),
             "matched_candidates_depth_to_print_adjusted": paired_entries(book, book_and_prints),
         }
-    return {
+    report = {
         "mode": "paper_only",
         "symbol": SYMBOL,
         "execution": publication["execution"],
@@ -148,6 +198,11 @@ def run(quotes, depth, raw_model):
         "quote_audit": quote_audit,
         "by_day": by_day,
     }
+    if compare_holds:
+        report["hold_comparison_ms"] = HOLD_COMPARISON_MS
+        report["execution_coverage"] += "_with_intervening_prints_debited"
+        report["comparison"] = "fixed_five_second_model_and_entry_rules_vary_only_exit_hold"
+    return report
 
 
 def main():
@@ -156,8 +211,9 @@ def main():
     parser.add_argument("--depth", type=Path, required=True)
     parser.add_argument("--model", type=Path, default=Path("results/tsla-execution-500ms.json"))
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--compare-holds", action="store_true", help="compare 5, 15 and 30 second paper exits")
     args = parser.parse_args()
-    report = run(args.quotes, args.depth, args.model.read_bytes())
+    report = run(args.quotes, args.depth, args.model.read_bytes(), compare_holds=args.compare_holds)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)
