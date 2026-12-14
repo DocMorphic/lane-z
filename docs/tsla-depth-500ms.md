@@ -62,6 +62,28 @@ python -m lane_z.tsla_depth --cryptohft data/tsla-fresh-cryptohft \
   --fresh-30s 2026-12-08 2026-12-09 --output data/tsla-fresh-30s-december-08-09.json
 ```
 
+## Six more sessions from CryptoHFTData
+
+The expanded replay uses the same CryptoHFTData source as December 8 and 9. It applies the frozen midpoint entry, 30-second hold, 500 ms per order, and the same fee and slippage assumptions to six previously untested regular sessions. All six midpoint runs were scoreable. On December 11 one buffered Binance update had arrived 17.58 ms before the REST snapshot needed to interpret it. The replay makes its reconstructed quote available at the snapshot receipt. [Binance local book rules](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly)
+
+| Session | Attempts | Closed | Net USDC |
+| --- | ---: | ---: | ---: |
+| December 2 | 15 | 0 | 0.00000 |
+| December 3 | 56 | 3 | +0.02848 |
+| December 4 | 48 | 3 | −0.13734 |
+| December 7 | 217 | 5 | −0.06266 |
+| December 10 | 57 | 2 | +0.10444 |
+| December 11 | 69 | 3 | +0.03708 |
+| **Total** | **462** | **16** | **−0.03002** |
+
+Gross profit was 0.40131 USDC. Modeled fees reduced it to 0.12403 USDC, and the 0.15404 USDC slippage reserve pushed the net below zero. Three sessions were profitable, two lost, and one had zero fills. Excluding the best session, the other five netted −0.13445 USDC. Including December 8 and 9 brings the same-archive results to +0.62156 USDC over 29 fills. The frozen fill-and-profit model stayed flat on the six added sessions. [Expanded replay and trade ledgers](../results/follow-up/tsla-depth-fresh-30s-cryptohft-expanded.json)
+
+```sh
+python -m lane_z.tsla_depth --cryptohft data/tsla-fresh-cryptohft \
+  --fresh-30s 2026-12-02 2026-12-03 2026-12-04 2026-12-07 2026-12-10 2026-12-11 \
+  --output data/tsla-fresh-30s-december-expanded.json
+```
+
 ## Reproduction
 
 Use the public best-quote files and the frozen model from the [TSLA study](tsla-execution-500ms.md). Keep the underlying depth and trade files in the ignored data directory.

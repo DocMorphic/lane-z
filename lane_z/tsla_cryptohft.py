@@ -140,9 +140,10 @@ def _binance_hour(path, start):
     rows = _rows(reader, BINANCE_COLUMNS)
     for (received_ns, event, transaction, kind, first, final, previous), group in groupby(rows, lambda row: row[:7]):
         venue, received = _clock(received_ns, event if transaction is None else transaction, start, path.name)
-        if received_ns < previous_receipt or final is None or final <= 0:
+        buffered = received_ns < previous_receipt and kind == "update" and bridge_pending
+        if (received_ns < previous_receipt and not buffered) or final is None or final <= 0:
             raise ValueError(f"{path.name}: invalid Binance receipt clock or update ID")
-        previous_receipt = received_ns
+        previous_receipt = max(previous_receipt, received_ns)
         if kind == "snapshot":
             bid, ask = DepthSide(-1), DepthSide(1)
             bridge_pending = True
@@ -156,6 +157,11 @@ def _binance_hour(path, start):
                 continue
             if previous != last_id and not first <= last_id <= final:
                 raise ValueError(f"{path.name}: no Binance bridge from {last_id} to {first}–{final}")
+            if buffered:
+                # The stream update was buffered before the REST snapshot.
+                # Its reconstructed quote is only available after both arrive.
+                audit["buffered_bridge_updates"] = audit.get("buffered_bridge_updates", 0) + 1
+                received = previous_receipt // 1_000
             bridge_pending = False
             audit["sequence_bridges"] += 1
         elif previous != last_id or final <= last_id:
