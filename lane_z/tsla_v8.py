@@ -152,41 +152,51 @@ def measure(sim, poll):
     return out
 
 
-def session(day, data, reference, timings):
+def recorded_cases(captures):
+    return {
+        f"{date}_{method}_{name}": Case(f"{date}_{method}", CASES[name].outbound, CASES[name].extra_blocks)
+        for date in captures for method in ("median", "trace")
+        for name in ("half", "half_extra", "full", "fixed_500")
+    }
+
+
+def session(day, data, reference, timings, *, captures=None):
     rows, states, prints, blocks, source = data
     warm, start, stop, flat_by = window_bounds(day, "regular")
-    records = {name: [] for name in CASES}
-    original = None
-    for seed in range(SEEDS):
-        timing = PathTiming(day, seed, timings)
-        for feeds in ("original", "adjusted", "uncertain"):
-            if feeds == "original" and original is not None:
-                books, poll = original
-            else:
-                local = timing.receipts(rows, feeds)
+    cases = recorded_cases(captures) if captures else CASES
+    records = {name: [] for name in cases}
+    for feeds in dict.fromkeys(case.feeds for case in cases.values()):
+        static = feeds == "original" or feeds.endswith("_median")
+        for seed in range(SEEDS):
+            timing = PathTiming(day, seed, timings)
+            if seed == 0 or not static:
+                if captures:
+                    date, method = feeds.split("_")
+                    local = captures[date].receipts(rows, warm, seed, method)
+                else:
+                    local = timing.receipts(rows, feeds)
                 books = pair(local)
                 poll = polling_signals(day, local, reference, EXEC, warm, start, stop)
-                if feeds == "original":
-                    original = books, poll
                 del local
-            for name, case in CASES.items():
+            for name, case in cases.items():
                 if case.feeds != feeds:
                     continue
                 sim = RouteReplay(day, books, poll, stop, flat_by, EXEC, states, prints,
                                   blocks=blocks, timing=timing, case=case, max_wait_ms=WAIT_MS)
                 records[name].append(measure(sim, poll))
                 del sim
-            del books, poll
+            if not static or seed == SEEDS - 1:
+                del books, poll
     ages = {sym: float(np.median(q["receive"] - q["venue"]) / US_PER_MS) for sym, q in rows.items()}
     return {"inputs": source, "median_archive_age_ms": ages, "runs": records}
 
 
-def aggregate(days):
+def aggregate(days, cases=CASES):
     """Combine the same path across dates, keeping any unknowns in the denominator."""
     if tuple(days) != TARDIS_CHECK:
         raise ValueError("expected the three fixed V7 comparison dates")
     report = {}
-    for case in CASES:
+    for case in cases:
         by_day = {d: r["runs"][case] for d, r in days.items()}
         if any(len(rows) != SEEDS for rows in by_day.values()):
             raise ValueError("incomplete set of timing paths")
@@ -213,31 +223,40 @@ def aggregate(days):
     return report
 
 
-def run_day(day, *, root, clock_root, aws_root, supplement_root, reference, timings):
+def run_day(day, *, root, clock_root, aws_root, supplement_root, reference, timings, captures):
     data = load_day(root, clock_root, aws_root, supplement_root, day)
-    return session(day, data, reference, timings)
+    return session(day, data, reference, timings, captures=captures)
 
 
-def study(root, clock_root, aws_root, supplement_root, route, workers=1):
+def study(root, clock_root, aws_root, supplement_root, route, workers=1, *, recorded=False):
     timings = samples(route)
+    captures, cases = None, CASES
+    if recorded:
+        from .tsla_v8_feeds import recordings
+
+        captures = recordings(root)
+        cases = recorded_cases(captures)
     raw = Path("results/tsla-execution-500ms.json").read_bytes()
     if hashlib.sha256(raw).hexdigest() != TSLA_MODEL_SHA256:
         raise ValueError("unexpected V1 model")
     _, reference, _ = published_model(json.loads(raw))
     run = partial(run_day, root=root, clock_root=clock_root, aws_root=aws_root,
-                  supplement_root=supplement_root, reference=reference, timings=timings)
+                  supplement_root=supplement_root, reference=reference, timings=timings, captures=captures)
     if workers == 1:
         days = {day: run(day) for day in TARDIS_CHECK}
     else:
         with ProcessPoolExecutor(max_workers=workers) as pool:
             days = dict(zip(TARDIS_CHECK, pool.map(run, TARDIS_CHECK)))
-    return {
+    result = {
         "mode": "paper_only_archive_replay", "symbol": "xyz:TSLA", "v1_sha256": TSLA_MODEL_SHA256,
         "route_sha256": hashlib.sha256(route).hexdigest(), "seeds": SEEDS, "bin_ms": BIN_MS,
         "cadence_ms": CADENCE_MS, "ack_ms": EXEC.delay_ms, "max_block_wait_ms": WAIT_MS,
-        "execution": asdict(EXEC), "cases": {name: asdict(case) for name, case in CASES.items()},
-        "summary": aggregate(days), "by_day": days,
+        "execution": asdict(EXEC), "cases": {name: asdict(case) for name, case in cases.items()},
+        "summary": aggregate(days, cases), "by_day": days,
     }
+    if captures:
+        result["recordings"] = {date: c.audit for date, c in captures.items()}
+    return result
 
 
 def main():
@@ -246,9 +265,10 @@ def main():
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--route", type=Path, default=REPORTS / "tsla-v8-route.json")
     parser.add_argument("--workers", type=int, choices=(1, 2, 3), default=1)
+    parser.add_argument("--recorded", action="store_true", help="use both archived local timing traces")
     args = parser.parse_args()
     report = study(args.root, args.clock_root, args.aws_root, args.supplement_root,
-                   args.route.read_bytes(), args.workers)
+                   args.route.read_bytes(), args.workers, recorded=args.recorded)
     args.output.parent.mkdir(exist_ok=True, parents=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

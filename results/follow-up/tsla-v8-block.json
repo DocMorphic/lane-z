@@ -1,0 +1,85 @@
+{
+  "mode": "paper_only_post_decision_diagnostic",
+  "symbol": "xyz:TSLA",
+  "asset": 110001,
+  "shards": [
+    {
+      "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1200000000/1241600000/1241652700.rmp.lz4",
+      "sha256": "da5d6c41e515ee814aad86e9579245b2ef46589709571869f7edb19bff5d75a6"
+    },
+    {
+      "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1200000000/1241600000/1241652800.rmp.lz4",
+      "sha256": "7fbdd55ce21aed750a9cb73bf6a47e7f3cbb38344db22de26096de03e78eea77"
+    }
+  ],
+  "v7_sha256": "eb91aa398de54a0b8577272fb441ad80bf72e28f01cd87d48c129ec144e06996",
+  "decision_ms": 1796135848650,
+  "side": "short",
+  "through_match_by_delay_ms": {
+    "100": {
+      "arrival_ms": 1796135848750,
+      "v7_match_ms": 1796135848801,
+      "blocks": 3,
+      "first_height": 1241652693,
+      "last_height": 1241652695,
+      "last_block_utc": "2026-12-01T14:37:28.801224442Z",
+      "distinct_users": 48,
+      "new": 82,
+      "modify": 21,
+      "new_and_modified_tif": {
+        "Alo": 99,
+        "Gtc": 1,
+        "Ioc": 3
+      },
+      "cancel_requests": 163,
+      "cancel_by_numeric_id": 28,
+      "cancel_by_client_id": 135,
+      "cancel_f_by_action": {
+        "cancel": {
+          "true": 28,
+          "false": 0,
+          "absent": 0
+        },
+        "cancelByCloid": {
+          "true": 134,
+          "false": 0,
+          "absent": 1
+        }
+      },
+      "excluded_items_in_errored_transactions": 4
+    },
+    "500": {
+      "arrival_ms": 1796135849150,
+      "v7_match_ms": 1796135849213,
+      "blocks": 9,
+      "first_height": 1241652693,
+      "last_height": 1241652701,
+      "last_block_utc": "2026-12-01T14:37:29.213731508Z",
+      "distinct_users": 56,
+      "new": 236,
+      "modify": 36,
+      "new_and_modified_tif": {
+        "Alo": 245,
+        "Gtc": 3,
+        "Ioc": 24
+      },
+      "cancel_requests": 471,
+      "cancel_by_numeric_id": 46,
+      "cancel_by_client_id": 425,
+      "cancel_f_by_action": {
+        "cancel": {
+          "true": 46,
+          "false": 0,
+          "absent": 0
+        },
+        "cancelByCloid": {
+          "true": 424,
+          "false": 0,
+          "absent": 1
+        }
+      },
+      "excluded_items_in_errored_transactions": 4
+    }
+  },
+  "scope": "Both windows start after the same decision and include the simulated match block. Requests cannot establish acceptance, queue position or actual fills."
+}
