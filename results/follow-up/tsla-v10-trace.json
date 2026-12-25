@@ -1,0 +1,3652 @@
+{
+  "mode": "paper_only_archive_replay",
+  "group": "trace",
+  "symbol": "xyz:TSLA",
+  "receipt_recording": "2026-11-25",
+  "recording": {
+    "quote_sha256": {
+      "2026-11-25-XYZ-TSLA.csv.gz": "93668a924ec4339cdfbf25cc0fcc2faf25e0c68f0861a953b2140e13e68bbc3d",
+      "2026-11-25-XYZ-XYZ100.csv.gz": "af300c57839400ad3624ce9f1b7d70dd89b85e2ab7cfb6d9875aadd48f645b7f",
+      "2026-11-25-XYZ-AAPL.csv.gz": "8ddb4f50cb39e35b5df2f462ad3576a347597266749747ae6ced8aeca63d04d0",
+      "2026-11-25-XYZ-MSFT.csv.gz": "0fca77df76ead9c3a9567e6be91808ee81f14fc4a3a946a7efce1789dce0fba9",
+      "2026-11-25-TSLAUSDT.csv.gz": "7e36eac0c34b1f1e2aa733edc00f692dbeda3d5ac32e7cc4fb7eac7780835d85"
+    },
+    "quotes": {
+      "TSLA": {
+        "rows": 4194,
+        "max_receipt_gap_ms": 1242.0,
+        "max_venue_gap_ms": 1214.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 419.0
+      },
+      "XYZ100": {
+        "rows": 5616,
+        "max_receipt_gap_ms": 1104.0,
+        "max_venue_gap_ms": 602.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 415.0
+      },
+      "AAPL": {
+        "rows": 2261,
+        "max_receipt_gap_ms": 6724.0,
+        "max_venue_gap_ms": 6703.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 425.0
+      },
+      "MSFT": {
+        "rows": 3196,
+        "max_receipt_gap_ms": 2914.0,
+        "max_venue_gap_ms": 3198.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 422.0
+      },
+      "TSLAUSDT": {
+        "rows": 74933,
+        "max_receipt_gap_ms": 4783.0,
+        "max_venue_gap_ms": 41772.0,
+        "stale_at_receipt": 14198,
+        "median_age_ms": 156.0
+      }
+    },
+    "cycle_us": 553000000
+  },
+  "outbound_ms": [
+    250,
+    500
+  ],
+  "maker_fee_bps": 0.3,
+  "taker_fee_bps": 0.9,
+  "slippage_bps": 0.5,
+  "ack_ms": 500,
+  "summary": {
+    "regular": {
+      "hl_250_base": {
+        "paths": 32,
+        "scoreable": 30
+      },
+      "v10_250_base": {
+        "paths": 32,
+        "scoreable": 31
+      },
+      "hl_500_base": {
+        "paths": 32,
+        "scoreable": 20
+      },
+      "v10_500_base": {
+        "paths": 32,
+        "scoreable": 32,
+        "positive": 0,
+        "all_dates_positive": 0,
+        "positive_at_1bp_slippage": 0,
+        "net_usd": {
+          "min": -1.4988607941999978,
+          "median": -1.0851873422999607,
+          "max": -0.49666351059995806
+        },
+        "round_trips": {
+          "min": 19,
+          "median": 27.0,
+          "max": 34
+        },
+        "net_without_best_day_usd": {
+          "min": -1.4407592070000028,
+          "median": -1.049136345499984,
+          "max": -0.4220228447999651
+        },
+        "net_at_1bp_slippage_usd": {
+          "min": -1.7533830470000162,
+          "median": -1.3390335135499614,
+          "max": -0.707506157099958
+        },
+        "by_day": {
+          "2026-09-01": {
+            "positive": 0,
+            "median_net_usd": -0.25634975179997077,
+            "median_round_trips": 7.5
+          },
+          "2026-10-01": {
+            "positive": 2,
+            "median_net_usd": -0.047127303999983904,
+            "median_round_trips": 1.0
+          },
+          "2026-12-01": {
+            "positive": 0,
+            "median_net_usd": -0.7398362052000054,
+            "median_round_trips": 18.0
+          }
+        }
+      }
+    }
+  },
+  "by_day": {
+    "2026-09-01": {
+      "regular": {
+        "inputs": {
+          "aws": {
+            "day": "2026-09-01",
+            "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+            "sources": [
+              {
+                "key": "date=2026-09-01/node_fills_by_block-13.parquet",
+                "etag": "\"cfd9e9f454236a64956fecd3bc2d3252\"",
+                "object_bytes": 64466041,
+                "column_bytes": 1612922,
+                "column_sha256": "f3009fdcb390233f131c19b67a6d1841c2e76c4bc7bfc8ae30d9076cf640871c",
+                "footer_sha256": "8737a749faac9a38892961e07f8706fbeefa23f44d6a530935bacdd5311eace2",
+                "count": 40421,
+                "first_us": 1788267599830000,
+                "last_us": 1788271199777000,
+                "max_gap_ms": 522,
+                "gaps_above_500ms": 1,
+                "file": "2026-09-01-13.i64",
+                "sha256": "7646976aeafed63941ebd6ab0a135a08f4001b503ebe886964e2731b74a20891"
+              },
+              {
+                "key": "date=2026-09-01/node_fills_by_block-14.parquet",
+                "etag": "\"de5fd54609ace02c9398689f0be8d9df\"",
+                "object_bytes": 46690183,
+                "column_bytes": 1257697,
+                "column_sha256": "a11b093ee7ac4df287a09180507f17a29bae981f56fcf57d18af0979f49b1f6c",
+                "footer_sha256": "c273291be4b442d0569515ece76a51a4b84533eecd5d8d2b37d1e19e66e26929",
+                "count": 39274,
+                "first_us": 1788271199848000,
+                "last_us": 1788274799774000,
+                "max_gap_ms": 412,
+                "gaps_above_500ms": 0,
+                "file": "2026-09-01-14.i64",
+                "sha256": "b4cc6d5a27aa5c15f9eff698d2b24e358b96910fcc2e94b4b26813deccf704d0"
+              },
+              {
+                "key": "date=2026-09-01/node_fills_by_block-15.parquet",
+                "etag": "\"60232065754b3b6e02d6ea86d1b7e802\"",
+                "object_bytes": 39690614,
+                "column_bytes": 1089302,
+                "column_sha256": "4e253d054fafc3cd9733e6e7cda645754f82cd957710524db6a97e050faecc41",
+                "footer_sha256": "b071f879f0c224c0514fa4cb4eeefadb952e7e63d0f4f090f2fac4284e8f96e4",
+                "count": 38345,
+                "first_us": 1788274799842000,
+                "last_us": 1788278399770000,
+                "max_gap_ms": 536,
+                "gaps_above_500ms": 2,
+                "file": "2026-09-01-15.i64",
+                "sha256": "651be8b01fcb540a42234bf0071692e76192c754dd821ea02111429f00f182cc"
+              },
+              {
+                "key": "date=2026-09-01/node_fills_by_block-16.parquet",
+                "etag": "\"4898d97b43054e74420ffdc2d6dde86e\"",
+                "object_bytes": 48565617,
+                "column_bytes": 1247991,
+                "column_sha256": "2caedbdb36ecba408e6b940363879dd1f06e09a53c250ffc09b7c9ca59dfdde0",
+                "footer_sha256": "36462b4bf73778b063d8187ddff7d7faa7f5810f6a0a67005cd4b8d43b93cb86",
+                "count": 39044,
+                "first_us": 1788278399843000,
+                "last_us": 1788281999784000,
+                "max_gap_ms": 515,
+                "gaps_above_500ms": 1,
+                "file": "2026-09-01-16.i64",
+                "sha256": "916df2181006a023521b4626bec89c46fa505c428e0d9aa28011f8df8384e360"
+              },
+              {
+                "key": "date=2026-09-01/node_fills_by_block-17.parquet",
+                "etag": "\"0b4038896f773445696c17b772eb1707\"",
+                "object_bytes": 35248087,
+                "column_bytes": 945687,
+                "column_sha256": "ade2eb104e5946da8968c3e573144f3d9c66e9be5fd76288dc18711881741987",
+                "footer_sha256": "490535e738d1878b0fdd06c523eb2abeff68b181b6a19a36e0a0af4f7378a57f",
+                "count": 36261,
+                "first_us": 1788281999921000,
+                "last_us": 1788285599614000,
+                "max_gap_ms": 807,
+                "gaps_above_500ms": 1,
+                "file": "2026-09-01-17.i64",
+                "sha256": "610d455e6d5d00a329b64e77c001f077a8dc7e4aec4686b95d0fd162ece2d219"
+              },
+              {
+                "key": "date=2026-09-01/node_fills_by_block-18.parquet",
+                "etag": "\"ecc720c69a0ca0e3bd3e99df2907c08a\"",
+                "object_bytes": 57614173,
+                "column_bytes": 1397450,
+                "column_sha256": "99fb24b45e1e51d28bf052753dbc9ebeac67fa9ec5e36289bd9da527023a3580",
+                "footer_sha256": "e9435cb3903db286c670fc3a6afb2ee733065ec1df4288c5d7a89720f5c62d88",
+                "count": 39942,
+                "first_us": 1788285599814000,
+                "last_us": 1788289199808000,
+                "max_gap_ms": 607,
+                "gaps_above_500ms": 1,
+                "file": "2026-09-01-18.i64",
+                "sha256": "ad3321f5c7a665f30856e177622587ac540297049411dbe165ff7007e2eb5e45"
+              },
+              {
+                "key": "date=2026-09-01/node_fills_by_block-19.parquet",
+                "etag": "\"6003fdada43f84c0b33048295a6499df\"",
+                "object_bytes": 39762916,
+                "column_bytes": 1087686,
+                "column_sha256": "a08b93b7264cf92a87572d254ff81022a9f9a855423e5097abcada88a831e36d",
+                "footer_sha256": "51aee3759c6f1c0f5fe22f48131867ce9ea98f040cbf3446008b00f3d955f9e2",
+                "count": 38037,
+                "first_us": 1788289200007000,
+                "last_us": 1788292799729000,
+                "max_gap_ms": 527,
+                "gaps_above_500ms": 1,
+                "file": "2026-09-01-19.i64",
+                "sha256": "0a2d571cecf2b2ffe9cb6721231d769758425354758f281ba917ae7411b2e40a"
+              }
+            ],
+            "manifest": "2026-09-01.json",
+            "manifest_sha256": "f223ba932db78df65a5ca62cda6b797186652a135e100e011e5b6621dc0fdf1f",
+            "sha256": "78b22675be8e4065a600a28b0cbb791fd7e5992914ff42750ccd0de3c3351306",
+            "count": 271324,
+            "max_gap_ms": 807,
+            "gaps_above_500ms": 7
+          },
+          "sha256": {
+            "tardis/2026-09-01-XYZ-TSLA.csv.gz": "15509ded6844e9bf652160e83ba517e69fede2b929da2347a7a381f02132c7e2",
+            "tardis/2026-09-01-XYZ-XYZ100.csv.gz": "993933be54fc5d9859f66a7a14277b2d7ba5e7358c05180596e3e1e436dbb3e4",
+            "tardis/2026-09-01-XYZ-AAPL.csv.gz": "f13a549db6eedbe849ea7d8855549d7b66ca4f55f77afe017ef0dbfa8e7f9785",
+            "tardis/2026-09-01-XYZ-MSFT.csv.gz": "5485ee9f83054ec0c17b57e726d88a20563f51c38b4e07b239a10662a0822f75",
+            "tardis/2026-09-01-TSLAUSDT.csv.gz": "64db714cbb3df2a5f521c6b02196996ae53ca765f37454b021919f2f63b2fc0b",
+            "tsla-depth/2026-09-01-XYZ-TSLA-incremental_book_L2.csv.gz": "03a45d029fc9682400d711579c9ec0ae465f722a65308289896e75ec2e24ff8d",
+            "tsla-depth/2026-09-01-XYZ-TSLA-book_snapshot_5.csv.gz": "13a52d0516fc5d1aa88d4ec3a53c99424574b22ac4d49d9acf04e1d09204d91d",
+            "tsla-depth/2026-09-01-XYZ-TSLA-trades.csv.gz": "881d713f9ee7ec69fc1070a612c954479e5e18f66157141182b1de47e86b3c35"
+          },
+          "clock_sha256": {
+            "2026-09-01-BTC.csv.gz": "e73c03b28a3a4ad146ddf15b8f35380a1d43dbc383f79ccd5de29d2a56db9fb0",
+            "2026-09-01-ETH.csv.gz": "cb194b6aa17ff383eb50ab766ef288310c0e0ad4e624586bb867187b57cd7548"
+          },
+          "old_gaps_over_500ms": 14,
+          "combined_gaps_over_500ms": 0
+        },
+        "runs": {
+          "hl_250_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 519,
+              "net_usd": -0.5827917869999982,
+              "net_at_1bp_slippage_usd": -0.7617776169999982
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 27,
+              "placements": 524,
+              "net_usd": -0.92289047779998,
+              "net_at_1bp_slippage_usd": -1.1770849862999802
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 523,
+              "net_usd": -0.7166479923999755,
+              "net_at_1bp_slippage_usd": -0.9278589798999755
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 506,
+              "net_usd": -0.49408017499999163,
+              "net_at_1bp_slippage_usd": -0.6653873664999916
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 533,
+              "net_usd": -0.823628452399977,
+              "net_at_1bp_slippage_usd": -1.054838815399977
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 542,
+              "net_usd": -0.7480328854000164,
+              "net_at_1bp_slippage_usd": -0.9738851699000164
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 520,
+              "net_usd": -0.5899612950000103,
+              "net_at_1bp_slippage_usd": -0.7927319915000103
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 21,
+              "placements": 506,
+              "net_usd": -0.7217197460000119,
+              "net_at_1bp_slippage_usd": -0.914547454500012
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 28,
+              "placements": 533,
+              "net_usd": -0.9182144516000321,
+              "net_at_1bp_slippage_usd": -1.173392411600032
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 541,
+              "net_usd": -1.0199928308000863,
+              "net_at_1bp_slippage_usd": -1.2607569553000864
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 509,
+              "net_usd": -0.8338732596000351,
+              "net_at_1bp_slippage_usd": -1.039857288600035
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 27,
+              "placements": 554,
+              "net_usd": -0.9026787938000121,
+              "net_at_1bp_slippage_usd": -1.1483654063000122
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 527,
+              "net_usd": -0.5185931881999645,
+              "net_at_1bp_slippage_usd": -0.6860800176999644
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 533,
+              "net_usd": -0.5845582101999507,
+              "net_at_1bp_slippage_usd": -0.7758204871999508
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 536,
+              "net_usd": -0.6688228332000171,
+              "net_at_1bp_slippage_usd": -0.8846054562000172
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 17,
+              "placements": 526,
+              "net_usd": -0.4978605370000225,
+              "net_at_1bp_slippage_usd": -0.6507171215000225
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 28,
+              "placements": 527,
+              "net_usd": -0.8129590707999593,
+              "net_at_1bp_slippage_usd": -1.0756163327999593
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 514,
+              "net_usd": -0.7386333212000126,
+              "net_at_1bp_slippage_usd": -0.9728713652000126
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 23,
+              "placements": 546,
+              "net_usd": -0.7119739605999964,
+              "net_at_1bp_slippage_usd": -0.9161314340999964
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 30,
+              "placements": 542,
+              "net_usd": -0.9639659562000303,
+              "net_at_1bp_slippage_usd": -1.2412351292000303
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 537,
+              "net_usd": -0.6862312937999632,
+              "net_at_1bp_slippage_usd": -0.8967174987999631
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 538,
+              "net_usd": -0.8075557926000445,
+              "net_at_1bp_slippage_usd": -1.0534596011000446
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 537,
+              "net_usd": -0.9601840539999648,
+              "net_at_1bp_slippage_usd": -1.1990532094999646
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 21,
+              "placements": 513,
+              "net_usd": -0.5873005926000534,
+              "net_at_1bp_slippage_usd": -0.7677857146000534
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 515,
+              "net_usd": -0.6871737012000388,
+              "net_at_1bp_slippage_usd": -0.8846060287000388
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 528,
+              "net_usd": -1.0448805288000254,
+              "net_at_1bp_slippage_usd": -1.2875933968000255
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 514,
+              "net_usd": -0.5476227892000327,
+              "net_at_1bp_slippage_usd": -0.7373359817000327
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 23,
+              "placements": 537,
+              "net_usd": -0.6134320990000253,
+              "net_at_1bp_slippage_usd": -0.8293280265000254
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 27,
+              "placements": 539,
+              "net_usd": -0.8556052024000553,
+              "net_at_1bp_slippage_usd": -1.1083191109000552
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 525,
+              "net_usd": -0.7397328274000009,
+              "net_at_1bp_slippage_usd": -0.968976856400001
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 23,
+              "placements": 524,
+              "net_usd": -0.8903024730000128,
+              "net_at_1bp_slippage_usd": -1.1115517550000127
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 542,
+              "net_usd": -0.6554979795999771,
+              "net_at_1bp_slippage_usd": -0.8793516445999772
+            }
+          ],
+          "v10_250_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 93,
+              "net_usd": -0.10815203839999762,
+              "net_at_1bp_slippage_usd": -0.1480630408999976
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 102,
+              "net_usd": -0.14613540100000344,
+              "net_at_1bp_slippage_usd": -0.1760896350000034
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 115,
+              "net_usd": -0.04693826679999524,
+              "net_at_1bp_slippage_usd": -0.07837949529999524
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 104,
+              "net_usd": -0.0270579459999698,
+              "net_at_1bp_slippage_usd": -0.058615650999969814
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 108,
+              "net_usd": -0.08323182080000358,
+              "net_at_1bp_slippage_usd": -0.13476231480000356
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 101,
+              "net_usd": -0.1894355709999806,
+              "net_at_1bp_slippage_usd": -0.2593042554999806
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 88,
+              "net_usd": -0.20186713520003643,
+              "net_at_1bp_slippage_usd": -0.2634058317000364
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 84,
+              "net_usd": -0.257505591999975,
+              "net_at_1bp_slippage_usd": -0.3274181699999751
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 103,
+              "net_usd": -0.21626559480001423,
+              "net_at_1bp_slippage_usd": -0.30913566430001427
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 109,
+              "net_usd": -0.3478301328000482,
+              "net_at_1bp_slippage_usd": -0.4476750883000482
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 94,
+              "net_usd": -0.3902949426000091,
+              "net_at_1bp_slippage_usd": -0.470168821100009
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 110,
+              "net_usd": -0.33201701559998253,
+              "net_at_1bp_slippage_usd": -0.4065108785999825
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 95,
+              "net_usd": -0.17891554820000652,
+              "net_at_1bp_slippage_usd": -0.21046794870000654
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 102,
+              "net_usd": -0.22184041699998894,
+              "net_at_1bp_slippage_usd": -0.28175104649998894
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 115,
+              "net_usd": -0.28982473700001987,
+              "net_at_1bp_slippage_usd": -0.3757189165000199
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 117,
+              "net_usd": -0.13929246479999266,
+              "net_at_1bp_slippage_usd": -0.17922257029999267
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 114,
+              "net_usd": -0.16762152639999173,
+              "net_at_1bp_slippage_usd": -0.24744560889999173
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 115,
+              "net_usd": -0.0901389928000184,
+              "net_at_1bp_slippage_usd": -0.1430502213000184
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 131,
+              "net_usd": -0.3240874824000023,
+              "net_at_1bp_slippage_usd": -0.3939663154000024
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 136,
+              "net_usd": -0.4167302847999821,
+              "net_at_1bp_slippage_usd": -0.526542576299982
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 96,
+              "net_usd": -0.0926169993999803,
+              "net_at_1bp_slippage_usd": -0.1425343068999803
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 123,
+              "net_usd": -0.23624010859999323,
+              "net_at_1bp_slippage_usd": -0.3261222595999932
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 126,
+              "net_usd": -0.3642945104000199,
+              "net_at_1bp_slippage_usd": -0.45415260590001993
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 129,
+              "net_usd": -0.513434907000002,
+              "net_at_1bp_slippage_usd": -0.6162613250000021
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 102,
+              "net_usd": -0.3209569696000104,
+              "net_at_1bp_slippage_usd": -0.4207257111000104
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 90,
+              "net_usd": -0.2581659820000141,
+              "net_at_1bp_slippage_usd": -0.3080749665000141
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 95,
+              "net_usd": -0.22462866660003455,
+              "net_at_1bp_slippage_usd": -0.2845191286000346
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 103,
+              "net_usd": -0.35477368320000735,
+              "net_at_1bp_slippage_usd": -0.4246545047000074
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 108,
+              "net_usd": -0.3434993234000294,
+              "net_at_1bp_slippage_usd": -0.4233629199000294
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 106,
+              "net_usd": -0.3158487346000111,
+              "net_at_1bp_slippage_usd": -0.3657497531000111
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 96,
+              "net_usd": -0.28065103980002803,
+              "net_at_1bp_slippage_usd": -0.330566674300028
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 108,
+              "net_usd": -0.17337883279999966,
+              "net_at_1bp_slippage_usd": -0.21490118629999969
+            }
+          ],
+          "hl_500_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 506,
+              "net_usd": -0.6767888602000234,
+              "net_at_1bp_slippage_usd": -0.8314466977000233
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 499,
+              "net_usd": -0.6827434157999817,
+              "net_at_1bp_slippage_usd": -0.8581694447999817
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 510,
+              "net_usd": -0.6644010323999447,
+              "net_at_1bp_slippage_usd": -0.8870790903999447
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 16,
+              "placements": 491,
+              "net_usd": -0.5087106089999573,
+              "net_at_1bp_slippage_usd": -0.6428032839999573
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 510,
+              "net_usd": -0.8516295103999919,
+              "net_at_1bp_slippage_usd": -1.058183854899992
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 23,
+              "placements": 521,
+              "net_usd": -0.9646313860000069,
+              "net_at_1bp_slippage_usd": -1.164664528000007
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 30,
+              "placements": 515,
+              "net_usd": -0.9430887467999893,
+              "net_at_1bp_slippage_usd": -1.2076809777999893
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 492,
+              "net_usd": -0.9704402063999793,
+              "net_at_1bp_slippage_usd": -1.1947285323999792
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 509,
+              "net_usd": -0.7843031455999725,
+              "net_at_1bp_slippage_usd": -0.9957486725999725
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 525,
+              "net_usd": -0.8258296214000259,
+              "net_at_1bp_slippage_usd": -1.061889788400026
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 508,
+              "net_usd": -0.9590195548000081,
+              "net_at_1bp_slippage_usd": -1.1949625418000083
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 29,
+              "placements": 539,
+              "net_usd": -0.9778807600000056,
+              "net_at_1bp_slippage_usd": -1.2276612875000055
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 521,
+              "net_usd": -0.7889346099999448,
+              "net_at_1bp_slippage_usd": -0.9896855899999448
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 529,
+              "net_usd": -0.841880353999977,
+              "net_at_1bp_slippage_usd": -1.0689823069999769
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 527,
+              "net_usd": -0.885415105000027,
+              "net_at_1bp_slippage_usd": -1.104548024000027
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 520,
+              "net_usd": -0.7582287507999675,
+              "net_at_1bp_slippage_usd": -0.9529130587999675
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 27,
+              "placements": 518,
+              "net_usd": -0.9128198287999888,
+              "net_at_1bp_slippage_usd": -1.1415415292999886
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 21,
+              "placements": 496,
+              "net_usd": -0.49412976860000535,
+              "net_at_1bp_slippage_usd": -0.6777419256000053
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 30,
+              "placements": 536,
+              "net_usd": -0.9520777255999313,
+              "net_at_1bp_slippage_usd": -1.2088837470999314
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 34,
+              "placements": 530,
+              "net_usd": -1.2759637465999911,
+              "net_at_1bp_slippage_usd": -1.5773764175999911
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 28,
+              "placements": 524,
+              "net_usd": -0.9257712535999625,
+              "net_at_1bp_slippage_usd": -1.1724177660999624
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 27,
+              "placements": 524,
+              "net_usd": -0.8555830312000141,
+              "net_at_1bp_slippage_usd": -1.100756047700014
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 29,
+              "placements": 525,
+              "net_usd": -1.0744049765999808,
+              "net_at_1bp_slippage_usd": -1.331416049099981
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 23,
+              "placements": 507,
+              "net_usd": -0.8271970884000096,
+              "net_at_1bp_slippage_usd": -1.0251122439000095
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 506,
+              "net_usd": -0.7289053971999536,
+              "net_at_1bp_slippage_usd": -0.9481931816999536
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 508,
+              "net_usd": -0.7787302473999299,
+              "net_at_1bp_slippage_usd": -1.0007394413999298
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 499,
+              "net_usd": -0.8697389863999548,
+              "net_at_1bp_slippage_usd": -1.0509532808999549
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 522,
+              "net_usd": -0.8327507458000064,
+              "net_at_1bp_slippage_usd": -1.0339678918000064
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 519,
+              "net_usd": -0.9457441430000103,
+              "net_at_1bp_slippage_usd": -1.1677164505000102
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 26,
+              "placements": 511,
+              "net_usd": -0.8488593242000404,
+              "net_at_1bp_slippage_usd": -1.0607331712000405
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 28,
+              "placements": 519,
+              "net_usd": -1.3135869892000036,
+              "net_at_1bp_slippage_usd": -1.5774164597000038
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 25,
+              "placements": 517,
+              "net_usd": -0.6622325742000306,
+              "net_at_1bp_slippage_usd": -0.8815730742000305
+            }
+          ],
+          "v10_500_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 94,
+              "net_usd": -0.09748943380001235,
+              "net_at_1bp_slippage_usd": -0.14416666680001233
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 109,
+              "net_usd": -0.14819211620000633,
+              "net_at_1bp_slippage_usd": -0.20223499220000635
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 122,
+              "net_usd": -0.09356901639995295,
+              "net_at_1bp_slippage_usd": -0.16165978589995295
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 107,
+              "net_usd": -0.128224217599969,
+              "net_at_1bp_slippage_usd": -0.174865179599969
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 114,
+              "net_usd": -0.25778763459997617,
+              "net_at_1bp_slippage_usd": -0.33794549659997614
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 100,
+              "net_usd": -0.19431464019998893,
+              "net_at_1bp_slippage_usd": -0.26095503269998893
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 93,
+              "net_usd": -0.21855905359999528,
+              "net_at_1bp_slippage_usd": -0.30272473409999523
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 87,
+              "net_usd": -0.19429935979994936,
+              "net_at_1bp_slippage_usd": -0.28093264629994935
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 103,
+              "net_usd": -0.3359288609999647,
+              "net_at_1bp_slippage_usd": -0.44722230399996477
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 105,
+              "net_usd": -0.4253929130000257,
+              "net_at_1bp_slippage_usd": -0.5152683885000257
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 94,
+              "net_usd": -0.4101180307999374,
+              "net_at_1bp_slippage_usd": -0.5099399027999374
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 103,
+              "net_usd": -0.23690397499996715,
+              "net_at_1bp_slippage_usd": -0.28618552399996716
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 101,
+              "net_usd": -0.26021106599995003,
+              "net_at_1bp_slippage_usd": -0.32645242799995006
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 101,
+              "net_usd": -0.2728093761999887,
+              "net_at_1bp_slippage_usd": -0.3227544646999887
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 120,
+              "net_usd": -0.4054889056000181,
+              "net_at_1bp_slippage_usd": -0.5061580646000181
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 119,
+              "net_usd": -0.19314743519994784,
+              "net_at_1bp_slippage_usd": -0.2530526636999479
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 115,
+              "net_usd": -0.27540837299999116,
+              "net_at_1bp_slippage_usd": -0.3400450114999912
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 114,
+              "net_usd": -0.06317487140000935,
+              "net_at_1bp_slippage_usd": -0.11085255540000935
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 132,
+              "net_usd": -0.29719494979997496,
+              "net_at_1bp_slippage_usd": -0.378576675799975
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 131,
+              "net_usd": -0.2549118689999654,
+              "net_at_1bp_slippage_usd": -0.3415191079999653
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 100,
+              "net_usd": -0.1391583255999627,
+              "net_at_1bp_slippage_usd": -0.2058039825999627
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 124,
+              "net_usd": -0.27043662479998065,
+              "net_at_1bp_slippage_usd": -0.3570835702999806
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 123,
+              "net_usd": -0.2425369621999573,
+              "net_at_1bp_slippage_usd": -0.3417142261999573
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 127,
+              "net_usd": -0.3445578441999542,
+              "net_at_1bp_slippage_usd": -0.4441825631999542
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 98,
+              "net_usd": -0.21635141939997457,
+              "net_at_1bp_slippage_usd": -0.3029297083999746
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 93,
+              "net_usd": -0.20028006699996045,
+              "net_at_1bp_slippage_usd": -0.26165843399996047
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 100,
+              "net_usd": -0.2666013923999789,
+              "net_at_1bp_slippage_usd": -0.3280233688999789
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 98,
+              "net_usd": -0.31533705419998426,
+              "net_at_1bp_slippage_usd": -0.3578990051999843
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 107,
+              "net_usd": -0.4781284540000077,
+              "net_at_1bp_slippage_usd": -0.5553701940000078
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 101,
+              "net_usd": -0.17213121999999376,
+              "net_at_1bp_slippage_usd": -0.20469195449999378
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 96,
+              "net_usd": -0.3474970212000094,
+              "net_at_1bp_slippage_usd": -0.3900504982000095
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 113,
+              "net_usd": -0.33451976699997493,
+              "net_at_1bp_slippage_usd": -0.3875377874999749
+            }
+          ]
+        }
+      }
+    },
+    "2026-10-01": {
+      "regular": {
+        "inputs": {
+          "aws": {
+            "day": "2026-10-01",
+            "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+            "sources": [
+              {
+                "key": "date=2026-10-01/node_fills_by_block-13.parquet",
+                "etag": "\"f1b402532d9e4f4d57cea076ae846b5f\"",
+                "object_bytes": 66387802,
+                "column_bytes": 1577821,
+                "column_sha256": "677d37f7969f4247df088e496d3fc03980394d2ca1647ac1a6010fb2372785ae",
+                "footer_sha256": "68392da17313d96c8c53b64e1febf2855d0e6f98f61970c2173f1c602ba79a2f",
+                "count": 40117,
+                "first_us": 1790859600006000,
+                "last_us": 1790863199734000,
+                "max_gap_ms": 554,
+                "gaps_above_500ms": 1,
+                "file": "2026-10-01-13.i64",
+                "sha256": "f633a0b5022fbbd44f13ba766b0ad4dde556b38d91562c261470634819ee79f0"
+              },
+              {
+                "key": "date=2026-10-01/node_fills_by_block-14.parquet",
+                "etag": "\"4833e0fc5ad8cc7ba3a4838ed3577f1d-2\"",
+                "object_bytes": 68349423,
+                "column_bytes": 1688919,
+                "column_sha256": "ce0ddbc176b49cbe1d93af72f71853622c03f443f2c0142de13eb0d1df5b8090",
+                "footer_sha256": "fc759bb34ef095c77f4977953b7b583ab7b6448043d467d63a42a33d987cccf6",
+                "count": 40447,
+                "first_us": 1790863199822000,
+                "last_us": 1790866799745000,
+                "max_gap_ms": 361,
+                "gaps_above_500ms": 0,
+                "file": "2026-10-01-14.i64",
+                "sha256": "33a1b532d613168a510e9d7f4a9e58e7ef72bdf7573d35b622cdd96f3398a7e8"
+              },
+              {
+                "key": "date=2026-10-01/node_fills_by_block-15.parquet",
+                "etag": "\"779243cd72119ff54cb574480ec56e39\"",
+                "object_bytes": 49522386,
+                "column_bytes": 1263967,
+                "column_sha256": "a6aa32e0dbc54f5c975905866343b72aa5792904fadb635dd3e1942bfbf478cd",
+                "footer_sha256": "7a0e07893fde4eb63e9084d81a46d250f3bd70cc8f057b5bd177b1e22c08ca5e",
+                "count": 38796,
+                "first_us": 1790866799810000,
+                "last_us": 1790870399779000,
+                "max_gap_ms": 477,
+                "gaps_above_500ms": 0,
+                "file": "2026-10-01-15.i64",
+                "sha256": "a17407bd3ad4ef90469e85738298cf8ccb0217bdb0f863ef288108279a23dd7b"
+              },
+              {
+                "key": "date=2026-10-01/node_fills_by_block-16.parquet",
+                "etag": "\"dee1e91b289f43c22337c4f641729757\"",
+                "object_bytes": 45772347,
+                "column_bytes": 1165541,
+                "column_sha256": "b36f0c7d05cedccaf76b51dfc2505a3e2f37aaf6d5324909596e1a6dfe16f9a3",
+                "footer_sha256": "01c3b6dca5f306ed20cb01a829131834990fc03d2337a8f4b8663e5886ed51dd",
+                "count": 38394,
+                "first_us": 1790870399899000,
+                "last_us": 1790873999788000,
+                "max_gap_ms": 604,
+                "gaps_above_500ms": 2,
+                "file": "2026-10-01-16.i64",
+                "sha256": "f82521669e9fc61e99b87a7dd3fcf30cb0ef62e08ad4e35b0516d0a4459a36c1"
+              },
+              {
+                "key": "date=2026-10-01/node_fills_by_block-17.parquet",
+                "etag": "\"521c031e9db1947213c465e5e0bd625d\"",
+                "object_bytes": 55873043,
+                "column_bytes": 1414318,
+                "column_sha256": "0bdd45227bf58ee42355665b62592ecfc9ef07100051c20358268f3cceff009f",
+                "footer_sha256": "405ec047faca5489db148734569c8d14997af5ed3cb1b5f0369e312f11789f78",
+                "count": 39611,
+                "first_us": 1790873999923000,
+                "last_us": 1790877599739000,
+                "max_gap_ms": 479,
+                "gaps_above_500ms": 0,
+                "file": "2026-10-01-17.i64",
+                "sha256": "d09d004342c48de744ef8f2a4a3d2a3e4e8747a50954f7e36ba26eb6e9b698b3"
+              },
+              {
+                "key": "date=2026-10-01/node_fills_by_block-18.parquet",
+                "etag": "\"c87c701b1755b50541ab78687570590c\"",
+                "object_bytes": 43926692,
+                "column_bytes": 1137619,
+                "column_sha256": "7d1cc4be899e0ab1ca1434d90b949bd3d4f4a088adf10a9c5480711a005112a5",
+                "footer_sha256": "e8d11da3e45b0eb7229d5af4501d7394574760e604f4c59df52bf310ca6ed613",
+                "count": 38363,
+                "first_us": 1790877599804000,
+                "last_us": 1790881199741000,
+                "max_gap_ms": 543,
+                "gaps_above_500ms": 1,
+                "file": "2026-10-01-18.i64",
+                "sha256": "50242cfa44102772623754959afb4fe2661c9ae8101e14550798102af3053c07"
+              },
+              {
+                "key": "date=2026-10-01/node_fills_by_block-19.parquet",
+                "etag": "\"7ec65c3a24ee84e89095e478836436ab\"",
+                "object_bytes": 43774612,
+                "column_bytes": 1127165,
+                "column_sha256": "50819e94d175426a191f0d4d27fdee6a1d66e8037ed331390d248642b856903b",
+                "footer_sha256": "109152ae088f56a1b0f967683d251006609c3ce9ae09fbc81e050d8f56365c8c",
+                "count": 37654,
+                "first_us": 1790881199818000,
+                "last_us": 1790884799765000,
+                "max_gap_ms": 641,
+                "gaps_above_500ms": 2,
+                "file": "2026-10-01-19.i64",
+                "sha256": "6dadb37717f808e2b8f3451b566c3d978e266ba10972df1f35428322dabe45ad"
+              }
+            ],
+            "manifest": "2026-10-01.json",
+            "manifest_sha256": "9b4b51da808b8430ab069e58b7998aa57fdc716dca36804826e1a4a7ac2b49c7",
+            "sha256": "baad48e0bac32e1f1703ab42d4a72fd2727027148d68123cb348564604353580",
+            "count": 273382,
+            "max_gap_ms": 641,
+            "gaps_above_500ms": 6
+          },
+          "sha256": {
+            "tardis/2026-10-01-XYZ-TSLA.csv.gz": "4eb95b1d08a19e728d59028748f00d65c16e364f77ad8de104efbe6b14acf219",
+            "tardis/2026-10-01-XYZ-XYZ100.csv.gz": "6251cd84db731a5d7ac1d1aa7860f16f2d65d2c8aefda837658f1d250c226ce2",
+            "tardis/2026-10-01-XYZ-AAPL.csv.gz": "4053a748af03949d63f4a91676ee3d3dfcc0d5803423d06e92c59b9b0d58823f",
+            "tardis/2026-10-01-XYZ-MSFT.csv.gz": "a64982c471cc27d6dc8f3ea947ee5fc0cd5f17142e9ae9252e9c2e155398fd1f",
+            "tardis/2026-10-01-TSLAUSDT.csv.gz": "9fa053f6a41e139e056a500dc6c9caad5adfe7148f89248c323582a9c4fb627b",
+            "tsla-depth/2026-10-01-XYZ-TSLA-incremental_book_L2.csv.gz": "feaed4e71abc1059541a018beef4cb660c0ecacb2077e50ef91687f1750d7912",
+            "tsla-depth/2026-10-01-XYZ-TSLA-book_snapshot_5.csv.gz": "647448d3dfe2c6b3a0db87a3b2bd8e9e5c6aaf4bdc6c91c9b7cf12536334d165",
+            "tsla-depth/2026-10-01-XYZ-TSLA-trades.csv.gz": "5b0ce2efef406c8553a38e644f64693e041e437126145ced5821adb2ba03e149"
+          },
+          "clock_sha256": {
+            "2026-10-01-BTC.csv.gz": "18f498f6bf8395bc08e9eaeccab19a74aa0028a1da58d4df523b0bd4fbcef29f",
+            "2026-10-01-ETH.csv.gz": "12f38928da813681fcff7cf1f09b017b88b204874ff59d0c1e25856db04c0359"
+          },
+          "old_gaps_over_500ms": 29,
+          "combined_gaps_over_500ms": 2
+        },
+        "runs": {
+          "hl_250_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 277,
+              "net_usd": -0.24043041780003319,
+              "net_at_1bp_slippage_usd": -0.3351355738000332
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 265,
+              "net_usd": -0.36528151560002775,
+              "net_at_1bp_slippage_usd": -0.46999898460002776
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 10,
+              "placements": 280
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 264,
+              "net_usd": -0.31761614540002336,
+              "net_at_1bp_slippage_usd": -0.42232200590002333
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 284,
+              "net_usd": -0.3227979196000452,
+              "net_at_1bp_slippage_usd": -0.40257623210004523
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 268,
+              "net_usd": -0.16544671400001412,
+              "net_at_1bp_slippage_usd": -0.22520057300001411
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 268,
+              "net_usd": -0.13801390400000568,
+              "net_at_1bp_slippage_usd": -0.2127559980000057
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 273,
+              "net_usd": -0.2822989350000459,
+              "net_at_1bp_slippage_usd": -0.37698438800004586
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 285,
+              "net_usd": -0.13326458180001524,
+              "net_at_1bp_slippage_usd": -0.21299502080001526
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 252,
+              "net_usd": -0.18488511100005803,
+              "net_at_1bp_slippage_usd": -0.26960614550005807
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 274,
+              "net_usd": -0.1760219994000365,
+              "net_at_1bp_slippage_usd": -0.25078301640003653
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 278,
+              "net_usd": -0.2192928044000275,
+              "net_at_1bp_slippage_usd": -0.2939996564000275
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 262,
+              "net_usd": -0.0976542228000179,
+              "net_at_1bp_slippage_usd": -0.1623854533000179
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 269,
+              "net_usd": -0.2783670196000059,
+              "net_at_1bp_slippage_usd": -0.383065103600006
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 266,
+              "net_usd": -0.34360348780002586,
+              "net_at_1bp_slippage_usd": -0.44825792780002593
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 270,
+              "net_usd": -0.176711238400021,
+              "net_at_1bp_slippage_usd": -0.251472972400021
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 265,
+              "net_usd": -0.1898891010000111,
+              "net_at_1bp_slippage_usd": -0.25961032250001115
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 272,
+              "net_usd": -0.12633391779999026,
+              "net_at_1bp_slippage_usd": -0.19113628329999027
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 262,
+              "net_usd": -0.06379106320002045,
+              "net_at_1bp_slippage_usd": -0.11357951770002045
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 276,
+              "net_usd": -0.18580362260004113,
+              "net_at_1bp_slippage_usd": -0.24059894910004115
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 272,
+              "net_usd": -0.22138243520000164,
+              "net_at_1bp_slippage_usd": -0.30614828070000166
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 272,
+              "net_usd": -0.14931276000003432,
+              "net_at_1bp_slippage_usd": -0.2240287910000343
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 284,
+              "net_usd": -0.12345986299995877,
+              "net_at_1bp_slippage_usd": -0.2081648364999588
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 6,
+              "placements": 278
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 262,
+              "net_usd": -0.06683092400001424,
+              "net_at_1bp_slippage_usd": -0.11162636600001424
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 262,
+              "net_usd": -0.038275424400009944,
+              "net_at_1bp_slippage_usd": -0.07808885240000996
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 276,
+              "net_usd": -0.2535709012000391,
+              "net_at_1bp_slippage_usd": -0.33333106320003913
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 282,
+              "net_usd": -0.06696185420001567,
+              "net_at_1bp_slippage_usd": -0.13174507520001566
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 264,
+              "net_usd": -0.16523287220000243,
+              "net_at_1bp_slippage_usd": -0.22995531970000246
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 279,
+              "net_usd": -0.24127093559999258,
+              "net_at_1bp_slippage_usd": -0.3559459560999926
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 8,
+              "placements": 244,
+              "net_usd": -0.1699274886000246,
+              "net_at_1bp_slippage_usd": -0.24963222510002459
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 280,
+              "net_usd": -0.16759230979999315,
+              "net_at_1bp_slippage_usd": -0.23732745929999313
+            }
+          ],
+          "v10_250_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 44,
+              "net_usd": -0.08271077280000666,
+              "net_at_1bp_slippage_usd": -0.11266628330000666
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 50,
+              "net_usd": -0.13463659120000326,
+              "net_at_1bp_slippage_usd": -0.17462306320000326
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 45,
+              "net_usd": -0.015414909600001424,
+              "net_at_1bp_slippage_usd": -0.035402505600001424
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 52,
+              "net_usd": -0.14081972139999419,
+              "net_at_1bp_slippage_usd": -0.1807810383999942
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 49,
+              "net_usd": -0.11302162160002419,
+              "net_at_1bp_slippage_usd": -0.14301123760002418
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 45,
+              "net_usd": -0.021980772000000003,
+              "net_at_1bp_slippage_usd": -0.031972032000000004
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 55,
+              "net_usd": -0.015414909600001424,
+              "net_at_1bp_slippage_usd": -0.035402505600001424
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 47,
+              "net_usd": -0.09760671200002276,
+              "net_at_1bp_slippage_usd": -0.10760873200002276
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 59,
+              "net_usd": 0.0069485946000062415,
+              "net_at_1bp_slippage_usd": -0.013018922399993763
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 48,
+              "net_usd": 0.0003827322000076634,
+              "net_at_1bp_slippage_usd": -0.009588448799992337
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 44,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 53,
+              "net_usd": 0.011652143999992749,
+              "net_at_1bp_slippage_usd": 0.0016763039999927488
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 40,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 38,
+              "net_usd": -0.021614969599979085,
+              "net_at_1bp_slippage_usd": -0.03161182559997909
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 39,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 40,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 39,
+              "net_usd": -0.021980772000000003,
+              "net_at_1bp_slippage_usd": -0.031972032000000004
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 45,
+              "net_usd": -0.04359574159997909,
+              "net_at_1bp_slippage_usd": -0.06358385759997909
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 41,
+              "net_usd": -0.021980772000000003,
+              "net_at_1bp_slippage_usd": -0.031972032000000004
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 64,
+              "net_usd": -0.2529042674000259,
+              "net_at_1bp_slippage_usd": -0.2828991129000259
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 51,
+              "net_usd": -0.02159803979999234,
+              "net_at_1bp_slippage_usd": -0.04156048079999234
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 44,
+              "net_usd": -0.021980772000000003,
+              "net_at_1bp_slippage_usd": -0.031972032000000004
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 61,
+              "net_usd": -0.02159803979999234,
+              "net_at_1bp_slippage_usd": -0.04156048079999234
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 3,
+              "placements": 63
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 60,
+              "net_usd": -0.010328628000007254,
+              "net_at_1bp_slippage_usd": -0.030295728000007252
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 51,
+              "net_usd": -0.021980772000000003,
+              "net_at_1bp_slippage_usd": -0.031972032000000004
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 55,
+              "net_usd": -0.11958748400002275,
+              "net_at_1bp_slippage_usd": -0.13958076400002278
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 49,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 43,
+              "net_usd": -0.07752663839999831,
+              "net_at_1bp_slippage_usd": -0.08749405039999832
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 45,
+              "net_usd": -0.021614969599979085,
+              "net_at_1bp_slippage_usd": -0.03161182559997909
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 44,
+              "net_usd": -0.0995074103999983,
+              "net_at_1bp_slippage_usd": -0.11946608239999831
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 51,
+              "net_usd": -0.04359574159997909,
+              "net_at_1bp_slippage_usd": -0.06358385759997909
+            }
+          ],
+          "hl_500_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 275,
+              "net_usd": -0.20672556659996502,
+              "net_at_1bp_slippage_usd": -0.311481214099965
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 263,
+              "net_usd": -0.26023542760000934,
+              "net_at_1bp_slippage_usd": -0.3550451691000093
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 286,
+              "net_usd": -0.21415766439994685,
+              "net_at_1bp_slippage_usd": -0.31896149639994686
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 256,
+              "net_usd": -0.2129004573999962,
+              "net_at_1bp_slippage_usd": -0.3076981668999962
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 6,
+              "placements": 269
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 268,
+              "net_usd": -0.32215853399992844,
+              "net_at_1bp_slippage_usd": -0.41197793949992845
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 6,
+              "placements": 260
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 13,
+              "placements": 268,
+              "net_usd": -0.24155152839996705,
+              "net_at_1bp_slippage_usd": -0.360747699899967
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 7,
+              "placements": 274
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 7,
+              "placements": 243
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 273,
+              "net_usd": -0.08788589360000658,
+              "net_at_1bp_slippage_usd": -0.18271084460000658
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 6,
+              "placements": 262
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 9,
+              "placements": 255
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 273,
+              "net_usd": -0.27084078839995573,
+              "net_at_1bp_slippage_usd": -0.3856033158999557
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 261,
+              "net_usd": -0.33979391459997277,
+              "net_at_1bp_slippage_usd": -0.4445535985999728
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 7,
+              "placements": 262,
+              "net_usd": -0.0571660483999772,
+              "net_at_1bp_slippage_usd": -0.12202477639997718
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 10,
+              "placements": 268,
+              "net_usd": -0.3414326525999618,
+              "net_at_1bp_slippage_usd": -0.4356851035999618
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 6,
+              "placements": 262
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 5,
+              "placements": 255,
+              "net_usd": 0.02268504240002186,
+              "net_at_1bp_slippage_usd": -0.02721349809997814
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 7,
+              "placements": 272
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 270,
+              "net_usd": -0.2994512987999965,
+              "net_at_1bp_slippage_usd": -0.3842430007999965
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 277,
+              "net_usd": -0.2763378619999636,
+              "net_at_1bp_slippage_usd": -0.3811187909999636
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 275,
+              "net_usd": -0.00840178799999313,
+              "net_at_1bp_slippage_usd": -0.06327640399999312
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 283,
+              "net_usd": -0.18647964720000887,
+              "net_at_1bp_slippage_usd": -0.2624320812000088
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 8,
+              "placements": 261
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 253,
+              "net_usd": 0.03459278459998983,
+              "net_at_1bp_slippage_usd": -0.005329958900010159
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 6,
+              "placements": 266,
+              "net_usd": -0.10723089580000124,
+              "net_at_1bp_slippage_usd": -0.16161569780000126
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 9,
+              "placements": 276
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 264,
+              "net_usd": -0.2218768443999703,
+              "net_at_1bp_slippage_usd": -0.3066765003999703
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 276,
+              "net_usd": -0.21338581639998694,
+              "net_at_1bp_slippage_usd": -0.328166464399987
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 10,
+              "placements": 241
+            },
+            {
+              "scoreable": false,
+              "failures": [
+                "unknown_entry"
+              ],
+              "round_trips": 9,
+              "placements": 275
+            }
+          ],
+          "v10_500_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 42,
+              "net_usd": -0.010693454999984987,
+              "net_at_1bp_slippage_usd": -0.020663053999984988
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 48,
+              "net_usd": -0.0077870264000046915,
+              "net_at_1bp_slippage_usd": -0.027761614400004696
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 48,
+              "net_usd": -0.015638328399961432,
+              "net_at_1bp_slippage_usd": -0.045573247399961436
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 53,
+              "net_usd": -0.08242769219999763,
+              "net_at_1bp_slippage_usd": -0.12233936619999763
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 46,
+              "net_usd": -0.052800440000013486,
+              "net_at_1bp_slippage_usd": -0.06280022000001349
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 43,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 52,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 51,
+              "net_usd": -0.054914330399988595,
+              "net_at_1bp_slippage_usd": -0.0848562183999886
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 62,
+              "net_usd": -0.029627252199984133,
+              "net_at_1bp_slippage_usd": -0.05953914619998413
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 50,
+              "net_usd": -0.07464066579999293,
+              "net_at_1bp_slippage_usd": -0.09457775179999293
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 48,
+              "net_usd": 0.006379308800014978,
+              "net_at_1bp_slippage_usd": -0.013574865199985024
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 51,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 40,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 40,
+              "net_usd": -0.04765877240000685,
+              "net_at_1bp_slippage_usd": -0.05763129240000685
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 41,
+              "net_usd": -0.047127303999983904,
+              "net_at_1bp_slippage_usd": -0.05709460399998391
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 41,
+              "net_usd": 0.045013413600008795,
+              "net_at_1bp_slippage_usd": 0.03503860560000879
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 43,
+              "net_usd": -0.17552206039999585,
+              "net_at_1bp_slippage_usd": -0.20543198039999583
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 3,
+              "placements": 47,
+              "net_usd": -0.09685183439997597,
+              "net_at_1bp_slippage_usd": -0.12676474239997598
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 41,
+              "net_usd": -0.047127303999983904,
+              "net_at_1bp_slippage_usd": -0.05709460399998391
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 57,
+              "net_usd": -0.18238670120001216,
+              "net_at_1bp_slippage_usd": -0.20238786020001218
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 51,
+              "net_usd": -0.07464066579999293,
+              "net_at_1bp_slippage_usd": -0.09457775179999293
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 46,
+              "net_usd": -0.002113890399975109,
+              "net_at_1bp_slippage_usd": -0.022055998399975112
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 59,
+              "net_usd": -0.027513361800009024,
+              "net_at_1bp_slippage_usd": -0.037483147800009026
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 4,
+              "placements": 64,
+              "net_usd": -0.0824350577999834,
+              "net_at_1bp_slippage_usd": -0.12235007979998341
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 59,
+              "net_usd": -0.09458735879999423,
+              "net_at_1bp_slippage_usd": -0.10458260279999423
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 49,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 53,
+              "net_usd": -0.09760671200002276,
+              "net_at_1bp_slippage_usd": -0.10760873200002276
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 54,
+              "net_usd": -0.14239671640000773,
+              "net_at_1bp_slippage_usd": -0.16234003640000771
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 0,
+              "placements": 42,
+              "net_usd": 0,
+              "net_at_1bp_slippage_usd": 0.0
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 2,
+              "placements": 49,
+              "net_usd": -0.06118321039999317,
+              "net_at_1bp_slippage_usd": -0.08114854139999317
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 41,
+              "net_usd": -0.09473794400000086,
+              "net_at_1bp_slippage_usd": -0.10470874400000087
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 1,
+              "placements": 50,
+              "net_usd": -0.013524437999986323,
+              "net_at_1bp_slippage_usd": -0.023517248999986324
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-01": {
+      "regular": {
+        "inputs": {
+          "block_evidence_sha256": "c701d45d2bf218fd365fd0978aa30064a36028a65735bd583e984af0c48e4ee5",
+          "additional_execution_sha256": {
+            "hyperliquid_futures/2026-12-01/14/xyz:TSLA_orderbook.parquet": "c64a40c22336af2ca485f564ba093ba50900c77fffc9cad56094ed9d44ae4d16",
+            "hyperliquid_futures/2026-12-01/15/xyz:TSLA_orderbook.parquet": "f9d73a7cc75aa513b645b4e2c7ed0d3fed35e8bf0cf049139946ad10a418bc63",
+            "hyperliquid_futures/2026-12-01/16/xyz:TSLA_orderbook.parquet": "a712b203a36e50dbf8fe35fea53e618185aa6864afa04d809a50b258806927ca",
+            "hyperliquid_futures/2026-12-01/17/xyz:TSLA_orderbook.parquet": "a4622be3bcab53bca3b316c99c1257129d47f630465b381c072949f8dadfcf22",
+            "hyperliquid_futures/2026-12-01/18/xyz:TSLA_orderbook.parquet": "7f03e9cbb094e66144d4f7efb7ac03892cfb787a4c97f57a1395e8da4ccb1f7e",
+            "hyperliquid_futures/2026-12-01/19/xyz:TSLA_orderbook.parquet": "9718db2bc3d22ad4cae78e76f11a493de354759e031a44559b8727e7622e1141",
+            "hyperliquid_futures/2026-12-01/20/xyz:TSLA_orderbook.parquet": "953cf73b12bee9410345d13c541f4b7e0d971e5502d7dfa012485e75102b34dc"
+          },
+          "aws": {
+            "day": "2026-12-01",
+            "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+            "sources": [
+              {
+                "key": "date=2026-12-01/node_fills_by_block-14.parquet",
+                "etag": "\"bb9476da20f917069eb2dedf67a5aac1-2\"",
+                "object_bytes": 87849180,
+                "column_bytes": 1970799,
+                "column_sha256": "f42e05e5212e874bdbc2d3626b2ecac19808117830422af2de54dd3ca27c1d08",
+                "footer_sha256": "5b7a2db249e7938226161f022f4f6971b40de699e8103cfd53155f45a17808a8",
+                "count": 40956,
+                "first_us": 1796133599834000,
+                "last_us": 1796137199773000,
+                "max_gap_ms": 519,
+                "gaps_above_500ms": 1,
+                "file": "2026-12-01-14.i64",
+                "sha256": "898fe29e363ed692cd3c1ad2b2fad5dd7116333f056f44307f6d0f1d49b8a0cb"
+              },
+              {
+                "key": "date=2026-12-01/node_fills_by_block-15.parquet",
+                "etag": "\"21149f67c0aed9beecbfded19fbed165-2\"",
+                "object_bytes": 77239820,
+                "column_bytes": 1845135,
+                "column_sha256": "a805d3e1ac7960f4bac1a7fe2323e8bb1a5efdbb5b1182e7119a67adcd89abf2",
+                "footer_sha256": "0378df086d1fdfdb40a31ddc499b7c9e6cd5f720f393ceb3041ba29bec7b33c7",
+                "count": 41356,
+                "first_us": 1796137199861000,
+                "last_us": 1796140799792000,
+                "max_gap_ms": 487,
+                "gaps_above_500ms": 0,
+                "file": "2026-12-01-15.i64",
+                "sha256": "17619ccb3ab486eb16888e8b24123db706747c65b5c483c488cb62bfd860cac4"
+              },
+              {
+                "key": "date=2026-12-01/node_fills_by_block-16.parquet",
+                "etag": "\"f71bc835f5a9b9d3651cac0f5c58a669\"",
+                "object_bytes": 56918101,
+                "column_bytes": 1408297,
+                "column_sha256": "2bd1c362ef507f30d5c5c145eed7b7c2c4fcf521c1cfe854b96fcbeabf4d3b48",
+                "footer_sha256": "2aebf213c2f6821e73a85c86649d491148dec3d45853ae992903eaf74dfada09",
+                "count": 40367,
+                "first_us": 1796140799859000,
+                "last_us": 1796144399762000,
+                "max_gap_ms": 418,
+                "gaps_above_500ms": 0,
+                "file": "2026-12-01-16.i64",
+                "sha256": "5aa88ae1b7a758f87aa413b8e538c719fcd753a947ffea4504dd671d7744ea02"
+              },
+              {
+                "key": "date=2026-12-01/node_fills_by_block-17.parquet",
+                "etag": "\"57adbca07f71c73d48846d27df2e9359\"",
+                "object_bytes": 39307009,
+                "column_bytes": 1021335,
+                "column_sha256": "f70fcede0048a838db5b8937d5dd9711955eb67cd266bb25389870b879151c5c",
+                "footer_sha256": "89112adac8ca584c3bf0e9bf3951fae083dc75b4ccd209d7436a94f8ea1e9fe0",
+                "count": 37856,
+                "first_us": 1796144399857000,
+                "last_us": 1796147999798000,
+                "max_gap_ms": 487,
+                "gaps_above_500ms": 0,
+                "file": "2026-12-01-17.i64",
+                "sha256": "b208ff77d830685f997bfae694c6c1d11774dd038f0647151768099e197e4652"
+              },
+              {
+                "key": "date=2026-12-01/node_fills_by_block-18.parquet",
+                "etag": "\"798a06ffd002013c61a78a62bf087913\"",
+                "object_bytes": 36084537,
+                "column_bytes": 945898,
+                "column_sha256": "a37be53e4394d9c003efe30754e24d8528eda634a5c9b703f215e44a392f21de",
+                "footer_sha256": "480a2983cef2b21f6427d8f04d55cda3715019e25b6257cab09cbe485e5e91c8",
+                "count": 37499,
+                "first_us": 1796147999920000,
+                "last_us": 1796151599800000,
+                "max_gap_ms": 604,
+                "gaps_above_500ms": 3,
+                "file": "2026-12-01-18.i64",
+                "sha256": "e9ad9e5a639ab6943cdb256bb16d6091fda50c7f90e7b07d1b9abf51c608a01e"
+              },
+              {
+                "key": "date=2026-12-01/node_fills_by_block-19.parquet",
+                "etag": "\"29aade25a9f4794ad4a338884e1d8d06\"",
+                "object_bytes": 27483614,
+                "column_bytes": 751520,
+                "column_sha256": "e7a6d4946678d7b9567b5f10382d86363d18b4859b8f5b3ee46b33eea2750387",
+                "footer_sha256": "ce085f98290ebbbff70a76a2b2e9b333aed0dd0f4d52b4c74ef42b7179f26713",
+                "count": 35106,
+                "first_us": 1796151599863000,
+                "last_us": 1796155199784000,
+                "max_gap_ms": 685,
+                "gaps_above_500ms": 10,
+                "file": "2026-12-01-19.i64",
+                "sha256": "db0f7459933adf60ddf65871ab1de47ba4d21f130965581eb693fa8a97d19a3f"
+              },
+              {
+                "key": "date=2026-12-01/node_fills_by_block-20.parquet",
+                "etag": "\"f1a3f46c62928bdd64ca6097bc5b5c21\"",
+                "object_bytes": 31468134,
+                "column_bytes": 836037,
+                "column_sha256": "06e0bcf01d0d340178557a224405c566aa822630de631a90e14615d08916460c",
+                "footer_sha256": "b83af925d4eca6527a587f62ec48dbaa1f43cee3ca20f8c732075ab85504c12b",
+                "count": 36259,
+                "first_us": 1796155199847000,
+                "last_us": 1796158799658000,
+                "max_gap_ms": 747,
+                "gaps_above_500ms": 6,
+                "file": "2026-12-01-20.i64",
+                "sha256": "f66756f763c0a1ea81f46b501116474696803af621f001d4175ebb6bf0d1c9bd"
+              }
+            ],
+            "manifest": "2026-12-01.json",
+            "manifest_sha256": "b230722ead7e18b503d9c057e0814c7a4708ed090d002f9de5b313acd7c165e7",
+            "sha256": "f7df38a4193e0ab7acf90193a778f5e6c294f92a99ca9f55d4e8a5f772ec44d7",
+            "count": 269399,
+            "max_gap_ms": 747,
+            "gaps_above_500ms": 20
+          },
+          "sha256": {
+            "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+            "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+            "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+            "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+            "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+            "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+            "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+            "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+          },
+          "clock_sha256": {
+            "2026-12-01-BTC.csv.gz": "cb7b5e0c919462e3567f16af5969fff09a5b52b73e9b5aee7fa5ee1065d7304d",
+            "2026-12-01-ETH.csv.gz": "35bac410792bee99f1ca24407d16710bd9c0ade74480691dafb044395f3b3cd4"
+          },
+          "old_gaps_over_500ms": 12,
+          "combined_gaps_over_500ms": 0
+        },
+        "runs": {
+          "hl_250_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 51,
+              "placements": 1064,
+              "net_usd": -2.2752275623998774,
+              "net_at_1bp_slippage_usd": -2.6742865298998777
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 46,
+              "placements": 1060,
+              "net_usd": -2.1109107663999005,
+              "net_at_1bp_slippage_usd": -2.5021040823999003
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 57,
+              "placements": 1089,
+              "net_usd": -2.699370467599933,
+              "net_at_1bp_slippage_usd": -3.191113858099933
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 54,
+              "placements": 1093,
+              "net_usd": -2.550483440799948,
+              "net_at_1bp_slippage_usd": -3.0111780737999485
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 57,
+              "placements": 1086,
+              "net_usd": -2.285741293599992,
+              "net_at_1bp_slippage_usd": -2.733810279099992
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 57,
+              "placements": 1118,
+              "net_usd": -2.1246277427999973,
+              "net_at_1bp_slippage_usd": -2.606566835299997
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 58,
+              "placements": 1093,
+              "net_usd": -2.1790927881998976,
+              "net_at_1bp_slippage_usd": -2.6569099721998977
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 54,
+              "placements": 1082,
+              "net_usd": -2.4558010457999346,
+              "net_at_1bp_slippage_usd": -2.9129070602999345
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 59,
+              "placements": 1108,
+              "net_usd": -2.4910362897999665,
+              "net_at_1bp_slippage_usd": -2.992359927799966
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 54,
+              "placements": 1083,
+              "net_usd": -2.5209838531999074,
+              "net_at_1bp_slippage_usd": -2.968679885699908
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 60,
+              "placements": 1089,
+              "net_usd": -2.8491126589998914,
+              "net_at_1bp_slippage_usd": -3.3579400064998914
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 61,
+              "placements": 1097,
+              "net_usd": -2.0285427835999896,
+              "net_at_1bp_slippage_usd": -2.5299846925999896
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 51,
+              "placements": 1082,
+              "net_usd": -2.472437491399999,
+              "net_at_1bp_slippage_usd": -2.884543925899999
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 56,
+              "placements": 1073,
+              "net_usd": -2.5439805149999386,
+              "net_at_1bp_slippage_usd": -3.0171869124999384
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 56,
+              "placements": 1080,
+              "net_usd": -2.2420039759999493,
+              "net_at_1bp_slippage_usd": -2.7080031359999492
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 52,
+              "placements": 1082,
+              "net_usd": -2.7870245683999615,
+              "net_at_1bp_slippage_usd": -3.2266069153999615
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 52,
+              "placements": 1106,
+              "net_usd": -3.0539156529998817,
+              "net_at_1bp_slippage_usd": -3.481665331499882
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 58,
+              "placements": 1096,
+              "net_usd": -2.4882586205998667,
+              "net_at_1bp_slippage_usd": -2.9802973935998667
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 50,
+              "placements": 1088,
+              "net_usd": -2.447748403599857,
+              "net_at_1bp_slippage_usd": -2.879540438599857
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 56,
+              "placements": 1131,
+              "net_usd": -2.560322839599857,
+              "net_at_1bp_slippage_usd": -3.0020329615998573
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 47,
+              "placements": 1077,
+              "net_usd": -1.5812789371999247,
+              "net_at_1bp_slippage_usd": -1.9841309631999249
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 53,
+              "placements": 1094,
+              "net_usd": -2.5110284921999693,
+              "net_at_1bp_slippage_usd": -2.9735281826999698
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 54,
+              "placements": 1098,
+              "net_usd": -2.348846721600033,
+              "net_at_1bp_slippage_usd": -2.8208805176000333
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 54,
+              "placements": 1094,
+              "net_usd": -1.8127993297999663,
+              "net_at_1bp_slippage_usd": -2.240451929799966
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 52,
+              "placements": 1080,
+              "net_usd": -2.5153340341999573,
+              "net_at_1bp_slippage_usd": -2.9734648421999568
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 52,
+              "placements": 1093,
+              "net_usd": -3.405897894999893,
+              "net_at_1bp_slippage_usd": -3.871729780499893
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 54,
+              "placements": 1094,
+              "net_usd": -2.3099578531999967,
+              "net_at_1bp_slippage_usd": -2.7557597851999964
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 49,
+              "placements": 1103,
+              "net_usd": -1.9668008182000074,
+              "net_at_1bp_slippage_usd": -2.3557014052000076
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 55,
+              "placements": 1077,
+              "net_usd": -2.5699796349999535,
+              "net_at_1bp_slippage_usd": -3.0410378644999536
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 52,
+              "placements": 1113,
+              "net_usd": -1.7128325683998449,
+              "net_at_1bp_slippage_usd": -2.146911630899845
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 51,
+              "placements": 1081,
+              "net_usd": -2.142830475399868,
+              "net_at_1bp_slippage_usd": -2.556100489899868
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 48,
+              "placements": 1076,
+              "net_usd": -2.6138106735999216,
+              "net_at_1bp_slippage_usd": -3.0198242510999216
+            }
+          ],
+          "v10_250_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 257,
+              "net_usd": -0.529434450999989,
+              "net_at_1bp_slippage_usd": -0.618096980499989
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 15,
+              "placements": 268,
+              "net_usd": -0.9368419336000057,
+              "net_at_1bp_slippage_usd": -1.0725996941000056
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 278,
+              "net_usd": -0.8663231766000117,
+              "net_at_1bp_slippage_usd": -1.0234418771000118
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 27,
+              "placements": 295,
+              "net_usd": -0.776790765800036,
+              "net_at_1bp_slippage_usd": -0.9858683773000358
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 274,
+              "net_usd": -0.6147032398000175,
+              "net_at_1bp_slippage_usd": -0.7813790908000176
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 270,
+              "net_usd": -0.8811290491999673,
+              "net_at_1bp_slippage_usd": -1.0402124681999672
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 250,
+              "net_usd": -0.3997372749999616,
+              "net_at_1bp_slippage_usd": -0.48838645349996157
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 241,
+              "net_usd": -0.303982748200033,
+              "net_at_1bp_slippage_usd": -0.38272053970003306
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 265,
+              "net_usd": -0.8273795667999897,
+              "net_at_1bp_slippage_usd": -0.9958558017999897
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 21,
+              "placements": 268,
+              "net_usd": -0.6456840831999614,
+              "net_at_1bp_slippage_usd": -0.8151556796999614
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 280,
+              "net_usd": -1.0666513149999746,
+              "net_at_1bp_slippage_usd": -1.2323129439999745
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 15,
+              "placements": 255,
+              "net_usd": -1.0695304071999818,
+              "net_at_1bp_slippage_usd": -1.1829642101999818
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 263,
+              "net_usd": -1.1388548729999939,
+              "net_at_1bp_slippage_usd": -1.288316641499994
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 11,
+              "placements": 248,
+              "net_usd": -0.3619070786000364,
+              "net_at_1bp_slippage_usd": -0.43866520360003636
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 17,
+              "placements": 252,
+              "net_usd": -1.0466024992000285,
+              "net_at_1bp_slippage_usd": -1.1883685067000282
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 278,
+              "net_usd": -0.7224558839999363,
+              "net_at_1bp_slippage_usd": -0.8701138644999363
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 16,
+              "placements": 291,
+              "net_usd": -1.2225029413999813,
+              "net_at_1bp_slippage_usd": -1.3458073808999813
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 297,
+              "net_usd": -1.3030860650000216,
+              "net_at_1bp_slippage_usd": -1.4541411645000215
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 14,
+              "placements": 274,
+              "net_usd": -0.37409206759996366,
+              "net_at_1bp_slippage_usd": -0.47361834859996366
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 13,
+              "placements": 282,
+              "net_usd": -0.34955240659999365,
+              "net_at_1bp_slippage_usd": -0.4424811600999936
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 13,
+              "placements": 258,
+              "net_usd": -0.0992402866000144,
+              "net_at_1bp_slippage_usd": -0.1952932351000144
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 14,
+              "placements": 256,
+              "net_usd": -0.7439941299999916,
+              "net_at_1bp_slippage_usd": -0.8590587794999917
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 289,
+              "net_usd": -0.9723646838000006,
+              "net_at_1bp_slippage_usd": -1.1369429633000006
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 268,
+              "net_usd": -0.4720121844000017,
+              "net_at_1bp_slippage_usd": -0.5638729469000018
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 275,
+              "net_usd": -0.8221471928000003,
+              "net_at_1bp_slippage_usd": -0.9718353463000002
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 270,
+              "net_usd": -1.3487622900000327,
+              "net_at_1bp_slippage_usd": -1.4948932455000328
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 270,
+              "net_usd": -1.4494448219999791,
+              "net_at_1bp_slippage_usd": -1.602317651499979
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 16,
+              "placements": 249,
+              "net_usd": -0.8668465763999889,
+              "net_at_1bp_slippage_usd": -0.9854705178999887
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 282,
+              "net_usd": -1.1451164809999743,
+              "net_at_1bp_slippage_usd": -1.2977435499999743
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 278,
+              "net_usd": -0.6632597182000046,
+              "net_at_1bp_slippage_usd": -0.7814540057000048
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 9,
+              "placements": 266,
+              "net_usd": -0.48202954439999873,
+              "net_at_1bp_slippage_usd": -0.5406847973999986
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 13,
+              "placements": 267,
+              "net_usd": -0.7479195266000391,
+              "net_at_1bp_slippage_usd": -0.8587045636000392
+            }
+          ],
+          "hl_500_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 61,
+              "placements": 1031,
+              "net_usd": -3.015952275799895,
+              "net_at_1bp_slippage_usd": -3.515409926299895
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 57,
+              "placements": 1032,
+              "net_usd": -2.274200611400042,
+              "net_at_1bp_slippage_usd": -2.719497203400042
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 59,
+              "placements": 1025,
+              "net_usd": -3.0473797357999954,
+              "net_at_1bp_slippage_usd": -3.515894340299995
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 63,
+              "placements": 1032,
+              "net_usd": -2.953253789999957,
+              "net_at_1bp_slippage_usd": -3.4808327594999566
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 72,
+              "placements": 1031,
+              "net_usd": -3.263639853600094,
+              "net_at_1bp_slippage_usd": -3.838547073100094
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 61,
+              "placements": 1058,
+              "net_usd": -3.430744213200025,
+              "net_at_1bp_slippage_usd": -3.918406476200025
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 60,
+              "placements": 1040,
+              "net_usd": -2.3194401099999915,
+              "net_at_1bp_slippage_usd": -2.797166842499992
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 66,
+              "placements": 1045,
+              "net_usd": -2.572659121999988,
+              "net_at_1bp_slippage_usd": -3.0974243434999877
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 72,
+              "placements": 1044,
+              "net_usd": -3.2282385410000094,
+              "net_at_1bp_slippage_usd": -3.7890466015000097
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 68,
+              "placements": 1037,
+              "net_usd": -2.921609770400013,
+              "net_at_1bp_slippage_usd": -3.459440323900013
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 58,
+              "placements": 1034,
+              "net_usd": -2.9735704599999364,
+              "net_at_1bp_slippage_usd": -3.4516716524999365
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 60,
+              "placements": 1044,
+              "net_usd": -2.6815649873999496,
+              "net_at_1bp_slippage_usd": -3.1240159338999494
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 57,
+              "placements": 1029,
+              "net_usd": -2.5418164054000356,
+              "net_at_1bp_slippage_usd": -2.9880299159000354
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 64,
+              "placements": 1022,
+              "net_usd": -2.9504475434000534,
+              "net_at_1bp_slippage_usd": -3.4799532884000532
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 68,
+              "placements": 1045,
+              "net_usd": -3.2546369868000267,
+              "net_at_1bp_slippage_usd": -3.8067185468000266
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 62,
+              "placements": 1040,
+              "net_usd": -2.6674379440000098,
+              "net_at_1bp_slippage_usd": -3.15120108400001
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 62,
+              "placements": 1053,
+              "net_usd": -3.316117241999959,
+              "net_at_1bp_slippage_usd": -3.815121838999959
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 62,
+              "placements": 1040,
+              "net_usd": -2.8711193495999696,
+              "net_at_1bp_slippage_usd": -3.3993465805999694
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 55,
+              "placements": 1041,
+              "net_usd": -3.0381060582000123,
+              "net_at_1bp_slippage_usd": -3.4885592632000124
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 66,
+              "placements": 1076,
+              "net_usd": -3.209279221799922,
+              "net_at_1bp_slippage_usd": -3.746142113299922
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 58,
+              "placements": 1043,
+              "net_usd": -2.234855771000007,
+              "net_at_1bp_slippage_usd": -2.6865544730000073
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 67,
+              "placements": 1033,
+              "net_usd": -3.137375656400141,
+              "net_at_1bp_slippage_usd": -3.6983123709001413
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 61,
+              "placements": 1058,
+              "net_usd": -2.7850196289999736,
+              "net_at_1bp_slippage_usd": -3.3053173109999734
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 63,
+              "placements": 1042,
+              "net_usd": -2.786962840600007,
+              "net_at_1bp_slippage_usd": -3.282648233100007
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 58,
+              "placements": 1023,
+              "net_usd": -2.0311342584000425,
+              "net_at_1bp_slippage_usd": -2.5204773089000425
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 55,
+              "placements": 1033,
+              "net_usd": -3.4706550183999956,
+              "net_at_1bp_slippage_usd": -3.9031396733999957
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 63,
+              "placements": 1041,
+              "net_usd": -2.625503386600085,
+              "net_at_1bp_slippage_usd": -3.1245669691000852
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 58,
+              "placements": 1057,
+              "net_usd": -2.7810226021999456,
+              "net_at_1bp_slippage_usd": -3.245475745199946
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 67,
+              "placements": 1041,
+              "net_usd": -2.7461722419999903,
+              "net_at_1bp_slippage_usd": -3.2764638964999904
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 59,
+              "placements": 1055,
+              "net_usd": -2.927656877000006,
+              "net_at_1bp_slippage_usd": -3.3996211755000063
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 62,
+              "placements": 1029,
+              "net_usd": -3.2279425196000124,
+              "net_at_1bp_slippage_usd": -3.7077688331000127
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 60,
+              "placements": 1025,
+              "net_usd": -3.057795096400015,
+              "net_at_1bp_slippage_usd": -3.567088452900015
+            }
+          ],
+          "v10_500_base": [
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 13,
+              "placements": 259,
+              "net_usd": -0.776247209799957,
+              "net_at_1bp_slippage_usd": -0.8994399752999569
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 14,
+              "placements": 265,
+              "net_usd": -1.0848194867999945,
+              "net_at_1bp_slippage_usd": -1.2073653782999947
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 274,
+              "net_usd": -0.6910056054000024,
+              "net_at_1bp_slippage_usd": -0.8419910674000025
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 21,
+              "placements": 279,
+              "net_usd": -0.6962045886000185,
+              "net_at_1bp_slippage_usd": -0.8596244706000186
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 22,
+              "placements": 275,
+              "net_usd": -1.1829715724000267,
+              "net_at_1bp_slippage_usd": -1.3526373304000265
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 261,
+              "net_usd": -0.7505858249999868,
+              "net_at_1bp_slippage_usd": -0.8979386154999869
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 14,
+              "placements": 250,
+              "net_usd": -0.48370260559998846,
+              "net_at_1bp_slippage_usd": -0.5737421525999884
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 14,
+              "placements": 247,
+              "net_usd": -0.4900913783999699,
+              "net_at_1bp_slippage_usd": -0.59143050889997
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 261,
+              "net_usd": -0.7290865854000238,
+              "net_at_1bp_slippage_usd": -0.8695912999000237
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 254,
+              "net_usd": -0.6344044475999896,
+              "net_at_1bp_slippage_usd": -0.7739245680999897
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 271,
+              "net_usd": -0.9678711158000298,
+              "net_at_1bp_slippage_usd": -1.13763529480003
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 243,
+              "net_usd": -0.8970999066000072,
+              "net_at_1bp_slippage_usd": -1.0448996551000072
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 16,
+              "placements": 251,
+              "net_usd": -0.7835559506000415,
+              "net_at_1bp_slippage_usd": -0.9044623021000414
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 16,
+              "placements": 248,
+              "net_usd": -0.5795099710000338,
+              "net_at_1bp_slippage_usd": -0.7273524430000338
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 17,
+              "placements": 247,
+              "net_usd": -0.6490167687999583,
+              "net_at_1bp_slippage_usd": -0.7974505307999582
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 274,
+              "net_usd": -0.6450945072000129,
+              "net_at_1bp_slippage_usd": -0.7953027447000129
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 15,
+              "placements": 281,
+              "net_usd": -1.0479303608000108,
+              "net_at_1bp_slippage_usd": -1.1683646343000107
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 24,
+              "placements": 289,
+              "net_usd": -1.2533701687999987,
+              "net_at_1bp_slippage_usd": -1.458286089299999
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 276,
+              "net_usd": -0.6806175610000265,
+              "net_at_1bp_slippage_usd": -0.8376945510000264
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 17,
+              "placements": 284,
+              "net_usd": -0.5027830013999528,
+              "net_at_1bp_slippage_usd": -0.6357340408999528
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 261,
+              "net_usd": -0.28286451920000244,
+              "net_at_1bp_slippage_usd": -0.40712442270000243
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 21,
+              "placements": 260,
+              "net_usd": -0.8031814707999929,
+              "net_at_1bp_slippage_usd": -0.967842279299993
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 281,
+              "net_usd": -0.8278708091999066,
+              "net_at_1bp_slippage_usd": -0.9888866261999066
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 12,
+              "placements": 259,
+              "net_usd": -0.42889875579998027,
+              "net_at_1bp_slippage_usd": -0.5334169397999803
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 269,
+              "net_usd": -0.6424897035999892,
+              "net_at_1bp_slippage_usd": -0.8020038015999893
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 265,
+              "net_usd": -0.9868115268000116,
+              "net_at_1bp_slippage_usd": -1.1342067103000115
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 256,
+              "net_usd": -0.9632367668000403,
+              "net_at_1bp_slippage_usd": -1.1061414098000402
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 18,
+              "placements": 244,
+              "net_usd": -0.693272845399952,
+              "net_at_1bp_slippage_usd": -0.841941766899952
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 19,
+              "placements": 274,
+              "net_usd": -0.8240176790000315,
+              "net_at_1bp_slippage_usd": -0.9887490170000315
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 20,
+              "placements": 270,
+              "net_usd": -0.9859174812000219,
+              "net_at_1bp_slippage_usd": -1.1383678257000218
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 15,
+              "placements": 265,
+              "net_usd": -0.819075846599967,
+              "net_at_1bp_slippage_usd": -0.944485068599967
+            },
+            {
+              "scoreable": true,
+              "failures": [],
+              "round_trips": 16,
+              "placements": 257,
+              "net_usd": -0.6297439708000154,
+              "net_at_1bp_slippage_usd": -0.7681707398000154
+            }
+          ]
+        }
+      }
+    }
+  }
+}
