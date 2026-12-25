@@ -32,14 +32,18 @@ class VariableReplay(TracedSweep):
     """Fixed 500 ms acknowledgment and worst-case headroom, varying outbound delay."""
 
     def __init__(self, day, books, signals, stop, flat_by, execution, states, prints, *,
-                 seed, skip_blocks, **kwargs):
+                 seed, skip_blocks, outbound=None, **kwargs):
         if not isinstance(seed, int) or seed < 0 or skip_blocks not in (0, 1):
             raise ValueError("use a nonnegative seed and zero or one extra block")
         if execution != EXEC or max(DELAY_MS) != EXEC.delay_ms:
             raise ValueError("expected the original 500 ms acknowledgment and time buffer")
         self.skip_blocks = skip_blocks
         self.seed = seed
-        self.buckets = np.repeat(DELAY_MS, PERCENT) * US_PER_MS
+        values = np.repeat(DELAY_MS, PERCENT) if outbound is None else np.asarray(outbound)
+        if (values.ndim != 1 or not 1 <= values.size <= 255 or values.dtype.kind not in "iu"
+                or np.any(values <= 0) or np.any(values > execution.delay_ms)):
+            raise ValueError("outbound bins must fit within the 500 ms horizon")
+        self.buckets = values.astype(np.int64) * US_PER_MS
         super().__init__(day, books, signals, stop, flat_by, execution, states, prints, **kwargs)
 
     def _grid(self, decisions, target, sentinel):
@@ -58,7 +62,19 @@ class VariableReplay(TracedSweep):
         return self.buckets[self.draws[bins]]
 
 
-def run_day(day, data, reference):
+def heartbeat_delays(raw, divisor):
+    """Two explicit proxies only. A heartbeat cannot measure one-way order latency."""
+    info = json.loads(raw)
+    samples = np.asarray(info["round_trip_ms"])
+    if (divisor not in (1, 2) or info["measurement"] != "public_websocket_heartbeat_round_trip"
+            or info["endpoint"] != "wss://api.hyperliquid.xyz/ws" or samples.shape != (24,)
+            or samples.dtype.kind not in "iuf" or not np.isfinite(samples).all() or np.any(samples <= 0)
+            or np.any(samples > EXEC.delay_ms * divisor)):
+        raise ValueError("invalid heartbeat inputs or delays exceed the replay horizon")
+    return np.ceil(samples / divisor).astype(np.int64).tolist()
+
+
+def run_day(day, data, reference, outbound=None):
     rows, states, prints, blocks, source = data
     warm, start, stop, flat_by = window_bounds(day, "regular")
     records, simulations = {}, {}
@@ -74,7 +90,8 @@ def run_day(day, data, reference):
             records[name], simulations[name] = [], []
             for seed in range(SEEDS):
                 simulator = VariableReplay(day, books, signals, stop, flat_by, EXEC, states, prints,
-                                           blocks=blocks, seed=seed, skip_blocks=skip, max_wait_ms=WAIT_MS)
+                                           blocks=blocks, seed=seed, skip_blocks=skip, max_wait_ms=WAIT_MS,
+                                           outbound=outbound)
                 result, _ = sequential(simulator, signals)
                 simulations[name].append(result)
                 row = summary([result])
@@ -100,7 +117,7 @@ def distribution(periods):
     return result
 
 
-def study(root, clock_root, aws_root, supplement_root):
+def study(root, clock_root, aws_root, supplement_root, *, heartbeat=None, divisor=None):
     raw = Path("results/tsla-execution-500ms.json").read_bytes()
     if hashlib.sha256(raw).hexdigest() != TSLA_MODEL_SHA256:
         raise ValueError("unexpected V1 model")
@@ -112,10 +129,16 @@ def study(root, clock_root, aws_root, supplement_root):
                                           for name, (lag, skip) in CASES.items()},
         "by_day": {}, "summary": {},
     }
+    outbound = None
+    if heartbeat is not None:
+        outbound = heartbeat_delays(heartbeat, divisor)
+        del result["percent"]
+        result.update(heartbeat_sha256=hashlib.sha256(heartbeat).hexdigest(),
+                      rtt_divisor=divisor, outbound_ms=outbound, sampling="uniform_with_replacement")
     outcomes = defaultdict(list)
     for day in TARDIS_CHECK:
         data = load_day(root, clock_root, aws_root, supplement_root, day)
-        daily, runs = run_day(day, data, reference)
+        daily, runs = run_day(day, data, reference, outbound)
         del data
         result["by_day"][day] = daily
         for name, simulations in runs.items():
@@ -130,8 +153,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("root", "clock-root", "aws-root", "supplement-root", "output"):
         parser.add_argument("--" + key, type=Path, required=True)
+    parser.add_argument("--heartbeat", type=Path)
+    parser.add_argument("--divisor", type=int, choices=(1, 2))
     args = parser.parse_args()
-    report = study(args.root, args.clock_root, args.aws_root, args.supplement_root)
+    if (args.heartbeat is None) != (args.divisor is None):
+        parser.error("use --heartbeat and --divisor together")
+    report = study(args.root, args.clock_root, args.aws_root, args.supplement_root,
+                   heartbeat=args.heartbeat.read_bytes() if args.heartbeat else None, divisor=args.divisor)
     args.output.parent.mkdir(exist_ok=True, parents=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

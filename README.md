@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V7 timing result.** V1 earned +2.9492 USDC on 85 completed paper trades at 100 ms per order across three previously studied dates, versus +0.2087 on two trades at the 500 ms benchmark. With variable transport, one extra block and 125 ms of extra Binance delay, only one of 32 timing runs stayed positive on every date. Actual order latency and profitability on fresh sessions remain unverified. [Five speeds, fill analysis and timing checks](docs/tsla-v7.md)
+
 **TSLA V6 paper result.** The new model predicts the chance of a fill and what remains after execution costs. It declined every entry across three later sessions, including both V1 winners. Even the best-ranked tenth of the broader opportunities lost an average 0.01441 USDC per completed trade. V1 remains the reference for fast trading. Its two profitable fills do not establish repeatability. [V1 in plain language, an example TSLA short and the V6 model](docs/tsla-v6.md)
 
 **TSLA V5 timing check.** After a 500 ms order delay and a wait for the next observed Hyperliquid block, just 2 of 186 attempts filled across three sessions. V1 earned +0.20868 USDC on 100 USDC requests. Both slower timing scenarios lost money. Widening the price limit produced 121 trades and lost 2.99856 USDC. Neither following nor fading recent trades showed a repeatable advantage across five equity perpetuals. [V5 fill audit, costs and five-market comparison](docs/tsla-v5.md)

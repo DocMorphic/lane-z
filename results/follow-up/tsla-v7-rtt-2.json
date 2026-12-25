@@ -1,0 +1,4074 @@
+{
+  "mode": "paper_only_archive_replay",
+  "symbol": "xyz:TSLA",
+  "v1_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "seeds": 32,
+  "bin_ms": 50,
+  "outbound_ms": [
+    122,
+    139,
+    120,
+    153,
+    154,
+    165,
+    140,
+    120,
+    119,
+    153,
+    119,
+    120,
+    126,
+    120,
+    148,
+    120,
+    132,
+    150,
+    176,
+    119,
+    119,
+    120,
+    124,
+    120
+  ],
+  "ack_ms": 500,
+  "cases": {
+    "variable": {
+      "binance_lag_ms": 0,
+      "extra_blocks": 0
+    },
+    "next_block": {
+      "binance_lag_ms": 0,
+      "extra_blocks": 1
+    },
+    "lag": {
+      "binance_lag_ms": 125,
+      "extra_blocks": 0
+    },
+    "both": {
+      "binance_lag_ms": 125,
+      "extra_blocks": 1
+    }
+  },
+  "by_day": {
+    "2026-09-01": {
+      "inputs": {
+        "aws": {
+          "day": "2026-09-01",
+          "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+          "sources": [
+            {
+              "key": "date=2026-09-01/node_fills_by_block-13.parquet",
+              "etag": "\"cfd9e9f454236a64956fecd3bc2d3252\"",
+              "object_bytes": 64466041,
+              "column_bytes": 1612922,
+              "column_sha256": "f3009fdcb390233f131c19b67a6d1841c2e76c4bc7bfc8ae30d9076cf640871c",
+              "footer_sha256": "8737a749faac9a38892961e07f8706fbeefa23f44d6a530935bacdd5311eace2",
+              "count": 40421,
+              "first_us": 1788267599830000,
+              "last_us": 1788271199777000,
+              "max_gap_ms": 522,
+              "gaps_above_500ms": 1,
+              "file": "2026-09-01-13.i64",
+              "sha256": "7646976aeafed63941ebd6ab0a135a08f4001b503ebe886964e2731b74a20891"
+            },
+            {
+              "key": "date=2026-09-01/node_fills_by_block-14.parquet",
+              "etag": "\"de5fd54609ace02c9398689f0be8d9df\"",
+              "object_bytes": 46690183,
+              "column_bytes": 1257697,
+              "column_sha256": "a11b093ee7ac4df287a09180507f17a29bae981f56fcf57d18af0979f49b1f6c",
+              "footer_sha256": "c273291be4b442d0569515ece76a51a4b84533eecd5d8d2b37d1e19e66e26929",
+              "count": 39274,
+              "first_us": 1788271199848000,
+              "last_us": 1788274799774000,
+              "max_gap_ms": 412,
+              "gaps_above_500ms": 0,
+              "file": "2026-09-01-14.i64",
+              "sha256": "b4cc6d5a27aa5c15f9eff698d2b24e358b96910fcc2e94b4b26813deccf704d0"
+            },
+            {
+              "key": "date=2026-09-01/node_fills_by_block-15.parquet",
+              "etag": "\"60232065754b3b6e02d6ea86d1b7e802\"",
+              "object_bytes": 39690614,
+              "column_bytes": 1089302,
+              "column_sha256": "4e253d054fafc3cd9733e6e7cda645754f82cd957710524db6a97e050faecc41",
+              "footer_sha256": "b071f879f0c224c0514fa4cb4eeefadb952e7e63d0f4f090f2fac4284e8f96e4",
+              "count": 38345,
+              "first_us": 1788274799842000,
+              "last_us": 1788278399770000,
+              "max_gap_ms": 536,
+              "gaps_above_500ms": 2,
+              "file": "2026-09-01-15.i64",
+              "sha256": "651be8b01fcb540a42234bf0071692e76192c754dd821ea02111429f00f182cc"
+            },
+            {
+              "key": "date=2026-09-01/node_fills_by_block-16.parquet",
+              "etag": "\"4898d97b43054e74420ffdc2d6dde86e\"",
+              "object_bytes": 48565617,
+              "column_bytes": 1247991,
+              "column_sha256": "2caedbdb36ecba408e6b940363879dd1f06e09a53c250ffc09b7c9ca59dfdde0",
+              "footer_sha256": "36462b4bf73778b063d8187ddff7d7faa7f5810f6a0a67005cd4b8d43b93cb86",
+              "count": 39044,
+              "first_us": 1788278399843000,
+              "last_us": 1788281999784000,
+              "max_gap_ms": 515,
+              "gaps_above_500ms": 1,
+              "file": "2026-09-01-16.i64",
+              "sha256": "916df2181006a023521b4626bec89c46fa505c428e0d9aa28011f8df8384e360"
+            },
+            {
+              "key": "date=2026-09-01/node_fills_by_block-17.parquet",
+              "etag": "\"0b4038896f773445696c17b772eb1707\"",
+              "object_bytes": 35248087,
+              "column_bytes": 945687,
+              "column_sha256": "ade2eb104e5946da8968c3e573144f3d9c66e9be5fd76288dc18711881741987",
+              "footer_sha256": "490535e738d1878b0fdd06c523eb2abeff68b181b6a19a36e0a0af4f7378a57f",
+              "count": 36261,
+              "first_us": 1788281999921000,
+              "last_us": 1788285599614000,
+              "max_gap_ms": 807,
+              "gaps_above_500ms": 1,
+              "file": "2026-09-01-17.i64",
+              "sha256": "610d455e6d5d00a329b64e77c001f077a8dc7e4aec4686b95d0fd162ece2d219"
+            },
+            {
+              "key": "date=2026-09-01/node_fills_by_block-18.parquet",
+              "etag": "\"ecc720c69a0ca0e3bd3e99df2907c08a\"",
+              "object_bytes": 57614173,
+              "column_bytes": 1397450,
+              "column_sha256": "99fb24b45e1e51d28bf052753dbc9ebeac67fa9ec5e36289bd9da527023a3580",
+              "footer_sha256": "e9435cb3903db286c670fc3a6afb2ee733065ec1df4288c5d7a89720f5c62d88",
+              "count": 39942,
+              "first_us": 1788285599814000,
+              "last_us": 1788289199808000,
+              "max_gap_ms": 607,
+              "gaps_above_500ms": 1,
+              "file": "2026-09-01-18.i64",
+              "sha256": "ad3321f5c7a665f30856e177622587ac540297049411dbe165ff7007e2eb5e45"
+            },
+            {
+              "key": "date=2026-09-01/node_fills_by_block-19.parquet",
+              "etag": "\"6003fdada43f84c0b33048295a6499df\"",
+              "object_bytes": 39762916,
+              "column_bytes": 1087686,
+              "column_sha256": "a08b93b7264cf92a87572d254ff81022a9f9a855423e5097abcada88a831e36d",
+              "footer_sha256": "51aee3759c6f1c0f5fe22f48131867ce9ea98f040cbf3446008b00f3d955f9e2",
+              "count": 38037,
+              "first_us": 1788289200007000,
+              "last_us": 1788292799729000,
+              "max_gap_ms": 527,
+              "gaps_above_500ms": 1,
+              "file": "2026-09-01-19.i64",
+              "sha256": "0a2d571cecf2b2ffe9cb6721231d769758425354758f281ba917ae7411b2e40a"
+            }
+          ],
+          "manifest": "2026-09-01.json",
+          "manifest_sha256": "f223ba932db78df65a5ca62cda6b797186652a135e100e011e5b6621dc0fdf1f",
+          "sha256": "78b22675be8e4065a600a28b0cbb791fd7e5992914ff42750ccd0de3c3351306",
+          "count": 271324,
+          "max_gap_ms": 807,
+          "gaps_above_500ms": 7
+        },
+        "sha256": {
+          "tardis/2026-09-01-XYZ-TSLA.csv.gz": "15509ded6844e9bf652160e83ba517e69fede2b929da2347a7a381f02132c7e2",
+          "tardis/2026-09-01-XYZ-XYZ100.csv.gz": "993933be54fc5d9859f66a7a14277b2d7ba5e7358c05180596e3e1e436dbb3e4",
+          "tardis/2026-09-01-XYZ-AAPL.csv.gz": "f13a549db6eedbe849ea7d8855549d7b66ca4f55f77afe017ef0dbfa8e7f9785",
+          "tardis/2026-09-01-XYZ-MSFT.csv.gz": "5485ee9f83054ec0c17b57e726d88a20563f51c38b4e07b239a10662a0822f75",
+          "tardis/2026-09-01-TSLAUSDT.csv.gz": "64db714cbb3df2a5f521c6b02196996ae53ca765f37454b021919f2f63b2fc0b",
+          "tsla-depth/2026-09-01-XYZ-TSLA-incremental_book_L2.csv.gz": "03a45d029fc9682400d711579c9ec0ae465f722a65308289896e75ec2e24ff8d",
+          "tsla-depth/2026-09-01-XYZ-TSLA-book_snapshot_5.csv.gz": "13a52d0516fc5d1aa88d4ec3a53c99424574b22ac4d49d9acf04e1d09204d91d",
+          "tsla-depth/2026-09-01-XYZ-TSLA-trades.csv.gz": "881d713f9ee7ec69fc1070a612c954479e5e18f66157141182b1de47e86b3c35"
+        },
+        "clock_sha256": {
+          "2026-09-01-BTC.csv.gz": "e73c03b28a3a4ad146ddf15b8f35380a1d43dbc383f79ccd5de29d2a56db9fb0",
+          "2026-09-01-ETH.csv.gz": "cb194b6aa17ff383eb50ab766ef288310c0e0ad4e624586bb867187b57cd7548"
+        },
+        "old_gaps_over_500ms": 14,
+        "combined_gaps_over_500ms": 0
+      },
+      "runs": {
+        "variable": [
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.2811836968000107,
+            "net_at_1bp_slippage_usd": 0.13344930280001072,
+            "fees_usd": 0.26592190920000003,
+            "gross_before_fees_usd": 0.6948400000000108
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.3750999156000105,
+            "net_at_1bp_slippage_usd": 0.22639274260001058,
+            "fees_usd": 0.26767291140000005,
+            "gross_before_fees_usd": 0.7914800000000106
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.2790530038000345,
+            "net_at_1bp_slippage_usd": 0.13131836230003452,
+            "fees_usd": 0.26592235470000003,
+            "gross_before_fees_usd": 0.6927100000000346
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.3516960710000484,
+            "net_at_1bp_slippage_usd": 0.19433395350004845,
+            "fees_usd": 0.28325181150000006,
+            "gross_before_fees_usd": 0.7923100000000485
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.31509454220001126,
+            "net_at_1bp_slippage_usd": 0.17733187870001127,
+            "fees_usd": 0.24797279430000005,
+            "gross_before_fees_usd": 0.7008300000000114
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.2841475972000364,
+            "net_at_1bp_slippage_usd": 0.1378145962000364,
+            "fees_usd": 0.26339940180000004,
+            "gross_before_fees_usd": 0.6938800000000365
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.3203341996000161,
+            "net_at_1bp_slippage_usd": 0.18125355660001613,
+            "fees_usd": 0.2503451574,
+            "gross_before_fees_usd": 0.7097600000000162
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 23,
+            "net_usd": 0.1311847518000521,
+            "net_at_1bp_slippage_usd": -0.009309979699947901,
+            "fees_usd": 0.2528905167,
+            "gross_before_fees_usd": 0.5245700000000522
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.320715329000033,
+            "net_at_1bp_slippage_usd": 0.18295294650003308,
+            "fees_usd": 0.24797228850000003,
+            "gross_before_fees_usd": 0.7064500000000331
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.308332924000011,
+            "net_at_1bp_slippage_usd": 0.171973254000011,
+            "fees_usd": 0.24544740600000003,
+            "gross_before_fees_usd": 0.6901400000000111
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 21,
+            "net_usd": 0.196040394200008,
+            "net_at_1bp_slippage_usd": 0.06832982070000798,
+            "fees_usd": 0.22987903230000004,
+            "gross_before_fees_usd": 0.5536300000000081
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.2993505528000304,
+            "net_at_1bp_slippage_usd": 0.15029717880003046,
+            "fees_usd": 0.26829607320000004,
+            "gross_before_fees_usd": 0.7167000000000305
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.37710290460004275,
+            "net_at_1bp_slippage_usd": 0.21842179910004283,
+            "fees_usd": 0.28562598990000004,
+            "gross_before_fees_usd": 0.8214100000000428
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.24663996300004087,
+            "net_at_1bp_slippage_usd": 0.09932923550004086,
+            "fees_usd": 0.26515930950000005,
+            "gross_before_fees_usd": 0.6591100000000409
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.3471955184000169,
+            "net_at_1bp_slippage_usd": 0.188515346400017,
+            "fees_usd": 0.2856243096,
+            "gross_before_fees_usd": 0.791500000000017
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.3549307008000532,
+            "net_at_1bp_slippage_usd": 0.1989702368000532,
+            "fees_usd": 0.2807288352,
+            "gross_before_fees_usd": 0.7916200000000533
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.39915783520004466,
+            "net_at_1bp_slippage_usd": 0.2504499192000447,
+            "fees_usd": 0.2676742488,
+            "gross_before_fees_usd": 0.8155400000000448
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.3656941110000442,
+            "net_at_1bp_slippage_usd": 0.2083312935000441,
+            "fees_usd": 0.28325307150000006,
+            "gross_before_fees_usd": 0.8063100000000443
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.37106343200003983,
+            "net_at_1bp_slippage_usd": 0.21370037200003983,
+            "fees_usd": 0.28325350800000004,
+            "gross_before_fees_usd": 0.8116800000000399
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.3516960710000484,
+            "net_at_1bp_slippage_usd": 0.19433395350004845,
+            "fees_usd": 0.28325181150000006,
+            "gross_before_fees_usd": 0.7923100000000485
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.30201815980002333,
+            "net_at_1bp_slippage_usd": 0.16425678830002333,
+            "fees_usd": 0.24797046870000003,
+            "gross_before_fees_usd": 0.6877500000000234
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.34558556560002746,
+            "net_at_1bp_slippage_usd": 0.1882232676000275,
+            "fees_usd": 0.2832521364,
+            "gross_before_fees_usd": 0.7862000000000275
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.34956995040002875,
+            "net_at_1bp_slippage_usd": 0.1936092184000287,
+            "fees_usd": 0.28072931760000003,
+            "gross_before_fees_usd": 0.7862600000000288
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.3755279950000449,
+            "net_at_1bp_slippage_usd": 0.21824870750004494,
+            "fees_usd": 0.28310271750000005,
+            "gross_before_fees_usd": 0.815910000000045
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.37150705700001946,
+            "net_at_1bp_slippage_usd": 0.21422743450001952,
+            "fees_usd": 0.28310332050000003,
+            "gross_before_fees_usd": 0.8118900000000195
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.2754567306000172,
+            "net_at_1bp_slippage_usd": 0.12912342010001726,
+            "fees_usd": 0.2633999589,
+            "gross_before_fees_usd": 0.6851900000000173
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.2534151598000104,
+            "net_at_1bp_slippage_usd": 0.10568128830001045,
+            "fees_usd": 0.26592096870000004,
+            "gross_before_fees_usd": 0.6670700000000105
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.30801413680003575,
+            "net_at_1bp_slippage_usd": 0.1603620428000358,
+            "fees_usd": 0.2657737692,
+            "gross_before_fees_usd": 0.7214400000000358
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": -0.05764833219998109,
+            "net_at_1bp_slippage_usd": -0.1866405936999811,
+            "fees_usd": 0.23218607070000002,
+            "gross_before_fees_usd": 0.30353000000001895
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.36436780560002263,
+            "net_at_1bp_slippage_usd": 0.20840630760002266,
+            "fees_usd": 0.28073069640000003,
+            "gross_before_fees_usd": 0.8010600000000228
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 22,
+            "net_usd": 0.39079408900004814,
+            "net_at_1bp_slippage_usd": 0.24348840650004816,
+            "fees_usd": 0.26515022850000003,
+            "gross_before_fees_usd": 0.8032500000000482
+          },
+          {
+            "scoreable": true,
+            "attempts": 43,
+            "round_trips": 23,
+            "net_usd": 0.37578647420004696,
+            "net_at_1bp_slippage_usd": 0.22724950070004696,
+            "fees_usd": 0.26736655230000006,
+            "gross_before_fees_usd": 0.7916900000000471
+          }
+        ],
+        "next_block": [
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 20,
+            "net_usd": -0.07364926499999606,
+            "net_at_1bp_slippage_usd": -0.17504900249999608,
+            "fees_usd": 0.18251952750000003,
+            "gross_before_fees_usd": 0.21027000000000395
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 21,
+            "net_usd": -0.059749292400003456,
+            "net_at_1bp_slippage_usd": -0.16553832540000343,
+            "fees_usd": 0.1904202594,
+            "gross_before_fees_usd": 0.23645999999999656
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": 0.008192905599997856,
+            "net_at_1bp_slippage_usd": -0.09969534240000211,
+            "fees_usd": 0.1941988464,
+            "gross_before_fees_usd": 0.3102799999999979
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 19,
+            "net_usd": -0.06368107420002954,
+            "net_at_1bp_slippage_usd": -0.15761360070002955,
+            "fees_usd": 0.16907854770000003,
+            "gross_before_fees_usd": 0.19932999999997048
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 20,
+            "net_usd": 0.004835621999992554,
+            "net_at_1bp_slippage_usd": -0.10604451300000747,
+            "fees_usd": 0.19958424300000002,
+            "gross_before_fees_usd": 0.3152999999999926
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": -0.0011237090000175962,
+            "net_at_1bp_slippage_usd": -0.1104071765000176,
+            "fees_usd": 0.19671024150000002,
+            "gross_before_fees_usd": 0.30486999999998243
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 20,
+            "net_usd": -0.06571175680001481,
+            "net_at_1bp_slippage_usd": -0.16850881280001478,
+            "fees_usd": 0.1850347008,
+            "gross_before_fees_usd": 0.22211999999998522
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.031704197600008095,
+            "net_at_1bp_slippage_usd": -0.1383128396000081,
+            "fees_usd": 0.19189555560000002,
+            "gross_before_fees_usd": 0.26679999999999193
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 20,
+            "net_usd": -0.005565062400027795,
+            "net_at_1bp_slippage_usd": -0.10781687040002777,
+            "fees_usd": 0.1840532544,
+            "gross_before_fees_usd": 0.28073999999997223
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": -0.0010957392000117713,
+            "net_at_1bp_slippage_usd": -0.10310850320001178,
+            "fees_usd": 0.1836229752,
+            "gross_before_fees_usd": 0.28453999999998825
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": 0.02893589739999774,
+            "net_at_1bp_slippage_usd": -0.08032628210000223,
+            "fees_usd": 0.1966719231,
+            "gross_before_fees_usd": 0.3348699999999978
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 20,
+            "net_usd": -0.06652492220002292,
+            "net_at_1bp_slippage_usd": -0.1606731087000229,
+            "fees_usd": 0.1694667357,
+            "gross_before_fees_usd": 0.19708999999997712
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": -0.0066891776000072446,
+            "net_at_1bp_slippage_usd": -0.11457816960000725,
+            "fees_usd": 0.19420018560000002,
+            "gross_before_fees_usd": 0.2953999999999928
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 20,
+            "net_usd": -0.04499954760001022,
+            "net_at_1bp_slippage_usd": -0.14917081460001025,
+            "fees_usd": 0.18750828060000002,
+            "gross_before_fees_usd": 0.2466799999999898
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 21,
+            "net_usd": -0.059749292400003456,
+            "net_at_1bp_slippage_usd": -0.16553832540000343,
+            "fees_usd": 0.1904202594,
+            "gross_before_fees_usd": 0.23645999999999656
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 19,
+            "net_usd": -0.04442187480000627,
+            "net_at_1bp_slippage_usd": -0.14560111580000626,
+            "fees_usd": 0.18212263380000002,
+            "gross_before_fees_usd": 0.23887999999999376
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 21,
+            "net_usd": 0.007146557799993342,
+            "net_at_1bp_slippage_usd": -0.10534752870000666,
+            "fees_usd": 0.2024893557,
+            "gross_before_fees_usd": 0.32212999999999337
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 20,
+            "net_usd": 0.007241577599980661,
+            "net_at_1bp_slippage_usd": -0.10503643040001931,
+            "fees_usd": 0.2021004144,
+            "gross_before_fees_usd": 0.3216199999999807
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 21,
+            "net_usd": 0.0071773403999886385,
+            "net_at_1bp_slippage_usd": -0.10531646660001137,
+            "fees_usd": 0.20248885260000002,
+            "gross_before_fees_usd": 0.3221599999999887
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 20,
+            "net_usd": -0.05053423360000458,
+            "net_at_1bp_slippage_usd": -0.15331074560000457,
+            "fees_usd": 0.18499772160000003,
+            "gross_before_fees_usd": 0.23723999999999545
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 21,
+            "net_usd": -0.059344854599994924,
+            "net_at_1bp_slippage_usd": -0.16373587409999496,
+            "fees_usd": 0.18790383510000003,
+            "gross_before_fees_usd": 0.2329500000000051
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 21,
+            "net_usd": 0.0071773403999886385,
+            "net_at_1bp_slippage_usd": -0.10531646660001137,
+            "fees_usd": 0.20248885260000002,
+            "gross_before_fees_usd": 0.3221599999999887
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 20,
+            "net_usd": -0.03371024060001457,
+            "net_at_1bp_slippage_usd": -0.12923175510001458,
+            "fees_usd": 0.17193872610000002,
+            "gross_before_fees_usd": 0.23374999999998547
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": 0.014053814199992638,
+            "net_at_1bp_slippage_usd": -0.09520910930000737,
+            "fees_usd": 0.1966732623,
+            "gross_before_fees_usd": 0.31998999999999267
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 19,
+            "net_usd": -0.0011237090000175962,
+            "net_at_1bp_slippage_usd": -0.1104071765000176,
+            "fees_usd": 0.19671024150000002,
+            "gross_before_fees_usd": 0.30486999999998243
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.0006550340000170394,
+            "net_at_1bp_slippage_usd": -0.10832468900001707,
+            "fees_usd": 0.19380537900000003,
+            "gross_before_fees_usd": 0.300819999999983
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 21,
+            "net_usd": -0.04724238219999117,
+            "net_at_1bp_slippage_usd": -0.1516325186999912,
+            "fees_usd": 0.18790224570000003,
+            "gross_before_fees_usd": 0.24505000000000887
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 19,
+            "net_usd": -0.06011712340001947,
+            "net_at_1bp_slippage_usd": -0.1526482389000195,
+            "fees_usd": 0.16655600790000002,
+            "gross_before_fees_usd": 0.19896999999998055
+          },
+          {
+            "scoreable": true,
+            "attempts": 44,
+            "round_trips": 17,
+            "net_usd": -0.08605968299999588,
+            "net_at_1bp_slippage_usd": -0.18434885549999588,
+            "fees_usd": 0.17692051050000002,
+            "gross_before_fees_usd": 0.18915000000000415
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 20,
+            "net_usd": 0.013180701399983548,
+            "net_at_1bp_slippage_usd": -0.09909404810001646,
+            "fees_usd": 0.20209454910000002,
+            "gross_before_fees_usd": 0.3275499999999836
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 20,
+            "net_usd": 0.013585139199992081,
+            "net_at_1bp_slippage_usd": -0.0972915968000079,
+            "fees_usd": 0.1995781248,
+            "gross_before_fees_usd": 0.3240399999999921
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 20,
+            "net_usd": 0.012464977199983822,
+            "net_at_1bp_slippage_usd": -0.09855467380001617,
+            "fees_usd": 0.19983537180000002,
+            "gross_before_fees_usd": 0.32331999999998384
+          }
+        ],
+        "lag": [
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.01452141360001755,
+            "net_at_1bp_slippage_usd": -0.10261477560001755,
+            "fees_usd": 0.1585680516,
+            "gross_before_fees_usd": 0.23213999999998247
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.04318825440000687,
+            "net_at_1bp_slippage_usd": -0.13324120240000686,
+            "fees_usd": 0.1620953064,
+            "gross_before_fees_usd": 0.20895999999999315
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.03440391980001699,
+            "net_at_1bp_slippage_usd": -0.125101748300017,
+            "fees_usd": 0.16325609130000002,
+            "gross_before_fees_usd": 0.21954999999998304
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.030029213200018244,
+            "net_at_1bp_slippage_usd": -0.12115393220001824,
+            "fees_usd": 0.1640244942,
+            "gross_before_fees_usd": 0.22511999999998178
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.029781946400004377,
+            "net_at_1bp_slippage_usd": -0.12108978440000437,
+            "fees_usd": 0.1643541084,
+            "gross_before_fees_usd": 0.22587999999999564
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.016686148000019232,
+            "net_at_1bp_slippage_usd": -0.10352405800001924,
+            "fees_usd": 0.15630823800000002,
+            "gross_before_fees_usd": 0.2264599999999808
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.017914176000016088,
+            "net_at_1bp_slippage_usd": -0.10536209600001611,
+            "fees_usd": 0.15740625600000002,
+            "gross_before_fees_usd": 0.22693999999998393
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.028573380600015005,
+            "net_at_1bp_slippage_usd": -0.11666744510001498,
+            "fees_usd": 0.1585693161,
+            "gross_before_fees_usd": 0.21808999999998502
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.04237879800000623,
+            "net_at_1bp_slippage_usd": -0.13411408300000624,
+            "fees_usd": 0.165123513,
+            "gross_before_fees_usd": 0.2144799999999938
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.023744715200018068,
+            "net_at_1bp_slippage_usd": -0.11379639920001808,
+            "fees_usd": 0.16209303120000002,
+            "gross_before_fees_usd": 0.22839999999998195
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.029781946400004377,
+            "net_at_1bp_slippage_usd": -0.12108978440000437,
+            "fees_usd": 0.1643541084,
+            "gross_before_fees_usd": 0.22587999999999564
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.028573380600015005,
+            "net_at_1bp_slippage_usd": -0.11666744510001498,
+            "fees_usd": 0.1585693161,
+            "gross_before_fees_usd": 0.21808999999998502
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.02990196320001405,
+            "net_at_1bp_slippage_usd": -0.12120980720001406,
+            "fees_usd": 0.1643541192,
+            "gross_before_fees_usd": 0.22575999999998597
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.022921125000029748,
+            "net_at_1bp_slippage_usd": -0.11376081250002973,
+            "fees_usd": 0.1635114375,
+            "gross_before_fees_usd": 0.23142999999997027
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.021282360000017445,
+            "net_at_1bp_slippage_usd": -0.1093760600000174,
+            "fees_usd": 0.15856866,
+            "gross_before_fees_usd": 0.2253799999999826
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.025762987200018357,
+            "net_at_1bp_slippage_usd": -0.11385691120001834,
+            "fees_usd": 0.1585690632,
+            "gross_before_fees_usd": 0.22089999999998167
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.015749441600014406,
+            "net_at_1bp_slippage_usd": -0.1044528136000144,
+            "fees_usd": 0.15966606960000002,
+            "gross_before_fees_usd": 0.23261999999998562
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.017432361600016388,
+            "net_at_1bp_slippage_usd": -0.1081296336000164,
+            "fees_usd": 0.16325508960000001,
+            "gross_before_fees_usd": 0.23651999999998363
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.03187142139999988,
+            "net_at_1bp_slippage_usd": -0.12317907189999985,
+            "fees_usd": 0.1643537709,
+            "gross_before_fees_usd": 0.22379000000000016
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.030718652800009204,
+            "net_at_1bp_slippage_usd": -0.1201610288000092,
+            "fees_usd": 0.1609962768,
+            "gross_before_fees_usd": 0.2197199999999908
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.03206669760001574,
+            "net_at_1bp_slippage_usd": -0.12211908960001575,
+            "fees_usd": 0.16209430560000002,
+            "gross_before_fees_usd": 0.2200799999999843
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.0476902110000098,
+            "net_at_1bp_slippage_usd": -0.1371331435000098,
+            "fees_usd": 0.1609972785,
+            "gross_before_fees_usd": 0.20274999999999022
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.12190726460000272,
+            "net_at_1bp_slippage_usd": -0.20323485910000272,
+            "fees_usd": 0.1463896701,
+            "gross_before_fees_usd": 0.1058099999999973
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.040922965400002995,
+            "net_at_1bp_slippage_usd": -0.129627595900003,
+            "fees_usd": 0.15966833490000001,
+            "gross_before_fees_usd": 0.20744999999999703
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.03981627600001466,
+            "net_at_1bp_slippage_usd": -0.13051494600001468,
+            "fees_usd": 0.163257606,
+            "gross_before_fees_usd": 0.21413999999998534
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.02687099840000554,
+            "net_at_1bp_slippage_usd": -0.11557492640000552,
+            "fees_usd": 0.1596670704,
+            "gross_before_fees_usd": 0.22149999999999448
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.02035195280001953,
+            "net_at_1bp_slippage_usd": -0.11104907880001952,
+            "fees_usd": 0.1632548268,
+            "gross_before_fees_usd": 0.2335999999999805
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.03620046420000183,
+            "net_at_1bp_slippage_usd": -0.12303991570000183,
+            "fees_usd": 0.1563110127,
+            "gross_before_fees_usd": 0.2069499999999982
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.035631947800013844,
+            "net_at_1bp_slippage_usd": -0.12693978630001385,
+            "fees_usd": 0.16435410930000002,
+            "gross_before_fees_usd": 0.22002999999998618
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 17,
+            "net_usd": -0.024198674000016265,
+            "net_at_1bp_slippage_usd": -0.11271962900001625,
+            "fees_usd": 0.15933771900000002,
+            "gross_before_fees_usd": 0.22365999999998376
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.035007072800025206,
+            "net_at_1bp_slippage_usd": -0.1250595988000252,
+            "fees_usd": 0.16209454680000002,
+            "gross_before_fees_usd": 0.2171399999999748
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 18,
+            "net_usd": -0.03148432860001384,
+            "net_at_1bp_slippage_usd": -0.12218230310001385,
+            "fees_usd": 0.1632563541,
+            "gross_before_fees_usd": 0.22246999999998618
+          }
+        ],
+        "both": [
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 12,
+            "net_usd": -0.03290251880000353,
+            "net_at_1bp_slippage_usd": -0.11128198980000353,
+            "fees_usd": 0.14108304780000003,
+            "gross_before_fees_usd": 0.1865599999999965
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 9,
+            "net_usd": 0.06602587979997357,
+            "net_at_1bp_slippage_usd": 0.0005744082999735722,
+            "fees_usd": 0.11781264870000001,
+            "gross_before_fees_usd": 0.2492899999999736
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 11,
+            "net_usd": -0.01793358480000481,
+            "net_at_1bp_slippage_usd": -0.0931241508000048,
+            "fees_usd": 0.13534301880000002,
+            "gross_before_fees_usd": 0.19259999999999522
+          },
+          {
+            "scoreable": true,
+            "attempts": 46,
+            "round_trips": 12,
+            "net_usd": 0.056210899199981575,
+            "net_at_1bp_slippage_usd": -0.013206636800018434,
+            "fees_usd": 0.12495156480000001,
+            "gross_before_fees_usd": 0.2505799999999816
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 13,
+            "net_usd": -0.038507679400006115,
+            "net_at_1bp_slippage_usd": -0.1181425649000061,
+            "fees_usd": 0.14334279390000002,
+            "gross_before_fees_usd": 0.18446999999999392
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 10,
+            "net_usd": -0.07600394200000583,
+            "net_at_1bp_slippage_usd": -0.15749820700000583,
+            "fees_usd": 0.14668967700000002,
+            "gross_before_fees_usd": 0.1521799999999942
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 10,
+            "net_usd": 0.04245605139998349,
+            "net_at_1bp_slippage_usd": -0.022706073100016502,
+            "fees_usd": 0.11729182410000001,
+            "gross_before_fees_usd": 0.2249099999999835
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 11,
+            "net_usd": -0.02917515840000562,
+            "net_at_1bp_slippage_usd": -0.10436628640000561,
+            "fees_usd": 0.1353440304,
+            "gross_before_fees_usd": 0.18135999999999441
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 12,
+            "net_usd": 0.03747073859998279,
+            "net_at_1bp_slippage_usd": -0.030014711900017213,
+            "fees_usd": 0.12147381090000002,
+            "gross_before_fees_usd": 0.2264299999999828
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 10,
+            "net_usd": -0.016419205200020878,
+            "net_at_1bp_slippage_usd": -0.08917606420002089,
+            "fees_usd": 0.13096234620000002,
+            "gross_before_fees_usd": 0.18729999999997915
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 12,
+            "net_usd": -0.08522439540000842,
+            "net_at_1bp_slippage_usd": -0.16926525090000843,
+            "fees_usd": 0.15127353990000003,
+            "gross_before_fees_usd": 0.15008999999999162
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 9,
+            "net_usd": 0.11002864379997221,
+            "net_at_1bp_slippage_usd": 0.052135302299972194,
+            "fees_usd": 0.1042080147,
+            "gross_before_fees_usd": 0.2721299999999722
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 11,
+            "net_usd": 0.04766476599998624,
+            "net_at_1bp_slippage_usd": -0.021476389000013765,
+            "fees_usd": 0.12445407900000001,
+            "gross_before_fees_usd": 0.24125999999998626
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 8,
+            "net_usd": 0.039341325599991865,
+            "net_at_1bp_slippage_usd": -0.020586772400008127,
+            "fees_usd": 0.10787057640000002,
+            "gross_before_fees_usd": 0.2071399999999919
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 11,
+            "net_usd": 0.04633934559998147,
+            "net_at_1bp_slippage_usd": -0.02204660240001853,
+            "fees_usd": 0.12309470640000002,
+            "gross_before_fees_usd": 0.2378199999999815
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 12,
+            "net_usd": -0.07209423620001397,
+            "net_at_1bp_slippage_usd": -0.15806717770001394,
+            "fees_usd": 0.1547512947,
+            "gross_before_fees_usd": 0.16862999999998607
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 13,
+            "net_usd": -0.08894097040001736,
+            "net_at_1bp_slippage_usd": -0.17616988840001738,
+            "fees_usd": 0.15701205240000002,
+            "gross_before_fees_usd": 0.15529999999998267
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 10,
+            "net_usd": 0.04444591919998608,
+            "net_at_1bp_slippage_usd": -0.020751966800013927,
+            "fees_usd": 0.11735619480000001,
+            "gross_before_fees_usd": 0.2269999999999861
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 12,
+            "net_usd": 0.03792379159998223,
+            "net_at_1bp_slippage_usd": -0.03171771140001775,
+            "fees_usd": 0.12535470540000002,
+            "gross_before_fees_usd": 0.23291999999998225
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 10,
+            "net_usd": -0.040564051600009275,
+            "net_at_1bp_slippage_usd": -0.11526549860000926,
+            "fees_usd": 0.1344626046,
+            "gross_before_fees_usd": 0.16859999999999076
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 11,
+            "net_usd": 0.038728690999985584,
+            "net_at_1bp_slippage_usd": -0.029621776500014407,
+            "fees_usd": 0.12303084150000002,
+            "gross_before_fees_usd": 0.2301099999999856
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 10,
+            "net_usd": -0.0675619764000127,
+            "net_at_1bp_slippage_usd": -0.1490555394000127,
+            "fees_usd": 0.14668841340000002,
+            "gross_before_fees_usd": 0.16061999999998733
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 13,
+            "net_usd": -0.027266105800005307,
+            "net_at_1bp_slippage_usd": -0.10690042930000532,
+            "fees_usd": 0.14334178230000003,
+            "gross_before_fees_usd": 0.19570999999999472
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 11,
+            "net_usd": 0.027599184999982682,
+            "net_at_1bp_slippage_usd": -0.03885467750001731,
+            "fees_usd": 0.11961695250000001,
+            "gross_before_fees_usd": 0.2136699999999827
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 11,
+            "net_usd": -0.06836687580001606,
+            "net_at_1bp_slippage_usd": -0.15115147430001605,
+            "fees_usd": 0.14901227730000002,
+            "gross_before_fees_usd": 0.16342999999998398
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 12,
+            "net_usd": 0.03550622539998417,
+            "net_at_1bp_slippage_usd": -0.03682369410001582,
+            "fees_usd": 0.1301938551,
+            "gross_before_fees_usd": 0.2380299999999842
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 10,
+            "net_usd": 0.03601473899998192,
+            "net_at_1bp_slippage_usd": -0.02918356850001809,
+            "fees_usd": 0.11735695350000001,
+            "gross_before_fees_usd": 0.21856999999998195
+          },
+          {
+            "scoreable": true,
+            "attempts": 49,
+            "round_trips": 8,
+            "net_usd": 0.12488551019997302,
+            "net_at_1bp_slippage_usd": 0.06828390669997303,
+            "fees_usd": 0.1018828863,
+            "gross_before_fees_usd": 0.28336999999997303
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 13,
+            "net_usd": -0.0805097902000132,
+            "net_at_1bp_slippage_usd": -0.1677382867000132,
+            "fees_usd": 0.15701129370000003,
+            "gross_before_fees_usd": 0.16372999999998683
+          },
+          {
+            "scoreable": true,
+            "attempts": 45,
+            "round_trips": 12,
+            "net_usd": 0.06503490659998433,
+            "net_at_1bp_slippage_usd": -0.007070483900015662,
+            "fees_usd": 0.1297897029,
+            "gross_before_fees_usd": 0.26692999999998435
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 12,
+            "net_usd": -0.026461206400001956,
+            "net_at_1bp_slippage_usd": -0.10480449440000197,
+            "fees_usd": 0.14101791840000003,
+            "gross_before_fees_usd": 0.19289999999999807
+          },
+          {
+            "scoreable": true,
+            "attempts": 48,
+            "round_trips": 11,
+            "net_usd": -0.02074397820000146,
+            "net_at_1bp_slippage_usd": -0.09593468470000147,
+            "fees_usd": 0.13534327170000002,
+            "gross_before_fees_usd": 0.18978999999999857
+          }
+        ]
+      }
+    },
+    "2026-10-01": {
+      "inputs": {
+        "aws": {
+          "day": "2026-10-01",
+          "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+          "sources": [
+            {
+              "key": "date=2026-10-01/node_fills_by_block-13.parquet",
+              "etag": "\"f1b402532d9e4f4d57cea076ae846b5f\"",
+              "object_bytes": 66387802,
+              "column_bytes": 1577821,
+              "column_sha256": "677d37f7969f4247df088e496d3fc03980394d2ca1647ac1a6010fb2372785ae",
+              "footer_sha256": "68392da17313d96c8c53b64e1febf2855d0e6f98f61970c2173f1c602ba79a2f",
+              "count": 40117,
+              "first_us": 1790859600006000,
+              "last_us": 1790863199734000,
+              "max_gap_ms": 554,
+              "gaps_above_500ms": 1,
+              "file": "2026-10-01-13.i64",
+              "sha256": "f633a0b5022fbbd44f13ba766b0ad4dde556b38d91562c261470634819ee79f0"
+            },
+            {
+              "key": "date=2026-10-01/node_fills_by_block-14.parquet",
+              "etag": "\"4833e0fc5ad8cc7ba3a4838ed3577f1d-2\"",
+              "object_bytes": 68349423,
+              "column_bytes": 1688919,
+              "column_sha256": "ce0ddbc176b49cbe1d93af72f71853622c03f443f2c0142de13eb0d1df5b8090",
+              "footer_sha256": "fc759bb34ef095c77f4977953b7b583ab7b6448043d467d63a42a33d987cccf6",
+              "count": 40447,
+              "first_us": 1790863199822000,
+              "last_us": 1790866799745000,
+              "max_gap_ms": 361,
+              "gaps_above_500ms": 0,
+              "file": "2026-10-01-14.i64",
+              "sha256": "33a1b532d613168a510e9d7f4a9e58e7ef72bdf7573d35b622cdd96f3398a7e8"
+            },
+            {
+              "key": "date=2026-10-01/node_fills_by_block-15.parquet",
+              "etag": "\"779243cd72119ff54cb574480ec56e39\"",
+              "object_bytes": 49522386,
+              "column_bytes": 1263967,
+              "column_sha256": "a6aa32e0dbc54f5c975905866343b72aa5792904fadb635dd3e1942bfbf478cd",
+              "footer_sha256": "7a0e07893fde4eb63e9084d81a46d250f3bd70cc8f057b5bd177b1e22c08ca5e",
+              "count": 38796,
+              "first_us": 1790866799810000,
+              "last_us": 1790870399779000,
+              "max_gap_ms": 477,
+              "gaps_above_500ms": 0,
+              "file": "2026-10-01-15.i64",
+              "sha256": "a17407bd3ad4ef90469e85738298cf8ccb0217bdb0f863ef288108279a23dd7b"
+            },
+            {
+              "key": "date=2026-10-01/node_fills_by_block-16.parquet",
+              "etag": "\"dee1e91b289f43c22337c4f641729757\"",
+              "object_bytes": 45772347,
+              "column_bytes": 1165541,
+              "column_sha256": "b36f0c7d05cedccaf76b51dfc2505a3e2f37aaf6d5324909596e1a6dfe16f9a3",
+              "footer_sha256": "01c3b6dca5f306ed20cb01a829131834990fc03d2337a8f4b8663e5886ed51dd",
+              "count": 38394,
+              "first_us": 1790870399899000,
+              "last_us": 1790873999788000,
+              "max_gap_ms": 604,
+              "gaps_above_500ms": 2,
+              "file": "2026-10-01-16.i64",
+              "sha256": "f82521669e9fc61e99b87a7dd3fcf30cb0ef62e08ad4e35b0516d0a4459a36c1"
+            },
+            {
+              "key": "date=2026-10-01/node_fills_by_block-17.parquet",
+              "etag": "\"521c031e9db1947213c465e5e0bd625d\"",
+              "object_bytes": 55873043,
+              "column_bytes": 1414318,
+              "column_sha256": "0bdd45227bf58ee42355665b62592ecfc9ef07100051c20358268f3cceff009f",
+              "footer_sha256": "405ec047faca5489db148734569c8d14997af5ed3cb1b5f0369e312f11789f78",
+              "count": 39611,
+              "first_us": 1790873999923000,
+              "last_us": 1790877599739000,
+              "max_gap_ms": 479,
+              "gaps_above_500ms": 0,
+              "file": "2026-10-01-17.i64",
+              "sha256": "d09d004342c48de744ef8f2a4a3d2a3e4e8747a50954f7e36ba26eb6e9b698b3"
+            },
+            {
+              "key": "date=2026-10-01/node_fills_by_block-18.parquet",
+              "etag": "\"c87c701b1755b50541ab78687570590c\"",
+              "object_bytes": 43926692,
+              "column_bytes": 1137619,
+              "column_sha256": "7d1cc4be899e0ab1ca1434d90b949bd3d4f4a088adf10a9c5480711a005112a5",
+              "footer_sha256": "e8d11da3e45b0eb7229d5af4501d7394574760e604f4c59df52bf310ca6ed613",
+              "count": 38363,
+              "first_us": 1790877599804000,
+              "last_us": 1790881199741000,
+              "max_gap_ms": 543,
+              "gaps_above_500ms": 1,
+              "file": "2026-10-01-18.i64",
+              "sha256": "50242cfa44102772623754959afb4fe2661c9ae8101e14550798102af3053c07"
+            },
+            {
+              "key": "date=2026-10-01/node_fills_by_block-19.parquet",
+              "etag": "\"7ec65c3a24ee84e89095e478836436ab\"",
+              "object_bytes": 43774612,
+              "column_bytes": 1127165,
+              "column_sha256": "50819e94d175426a191f0d4d27fdee6a1d66e8037ed331390d248642b856903b",
+              "footer_sha256": "109152ae088f56a1b0f967683d251006609c3ce9ae09fbc81e050d8f56365c8c",
+              "count": 37654,
+              "first_us": 1790881199818000,
+              "last_us": 1790884799765000,
+              "max_gap_ms": 641,
+              "gaps_above_500ms": 2,
+              "file": "2026-10-01-19.i64",
+              "sha256": "6dadb37717f808e2b8f3451b566c3d978e266ba10972df1f35428322dabe45ad"
+            }
+          ],
+          "manifest": "2026-10-01.json",
+          "manifest_sha256": "9b4b51da808b8430ab069e58b7998aa57fdc716dca36804826e1a4a7ac2b49c7",
+          "sha256": "baad48e0bac32e1f1703ab42d4a72fd2727027148d68123cb348564604353580",
+          "count": 273382,
+          "max_gap_ms": 641,
+          "gaps_above_500ms": 6
+        },
+        "sha256": {
+          "tardis/2026-10-01-XYZ-TSLA.csv.gz": "4eb95b1d08a19e728d59028748f00d65c16e364f77ad8de104efbe6b14acf219",
+          "tardis/2026-10-01-XYZ-XYZ100.csv.gz": "6251cd84db731a5d7ac1d1aa7860f16f2d65d2c8aefda837658f1d250c226ce2",
+          "tardis/2026-10-01-XYZ-AAPL.csv.gz": "4053a748af03949d63f4a91676ee3d3dfcc0d5803423d06e92c59b9b0d58823f",
+          "tardis/2026-10-01-XYZ-MSFT.csv.gz": "a64982c471cc27d6dc8f3ea947ee5fc0cd5f17142e9ae9252e9c2e155398fd1f",
+          "tardis/2026-10-01-TSLAUSDT.csv.gz": "9fa053f6a41e139e056a500dc6c9caad5adfe7148f89248c323582a9c4fb627b",
+          "tsla-depth/2026-10-01-XYZ-TSLA-incremental_book_L2.csv.gz": "feaed4e71abc1059541a018beef4cb660c0ecacb2077e50ef91687f1750d7912",
+          "tsla-depth/2026-10-01-XYZ-TSLA-book_snapshot_5.csv.gz": "647448d3dfe2c6b3a0db87a3b2bd8e9e5c6aaf4bdc6c91c9b7cf12536334d165",
+          "tsla-depth/2026-10-01-XYZ-TSLA-trades.csv.gz": "5b0ce2efef406c8553a38e644f64693e041e437126145ced5821adb2ba03e149"
+        },
+        "clock_sha256": {
+          "2026-10-01-BTC.csv.gz": "18f498f6bf8395bc08e9eaeccab19a74aa0028a1da58d4df523b0bd4fbcef29f",
+          "2026-10-01-ETH.csv.gz": "12f38928da813681fcff7cf1f09b017b88b204874ff59d0c1e25856db04c0359"
+        },
+        "old_gaps_over_500ms": 29,
+        "combined_gaps_over_500ms": 2
+      },
+      "runs": {
+        "variable": [
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.6488098821999906,
+            "net_at_1bp_slippage_usd": 0.46233126869999064,
+            "fees_usd": 0.3356615043,
+            "gross_before_fees_usd": 1.1709499999999906
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.7153148155999952,
+            "net_at_1bp_slippage_usd": 0.5163343925999951,
+            "fees_usd": 0.35816476140000003,
+            "gross_before_fees_usd": 1.2724599999999953
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.673149116999976,
+            "net_at_1bp_slippage_usd": 0.488455944499976,
+            "fees_usd": 0.33244771050000005,
+            "gross_before_fees_usd": 1.190289999999976
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.7512339237999766,
+            "net_at_1bp_slippage_usd": 0.5536781822999766,
+            "fees_usd": 0.3556003347,
+            "gross_before_fees_usd": 1.3043899999999766
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.7056951971999703,
+            "net_at_1bp_slippage_usd": 0.5155791961999703,
+            "fees_usd": 0.3422088018,
+            "gross_before_fees_usd": 1.2380199999999704
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.6826054967999863,
+            "net_at_1bp_slippage_usd": 0.5035646027999863,
+            "fees_usd": 0.32227360920000003,
+            "gross_before_fees_usd": 1.1839199999999863
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.813483258199988,
+            "net_at_1bp_slippage_usd": 0.6290165646999879,
+            "fees_usd": 0.33204004830000006,
+            "gross_before_fees_usd": 1.329989999999988
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.7111154035999837,
+            "net_at_1bp_slippage_usd": 0.5121351905999836,
+            "fees_usd": 0.35816438340000006,
+            "gross_before_fees_usd": 1.2682599999999837
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.8322774731999666,
+            "net_at_1bp_slippage_usd": 0.6421551421999667,
+            "fees_usd": 0.3422201958,
+            "gross_before_fees_usd": 1.3646199999999666
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.6907182595999887,
+            "net_at_1bp_slippage_usd": 0.49173906659998856,
+            "fees_usd": 0.35816254740000003,
+            "gross_before_fees_usd": 1.2478599999999886
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.7579088515999883,
+            "net_at_1bp_slippage_usd": 0.5589262985999883,
+            "fees_usd": 0.3581685954,
+            "gross_before_fees_usd": 1.3150599999999883
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.7431211609999743,
+            "net_at_1bp_slippage_usd": 0.5655037184999743,
+            "fees_usd": 0.3197113965,
+            "gross_before_fees_usd": 1.2404499999999743
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.7528162583999924,
+            "net_at_1bp_slippage_usd": 0.5760506363999924,
+            "fees_usd": 0.31817811960000003,
+            "gross_before_fees_usd": 1.2477599999999924
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.734340202399965,
+            "net_at_1bp_slippage_usd": 0.542204560399965,
+            "fees_usd": 0.34584415560000004,
+            "gross_before_fees_usd": 1.272319999999965
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.6703313529999734,
+            "net_at_1bp_slippage_usd": 0.49271755049997334,
+            "fees_usd": 0.31970484450000003,
+            "gross_before_fees_usd": 1.1676499999999734
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.7155459873999864,
+            "net_at_1bp_slippage_usd": 0.5290659828999864,
+            "fees_usd": 0.3356640081,
+            "gross_before_fees_usd": 1.2376899999999864
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.7351135733999824,
+            "net_at_1bp_slippage_usd": 0.5586005638999822,
+            "fees_usd": 0.3177234171,
+            "gross_before_fees_usd": 1.2293499999999824
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.799878005599989,
+            "net_at_1bp_slippage_usd": 0.610863007599989,
+            "fees_usd": 0.34022699640000004,
+            "gross_before_fees_usd": 1.329119999999989
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.7546219337999698,
+            "net_at_1bp_slippage_usd": 0.5599547672999696,
+            "fees_usd": 0.35040089970000005,
+            "gross_before_fees_usd": 1.2996899999999698
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.6973742593999758,
+            "net_at_1bp_slippage_usd": 0.5149614948999757,
+            "fees_usd": 0.3283429761,
+            "gross_before_fees_usd": 1.2081299999999757
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.6788949455999939,
+            "net_at_1bp_slippage_usd": 0.48988599759999385,
+            "fees_usd": 0.34021610640000005,
+            "gross_before_fees_usd": 1.2081199999999939
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.6485525609999695,
+            "net_at_1bp_slippage_usd": 0.4638606184999693,
+            "fees_usd": 0.33244549650000005,
+            "gross_before_fees_usd": 1.1656899999999695
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.682517784399964,
+            "net_at_1bp_slippage_usd": 0.500352707399964,
+            "fees_usd": 0.3278971386,
+            "gross_before_fees_usd": 1.192579999999964
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.6837192395999836,
+            "net_at_1bp_slippage_usd": 0.4847403965999836,
+            "fees_usd": 0.35816191740000003,
+            "gross_before_fees_usd": 1.2408599999999836
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.6059585249999764,
+            "net_at_1bp_slippage_usd": 0.42126871249997627,
+            "fees_usd": 0.33244166250000007,
+            "gross_before_fees_usd": 1.1230899999999764
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.7262496523999914,
+            "net_at_1bp_slippage_usd": 0.5395173853999913,
+            "fees_usd": 0.33611808060000004,
+            "gross_before_fees_usd": 1.2490999999999914
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.7225450073999914,
+            "net_at_1bp_slippage_usd": 0.5360646528999913,
+            "fees_usd": 0.3356646381,
+            "gross_before_fees_usd": 1.2446899999999914
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.8322774731999666,
+            "net_at_1bp_slippage_usd": 0.6421551421999667,
+            "fees_usd": 0.3422201958,
+            "gross_before_fees_usd": 1.3646199999999666
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.7707101403999645,
+            "net_at_1bp_slippage_usd": 0.5885423333999644,
+            "fees_usd": 0.32790205260000005,
+            "gross_before_fees_usd": 1.2807799999999645
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 26,
+            "net_usd": 0.6717727090000024,
+            "net_at_1bp_slippage_usd": 0.4875736765000023,
+            "fees_usd": 0.33155825850000004,
+            "gross_before_fees_usd": 1.1875300000000024
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 25,
+            "net_usd": 0.7170053847999914,
+            "net_at_1bp_slippage_usd": 0.5379644507999914,
+            "fees_usd": 0.32227368120000005,
+            "gross_before_fees_usd": 1.2183199999999914
+          },
+          {
+            "scoreable": true,
+            "attempts": 47,
+            "round_trips": 27,
+            "net_usd": 0.6805477343999696,
+            "net_at_1bp_slippage_usd": 0.4884147823999696,
+            "fees_usd": 0.34583931360000003,
+            "gross_before_fees_usd": 1.2185199999999696
+          }
+        ],
+        "next_block": [
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 20,
+            "net_usd": 0.5635418804000083,
+            "net_at_1bp_slippage_usd": 0.44367112340000825,
+            "fees_usd": 0.21576736260000004,
+            "gross_before_fees_usd": 0.8991800000000083
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.6513023552000081,
+            "net_at_1bp_slippage_usd": 0.5206103392000081,
+            "fees_usd": 0.23524562880000005,
+            "gross_before_fees_usd": 1.0172400000000081
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.6672848276000302,
+            "net_at_1bp_slippage_usd": 0.5365936946000301,
+            "fees_usd": 0.23524403940000002,
+            "gross_before_fees_usd": 1.0332200000000302
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 20,
+            "net_usd": 0.5366294460000203,
+            "net_at_1bp_slippage_usd": 0.4135613910000203,
+            "fees_usd": 0.22152249900000004,
+            "gross_before_fees_usd": 0.8812200000000203
+          },
+          {
+            "scoreable": true,
+            "attempts": 52,
+            "round_trips": 19,
+            "net_usd": 0.4424476388000201,
+            "net_at_1bp_slippage_usd": 0.3285575098000201,
+            "fees_usd": 0.20500223220000002,
+            "gross_before_fees_usd": 0.7613400000000201
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 19,
+            "net_usd": 0.5056650808000075,
+            "net_at_1bp_slippage_usd": 0.3949454668000074,
+            "fees_usd": 0.19929530520000002,
+            "gross_before_fees_usd": 0.8156800000000075
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 20,
+            "net_usd": 0.5306310744000253,
+            "net_at_1bp_slippage_usd": 0.4067421724000253,
+            "fees_usd": 0.22300002360000004,
+            "gross_before_fees_usd": 0.8775200000000254
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6064229472000072,
+            "net_at_1bp_slippage_usd": 0.48570257120000726,
+            "fees_usd": 0.21729667680000003,
+            "gross_before_fees_usd": 0.9444400000000073
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 21,
+            "net_usd": 0.589527858800023,
+            "net_at_1bp_slippage_usd": 0.455666379800023,
+            "fees_usd": 0.24095066220000003,
+            "gross_before_fees_usd": 0.9643400000000231
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 19,
+            "net_usd": 0.5196446860000253,
+            "net_at_1bp_slippage_usd": 0.4089249310000253,
+            "fees_usd": 0.199295559,
+            "gross_before_fees_usd": 0.8296600000000254
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6014074580000196,
+            "net_at_1bp_slippage_usd": 0.4806886930000196,
+            "fees_usd": 0.21729377700000002,
+            "gross_before_fees_usd": 0.9394200000000197
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 20,
+            "net_usd": 0.542830941200036,
+            "net_at_1bp_slippage_usd": 0.419763420200036,
+            "fees_usd": 0.22152153780000003,
+            "gross_before_fees_usd": 0.8874200000000361
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 19,
+            "net_usd": 0.5677696236000338,
+            "net_at_1bp_slippage_usd": 0.4570230606000337,
+            "fees_usd": 0.19934381340000001,
+            "gross_before_fees_usd": 0.8778600000000338
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6009851660000036,
+            "net_at_1bp_slippage_usd": 0.4810870110000036,
+            "fees_usd": 0.21581667900000004,
+            "gross_before_fees_usd": 0.9367000000000036
+          },
+          {
+            "scoreable": true,
+            "attempts": 52,
+            "round_trips": 20,
+            "net_usd": 0.4941653008000178,
+            "net_at_1bp_slippage_usd": 0.37112433680001783,
+            "fees_usd": 0.22147373520000002,
+            "gross_before_fees_usd": 0.8386800000000179
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6130666220000206,
+            "net_at_1bp_slippage_usd": 0.49316898700002054,
+            "fees_usd": 0.21581574300000003,
+            "gross_before_fees_usd": 0.9487800000000206
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.668542300400018,
+            "net_at_1bp_slippage_usd": 0.538671693400018,
+            "fees_usd": 0.23376709260000003,
+            "gross_before_fees_usd": 1.032180000000018
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6064229472000072,
+            "net_at_1bp_slippage_usd": 0.48570257120000726,
+            "fees_usd": 0.21729667680000003,
+            "gross_before_fees_usd": 0.9444400000000073
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.6672848276000302,
+            "net_at_1bp_slippage_usd": 0.5365936946000301,
+            "fees_usd": 0.23524403940000002,
+            "gross_before_fees_usd": 1.0332200000000302
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6070682504000257,
+            "net_at_1bp_slippage_usd": 0.48634976840002564,
+            "fees_usd": 0.21729326760000003,
+            "gross_before_fees_usd": 0.9450800000000257
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 19,
+            "net_usd": 0.5026277520000177,
+            "net_at_1bp_slippage_usd": 0.39190909200001783,
+            "fees_usd": 0.19929358800000002,
+            "gross_before_fees_usd": 0.8126400000000178
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 19,
+            "net_usd": 0.5020678304000159,
+            "net_at_1bp_slippage_usd": 0.3913491984000159,
+            "fees_usd": 0.19929353760000001,
+            "gross_before_fees_usd": 0.8120800000000159
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 20,
+            "net_usd": 0.5537001107999971,
+            "net_at_1bp_slippage_usd": 0.43382872179999704,
+            "fees_usd": 0.21576850020000005,
+            "gross_before_fees_usd": 0.8893399999999971
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 19,
+            "net_usd": 0.4922260608000047,
+            "net_at_1bp_slippage_usd": 0.38150679680000465,
+            "fees_usd": 0.19929467520000002,
+            "gross_before_fees_usd": 0.8022400000000047
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 19,
+            "net_usd": 0.5084031124000103,
+            "net_at_1bp_slippage_usd": 0.3976827954000103,
+            "fees_usd": 0.19929657060000003,
+            "gross_before_fees_usd": 0.8184200000000104
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.6681247100000322,
+            "net_at_1bp_slippage_usd": 0.5374335350000321,
+            "fees_usd": 0.23524411500000003,
+            "gross_before_fees_usd": 1.0340600000000322
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 20,
+            "net_usd": 0.6009851660000036,
+            "net_at_1bp_slippage_usd": 0.4810870110000036,
+            "fees_usd": 0.21581667900000004,
+            "gross_before_fees_usd": 0.9367000000000036
+          },
+          {
+            "scoreable": true,
+            "attempts": 51,
+            "round_trips": 20,
+            "net_usd": 0.5214100188000209,
+            "net_at_1bp_slippage_usd": 0.3975207398000209,
+            "fees_usd": 0.22300070220000004,
+            "gross_before_fees_usd": 0.8683000000000209
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 19,
+            "net_usd": 0.5737679952000287,
+            "net_at_1bp_slippage_usd": 0.46384227920002874,
+            "fees_usd": 0.1978662888,
+            "gross_before_fees_usd": 0.8815600000000288
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.6671424964000142,
+            "net_at_1bp_slippage_usd": 0.5372719594000142,
+            "fees_usd": 0.23376696660000004,
+            "gross_before_fees_usd": 1.0307800000000142
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 19,
+            "net_usd": 0.5669297412000319,
+            "net_at_1bp_slippage_usd": 0.4561832202000319,
+            "fees_usd": 0.19934373780000003,
+            "gross_before_fees_usd": 0.8770200000000319
+          },
+          {
+            "scoreable": true,
+            "attempts": 50,
+            "round_trips": 21,
+            "net_usd": 0.6614817040000082,
+            "net_at_1bp_slippage_usd": 0.5316108840000082,
+            "fees_usd": 0.23376747600000003,
+            "gross_before_fees_usd": 1.0251200000000082
+          }
+        ],
+        "lag": [
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 20,
+            "net_usd": 0.42346924600002195,
+            "net_at_1bp_slippage_usd": 0.31102969100002187,
+            "fees_usd": 0.20239119900000002,
+            "gross_before_fees_usd": 0.7383000000000219
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4612516332000169,
+            "net_at_1bp_slippage_usd": 0.3468915022000169,
+            "fees_usd": 0.2058482358,
+            "gross_before_fees_usd": 0.7814600000000169
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4336864432000153,
+            "net_at_1bp_slippage_usd": 0.3117958872000152,
+            "fees_usd": 0.21940300080000003,
+            "gross_before_fees_usd": 0.7749800000000153
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.46322762580001187,
+            "net_at_1bp_slippage_usd": 0.33355534930001185,
+            "fees_usd": 0.2334100977,
+            "gross_before_fees_usd": 0.8263100000000119
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4711842140000247,
+            "net_at_1bp_slippage_usd": 0.3433857190000247,
+            "fees_usd": 0.23003729100000003,
+            "gross_before_fees_usd": 0.8290200000000247
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4733166873999989,
+            "net_at_1bp_slippage_usd": 0.35081193289999885,
+            "fees_usd": 0.22050855810000003,
+            "gross_before_fees_usd": 0.8163299999999989
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4611385836000148,
+            "net_at_1bp_slippage_usd": 0.3455952206000148,
+            "fees_usd": 0.2079780534,
+            "gross_before_fees_usd": 0.7846600000000148
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.5281428116000002,
+            "net_at_1bp_slippage_usd": 0.40430095860000026,
+            "fees_usd": 0.22291533540000003,
+            "gross_before_fees_usd": 0.8749000000000002
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 20,
+            "net_usd": 0.42152018340000813,
+            "net_at_1bp_slippage_usd": 0.3034952489000081,
+            "fees_usd": 0.2124448821,
+            "gross_before_fees_usd": 0.7519900000000082
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.49457374860000514,
+            "net_at_1bp_slippage_usd": 0.36188937310000513,
+            "fees_usd": 0.23883187590000002,
+            "gross_before_fees_usd": 0.8660900000000051
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.47290674480000017,
+            "net_at_1bp_slippage_usd": 0.3504020108000002,
+            "fees_usd": 0.22050852120000003,
+            "gross_before_fees_usd": 0.8159200000000002
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.47158423480001327,
+            "net_at_1bp_slippage_usd": 0.3444071758000133,
+            "fees_usd": 0.22891870620000002,
+            "gross_before_fees_usd": 0.8276800000000133
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.3377319726000095,
+            "net_at_1bp_slippage_usd": 0.21503267710000942,
+            "fees_usd": 0.22085873190000002,
+            "gross_before_fees_usd": 0.6812900000000095
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.49457374860000514,
+            "net_at_1bp_slippage_usd": 0.36188937310000513,
+            "fees_usd": 0.23883187590000002,
+            "gross_before_fees_usd": 0.8660900000000051
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.5020679459999989,
+            "net_at_1bp_slippage_usd": 0.37416364099999894,
+            "fees_usd": 0.230227749,
+            "gross_before_fees_usd": 0.860199999999999
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.4814994614000127,
+            "net_at_1bp_slippage_usd": 0.35598141190001265,
+            "fees_usd": 0.22593248910000002,
+            "gross_before_fees_usd": 0.8329500000000127
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4336864432000153,
+            "net_at_1bp_slippage_usd": 0.3117958872000152,
+            "fees_usd": 0.21940300080000003,
+            "gross_before_fees_usd": 0.7749800000000153
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.48070957200001063,
+            "net_at_1bp_slippage_usd": 0.3551915620000107,
+            "fees_usd": 0.22593241800000002,
+            "gross_before_fees_usd": 0.8321600000000107
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 20,
+            "net_usd": 0.26929652360001716,
+            "net_at_1bp_slippage_usd": 0.1446167106000171,
+            "fees_usd": 0.22442366340000003,
+            "gross_before_fees_usd": 0.6184000000000172
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.3535377784000137,
+            "net_at_1bp_slippage_usd": 0.23511555640001372,
+            "fees_usd": 0.2131599996,
+            "gross_before_fees_usd": 0.6851200000000137
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.512522961800004,
+            "net_at_1bp_slippage_usd": 0.38151330530000405,
+            "fees_usd": 0.23581738170000002,
+            "gross_before_fees_usd": 0.8793500000000041
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.41137379740001967,
+            "net_at_1bp_slippage_usd": 0.28866086790001966,
+            "fees_usd": 0.22088327310000003,
+            "gross_before_fees_usd": 0.7549700000000197
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4778379718000131,
+            "net_at_1bp_slippage_usd": 0.3639693903000131,
+            "fees_usd": 0.20496344670000002,
+            "gross_before_fees_usd": 0.7966700000000131
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.3989815852000145,
+            "net_at_1bp_slippage_usd": 0.2770892942000145,
+            "fees_usd": 0.21940612380000002,
+            "gross_before_fees_usd": 0.7402800000000145
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4791961238000254,
+            "net_at_1bp_slippage_usd": 0.35327688230002535,
+            "fees_usd": 0.22665463470000002,
+            "gross_before_fees_usd": 0.8317700000000254
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 20,
+            "net_usd": 0.38493527340001304,
+            "net_at_1bp_slippage_usd": 0.273380013900013,
+            "fees_usd": 0.20079946710000002,
+            "gross_before_fees_usd": 0.6972900000000131
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.49457374860000514,
+            "net_at_1bp_slippage_usd": 0.36188937310000513,
+            "fees_usd": 0.23883187590000002,
+            "gross_before_fees_usd": 0.8660900000000051
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 22,
+            "net_usd": 0.518103743000013,
+            "net_at_1bp_slippage_usd": 0.38709436550001314,
+            "fees_usd": 0.23581687950000002,
+            "gross_before_fees_usd": 0.8849300000000131
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.4247202580000225,
+            "net_at_1bp_slippage_usd": 0.31177749300002244,
+            "fees_usd": 0.20329697700000002,
+            "gross_before_fees_usd": 0.7409600000000225
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.43406390940002565,
+            "net_at_1bp_slippage_usd": 0.31302601990002565,
+            "fees_usd": 0.21786820110000002,
+            "gross_before_fees_usd": 0.7729700000000257
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.45805678720000154,
+            "net_at_1bp_slippage_usd": 0.32838421120000155,
+            "fees_usd": 0.23341063680000002,
+            "gross_before_fees_usd": 0.8211400000000015
+          },
+          {
+            "scoreable": true,
+            "attempts": 54,
+            "round_trips": 21,
+            "net_usd": 0.49212447740001725,
+            "net_at_1bp_slippage_usd": 0.3678796479000172,
+            "fees_usd": 0.22364069310000004,
+            "gross_before_fees_usd": 0.8400100000000172
+          }
+        ],
+        "both": [
+          {
+            "scoreable": true,
+            "attempts": 56,
+            "round_trips": 14,
+            "net_usd": 0.2417430599999944,
+            "net_at_1bp_slippage_usd": 0.17358700999999435,
+            "fees_usd": 0.12268089000000001,
+            "gross_before_fees_usd": 0.4325799999999944
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.21362445379997871,
+            "net_at_1bp_slippage_usd": 0.1500081872999787,
+            "fees_usd": 0.11450927970000001,
+            "gross_before_fees_usd": 0.3917499999999787
+          },
+          {
+            "scoreable": true,
+            "attempts": 56,
+            "round_trips": 13,
+            "net_usd": 0.10059736839997106,
+            "net_at_1bp_slippage_usd": 0.032353571399971054,
+            "fees_usd": 0.12283883460000002,
+            "gross_before_fees_usd": 0.2916799999999711
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.11277424979998504,
+            "net_at_1bp_slippage_usd": 0.05124005329998503,
+            "fees_usd": 0.11076155370000001,
+            "gross_before_fees_usd": 0.28506999999998506
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.09178908420000977,
+            "net_at_1bp_slippage_usd": 0.02301018570000976,
+            "fees_usd": 0.12380201730000001,
+            "gross_before_fees_usd": 0.2843700000000098
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.11334834219998438,
+            "net_at_1bp_slippage_usd": 0.05316917869998436,
+            "fees_usd": 0.1083224943,
+            "gross_before_fees_usd": 0.2818499999999844
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 15,
+            "net_usd": 0.2832610961999896,
+            "net_at_1bp_slippage_usd": 0.19588648769998962,
+            "fees_usd": 0.1572742953,
+            "gross_before_fees_usd": 0.5279099999999897
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 15,
+            "net_usd": 0.26086168979999075,
+            "net_at_1bp_slippage_usd": 0.18198729329999075,
+            "fees_usd": 0.1419739137,
+            "gross_before_fees_usd": 0.48170999999999076
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.2432913121999984,
+            "net_at_1bp_slippage_usd": 0.1829989236999984,
+            "fees_usd": 0.1085262993,
+            "gross_before_fees_usd": 0.4121099999999984
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.10428570379999773,
+            "net_at_1bp_slippage_usd": 0.03404131229999774,
+            "fees_usd": 0.1264399047,
+            "gross_before_fees_usd": 0.30096999999999774
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.12641932019999402,
+            "net_at_1bp_slippage_usd": 0.049029791699993996,
+            "fees_usd": 0.1393011513,
+            "gross_before_fees_usd": 0.34310999999999403
+          },
+          {
+            "scoreable": true,
+            "attempts": 56,
+            "round_trips": 13,
+            "net_usd": 0.06939032979999162,
+            "net_at_1bp_slippage_usd": 0.001154733299991606,
+            "fees_usd": 0.12282407370000001,
+            "gross_before_fees_usd": 0.26044999999999163
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 12,
+            "net_usd": 0.07049177060000125,
+            "net_at_1bp_slippage_usd": 0.020185260100001254,
+            "fees_usd": 0.09055171890000001,
+            "gross_before_fees_usd": 0.21135000000000126
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.24235420779999073,
+            "net_at_1bp_slippage_usd": 0.1722199962999907,
+            "fees_usd": 0.12624158070000002,
+            "gross_before_fees_usd": 0.43872999999999074
+          },
+          {
+            "scoreable": true,
+            "attempts": 56,
+            "round_trips": 13,
+            "net_usd": 0.0675977272000132,
+            "net_at_1bp_slippage_usd": -0.0006387987999868228,
+            "fees_usd": 0.12282574680000001,
+            "gross_before_fees_usd": 0.2586600000000132
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.10496154419998369,
+            "net_at_1bp_slippage_usd": 0.04603709569998368,
+            "fees_usd": 0.10606400730000001,
+            "gross_before_fees_usd": 0.2699499999999837
+          },
+          {
+            "scoreable": true,
+            "attempts": 56,
+            "round_trips": 14,
+            "net_usd": 0.10413709439998069,
+            "net_at_1bp_slippage_usd": 0.0345503423999807,
+            "fees_usd": 0.1252561536,
+            "gross_before_fees_usd": 0.2989799999999807
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.07376570660000827,
+            "net_at_1bp_slippage_usd": 0.02347131610000827,
+            "fees_usd": 0.0905299029,
+            "gross_before_fees_usd": 0.21459000000000827
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.08868491420003213,
+            "net_at_1bp_slippage_usd": 0.037140240700032134,
+            "fees_usd": 0.0927804123,
+            "gross_before_fees_usd": 0.23301000000003214
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.12568476539999288,
+            "net_at_1bp_slippage_usd": 0.04693289589999286,
+            "fees_usd": 0.1417533651,
+            "gross_before_fees_usd": 0.3461899999999929
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 15,
+            "net_usd": 0.11183261939999647,
+            "net_at_1bp_slippage_usd": 0.04033355489999643,
+            "fees_usd": 0.12869831610000002,
+            "gross_before_fees_usd": 0.3120299999999965
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.134333773799982,
+            "net_at_1bp_slippage_usd": 0.06429940729998199,
+            "fees_usd": 0.1260618597,
+            "gross_before_fees_usd": 0.330429999999982
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.12557943779999206,
+            "net_at_1bp_slippage_usd": 0.04818995129999207,
+            "fees_usd": 0.1393010757,
+            "gross_before_fees_usd": 0.3422699999999921
+          },
+          {
+            "scoreable": true,
+            "attempts": 56,
+            "round_trips": 15,
+            "net_usd": 0.2675738907999885,
+            "net_at_1bp_slippage_usd": 0.17937885179998853,
+            "fees_usd": 0.1587510702,
+            "gross_before_fees_usd": 0.5145199999999885
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.07147753260000497,
+            "net_at_1bp_slippage_usd": 0.01991593710000497,
+            "fees_usd": 0.09281087190000001,
+            "gross_before_fees_usd": 0.21585000000000498
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.21294861339999274,
+            "net_at_1bp_slippage_usd": 0.13801240389999272,
+            "fees_usd": 0.1348851771,
+            "gross_before_fees_usd": 0.42276999999999276
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.06955014020001267,
+            "net_at_1bp_slippage_usd": 0.009278761700012683,
+            "fees_usd": 0.10848848130000001,
+            "gross_before_fees_usd": 0.23831000000001268
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.2563502641999999,
+            "net_at_1bp_slippage_usd": 0.17759321569999986,
+            "fees_usd": 0.14176268730000002,
+            "gross_before_fees_usd": 0.4768699999999999
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 13,
+            "net_usd": 0.2540959421999788,
+            "net_at_1bp_slippage_usd": 0.18643377869997874,
+            "fees_usd": 0.12179189430000001,
+            "gross_before_fees_usd": 0.4435499999999788
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 14,
+            "net_usd": 0.267550679800003,
+            "net_at_1bp_slippage_usd": 0.197415208300003,
+            "fees_usd": 0.12624384870000002,
+            "gross_before_fees_usd": 0.46393000000000306
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 15,
+            "net_usd": 0.23757832220001668,
+            "net_at_1bp_slippage_usd": 0.16606700870001667,
+            "fees_usd": 0.1287203643,
+            "gross_before_fees_usd": 0.4378100000000167
+          },
+          {
+            "scoreable": true,
+            "attempts": 55,
+            "round_trips": 15,
+            "net_usd": 0.13339214339999342,
+            "net_at_1bp_slippage_usd": 0.05339290889999343,
+            "fees_usd": 0.1439986221,
+            "gross_before_fees_usd": 0.35738999999999344
+          }
+        ]
+      }
+    },
+    "2026-12-01": {
+      "inputs": {
+        "block_evidence_sha256": "c701d45d2bf218fd365fd0978aa30064a36028a65735bd583e984af0c48e4ee5",
+        "additional_execution_sha256": {
+          "hyperliquid_futures/2026-12-01/14/xyz:TSLA_orderbook.parquet": "c64a40c22336af2ca485f564ba093ba50900c77fffc9cad56094ed9d44ae4d16",
+          "hyperliquid_futures/2026-12-01/15/xyz:TSLA_orderbook.parquet": "f9d73a7cc75aa513b645b4e2c7ed0d3fed35e8bf0cf049139946ad10a418bc63",
+          "hyperliquid_futures/2026-12-01/16/xyz:TSLA_orderbook.parquet": "a712b203a36e50dbf8fe35fea53e618185aa6864afa04d809a50b258806927ca",
+          "hyperliquid_futures/2026-12-01/17/xyz:TSLA_orderbook.parquet": "a4622be3bcab53bca3b316c99c1257129d47f630465b381c072949f8dadfcf22",
+          "hyperliquid_futures/2026-12-01/18/xyz:TSLA_orderbook.parquet": "7f03e9cbb094e66144d4f7efb7ac03892cfb787a4c97f57a1395e8da4ccb1f7e",
+          "hyperliquid_futures/2026-12-01/19/xyz:TSLA_orderbook.parquet": "9718db2bc3d22ad4cae78e76f11a493de354759e031a44559b8727e7622e1141",
+          "hyperliquid_futures/2026-12-01/20/xyz:TSLA_orderbook.parquet": "953cf73b12bee9410345d13c541f4b7e0d971e5502d7dfa012485e75102b34dc"
+        },
+        "aws": {
+          "day": "2026-12-01",
+          "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+          "sources": [
+            {
+              "key": "date=2026-12-01/node_fills_by_block-14.parquet",
+              "etag": "\"bb9476da20f917069eb2dedf67a5aac1-2\"",
+              "object_bytes": 87849180,
+              "column_bytes": 1970799,
+              "column_sha256": "f42e05e5212e874bdbc2d3626b2ecac19808117830422af2de54dd3ca27c1d08",
+              "footer_sha256": "5b7a2db249e7938226161f022f4f6971b40de699e8103cfd53155f45a17808a8",
+              "count": 40956,
+              "first_us": 1796133599834000,
+              "last_us": 1796137199773000,
+              "max_gap_ms": 519,
+              "gaps_above_500ms": 1,
+              "file": "2026-12-01-14.i64",
+              "sha256": "898fe29e363ed692cd3c1ad2b2fad5dd7116333f056f44307f6d0f1d49b8a0cb"
+            },
+            {
+              "key": "date=2026-12-01/node_fills_by_block-15.parquet",
+              "etag": "\"21149f67c0aed9beecbfded19fbed165-2\"",
+              "object_bytes": 77239820,
+              "column_bytes": 1845135,
+              "column_sha256": "a805d3e1ac7960f4bac1a7fe2323e8bb1a5efdbb5b1182e7119a67adcd89abf2",
+              "footer_sha256": "0378df086d1fdfdb40a31ddc499b7c9e6cd5f720f393ceb3041ba29bec7b33c7",
+              "count": 41356,
+              "first_us": 1796137199861000,
+              "last_us": 1796140799792000,
+              "max_gap_ms": 487,
+              "gaps_above_500ms": 0,
+              "file": "2026-12-01-15.i64",
+              "sha256": "17619ccb3ab486eb16888e8b24123db706747c65b5c483c488cb62bfd860cac4"
+            },
+            {
+              "key": "date=2026-12-01/node_fills_by_block-16.parquet",
+              "etag": "\"f71bc835f5a9b9d3651cac0f5c58a669\"",
+              "object_bytes": 56918101,
+              "column_bytes": 1408297,
+              "column_sha256": "2bd1c362ef507f30d5c5c145eed7b7c2c4fcf521c1cfe854b96fcbeabf4d3b48",
+              "footer_sha256": "2aebf213c2f6821e73a85c86649d491148dec3d45853ae992903eaf74dfada09",
+              "count": 40367,
+              "first_us": 1796140799859000,
+              "last_us": 1796144399762000,
+              "max_gap_ms": 418,
+              "gaps_above_500ms": 0,
+              "file": "2026-12-01-16.i64",
+              "sha256": "5aa88ae1b7a758f87aa413b8e538c719fcd753a947ffea4504dd671d7744ea02"
+            },
+            {
+              "key": "date=2026-12-01/node_fills_by_block-17.parquet",
+              "etag": "\"57adbca07f71c73d48846d27df2e9359\"",
+              "object_bytes": 39307009,
+              "column_bytes": 1021335,
+              "column_sha256": "f70fcede0048a838db5b8937d5dd9711955eb67cd266bb25389870b879151c5c",
+              "footer_sha256": "89112adac8ca584c3bf0e9bf3951fae083dc75b4ccd209d7436a94f8ea1e9fe0",
+              "count": 37856,
+              "first_us": 1796144399857000,
+              "last_us": 1796147999798000,
+              "max_gap_ms": 487,
+              "gaps_above_500ms": 0,
+              "file": "2026-12-01-17.i64",
+              "sha256": "b208ff77d830685f997bfae694c6c1d11774dd038f0647151768099e197e4652"
+            },
+            {
+              "key": "date=2026-12-01/node_fills_by_block-18.parquet",
+              "etag": "\"798a06ffd002013c61a78a62bf087913\"",
+              "object_bytes": 36084537,
+              "column_bytes": 945898,
+              "column_sha256": "a37be53e4394d9c003efe30754e24d8528eda634a5c9b703f215e44a392f21de",
+              "footer_sha256": "480a2983cef2b21f6427d8f04d55cda3715019e25b6257cab09cbe485e5e91c8",
+              "count": 37499,
+              "first_us": 1796147999920000,
+              "last_us": 1796151599800000,
+              "max_gap_ms": 604,
+              "gaps_above_500ms": 3,
+              "file": "2026-12-01-18.i64",
+              "sha256": "e9ad9e5a639ab6943cdb256bb16d6091fda50c7f90e7b07d1b9abf51c608a01e"
+            },
+            {
+              "key": "date=2026-12-01/node_fills_by_block-19.parquet",
+              "etag": "\"29aade25a9f4794ad4a338884e1d8d06\"",
+              "object_bytes": 27483614,
+              "column_bytes": 751520,
+              "column_sha256": "e7a6d4946678d7b9567b5f10382d86363d18b4859b8f5b3ee46b33eea2750387",
+              "footer_sha256": "ce085f98290ebbbff70a76a2b2e9b333aed0dd0f4d52b4c74ef42b7179f26713",
+              "count": 35106,
+              "first_us": 1796151599863000,
+              "last_us": 1796155199784000,
+              "max_gap_ms": 685,
+              "gaps_above_500ms": 10,
+              "file": "2026-12-01-19.i64",
+              "sha256": "db0f7459933adf60ddf65871ab1de47ba4d21f130965581eb693fa8a97d19a3f"
+            },
+            {
+              "key": "date=2026-12-01/node_fills_by_block-20.parquet",
+              "etag": "\"f1a3f46c62928bdd64ca6097bc5b5c21\"",
+              "object_bytes": 31468134,
+              "column_bytes": 836037,
+              "column_sha256": "06e0bcf01d0d340178557a224405c566aa822630de631a90e14615d08916460c",
+              "footer_sha256": "b83af925d4eca6527a587f62ec48dbaa1f43cee3ca20f8c732075ab85504c12b",
+              "count": 36259,
+              "first_us": 1796155199847000,
+              "last_us": 1796158799658000,
+              "max_gap_ms": 747,
+              "gaps_above_500ms": 6,
+              "file": "2026-12-01-20.i64",
+              "sha256": "f66756f763c0a1ea81f46b501116474696803af621f001d4175ebb6bf0d1c9bd"
+            }
+          ],
+          "manifest": "2026-12-01.json",
+          "manifest_sha256": "b230722ead7e18b503d9c057e0814c7a4708ed090d002f9de5b313acd7c165e7",
+          "sha256": "f7df38a4193e0ab7acf90193a778f5e6c294f92a99ca9f55d4e8a5f772ec44d7",
+          "count": 269399,
+          "max_gap_ms": 747,
+          "gaps_above_500ms": 20
+        },
+        "sha256": {
+          "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+          "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+          "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+          "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+          "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+          "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+          "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+          "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+        },
+        "clock_sha256": {
+          "2026-12-01-BTC.csv.gz": "cb7b5e0c919462e3567f16af5969fff09a5b52b73e9b5aee7fa5ee1065d7304d",
+          "2026-12-01-ETH.csv.gz": "35bac410792bee99f1ca24407d16710bd9c0ade74480691dafb044395f3b3cd4"
+        },
+        "old_gaps_over_500ms": 12,
+        "combined_gaps_over_500ms": 0
+      },
+      "runs": {
+        "variable": [
+          {
+            "scoreable": true,
+            "attempts": 71,
+            "round_trips": 31,
+            "net_usd": 1.6738237680000765,
+            "net_at_1bp_slippage_usd": 1.4581108280000765,
+            "fees_usd": 0.388283292,
+            "gross_before_fees_usd": 2.2778200000000766
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 30,
+            "net_usd": 1.832499747600076,
+            "net_at_1bp_slippage_usd": 1.619742514600076,
+            "fees_usd": 0.38296301940000005,
+            "gross_before_fees_usd": 2.428220000000076
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 31,
+            "net_usd": 1.5863095148000739,
+            "net_at_1bp_slippage_usd": 1.3706200558000738,
+            "fees_usd": 0.3882410262,
+            "gross_before_fees_usd": 2.190240000000074
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 30,
+            "net_usd": 1.7036271820000615,
+            "net_at_1bp_slippage_usd": 1.4979297470000614,
+            "fees_usd": 0.370255383,
+            "gross_before_fees_usd": 2.2795800000000614
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 29,
+            "net_usd": 1.7125962590000727,
+            "net_at_1bp_slippage_usd": 1.5253913515000725,
+            "fees_usd": 0.3369688335,
+            "gross_before_fees_usd": 2.2367700000000728
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 30,
+            "net_usd": 1.7307665008000601,
+            "net_at_1bp_slippage_usd": 1.52655453680006,
+            "fees_usd": 0.36758153520000003,
+            "gross_before_fees_usd": 2.30256000000006
+          },
+          {
+            "scoreable": true,
+            "attempts": 71,
+            "round_trips": 30,
+            "net_usd": 1.5256127274000628,
+            "net_at_1bp_slippage_usd": 1.3128422729000628,
+            "fees_usd": 0.3829868181,
+            "gross_before_fees_usd": 2.121370000000063
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 29,
+            "net_usd": 1.5718764240000618,
+            "net_at_1bp_slippage_usd": 1.369118004000062,
+            "fees_usd": 0.364965156,
+            "gross_before_fees_usd": 2.139600000000062
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 30,
+            "net_usd": 1.6879456994000719,
+            "net_at_1bp_slippage_usd": 1.490772734900072,
+            "fees_usd": 0.35491133610000003,
+            "gross_before_fees_usd": 2.240030000000072
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 30,
+            "net_usd": 1.8504128358000738,
+            "net_at_1bp_slippage_usd": 1.6461781343000739,
+            "fees_usd": 0.36762246270000004,
+            "gross_before_fees_usd": 2.422270000000074
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 30,
+            "net_usd": 1.694264918800067,
+            "net_at_1bp_slippage_usd": 1.4900523898000668,
+            "fees_usd": 0.3675825522,
+            "gross_before_fees_usd": 2.266060000000067
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 30,
+            "net_usd": 1.586156602400058,
+            "net_at_1bp_slippage_usd": 1.380433960400058,
+            "fees_usd": 0.37030075560000003,
+            "gross_before_fees_usd": 2.162180000000058
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 28,
+            "net_usd": 1.5811221956000454,
+            "net_at_1bp_slippage_usd": 1.3883301226000453,
+            "fees_usd": 0.34702573140000004,
+            "gross_before_fees_usd": 2.1209400000000453
+          },
+          {
+            "scoreable": true,
+            "attempts": 71,
+            "round_trips": 31,
+            "net_usd": 1.680873750400067,
+            "net_at_1bp_slippage_usd": 1.458121518400067,
+            "fees_usd": 0.40095401760000005,
+            "gross_before_fees_usd": 2.304580000000067
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 29,
+            "net_usd": 1.8253216420000766,
+            "net_at_1bp_slippage_usd": 1.6136936570000766,
+            "fees_usd": 0.38093037300000004,
+            "gross_before_fees_usd": 2.4178800000000766
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 30,
+            "net_usd": 1.83151589900007,
+            "net_at_1bp_slippage_usd": 1.62728229150007,
+            "fees_usd": 0.36762049350000003,
+            "gross_before_fees_usd": 2.40337000000007
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 28,
+            "net_usd": 1.8622398756000873,
+            "net_at_1bp_slippage_usd": 1.6676184026000875,
+            "fees_usd": 0.3503186514,
+            "gross_before_fees_usd": 2.4071800000000874
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 29,
+            "net_usd": 1.5397380482000513,
+            "net_at_1bp_slippage_usd": 1.3525337797000512,
+            "fees_usd": 0.33696768330000004,
+            "gross_before_fees_usd": 2.0639100000000514
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 30,
+            "net_usd": 1.8694006044000646,
+            "net_at_1bp_slippage_usd": 1.6566436774000644,
+            "fees_usd": 0.3829624686,
+            "gross_before_fees_usd": 2.4651200000000646
+          },
+          {
+            "scoreable": true,
+            "attempts": 71,
+            "round_trips": 29,
+            "net_usd": 1.6794633072000724,
+            "net_at_1bp_slippage_usd": 1.4833716312000724,
+            "fees_usd": 0.35296501680000003,
+            "gross_before_fees_usd": 2.2285200000000724
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 29,
+            "net_usd": 1.5085050476000466,
+            "net_at_1bp_slippage_usd": 1.3053925646000466,
+            "fees_usd": 0.3656024694,
+            "gross_before_fees_usd": 2.0772200000000467
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 30,
+            "net_usd": 1.4480227578000515,
+            "net_at_1bp_slippage_usd": 1.2352701713000513,
+            "fees_usd": 0.38295465570000004,
+            "gross_before_fees_usd": 2.0437300000000516
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 29,
+            "net_usd": 1.8442449732000554,
+            "net_at_1bp_slippage_usd": 1.6414538922000554,
+            "fees_usd": 0.3650239458,
+            "gross_before_fees_usd": 2.4120600000000554
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 29,
+            "net_usd": 1.4397920070000572,
+            "net_at_1bp_slippage_usd": 1.2370070095000572,
+            "fees_usd": 0.36501299550000005,
+            "gross_before_fees_usd": 2.0075900000000573
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 29,
+            "net_usd": 1.8438572966000821,
+            "net_at_1bp_slippage_usd": 1.6566313311000822,
+            "fees_usd": 0.3370067379,
+            "gross_before_fees_usd": 2.368090000000082
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 31,
+            "net_usd": 1.5888692124000854,
+            "net_at_1bp_slippage_usd": 1.3731796454000853,
+            "fees_usd": 0.38824122060000005,
+            "gross_before_fees_usd": 2.1928000000000853
+          },
+          {
+            "scoreable": true,
+            "attempts": 71,
+            "round_trips": 30,
+            "net_usd": 1.6996061132000806,
+            "net_at_1bp_slippage_usd": 1.4868225822000807,
+            "fees_usd": 0.38301035580000004,
+            "gross_before_fees_usd": 2.2954000000000807
+          },
+          {
+            "scoreable": true,
+            "attempts": 72,
+            "round_trips": 31,
+            "net_usd": 1.5513120548000536,
+            "net_at_1bp_slippage_usd": 1.3285806458000537,
+            "fees_usd": 0.4009165362,
+            "gross_before_fees_usd": 2.1749600000000537
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 30,
+            "net_usd": 1.8890050256000934,
+            "net_at_1bp_slippage_usd": 1.6762496776000937,
+            "fees_usd": 0.38295962640000003,
+            "gross_before_fees_usd": 2.4847200000000935
+          },
+          {
+            "scoreable": true,
+            "attempts": 70,
+            "round_trips": 28,
+            "net_usd": 1.5506996022000512,
+            "net_at_1bp_slippage_usd": 1.3649458887000512,
+            "fees_usd": 0.33435668430000004,
+            "gross_before_fees_usd": 2.0708100000000513
+          },
+          {
+            "scoreable": true,
+            "attempts": 69,
+            "round_trips": 28,
+            "net_usd": 1.8788836170000702,
+            "net_at_1bp_slippage_usd": 1.6772241945000703,
+            "fees_usd": 0.3629869605,
+            "gross_before_fees_usd": 2.44353000000007
+          },
+          {
+            "scoreable": true,
+            "attempts": 71,
+            "round_trips": 30,
+            "net_usd": 1.6753552164000778,
+            "net_at_1bp_slippage_usd": 1.4537320794000776,
+            "fees_usd": 0.3989216466,
+            "gross_before_fees_usd": 2.2959000000000778
+          }
+        ],
+        "next_block": [
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 22,
+            "net_usd": 1.315170497000041,
+            "net_at_1bp_slippage_usd": 1.186470674500041,
+            "fees_usd": 0.23165968050000002,
+            "gross_before_fees_usd": 1.675530000000041
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 22,
+            "net_usd": 1.3332260410000418,
+            "net_at_1bp_slippage_usd": 1.202403198500042,
+            "fees_usd": 0.2354811165,
+            "gross_before_fees_usd": 1.699530000000042
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 20,
+            "net_usd": 1.1927634348000336,
+            "net_at_1bp_slippage_usd": 1.0766503758000336,
+            "fees_usd": 0.2090035062,
+            "gross_before_fees_usd": 1.5178800000000336
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 22,
+            "net_usd": 1.3139706650000438,
+            "net_at_1bp_slippage_usd": 1.1852709025000439,
+            "fees_usd": 0.2316595725,
+            "gross_before_fees_usd": 1.6743300000000438
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 1.1733382948000333,
+            "net_at_1bp_slippage_usd": 1.0567876858000333,
+            "fees_usd": 0.2097910962,
+            "gross_before_fees_usd": 1.4996800000000334
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 1.2364479668000399,
+            "net_at_1bp_slippage_usd": 1.11206509780004,
+            "fees_usd": 0.22388916420000002,
+            "gross_before_fees_usd": 1.5847200000000399
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2983832988000412,
+            "net_at_1bp_slippage_usd": 1.170191619800041,
+            "fees_usd": 0.2307450222,
+            "gross_before_fees_usd": 1.6573200000000412
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 21,
+            "net_usd": 1.27410305540005,
+            "net_at_1bp_slippage_usd": 1.14496486090005,
+            "fees_usd": 0.2324487501,
+            "gross_before_fees_usd": 1.63569000000005
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.3009829348000421,
+            "net_at_1bp_slippage_usd": 1.172791125800042,
+            "fees_usd": 0.2307452562,
+            "gross_before_fees_usd": 1.6599200000000423
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 22,
+            "net_usd": 1.315170497000041,
+            "net_at_1bp_slippage_usd": 1.186470674500041,
+            "fees_usd": 0.23165968050000002,
+            "gross_before_fees_usd": 1.675530000000041
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 22,
+            "net_usd": 1.3344258730000391,
+            "net_at_1bp_slippage_usd": 1.203602970500039,
+            "fees_usd": 0.2354812245,
+            "gross_before_fees_usd": 1.7007300000000392
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2288060090000315,
+            "net_at_1bp_slippage_usd": 1.1100617265000317,
+            "fees_usd": 0.21373970850000001,
+            "gross_before_fees_usd": 1.5612900000000316
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2789279508000364,
+            "net_at_1bp_slippage_usd": 1.1528593618000365,
+            "fees_usd": 0.2269234602,
+            "gross_before_fees_usd": 1.6319200000000365
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2803277548000402,
+            "net_at_1bp_slippage_usd": 1.1542590958000403,
+            "fees_usd": 0.2269235862,
+            "gross_before_fees_usd": 1.6333200000000403
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 1.238060481200052,
+            "net_at_1bp_slippage_usd": 1.1115535102000522,
+            "fees_usd": 0.2277125478,
+            "gross_before_fees_usd": 1.592280000000052
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 21,
+            "net_usd": 1.2919458890000426,
+            "net_at_1bp_slippage_usd": 1.1628087065000425,
+            "fees_usd": 0.2324469285,
+            "gross_before_fees_usd": 1.6535300000000426
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 1.151483282800034,
+            "net_at_1bp_slippage_usd": 1.0370558838000343,
+            "fees_usd": 0.2059693182,
+            "gross_before_fees_usd": 1.4718800000000343
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.3009829348000421,
+            "net_at_1bp_slippage_usd": 1.172791125800042,
+            "fees_usd": 0.2307452562,
+            "gross_before_fees_usd": 1.6599200000000423
+          },
+          {
+            "scoreable": true,
+            "attempts": 79,
+            "round_trips": 19,
+            "net_usd": 1.0962811402000634,
+            "net_at_1bp_slippage_usd": 0.9797422617000635,
+            "fees_usd": 0.2097699813,
+            "gross_before_fees_usd": 1.4225900000000635
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 1.1875258570000322,
+            "net_at_1bp_slippage_usd": 1.0704672345000323,
+            "fees_usd": 0.2107055205,
+            "gross_before_fees_usd": 1.5152900000000322
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2789279508000364,
+            "net_at_1bp_slippage_usd": 1.1528593618000365,
+            "fees_usd": 0.2269234602,
+            "gross_before_fees_usd": 1.6319200000000365
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2777281188000391,
+            "net_at_1bp_slippage_usd": 1.1516595898000392,
+            "fees_usd": 0.2269233522,
+            "gross_before_fees_usd": 1.6307200000000392
+          },
+          {
+            "scoreable": true,
+            "attempts": 78,
+            "round_trips": 21,
+            "net_usd": 1.1707915200000514,
+            "net_at_1bp_slippage_usd": 1.0520599200000513,
+            "fees_usd": 0.21371688,
+            "gross_before_fees_usd": 1.5032400000000514
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 20,
+            "net_usd": 1.2120188108000316,
+            "net_at_1bp_slippage_usd": 1.0937826718000319,
+            "fees_usd": 0.2128250502,
+            "gross_before_fees_usd": 1.5430800000000318
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.252960699000036,
+            "net_at_1bp_slippage_usd": 1.132093091500036,
+            "fees_usd": 0.21756169350000001,
+            "gross_before_fees_usd": 1.591390000000036
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2288060090000315,
+            "net_at_1bp_slippage_usd": 1.1100617265000317,
+            "fees_usd": 0.21373970850000001,
+            "gross_before_fees_usd": 1.5612900000000316
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 20,
+            "net_usd": 1.213218642800029,
+            "net_at_1bp_slippage_usd": 1.0949824438000288,
+            "fees_usd": 0.2128251582,
+            "gross_before_fees_usd": 1.544280000000029
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 21,
+            "net_usd": 1.2777281188000391,
+            "net_at_1bp_slippage_usd": 1.1516595898000392,
+            "fees_usd": 0.2269233522,
+            "gross_before_fees_usd": 1.6307200000000392
+          },
+          {
+            "scoreable": true,
+            "attempts": 76,
+            "round_trips": 20,
+            "net_usd": 1.1939632668000308,
+            "net_at_1bp_slippage_usd": 1.0778501478000309,
+            "fees_usd": 0.2090036142,
+            "gross_before_fees_usd": 1.5190800000000309
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 21,
+            "net_usd": 1.2548476794000518,
+            "net_at_1bp_slippage_usd": 1.1278325649000518,
+            "fees_usd": 0.2286272061,
+            "gross_before_fees_usd": 1.610490000000052
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 1.1500834788000303,
+            "net_at_1bp_slippage_usd": 1.0356561498000305,
+            "fees_usd": 0.2059691922,
+            "gross_before_fees_usd": 1.4704800000000304
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 1.2364479668000399,
+            "net_at_1bp_slippage_usd": 1.11206509780004,
+            "fees_usd": 0.22388916420000002,
+            "gross_before_fees_usd": 1.5847200000000399
+          }
+        ],
+        "lag": [
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 0.6452033640000437,
+            "net_at_1bp_slippage_usd": 0.5137759940000437,
+            "fees_usd": 0.23656926600000003,
+            "gross_before_fees_usd": 1.0132000000000438
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.6429022288000509,
+            "net_at_1bp_slippage_usd": 0.5076530248000509,
+            "fees_usd": 0.24344856720000002,
+            "gross_before_fees_usd": 1.021600000000051
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 18,
+            "net_usd": 0.566034276400036,
+            "net_at_1bp_slippage_usd": 0.449125089400036,
+            "fees_usd": 0.2104365366,
+            "gross_before_fees_usd": 0.893380000000036
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 0.5951118276000467,
+            "net_at_1bp_slippage_usd": 0.45827319460004673,
+            "fees_usd": 0.24630953940000003,
+            "gross_before_fees_usd": 0.9782600000000468
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.6069856156000486,
+            "net_at_1bp_slippage_usd": 0.48551619260004863,
+            "fees_usd": 0.2186449614,
+            "gross_before_fees_usd": 0.9471000000000487
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 18,
+            "net_usd": 0.6079226832000482,
+            "net_at_1bp_slippage_usd": 0.48753792720004824,
+            "fees_usd": 0.21669256080000002,
+            "gross_before_fees_usd": 0.9450000000000482
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.6230424840000262,
+            "net_at_1bp_slippage_usd": 0.4927005140000262,
+            "fees_usd": 0.234615546,
+            "gross_before_fees_usd": 0.9880000000000262
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 18,
+            "net_usd": 0.5752616624000324,
+            "net_at_1bp_slippage_usd": 0.4494979704000324,
+            "fees_usd": 0.2263746456,
+            "gross_before_fees_usd": 0.9274000000000324
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 18,
+            "net_usd": 0.5347666588000404,
+            "net_at_1bp_slippage_usd": 0.41787617980004044,
+            "fees_usd": 0.2104028622,
+            "gross_before_fees_usd": 0.8620600000000405
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.5377366832000469,
+            "net_at_1bp_slippage_usd": 0.41085692720004685,
+            "fees_usd": 0.22838356080000002,
+            "gross_before_fees_usd": 0.8930000000000469
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 16,
+            "net_usd": 0.6266476738000635,
+            "net_at_1bp_slippage_usd": 0.5169325573000636,
+            "fees_usd": 0.19748720970000003,
+            "gross_before_fees_usd": 0.9338500000000636
+          },
+          {
+            "scoreable": true,
+            "attempts": 78,
+            "round_trips": 19,
+            "net_usd": 1.040768310200038,
+            "net_at_1bp_slippage_usd": 0.9049677067000381,
+            "fees_usd": 0.24444108630000003,
+            "gross_before_fees_usd": 1.421010000000038
+          },
+          {
+            "scoreable": true,
+            "attempts": 78,
+            "round_trips": 19,
+            "net_usd": 0.7461630432000214,
+            "net_at_1bp_slippage_usd": 0.6247069872000215,
+            "fees_usd": 0.21862090080000002,
+            "gross_before_fees_usd": 1.0862400000000214
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.540096352800057,
+            "net_at_1bp_slippage_usd": 0.4132164788000569,
+            "fees_usd": 0.22838377320000003,
+            "gross_before_fees_usd": 0.895360000000057
+          },
+          {
+            "scoreable": true,
+            "attempts": 78,
+            "round_trips": 18,
+            "net_usd": 1.0005396862000215,
+            "net_at_1bp_slippage_usd": 0.8754860027000215,
+            "fees_usd": 0.22509663030000002,
+            "gross_before_fees_usd": 1.3506900000000215
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.5873081468000387,
+            "net_at_1bp_slippage_usd": 0.46583962780003874,
+            "fees_usd": 0.2186433342,
+            "gross_before_fees_usd": 0.9274200000000388
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.6061855036000487,
+            "net_at_1bp_slippage_usd": 0.4847160406000487,
+            "fees_usd": 0.21864503340000002,
+            "gross_before_fees_usd": 0.9463000000000488
+          },
+          {
+            "scoreable": true,
+            "attempts": 78,
+            "round_trips": 18,
+            "net_usd": 1.0868380754000473,
+            "net_at_1bp_slippage_usd": 0.9753195309000473,
+            "fees_usd": 0.2007333801,
+            "gross_before_fees_usd": 1.3990900000000472
+          },
+          {
+            "scoreable": true,
+            "attempts": 79,
+            "round_trips": 16,
+            "net_usd": 0.09818864740005098,
+            "net_at_1bp_slippage_usd": -0.0030904070999490107,
+            "fees_usd": 0.1823022981,
+            "gross_before_fees_usd": 0.381770000000051
+          },
+          {
+            "scoreable": true,
+            "attempts": 79,
+            "round_trips": 19,
+            "net_usd": 0.16624161640006674,
+            "net_at_1bp_slippage_usd": 0.044806479400066684,
+            "fees_usd": 0.21858324660000003,
+            "gross_before_fees_usd": 0.5062600000000668
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.5377366832000469,
+            "net_at_1bp_slippage_usd": 0.41085692720004685,
+            "fees_usd": 0.22838356080000002,
+            "gross_before_fees_usd": 0.8930000000000469
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.5549071624000255,
+            "net_at_1bp_slippage_usd": 0.42805972040002555,
+            "fees_usd": 0.2283253956,
+            "gross_before_fees_usd": 0.9100800000000255
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 17,
+            "net_usd": 0.5672793368000398,
+            "net_at_1bp_slippage_usd": 0.46038624280003987,
+            "fees_usd": 0.19240756920000002,
+            "gross_before_fees_usd": 0.8665800000000399
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 18,
+            "net_usd": 0.516149338400033,
+            "net_at_1bp_slippage_usd": 0.39925981640003294,
+            "fees_usd": 0.2104011396,
+            "gross_before_fees_usd": 0.843440000000033
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 19,
+            "net_usd": 0.6069856156000486,
+            "net_at_1bp_slippage_usd": 0.48551619260004863,
+            "fees_usd": 0.2186449614,
+            "gross_before_fees_usd": 0.9471000000000487
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 17,
+            "net_usd": 0.590447421400045,
+            "net_at_1bp_slippage_usd": 0.4791250719000451,
+            "fees_usd": 0.2003802291,
+            "gross_before_fees_usd": 0.9021500000000451
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 0.6689060182000494,
+            "net_at_1bp_slippage_usd": 0.5330760247000494,
+            "fees_usd": 0.24449398830000002,
+            "gross_before_fees_usd": 1.0492300000000494
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 18,
+            "net_usd": 0.5815672606000631,
+            "net_at_1bp_slippage_usd": 0.4602734251000632,
+            "fees_usd": 0.2183289039,
+            "gross_before_fees_usd": 0.9211900000000632
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 20,
+            "net_usd": 0.6277728484000625,
+            "net_at_1bp_slippage_usd": 0.49631315140006255,
+            "fees_usd": 0.2366274546,
+            "gross_before_fees_usd": 0.9958600000000626
+          },
+          {
+            "scoreable": true,
+            "attempts": 77,
+            "round_trips": 17,
+            "net_usd": 0.6087806872000419,
+            "net_at_1bp_slippage_usd": 0.4873523612000419,
+            "fees_usd": 0.2185709868,
+            "gross_before_fees_usd": 0.9487800000000419
+          },
+          {
+            "scoreable": true,
+            "attempts": 78,
+            "round_trips": 17,
+            "net_usd": 1.0036391824000386,
+            "net_at_1bp_slippage_usd": 0.8922888904000386,
+            "fees_usd": 0.20043052560000002,
+            "gross_before_fees_usd": 1.3154200000000387
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 17,
+            "net_usd": 0.26529141960004043,
+            "net_at_1bp_slippage_usd": 0.1638169266000404,
+            "fees_usd": 0.18265408740000003,
+            "gross_before_fees_usd": 0.5494200000000404
+          }
+        ],
+        "both": [
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.2085083358000214,
+            "net_at_1bp_slippage_usd": 0.1552148843000214,
+            "fees_usd": 0.0959282127,
+            "gross_before_fees_usd": 0.3577300000000214
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 7,
+            "net_usd": 0.21250654380000628,
+            "net_at_1bp_slippage_usd": 0.1692124523000063,
+            "fees_usd": 0.0779293647,
+            "gross_before_fees_usd": 0.3337300000000063
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.20025196580002058,
+            "net_at_1bp_slippage_usd": 0.1463312393000206,
+            "fees_usd": 0.0970573077,
+            "gross_before_fees_usd": 0.3512300000000206
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.2085083358000214,
+            "net_at_1bp_slippage_usd": 0.1552148843000214,
+            "fees_usd": 0.0959282127,
+            "gross_before_fees_usd": 0.3577300000000214
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 7,
+            "net_usd": 0.18002044020002284,
+            "net_at_1bp_slippage_usd": 0.12853131170002285,
+            "fees_usd": 0.0926804313,
+            "gross_before_fees_usd": 0.32419000000002285
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": 0.11502483940001937,
+            "net_at_1bp_slippage_usd": 0.07169442490001937,
+            "fees_usd": 0.0779947461,
+            "gross_before_fees_usd": 0.23635000000001938
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": -0.037327577799974386,
+            "net_at_1bp_slippage_usd": -0.08064814129997437,
+            "fees_usd": 0.0779770143,
+            "gross_before_fees_usd": 0.08397000000002564
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 5,
+            "net_usd": 0.19123050480000717,
+            "net_at_1bp_slippage_usd": 0.15086997080000716,
+            "fees_usd": 0.0726489612,
+            "gross_before_fees_usd": 0.30424000000000717
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 6,
+            "net_usd": 0.11902304740000424,
+            "net_at_1bp_slippage_usd": 0.08569199290000425,
+            "fees_usd": 0.0599958981,
+            "gross_before_fees_usd": 0.21235000000000426
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 6,
+            "net_usd": 0.08653694380002079,
+            "net_at_1bp_slippage_usd": 0.045010852300020804,
+            "fees_usd": 0.0747469647,
+            "gross_before_fees_usd": 0.2028100000000208
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.1801140882000223,
+            "net_at_1bp_slippage_usd": 0.12694411970002234,
+            "fees_usd": 0.0957059433,
+            "gross_before_fees_usd": 0.3289900000000223
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": 0.11502483940001937,
+            "net_at_1bp_slippage_usd": 0.07169442490001937,
+            "fees_usd": 0.0779947461,
+            "gross_before_fees_usd": 0.23635000000001938
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 6,
+            "net_usd": 0.11902304740000424,
+            "net_at_1bp_slippage_usd": 0.08569199290000425,
+            "fees_usd": 0.0599958981,
+            "gross_before_fees_usd": 0.21235000000000426
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": -0.037327577799974386,
+            "net_at_1bp_slippage_usd": -0.08064814129997437,
+            "fees_usd": 0.0779770143,
+            "gross_before_fees_usd": 0.08397000000002564
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": 0.11502483940001937,
+            "net_at_1bp_slippage_usd": 0.07169442490001937,
+            "fees_usd": 0.0779947461,
+            "gross_before_fees_usd": 0.23635000000001938
+          },
+          {
+            "scoreable": true,
+            "attempts": 82,
+            "round_trips": 4,
+            "net_usd": -0.15530076179999014,
+            "net_at_1bp_slippage_usd": -0.17685460529999011,
+            "fees_usd": 0.038796918300000004,
+            "gross_before_fees_usd": -0.0949499999999901
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": 0.11502483940001937,
+            "net_at_1bp_slippage_usd": 0.07169442490001937,
+            "fees_usd": 0.0779947461,
+            "gross_before_fees_usd": 0.23635000000001938
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.2085083358000214,
+            "net_at_1bp_slippage_usd": 0.1552148843000214,
+            "fees_usd": 0.0959282127,
+            "gross_before_fees_usd": 0.3577300000000214
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 8,
+            "net_usd": 0.11511848740001883,
+            "net_at_1bp_slippage_usd": 0.07010723290001883,
+            "fees_usd": 0.0810202581,
+            "gross_before_fees_usd": 0.24115000000001885
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 7,
+            "net_usd": 0.18002044020002284,
+            "net_at_1bp_slippage_usd": 0.12853131170002285,
+            "fees_usd": 0.0926804313,
+            "gross_before_fees_usd": 0.32419000000002285
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 6,
+            "net_usd": 0.1840186482000077,
+            "net_at_1bp_slippage_usd": 0.14252887970000772,
+            "fees_usd": 0.0746815833,
+            "gross_before_fees_usd": 0.30019000000000773
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.2085083358000214,
+            "net_at_1bp_slippage_usd": 0.1552148843000214,
+            "fees_usd": 0.0959282127,
+            "gross_before_fees_usd": 0.3577300000000214
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": 0.11502483940001937,
+            "net_at_1bp_slippage_usd": 0.07169442490001937,
+            "fees_usd": 0.0779947461,
+            "gross_before_fees_usd": 0.23635000000001938
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 7,
+            "net_usd": 0.21250654380000628,
+            "net_at_1bp_slippage_usd": 0.1692124523000063,
+            "fees_usd": 0.0779293647,
+            "gross_before_fees_usd": 0.3337300000000063
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 7,
+            "net_usd": 0.11502483940001937,
+            "net_at_1bp_slippage_usd": 0.07169442490001937,
+            "fees_usd": 0.0779947461,
+            "gross_before_fees_usd": 0.23635000000001938
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 9,
+            "net_usd": 0.20780209580001918,
+            "net_at_1bp_slippage_usd": 0.1528278443000192,
+            "fees_usd": 0.0989536527,
+            "gross_before_fees_usd": 0.3617300000000192
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 8,
+            "net_usd": 0.1060622294000163,
+            "net_at_1bp_slippage_usd": 0.060423739900016316,
+            "fees_usd": 0.0821492811,
+            "gross_before_fees_usd": 0.23385000000001632
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 7,
+            "net_usd": 0.18411229620000719,
+            "net_at_1bp_slippage_usd": 0.1409416877000072,
+            "fees_usd": 0.0777070953,
+            "gross_before_fees_usd": 0.3049900000000072
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 8,
+            "net_usd": 0.2085083358000214,
+            "net_at_1bp_slippage_usd": 0.1552148843000214,
+            "fees_usd": 0.0959282127,
+            "gross_before_fees_usd": 0.3577300000000214
+          },
+          {
+            "scoreable": true,
+            "attempts": 80,
+            "round_trips": 7,
+            "net_usd": 0.21250654380000628,
+            "net_at_1bp_slippage_usd": 0.1692124523000063,
+            "fees_usd": 0.0779293647,
+            "gross_before_fees_usd": 0.3337300000000063
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 6,
+            "net_usd": 0.09062879980000514,
+            "net_at_1bp_slippage_usd": 0.057421228300005164,
+            "fees_usd": 0.059773628700000005,
+            "gross_before_fees_usd": 0.18361000000000516
+          },
+          {
+            "scoreable": true,
+            "attempts": 81,
+            "round_trips": 6,
+            "net_usd": 0.07828057380001996,
+            "net_at_1bp_slippage_usd": 0.036127207300019976,
+            "fees_usd": 0.0758760597,
+            "gross_before_fees_usd": 0.19631000000001997
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "variable": {
+      "paths": 32,
+      "scoreable": 32,
+      "positive": 32,
+      "all_dates_positive": 31,
+      "positive_at_1bp_slippage": 32,
+      "net_usd": {
+        "min": 2.4141765794000976,
+        "median": 2.7014148798000837,
+        "max": 2.9965112842001145
+      },
+      "round_trips": {
+        "min": 75,
+        "median": 78.0,
+        "max": 80
+      },
+      "net_without_best_day_usd": {
+        "min": 0.7130618081999833,
+        "median": 1.0341141247000087,
+        "max": 1.1655721166000332
+      },
+      "net_at_1bp_slippage_usd": {
+        "min": 1.8719432149000974,
+        "median": 2.1686650491500883,
+        "max": 2.4766688857001147
+      }
+    },
+    "next_block": {
+      "paths": 32,
+      "scoreable": 32,
+      "positive": 32,
+      "all_dates_positive": 11,
+      "positive_at_1bp_slippage": 32,
+      "net_usd": {
+        "min": 1.620621555600046,
+        "median": 1.7869461632000392,
+        "max": 1.9647692284000564
+      },
+      "round_trips": {
+        "min": 56,
+        "median": 61.0,
+        "max": 64
+      },
+      "net_without_best_day_usd": {
+        "min": 0.4344160084000144,
+        "median": 0.5548642011000029,
+        "max": 0.6803231977999977
+      },
+      "net_at_1bp_slippage_usd": {
+        "min": 1.2793006826000461,
+        "median": 1.439455507200039,
+        "max": 1.603965381400056
+      }
+    },
+    "lag": {
+      "paths": 32,
+      "scoreable": 32,
+      "positive": 32,
+      "all_dates_positive": 0,
+      "positive_at_1bp_slippage": 32,
+      "net_usd": {
+        "min": 0.33561374960006823,
+        "median": 1.0356774306000367,
+        "max": 1.5501152858000415
+      },
+      "round_trips": {
+        "min": 54,
+        "median": 57.0,
+        "max": 60
+      },
+      "net_without_best_day_usd": {
+        "min": 0.06631722600005108,
+        "median": 0.428124063499985,
+        "max": 0.4995694309999852
+      },
+      "net_at_1bp_slippage_usd": {
+        "min": 0.018347231600068126,
+        "median": 0.6999356207000593,
+        "max": 1.2223814593000415
+      }
+    },
+    "both": {
+      "paths": 32,
+      "scoreable": 32,
+      "positive": 31,
+      "all_dates_positive": 14,
+      "positive_at_1bp_slippage": 26,
+      "net_usd": {
+        "min": -0.1224334538000204,
+        "median": 0.27909794129998877,
+        "max": 0.56534807059998
+      },
+      "round_trips": {
+        "min": 29,
+        "median": 32.0,
+        "max": 35
+      },
+      "net_without_best_day_usd": {
+        "min": -0.22739499800000407,
+        "median": 0.10975097599999463,
+        "max": 0.30899780639998015
+      },
+      "net_at_1bp_slippage_usd": {
+        "min": -0.28888468730002037,
+        "median": 0.0849807619499893,
+        "max": 0.3868188100999801
+      }
+    }
+  },
+  "heartbeat_sha256": "ce63a3ddc4260a0617c733df9a757dc19b88a60b9f796498c086c0f7501a6c72",
+  "rtt_divisor": 2,
+  "sampling": "uniform_with_replacement"
+}
