@@ -58,37 +58,44 @@ class DepthReplay(IocReplay):
         if self.max_liquidity_age_ms is not None:
             if self.arrival[index] - state.venue > self.max_liquidity_age_ms * US_PER_MS:
                 return 0, 0.0
-        levels = state.asks if side > 0 else state.bids
-        consumed = Counter()
-        # Signed prices increase from best to worst on either side. A later
-        # buy above an ask (sell below a bid) rules out that resting size.
-        # An opposing trade at the level also shows it changed sides.
-        swept = changed_side = -np.inf
-        for trade in self.trades[self.print_start[index]:self.print_end[index]]:
-            if trade.side == side:
-                consumed[trade.price] += trade.lots
-                swept = max(swept, side * trade.price)
-            else:
-                changed_side = max(changed_side, side * trade.price)
-        filled = 0
-        notional_lots = 0.0
-        for price, size in levels:
-            if side * (price - limit) > 0:
-                break
-            if not self.legacy_exact_prints and (side * price < swept or side * price <= changed_side):
-                continue
-            already_used = debits.get(price, 0) if debits is not None else 0
-            remaining = max(0, size - consumed[price] - already_used)
-            lots = min(requested - filled, remaining)
-            if lots and debits is not None:
-                # A subsequent aggregate size increase does not identify new
-                # orders. Do not reuse simulated close volume at this price.
-                debits[price] = already_used + lots
-            filled += lots
-            notional_lots += lots * price
-            if filled == requested:
-                break
-        return filled, notional_lots / filled if filled else 0.0
+        intervening = self.trades[self.print_start[index]:self.print_end[index]]
+        return sweep_depth(state, intervening, side, limit, requested, debits,
+                           legacy_exact_prints=self.legacy_exact_prints)
+
+
+def sweep_depth(state, intervening, side, limit, requested, debits=None, *, legacy_exact_prints=False):
+    """Sweep a valid snapshot after debiting prints since its venue timestamp."""
+    levels = state.asks if side > 0 else state.bids
+    consumed = Counter()
+    # Signed prices increase from best to worst on either side. A later
+    # buy above an ask (sell below a bid) rules out that resting size.
+    # An opposing trade at the level also shows it changed sides.
+    swept = changed_side = -np.inf
+    for trade in intervening:
+        if trade.side == side:
+            consumed[trade.price] += trade.lots
+            swept = max(swept, side * trade.price)
+        else:
+            changed_side = max(changed_side, side * trade.price)
+    filled = 0
+    notional_lots = 0.0
+    for price, size in levels:
+        if side * (price - limit) > 0:
+            break
+        if not legacy_exact_prints and (side * price < swept or side * price <= changed_side):
+            continue
+        already_used = debits.get(price, 0) if debits is not None else 0
+        remaining = max(0, size - consumed[price] - already_used)
+        lots = min(requested - filled, remaining)
+        if lots and debits is not None:
+            # A subsequent aggregate size increase does not identify new
+            # orders. Do not reuse simulated close volume at this price.
+            debits[price] = already_used + lots
+        filled += lots
+        notional_lots += lots * price
+        if filled == requested:
+            break
+    return filled, notional_lots / filled if filled else 0.0
 
 
 def top_quote(state):
