@@ -29,9 +29,12 @@ def file_hash(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def equity_day(root, day, target):
+def equity_day(root, day, target, *, later=False):
     """Validate original symbols before mapping to the common backtester input names."""
-    if target not in EQUITY_TARGETS or (day not in TARDIS_CHECK and (day not in EARLY or target != SYMBOL)):
+    if later:
+        if day <= TARDIS_CHECK[-1] or target != SYMBOL:
+            raise ValueError("later sessions require a subsequent TSLA depth archive")
+    elif target not in EQUITY_TARGETS or (day not in TARDIS_CHECK and (day not in EARLY or target != SYMBOL)):
         raise ValueError("unsupported equity sample")
     if day in EARLY:
         # Without five-level coverage, use only observed best quotes and trade prints.
