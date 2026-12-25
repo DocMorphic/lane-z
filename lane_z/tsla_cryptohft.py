@@ -234,14 +234,14 @@ def _quote_audit(quotes):
     }
 
 
-def load_archive(root: Path, day: str):
-    """Load complete U.S. session hours with receipt and execution clocks intact."""
+def load_archive(root: Path, day: str, *, opening_only=False):
+    """Load complete session hours or just the hour containing the US equity open."""
     root = Path(root)
     day = date.fromisoformat(day).isoformat()
     start_utc = int(datetime.fromisoformat(day).replace(tzinfo=UTC).timestamp()) * 1_000_000
     first_hour = (timestamp(day, 9, 35) - start_utc) // US_PER_HOUR
     last_hour = (timestamp(day, 15, 57) - start_utc) // US_PER_HOUR
-    hours = tuple(range(first_hour, last_hour + 1))
+    hours = (first_hour,) if opening_only else tuple(range(first_hour, last_hour + 1))
     jobs = []
     for hour in hours:
         for exchange, symbol, kind in (

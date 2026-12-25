@@ -130,7 +130,7 @@ class IocReplay:
         self.execution = execution
         self.exit_retry_ms = exit_retry_ms
         self.delay = execution.delay_ms * US_PER_MS
-        self.arrival = session.grid + self.delay
+        self.arrival = self.arrival_times(session.grid)
         self.quotes, self.valid = session.venue.asof(
             self.arrival, execution.max_venue_age_ms * US_PER_MS,
         )
@@ -140,11 +140,17 @@ class IocReplay:
         self.holding_steps = exit_delay_steps(execution)
         self.retry_step = max(1, int(np.ceil(2 * execution.delay_ms / GRID_MS)))
 
+    def arrival_times(self, grid):
+        return grid + self.delay
+
+    def entry_limit(self, index, side, reference):
+        return price_limit(reference, side, ENTRY_LIMIT_BPS)
+
     def enter(self, index, side):
         execution = self.execution
         reference = self.observed["ask"][index] if side > 0 else self.observed["bid"][index]
         requested = int(execution.notional_usd / reference / execution.lot_size)
-        limit = price_limit(reference, side, ENTRY_LIMIT_BPS)
+        limit = self.entry_limit(index, side, reference)
         if requested == 0 or requested * execution.lot_size * limit < execution.min_order_usd:
             return requested, 0, 0.0
         lots, price = self.cross(index, side, limit, requested)
