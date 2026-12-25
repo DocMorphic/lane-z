@@ -1,12 +1,14 @@
 """Only genuine intervening headers may restore a missing order clock."""
 
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 import numpy as np
 
 from lane_z.tsla_v10_gaps import GapBook, additions, load_interval
 from lane_z.tsla_depth_data import DepthState
+from lane_z.tsla_v10_trace_clock import DAY, supplement, window_bounds
 
 
 class GapTests(unittest.TestCase):
@@ -36,6 +38,19 @@ class GapTests(unittest.TestCase):
     def test_shard_transition(self, shard):
         shard.side_effect = [(list(range(1, 101)), {}), (list(range(101, 201)), {})]
         self.assertEqual(load_interval(None, (99, 99), (102, 102), {}, False), {100: 100, 101: 101})
+
+    @patch("lane_z.tsla_v10_trace_clock._hour")
+    def test_observed_gap_between_adjacent_heights_keeps_exact_clock(self, hour):
+        start = window_bounds(DAY, "regular")[1]
+        clock = start + np.array([0, 100_000, 700_000, 1_300_000])
+        hour.return_value = (np.column_stack((clock, np.arange(4) + 10)), {})
+        sources = [{"first_us": start, "last_us": start + 1_300_000, "file": "clock"}]
+        observed, audit = supplement(Path("data"), clock, sources, False)
+        self.assertEqual(audit["added_blocks"], 0)
+        self.assertEqual(audit["shards"], [])
+        self.assertEqual(observed.dtype, clock.dtype)
+        self.assertTrue(np.array_equal(clock, observed))
+        self.assertIsNone(GapBook([], [], observed, outbound_ms=250).arrival(start - 125_000))
 
     def test_rejected_post_never_requests_a_cancel_block(self):
         state = DepthState(250_000, 250_000, ((300.0, 100),), ((300.1, 20),))

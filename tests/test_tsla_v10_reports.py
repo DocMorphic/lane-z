@@ -13,6 +13,7 @@ from lane_z.tsla_v10 import CASES, DELAYS, total
 from lane_z.tsla_v10_days import DAYS
 from lane_z.tsla_v10_gaps import FIRST
 from lane_z.tsla_v10_selection import REGULAR_SHA256
+from lane_z.tsla_v10_trace_clock import DAY, TRACE_SHA256
 
 
 def read(name, digest=None):
@@ -79,6 +80,29 @@ class ReportTests(unittest.TestCase):
         for stats in summary.values():
             if stats["scoreable"] != stats["paths"]:
                 self.assertNotIn("net_usd", stats)
+
+    def test_verified_october_timing_replay_keeps_other_dates_fixed(self):
+        old = read("trace", TRACE_SHA256)
+        updated = read("trace-clock")
+        self.assertEqual(updated["trace_sha256"], TRACE_SHA256)
+        self.assertEqual(updated["regular_sha256"], REGULAR_SHA256)
+        self.assertTrue(updated["original_verified"])
+        self.assertEqual(updated["day"], DAY)
+        self.assertEqual(updated["median_delays_unchanged"], not updated["median_changes"])
+        ticks = updated["clock"]
+        self.assertEqual(len(ticks["gaps"]), 2)
+        self.assertEqual(ticks["added_blocks"], sum(len(g["added"]) for g in ticks["gaps"]))
+        for interval in ticks["gaps"]:
+            last = interval["start_us"]
+            for height, time in interval["added"]:
+                self.assertLess(last, time)
+                self.assertLess(time, interval["end_us"])
+                self.assertTrue(any(s["first_height"] <= height <= s["last_height"] for s in ticks["shards"]))
+                last = time
+        periods = {day: w["regular"] for day, w in old["by_day"].items()}
+        self.assertEqual(set(updated["runs"]), set(periods[DAY]["runs"]))
+        periods[DAY] = {"runs": updated["runs"]}
+        self.assertEqual(updated["summary"], aggregate(periods, updated["runs"]))
 
     def test_june_repair_uses_real_heights(self):
         prior = read("days", FIRST)

@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V10 paper result.** Posting orders one cent inside the spread lost 1.45 USDC at 250 ms and 1.52 USDC at 500 ms over three regular sessions. Filled orders tended to move against us. On five previously unused June dates, the Hyperliquid-only variant lost money every day at both speeds. The June archive lacked matching Binance quotes. [Passive orders, five new historical sessions and block timing checks](docs/tsla-v10.md)
+
 **TSLA V9 paper result.** The Binance trade-burst rule had no fills at 250 or 500 ms. Its only qualifying TSLA order saw a bid that had already vanished. On the better-calibrated November 25 timing recording at 250 ms, the original V1 strategy went from +0.2443 USDC with fixed median quote delays to a median −0.0285 USDC with varying delays. Waiting for fresh quotes after an outage let every tested run finish. No strategy passed the profitability checks. [Order example, timing results and outage recovery](docs/tsla-v9.md)
 
 **TSLA V8 paper result.** With the quote delays recorded on November 25 and roughly 120 ms of assumed order travel, V1 earned a median +0.3343 USDC on 19 trades across three previously studied dates. Only 15 of 32 timing runs made money on all three. One extra block reduced median net to +0.0183 USDC. Slower snapshots overstated fills, and a second recording exposed unresolved exits during quote outages. We have no fresh full-session confirmation. [Timing tests, competing cancellations and fill checks](docs/tsla-v8.md)
