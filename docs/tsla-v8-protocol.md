@@ -16,7 +16,7 @@ For each Binance quote impose a minimum receipt delay equal to the sampled serve
 
 Run the following sequential portfolios independently.
 
-| Data | Order transport each way to venue | Extra blocks before matching |
+| Data | Outbound order transport | Extra blocks before matching |
 | --- | --- | --- |
 | Original | Half the measured Hyperliquid round trip | 0 |
 | Adjusted | Fixed 100 ms | 0 |
@@ -32,3 +32,12 @@ The main comparison uses the adjusted feeds with half the Hyperliquid round trip
 On December 1, reproduce the original V7 unlagged 100 and 500 ms benchmarks, including matching acknowledgment delays. At each speed reprice its exact submitted entries against both the V7 merged execution tape and the five-level CryptoHFTData snapshots. Hold each side, timestamp, limit, requested size, block and trade tape fixed. Compare full, partial, missing and unknown fills and total filled lots. These attempts can overlap, so do not sum their profits.
 
 Separately replay a complete sequential portfolio per speed and execution tape. Only change the execution book. Retain the original V7 decision feeds and timers. Report the cadence, input hashes and any unresolved orders. Both tapes incorporate some of the same observations. Neither establishes actual priority within a block. Treat material fill disagreement as grounds against using slower snapshots alone to validate 100 ms performance.
+
+## Follow-up after the route results
+
+Public request durations may understate the actual ages of streamed quotes. We saw a median Hyperliquid TSLA age above 400 ms and a long Binance gap in the [clock-checked November 25 recording](hip3-fresh-fast-2026-11-24.md#next-date-confirmation). Before scoring this additional check, fix two separate feed assumptions for that recording and the less certain November 24 monotonic recording. Keep each recording separate. Use only its clocks. No price, volume or trading direction from the recordings enters the strategy.
+
+1. Impose each feed's median observed receipt age as a minimum, including on Hyperliquid. Retain the original receipt whenever it is later.
+2. Repeat each recording's timing pattern from V7 warmup to decision stop, with a different starting phase for each of the 32 seeds. Align all five feeds by venue time. Interpolate each channel's receipt times between adjacent venue timestamps. If an interval exceeds the existing two-second quote freshness limit, withhold intervening messages until the next observed receipt. Keep the final receipt for duplicate venue timestamps. Respect original receipts and preserve message order across repeats. This models an interruption conservatively, since a gap may also mean a quiet market.
+
+Use the same order timing samples and 500 ms acknowledgment as the route study. Run half the round trip, half plus one block, the full round trip and fixed 500 ms separately. Recompute the entire V1 strategy in each case on the same three dates. Apply the same rule for incomplete simulations. These short recordings cannot estimate how frequently stalls occur. Treat this as a sensitivity check only.

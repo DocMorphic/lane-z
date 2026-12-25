@@ -1,0 +1,369 @@
+{
+  "mode": "paper_only_archive_replay",
+  "day": "2026-12-01",
+  "symbol": "xyz:TSLA",
+  "v1_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "v7_sha256": "eb91aa398de54a0b8577272fb441ad80bf72e28f01cd87d48c129ec144e06996",
+  "inputs": {
+    "block_evidence_sha256": "c701d45d2bf218fd365fd0978aa30064a36028a65735bd583e984af0c48e4ee5",
+    "additional_execution_sha256": {
+      "hyperliquid_futures/2026-12-01/14/xyz:TSLA_orderbook.parquet": "c64a40c22336af2ca485f564ba093ba50900c77fffc9cad56094ed9d44ae4d16",
+      "hyperliquid_futures/2026-12-01/15/xyz:TSLA_orderbook.parquet": "f9d73a7cc75aa513b645b4e2c7ed0d3fed35e8bf0cf049139946ad10a418bc63",
+      "hyperliquid_futures/2026-12-01/16/xyz:TSLA_orderbook.parquet": "a712b203a36e50dbf8fe35fea53e618185aa6864afa04d809a50b258806927ca",
+      "hyperliquid_futures/2026-12-01/17/xyz:TSLA_orderbook.parquet": "a4622be3bcab53bca3b316c99c1257129d47f630465b381c072949f8dadfcf22",
+      "hyperliquid_futures/2026-12-01/18/xyz:TSLA_orderbook.parquet": "7f03e9cbb094e66144d4f7efb7ac03892cfb787a4c97f57a1395e8da4ccb1f7e",
+      "hyperliquid_futures/2026-12-01/19/xyz:TSLA_orderbook.parquet": "9718db2bc3d22ad4cae78e76f11a493de354759e031a44559b8727e7622e1141",
+      "hyperliquid_futures/2026-12-01/20/xyz:TSLA_orderbook.parquet": "953cf73b12bee9410345d13c541f4b7e0d971e5502d7dfa012485e75102b34dc"
+    },
+    "aws": {
+      "day": "2026-12-01",
+      "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+      "sources": [
+        {
+          "key": "date=2026-12-01/node_fills_by_block-14.parquet",
+          "etag": "\"bb9476da20f917069eb2dedf67a5aac1-2\"",
+          "object_bytes": 87849180,
+          "column_bytes": 1970799,
+          "column_sha256": "f42e05e5212e874bdbc2d3626b2ecac19808117830422af2de54dd3ca27c1d08",
+          "footer_sha256": "5b7a2db249e7938226161f022f4f6971b40de699e8103cfd53155f45a17808a8",
+          "count": 40956,
+          "first_us": 1796133599834000,
+          "last_us": 1796137199773000,
+          "max_gap_ms": 519,
+          "gaps_above_500ms": 1,
+          "file": "2026-12-01-14.i64",
+          "sha256": "898fe29e363ed692cd3c1ad2b2fad5dd7116333f056f44307f6d0f1d49b8a0cb"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-15.parquet",
+          "etag": "\"21149f67c0aed9beecbfded19fbed165-2\"",
+          "object_bytes": 77239820,
+          "column_bytes": 1845135,
+          "column_sha256": "a805d3e1ac7960f4bac1a7fe2323e8bb1a5efdbb5b1182e7119a67adcd89abf2",
+          "footer_sha256": "0378df086d1fdfdb40a31ddc499b7c9e6cd5f720f393ceb3041ba29bec7b33c7",
+          "count": 41356,
+          "first_us": 1796137199861000,
+          "last_us": 1796140799792000,
+          "max_gap_ms": 487,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-15.i64",
+          "sha256": "17619ccb3ab486eb16888e8b24123db706747c65b5c483c488cb62bfd860cac4"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-16.parquet",
+          "etag": "\"f71bc835f5a9b9d3651cac0f5c58a669\"",
+          "object_bytes": 56918101,
+          "column_bytes": 1408297,
+          "column_sha256": "2bd1c362ef507f30d5c5c145eed7b7c2c4fcf521c1cfe854b96fcbeabf4d3b48",
+          "footer_sha256": "2aebf213c2f6821e73a85c86649d491148dec3d45853ae992903eaf74dfada09",
+          "count": 40367,
+          "first_us": 1796140799859000,
+          "last_us": 1796144399762000,
+          "max_gap_ms": 418,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-16.i64",
+          "sha256": "5aa88ae1b7a758f87aa413b8e538c719fcd753a947ffea4504dd671d7744ea02"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-17.parquet",
+          "etag": "\"57adbca07f71c73d48846d27df2e9359\"",
+          "object_bytes": 39307009,
+          "column_bytes": 1021335,
+          "column_sha256": "f70fcede0048a838db5b8937d5dd9711955eb67cd266bb25389870b879151c5c",
+          "footer_sha256": "89112adac8ca584c3bf0e9bf3951fae083dc75b4ccd209d7436a94f8ea1e9fe0",
+          "count": 37856,
+          "first_us": 1796144399857000,
+          "last_us": 1796147999798000,
+          "max_gap_ms": 487,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-17.i64",
+          "sha256": "b208ff77d830685f997bfae694c6c1d11774dd038f0647151768099e197e4652"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-18.parquet",
+          "etag": "\"798a06ffd002013c61a78a62bf087913\"",
+          "object_bytes": 36084537,
+          "column_bytes": 945898,
+          "column_sha256": "a37be53e4394d9c003efe30754e24d8528eda634a5c9b703f215e44a392f21de",
+          "footer_sha256": "480a2983cef2b21f6427d8f04d55cda3715019e25b6257cab09cbe485e5e91c8",
+          "count": 37499,
+          "first_us": 1796147999920000,
+          "last_us": 1796151599800000,
+          "max_gap_ms": 604,
+          "gaps_above_500ms": 3,
+          "file": "2026-12-01-18.i64",
+          "sha256": "e9ad9e5a639ab6943cdb256bb16d6091fda50c7f90e7b07d1b9abf51c608a01e"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-19.parquet",
+          "etag": "\"29aade25a9f4794ad4a338884e1d8d06\"",
+          "object_bytes": 27483614,
+          "column_bytes": 751520,
+          "column_sha256": "e7a6d4946678d7b9567b5f10382d86363d18b4859b8f5b3ee46b33eea2750387",
+          "footer_sha256": "ce085f98290ebbbff70a76a2b2e9b333aed0dd0f4d52b4c74ef42b7179f26713",
+          "count": 35106,
+          "first_us": 1796151599863000,
+          "last_us": 1796155199784000,
+          "max_gap_ms": 685,
+          "gaps_above_500ms": 10,
+          "file": "2026-12-01-19.i64",
+          "sha256": "db0f7459933adf60ddf65871ab1de47ba4d21f130965581eb693fa8a97d19a3f"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-20.parquet",
+          "etag": "\"f1a3f46c62928bdd64ca6097bc5b5c21\"",
+          "object_bytes": 31468134,
+          "column_bytes": 836037,
+          "column_sha256": "06e0bcf01d0d340178557a224405c566aa822630de631a90e14615d08916460c",
+          "footer_sha256": "b83af925d4eca6527a587f62ec48dbaa1f43cee3ca20f8c732075ab85504c12b",
+          "count": 36259,
+          "first_us": 1796155199847000,
+          "last_us": 1796158799658000,
+          "max_gap_ms": 747,
+          "gaps_above_500ms": 6,
+          "file": "2026-12-01-20.i64",
+          "sha256": "f66756f763c0a1ea81f46b501116474696803af621f001d4175ebb6bf0d1c9bd"
+        }
+      ],
+      "manifest": "2026-12-01.json",
+      "manifest_sha256": "b230722ead7e18b503d9c057e0814c7a4708ed090d002f9de5b313acd7c165e7",
+      "sha256": "f7df38a4193e0ab7acf90193a778f5e6c294f92a99ca9f55d4e8a5f772ec44d7",
+      "count": 269399,
+      "max_gap_ms": 747,
+      "gaps_above_500ms": 20
+    },
+    "sha256": {
+      "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+      "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+      "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+      "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+      "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+      "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+      "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+      "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+    },
+    "clock_sha256": {
+      "2026-12-01-BTC.csv.gz": "cb7b5e0c919462e3567f16af5969fff09a5b52b73e9b5aee7fa5ee1065d7304d",
+      "2026-12-01-ETH.csv.gz": "35bac410792bee99f1ca24407d16710bd9c0ade74480691dafb044395f3b3cd4"
+    },
+    "old_gaps_over_500ms": 12,
+    "combined_gaps_over_500ms": 0
+  },
+  "books": {
+    "v7": {
+      "updates": 134393,
+      "median_spacing_ms": 128.0,
+      "venue_clock_sha256": "c318a832fcc529f566ab192f4ca8403dbdbb9f406905aea4577a7335c351b70c"
+    },
+    "snapshots": {
+      "updates": 40816,
+      "median_spacing_ms": 539.0,
+      "venue_clock_sha256": "db2e6424d044d8970ec2b91b7dc462b4cdd7f8f4c978580aa15257a4f6ed96b8"
+    }
+  },
+  "v7_includes_snapshot_touches": true,
+  "cadence_ms": 50,
+  "max_block_wait_ms": 500,
+  "entry_limit_bps": 2.0,
+  "exit_limit_bps": 10.0,
+  "runs": {
+    "100": {
+      "execution": {
+        "hold_ms": 30000,
+        "delay_ms": 100,
+        "fee_bps": 0.9,
+        "slippage_bps": 0.5,
+        "notional_usd": 100.0,
+        "max_venue_age_ms": 2000,
+        "lot_size": 0.001,
+        "min_order_usd": 10.0,
+        "fee_per_unit_usd": 0.0
+      },
+      "ack_ms": 100,
+      "paired": {
+        "attempts": 75,
+        "v7_rows_snapshot_columns": {
+          "full": {
+            "full": 20,
+            "partial": 0,
+            "miss": 0,
+            "unknown": 0
+          },
+          "partial": {
+            "full": 5,
+            "partial": 6,
+            "miss": 0,
+            "unknown": 0
+          },
+          "miss": {
+            "full": 16,
+            "partial": 0,
+            "miss": 28,
+            "unknown": 0
+          },
+          "unknown": {
+            "full": 0,
+            "partial": 0,
+            "miss": 0,
+            "unknown": 0
+          }
+        },
+        "both_known": 75,
+        "fill_disagreements": 16,
+        "class_disagreements": 21,
+        "lot_disagreements": 24,
+        "v7_known_lots": 5304,
+        "snapshot_known_lots": 10218,
+        "v7_lots_both_known": 5304,
+        "snapshot_lots_both_known": 10218
+      },
+      "sequential": {
+        "v7": {
+          "attempts": 75,
+          "missed_entries": 44,
+          "partial_entries": 11,
+          "delayed_exits": 2,
+          "unresolved_positions": 0,
+          "funding_crossings": 0,
+          "round_trips": 31,
+          "entry_notional_usd": 2227.25882,
+          "midpoint_move_usd": 2.755585000000038,
+          "spread_cost_usd": 0.23369499999997867,
+          "gross_before_fees_usd": 2.5218900000000595,
+          "fees_usd": 0.40096374570000004,
+          "slippage_reserve_usd": 0.22275763650000002,
+          "net_usd": 1.8981686178000594,
+          "net_bps_per_entry_notional": 8.522442927401043,
+          "win_rate": 0.7419354838709677,
+          "realized_drawdown_usd": 0.12331069320000443,
+          "hold_ms_p50": 30117.0,
+          "complete": true,
+          "unknown_entry_attempts": 0,
+          "scoreable": true
+        },
+        "snapshots": {
+          "attempts": 69,
+          "missed_entries": 26,
+          "partial_entries": 5,
+          "delayed_exits": 0,
+          "unresolved_positions": 0,
+          "funding_crossings": 0,
+          "round_trips": 43,
+          "entry_notional_usd": 3977.03265,
+          "midpoint_move_usd": 4.792475000000007,
+          "spread_cost_usd": 0.5775649999999999,
+          "gross_before_fees_usd": 4.214910000000007,
+          "fees_usd": 0.7159104261,
+          "slippage_reserve_usd": 0.3977280145,
+          "net_usd": 3.101271559400007,
+          "net_bps_per_entry_notional": 7.797953480215977,
+          "win_rate": 0.7209302325581395,
+          "realized_drawdown_usd": 0.1501085730000151,
+          "hold_ms_p50": 30110.0,
+          "complete": true,
+          "unknown_entry_attempts": 0,
+          "scoreable": true
+        }
+      }
+    },
+    "500": {
+      "execution": {
+        "hold_ms": 30000,
+        "delay_ms": 500,
+        "fee_bps": 0.9,
+        "slippage_bps": 0.5,
+        "notional_usd": 100.0,
+        "max_venue_age_ms": 2000,
+        "lot_size": 0.001,
+        "min_order_usd": 10.0,
+        "fee_per_unit_usd": 0.0
+      },
+      "ack_ms": 500,
+      "paired": {
+        "attempts": 86,
+        "v7_rows_snapshot_columns": {
+          "full": {
+            "full": 0,
+            "partial": 0,
+            "miss": 1,
+            "unknown": 0
+          },
+          "partial": {
+            "full": 0,
+            "partial": 0,
+            "miss": 0,
+            "unknown": 0
+          },
+          "miss": {
+            "full": 1,
+            "partial": 0,
+            "miss": 84,
+            "unknown": 0
+          },
+          "unknown": {
+            "full": 0,
+            "partial": 0,
+            "miss": 0,
+            "unknown": 0
+          }
+        },
+        "both_known": 86,
+        "fill_disagreements": 2,
+        "class_disagreements": 2,
+        "lot_disagreements": 2,
+        "v7_known_lots": 239,
+        "snapshot_known_lots": 238,
+        "v7_lots_both_known": 239,
+        "snapshot_lots_both_known": 238
+      },
+      "sequential": {
+        "v7": {
+          "attempts": 86,
+          "missed_entries": 85,
+          "partial_entries": 0,
+          "delayed_exits": 0,
+          "unresolved_positions": 0,
+          "funding_crossings": 0,
+          "round_trips": 1,
+          "entry_notional_usd": 99.96175000000001,
+          "midpoint_move_usd": 0.21748999999998375,
+          "spread_cost_usd": 0.014339999999975817,
+          "gross_before_fees_usd": 0.20315000000000794,
+          "fees_usd": 0.0179748315,
+          "slippage_reserve_usd": 0.0099860175,
+          "net_usd": 0.17518915100000793,
+          "net_bps_per_entry_notional": 17.525618649134085,
+          "win_rate": 1.0,
+          "realized_drawdown_usd": 0.0,
+          "hold_ms_p50": 30535.0,
+          "complete": true,
+          "unknown_entry_attempts": 0,
+          "scoreable": true
+        },
+        "snapshots": {
+          "attempts": 86,
+          "missed_entries": 85,
+          "partial_entries": 0,
+          "delayed_exits": 0,
+          "unresolved_positions": 0,
+          "funding_crossings": 0,
+          "round_trips": 1,
+          "entry_notional_usd": 99.69582,
+          "midpoint_move_usd": 0.2082499999999925,
+          "spread_cost_usd": 0.023969999999991387,
+          "gross_before_fees_usd": 0.1842800000000011,
+          "fees_usd": 0.0179286624,
+          "slippage_reserve_usd": 0.009960367999999999,
+          "net_usd": 0.15639096960000112,
+          "net_bps_per_entry_notional": 15.68681310811237,
+          "win_rate": 1.0,
+          "realized_drawdown_usd": 0.0,
+          "hold_ms_p50": 30599.0,
+          "complete": true,
+          "unknown_entry_attempts": 0,
+          "scoreable": true
+        }
+      }
+    }
+  }
+}

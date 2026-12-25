@@ -1,0 +1,175 @@
+{
+  "measurement": "public_tsla_route",
+  "start_utc": "2026-12-25T21:49:23.484Z",
+  "spacing_ms": 500,
+  "clock": {
+    "before": {
+      "apple": {
+        "offset_ms": 144.864,
+        "uncertainty_ms": 11.747
+      },
+      "google": {
+        "offset_ms": 145.171,
+        "uncertainty_ms": 18.918
+      }
+    },
+    "after": {
+      "apple": {
+        "offset_ms": 145.458,
+        "uncertainty_ms": 12.115
+      },
+      "google": {
+        "offset_ms": 145.271,
+        "uncertainty_ms": 18.239
+      }
+    },
+    "offset_ms": 145.191,
+    "uncertainty_ms": 20.938
+  },
+  "samples": [
+    {
+      "binance_rtt_ms": 243.574,
+      "binance_age_ms": 119.789,
+      "hl_rtt_ms": 238.829,
+      "hl_book_age_ms": 501.511
+    },
+    {
+      "binance_rtt_ms": 242.31,
+      "binance_age_ms": 120.279,
+      "hl_rtt_ms": 238.031,
+      "hl_book_age_ms": 724.298
+    },
+    {
+      "binance_rtt_ms": 241.354,
+      "binance_age_ms": 119.763,
+      "hl_rtt_ms": 238.035,
+      "hl_book_age_ms": 397.658
+    },
+    {
+      "binance_rtt_ms": 254.585,
+      "binance_age_ms": 131.581,
+      "hl_rtt_ms": 237.576,
+      "hl_book_age_ms": 602.793
+    },
+    {
+      "binance_rtt_ms": 247.137,
+      "binance_age_ms": 119.858,
+      "hl_rtt_ms": 237.659,
+      "hl_book_age_ms": 815.644
+    },
+    {
+      "binance_rtt_ms": 253.06,
+      "binance_age_ms": 131.051,
+      "hl_rtt_ms": 238.498,
+      "hl_book_age_ms": 481.714
+    },
+    {
+      "binance_rtt_ms": 242.717,
+      "binance_age_ms": 120.133,
+      "hl_rtt_ms": 238.119,
+      "hl_book_age_ms": 692.876
+    },
+    {
+      "binance_rtt_ms": 242.982,
+      "binance_age_ms": 119.969,
+      "hl_rtt_ms": 237.978,
+      "hl_book_age_ms": 366.873
+    },
+    {
+      "binance_rtt_ms": 246.671,
+      "binance_age_ms": 119.978,
+      "hl_rtt_ms": 237.756,
+      "hl_book_age_ms": 520.453
+    },
+    {
+      "binance_rtt_ms": 241.436,
+      "binance_age_ms": 119.789,
+      "hl_rtt_ms": 241.387,
+      "hl_book_age_ms": 797.928
+    },
+    {
+      "binance_rtt_ms": 242.334,
+      "binance_age_ms": 119.581,
+      "hl_rtt_ms": 237.939,
+      "hl_book_age_ms": 453.426
+    },
+    {
+      "binance_rtt_ms": 243.424,
+      "binance_age_ms": 120.159,
+      "hl_rtt_ms": 237.639,
+      "hl_book_age_ms": 659.572
+    },
+    {
+      "binance_rtt_ms": 242.264,
+      "binance_age_ms": 119.549,
+      "hl_rtt_ms": 237.718,
+      "hl_book_age_ms": 354.212
+    },
+    {
+      "binance_rtt_ms": 251.847,
+      "binance_age_ms": 130.25,
+      "hl_rtt_ms": 237.402,
+      "hl_book_age_ms": 521.056
+    },
+    {
+      "binance_rtt_ms": 254.293,
+      "binance_age_ms": 131.658,
+      "hl_rtt_ms": 237.721,
+      "hl_book_age_ms": 734.264
+    },
+    {
+      "binance_rtt_ms": 241.115,
+      "binance_age_ms": 119.895,
+      "hl_rtt_ms": 240.768,
+      "hl_book_age_ms": 409.724
+    },
+    {
+      "binance_rtt_ms": 244.637,
+      "binance_age_ms": 119.834,
+      "hl_rtt_ms": 237.755,
+      "hl_book_age_ms": 613.138
+    },
+    {
+      "binance_rtt_ms": 242.028,
+      "binance_age_ms": 120.176,
+      "hl_rtt_ms": 238.604,
+      "hl_book_age_ms": 828.927
+    },
+    {
+      "binance_rtt_ms": 242.73,
+      "binance_age_ms": 120.141,
+      "hl_rtt_ms": 237.945,
+      "hl_book_age_ms": 481.525
+    },
+    {
+      "binance_rtt_ms": 243.568,
+      "binance_age_ms": 119.473,
+      "hl_rtt_ms": 237.641,
+      "hl_book_age_ms": 686.727
+    },
+    {
+      "binance_rtt_ms": 250.175,
+      "binance_age_ms": 127.908,
+      "hl_rtt_ms": 237.801,
+      "hl_book_age_ms": 354.715
+    },
+    {
+      "binance_rtt_ms": 241.231,
+      "binance_age_ms": 118.998,
+      "hl_rtt_ms": 237.655,
+      "hl_book_age_ms": 574.598
+    },
+    {
+      "binance_rtt_ms": 243.622,
+      "binance_age_ms": 120.836,
+      "hl_rtt_ms": 238.657,
+      "hl_book_age_ms": 763.045
+    },
+    {
+      "binance_rtt_ms": 243.796,
+      "binance_age_ms": 119.859,
+      "hl_rtt_ms": 239.692,
+      "hl_book_age_ms": 435.929
+    }
+  ]
+}
