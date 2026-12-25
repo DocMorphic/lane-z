@@ -88,3 +88,55 @@ def native_clock(root, day):
             clocks.append(times)
         hashes[path.name] = file_hash(path)
     return np.unique(np.concatenate(clocks)), hashes
+
+
+def supplemental_quotes(root, day, target):
+    """Use additional venue states only for execution. Never update the decision feed."""
+    from .tsla_cryptohft import HL, _hl_hour
+
+    first, _ = utc_bounds(day)
+    _, start, stop, _ = window_bounds(day, "regular")
+    parts, hashes = [], {}
+    for hour in range((start - first) // US_PER_HOUR, (stop - first) // US_PER_HOUR + 1):
+        path = root / HL / day / f"{hour:02d}" / f"xyz:{target}_orderbook.parquet"
+        quotes, _, _ = _hl_hour(path, target, first + hour * US_PER_HOUR, ceil_receipts=True)
+        parts.append(quotes)
+        hashes[path.relative_to(root).as_posix()] = file_hash(path)
+    q = np.concatenate(parts)
+    q = q[(q["venue"] >= start - 10_000_000) & (q["venue"] <= stop + 70_000_000)]
+    return q[np.argsort(q["venue"], kind="stable")], hashes
+
+
+def gap_times(info):
+    """Check that consecutive explorer heights bracket each flagged transport endpoint."""
+    start, end = utc_bounds(info["day"])
+    observed = {}
+    endpoints = set()
+    for pair in info["brackets"]:
+        at = pair["arrival_ms"]
+        before, after = pair["before"], pair["after"]
+        if (any(type(n) is not int or n <= 0 for n in
+                (at, before["height"], after["height"], before["blockTime"], after["blockTime"]))
+                or not start <= at * 1_000 < end
+                or after["height"] != before["height"] + 1
+                or not before["blockTime"] < at <= after["blockTime"] or at in endpoints):
+            raise ValueError("invalid or duplicate block bracket")
+        endpoints.add(at)
+        for block in (before, after):
+            if observed.setdefault(block["height"], block["blockTime"]) != block["blockTime"]:
+                raise ValueError("contradictory block time")
+    times = np.array([observed[h] for h in sorted(observed)], dtype=np.int64)
+    if not len(times) or (np.diff(times) < 0).any():
+        raise ValueError("empty or unordered block times")
+    return np.unique(times) * 1_000
+
+
+def supplement(data, clock, root, day, target, info):
+    if day != info["day"]:
+        raise ValueError("block evidence for a different date")
+    rows, states, prints, hashes = data
+    native, clock_hashes = clock
+    extra, sources = supplemental_quotes(root, day, target)
+    augmented = touch_states(states, extra)
+    combined = np.union1d(native, gap_times(info))
+    return (rows, augmented, prints, hashes), (combined, clock_hashes), sources

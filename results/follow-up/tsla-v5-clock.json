@@ -1,0 +1,63 @@
+{
+  "source": "https://rpc.hyperliquid.xyz/explorer",
+  "request_type": "blockDetails",
+  "day": "2026-12-01",
+  "description": "Adjacent public block heights for the five transport times with waits above 500 ms in the TSLA and NVDA replays.",
+  "brackets": [
+    {
+      "arrival_ms": 1796136421900,
+      "before": {
+        "height": 1241660816,
+        "blockTime": 1796136421870
+      },
+      "after": {
+        "height": 1241660817,
+        "blockTime": 1796136421935
+      }
+    },
+    {
+      "arrival_ms": 1796136422150,
+      "before": {
+        "height": 1241660819,
+        "blockTime": 1796136422106
+      },
+      "after": {
+        "height": 1241660820,
+        "blockTime": 1796136422152
+      }
+    },
+    {
+      "arrival_ms": 1796136422600,
+      "before": {
+        "height": 1241660826,
+        "blockTime": 1796136422574
+      },
+      "after": {
+        "height": 1241660827,
+        "blockTime": 1796136422653
+      }
+    },
+    {
+      "arrival_ms": 1796136422750,
+      "before": {
+        "height": 1241660828,
+        "blockTime": 1796136422715
+      },
+      "after": {
+        "height": 1241660829,
+        "blockTime": 1796136422779
+      }
+    },
+    {
+      "arrival_ms": 1796136422850,
+      "before": {
+        "height": 1241660830,
+        "blockTime": 1796136422843
+      },
+      "after": {
+        "height": 1241660831,
+        "blockTime": 1796136422913
+      }
+    }
+  ]
+}

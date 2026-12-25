@@ -20,7 +20,7 @@ from .tsla_robustness import CHECK_MS
 from .tsla_transfer import nvda_model
 from .tsla_v2 import TSLA_MODEL_SHA256
 from .tsla_v4 import EXEC, summary
-from .tsla_v5_data import EARLY, NEW_MARKETS, equity_day, native_clock
+from .tsla_v5_data import EARLY, NEW_MARKETS, equity_day, native_clock, supplement
 
 
 GROUPS = {"early": ("TSLA", EARLY), **{symbol.lower(): (symbol, TARDIS_CHECK)
@@ -46,12 +46,12 @@ class ObservedReplay(BlockReplay):
         return super().enter(index, side)
 
 
-def run_order(args, fixed_exit, blocks, wait_ms):
+def run_order(args, fixed_exit, blocks, wait_ms, *, block_replay=ObservedReplay):
     if wait_ms is None:
         replay = NominalReplay(*args)
         replay.fixed_exit = fixed_exit
     else:
-        replay = ObservedReplay(*args, blocks=blocks, fixed_exit=fixed_exit, max_wait_ms=wait_ms)
+        replay = block_replay(*args, blocks=blocks, fixed_exit=fixed_exit, max_wait_ms=wait_ms)
         replay.entry_waits = []
     sim, direction = replay.policy(args[2], guarded=False)
     result = sim.run(direction)
@@ -101,8 +101,15 @@ def replay_day(day, data, clock, reference):
     return daily, totals
 
 
-def study(root, clock_root, group):
+def study(root, clock_root, group, *, supplement_root=None):
     target, dates = GROUPS[group]
+    info = None
+    if supplement_root is not None:
+        raw_info = Path("results/follow-up/tsla-v5-clock.json").read_bytes()
+        info = json.loads(raw_info)
+        if info["day"] not in dates:
+            raise ValueError("supplemental check requires a shared date")
+        dates = (info["day"],)
     reference = digest = source = None
     if group != "early":
         source = "NVDA" if target == "NVDA" else SYMBOL
@@ -123,7 +130,13 @@ def study(root, clock_root, group):
     }
     outcomes = defaultdict(list)
     for day in dates:
-        daily, runs = replay_day(day, equity_day(root, day, target), native_clock(clock_root, day), reference)
+        data, clock = equity_day(root, day, target), native_clock(clock_root, day)
+        if info:
+            data, clock, sources = supplement(data, clock, supplement_root, day, target, info)
+            result["additional_execution_sha256"] = sources
+            result["block_evidence_sha256"] = hashlib.sha256(raw_info).hexdigest()
+        daily, runs = replay_day(day, data, clock, reference)
+        del data, clock
         result["by_day"][day] = daily
         for key, replay in runs.items():
             outcomes[key].append(replay)
@@ -137,9 +150,11 @@ def main():
     parser.add_argument("--group", choices=GROUPS, required=True)
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--clock-root", type=Path, required=True)
+    parser.add_argument("--supplement-root", type=Path,
+                        help="cross-check December 1 execution using CryptoHFTData and explorer block times")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    report = study(args.root, args.clock_root, args.group)
+    report = study(args.root, args.clock_root, args.group, supplement_root=args.supplement_root)
     args.output.parent.mkdir(exist_ok=True, parents=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)
