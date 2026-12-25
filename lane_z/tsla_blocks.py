@@ -34,6 +34,7 @@ class BlockReplay(LatencyReplay):
     """
 
     transport_ms = (500, 750)
+    skip_blocks = 0
 
     def __init__(self, day, books, signals, stop, flat_by, execution, states, prints, *,
                  blocks, fixed_exit=False, max_wait_ms=500):
@@ -72,9 +73,12 @@ class BlockReplay(LatencyReplay):
         DepthReplay.__init__(self, tape, execution, states, prints)
         self.valid &= self.block_known
 
+    def transport_us(self, sends):
+        return self.delay
+
     def _arrival(self, sends):
-        nominal = sends + self.delay
-        positions = np.searchsorted(self.blocks, nominal)
+        nominal = sends + self.transport_us(sends)
+        positions = np.searchsorted(self.blocks, nominal) + self.skip_blocks
         block = self.blocks[np.minimum(positions, len(self.blocks) - 1)]
         known = ((nominal >= self.blocks[0]) & (positions < len(self.blocks))
                  & (block <= nominal + self.max_wait))
@@ -84,7 +88,7 @@ class BlockReplay(LatencyReplay):
 
     def arrival_times(self, grid):
         times, self.block_known = self._arrival(grid)
-        self.wait_ms = np.where(self.block_known, (times - grid - self.delay) / US_PER_MS, np.nan)
+        self.wait_ms = np.where(self.block_known, (times - grid - self.transport_us(grid)) / US_PER_MS, np.nan)
         return times
 
     def _grid(self, decisions, target, sentinel):
