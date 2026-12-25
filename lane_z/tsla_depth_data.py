@@ -171,7 +171,8 @@ def _trades(path: Path, instrument: str) -> tuple[list[AggressiveTrade], dict]:
 
 def load_tape(root: Path, day: str, *, symbol="TSLA") -> tuple[list[DepthState], list[AggressiveTrade], dict]:
     """Return venue-time states and prints, preserving each local receipt time."""
-    if symbol not in EQUITY_TARGETS:
+    # V9 uses MU for transfer only. Leave the legacy cross-market samples fixed.
+    if symbol not in (*EQUITY_TARGETS, "MU"):
         raise ValueError("unsupported equity for the 0.001 lot grid")
     file_symbol = f"XYZ-{symbol}"
     instrument = f"XYZ:{symbol}"
