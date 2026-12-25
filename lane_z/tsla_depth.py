@@ -253,8 +253,8 @@ def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=(), leg
     return report
 
 
-def cryptohft_session(day, rows):
-    start, end = timestamp(day, 9, 35), timestamp(day, 15, 55)
+def cryptohft_session(day, rows, *, window=None):
+    start, end = window or (timestamp(day, 9, 35), timestamp(day, 15, 55))
     grid = np.arange(start, end + EXIT_BUFFER_MS * US_PER_MS, GRID_MS * US_PER_MS)
     observed = {symbol: local_features(Book.observed(quotes), grid) for symbol, quotes in rows.items()}
     local = features(observed[SYMBOL], observed["XYZ100"], [observed["AAPL"], observed["MSFT"]])

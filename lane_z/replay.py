@@ -1,6 +1,7 @@
 """Latency-aware paper IOC replay against sampled historical best quotes."""
 
 from dataclasses import dataclass
+from heapq import merge
 
 import numpy as np
 
@@ -200,35 +201,43 @@ class IocReplay:
             turnover * execution.slippage_bps / BPS,
         )
 
-    def run(self, direction):
-        result = ReplayResult([])
+    def _signals(self, direction):
         session = self.session
-        grid = session.grid
-        available_after = int(grid[0]) - GRID_MS * US_PER_MS
+        indices = np.flatnonzero((direction != 0) & session.can_signal & np.isfinite(session.features.mid))
+        for index in indices:
+            yield int(session.grid[index]), self, index, int(direction[index])
 
-        for index in np.flatnonzero((direction != 0) & session.can_signal):
-            if grid[index] < available_after or not np.isfinite(session.features.mid[index]):
-                continue
-            side = int(direction[index])
-            result.attempts += 1
-            available_after = self.arrival[index] + self.delay
-            result.unknown_entries += int(not self.valid[index])
-            requested, lots, entry_px = self.enter(index, side)
-            if not lots:
-                result.missed_entries += 1
-                continue
-            result.partial_entries += int(lots < requested)
+    def run(self, direction):
+        return run_interleaved([(self, direction)])
 
-            trade = self.close(index, side, lots, entry_px)
-            if trade is None:
-                result.unresolved_positions += 1
-                break
-            result.delayed_exits += int(trade.exit_time > self.arrival[self.exit_send_index(index, side)])
-            available_after = trade.exit_time + self.delay
-            if trade.entry_time // US_PER_HOUR != trade.exit_time // US_PER_HOUR:
-                result.funding_crossings += 1
-            result.trades.append(trade)
-        return result
+
+def run_interleaved(schedules):
+    """Merge staggered observations for one instrument into a single position."""
+    signals = (sim._signals(direction) for sim, direction in schedules)
+    result = ReplayResult([])
+    available_after = None
+    for decision, sim, index, side in merge(*signals, key=lambda row: row[0]):
+        if available_after is not None and decision < available_after:
+            continue
+        result.attempts += 1
+        available_after = sim.arrival[index] + sim.delay
+        result.unknown_entries += int(not sim.valid[index])
+        requested, lots, entry_px = sim.enter(index, side)
+        if not lots:
+            result.missed_entries += 1
+            continue
+        result.partial_entries += int(lots < requested)
+
+        trade = sim.close(index, side, lots, entry_px)
+        if trade is None:
+            result.unresolved_positions += 1
+            break
+        result.delayed_exits += int(trade.exit_time > sim.arrival[sim.exit_send_index(index, side)])
+        available_after = trade.exit_time + sim.delay
+        if trade.entry_time // US_PER_HOUR != trade.exit_time // US_PER_HOUR:
+            result.funding_crossings += 1
+        result.trades.append(trade)
+    return result
 
 
 def replay(session: Session, direction: np.ndarray, execution: Execution) -> ReplayResult:
