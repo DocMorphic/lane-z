@@ -5,6 +5,7 @@ import hashlib
 import json
 from collections import defaultdict
 from dataclasses import asdict, replace
+from datetime import date
 from pathlib import Path
 
 import numpy as np
@@ -12,7 +13,7 @@ import numpy as np
 from .data import BPS, US_PER_MS, Book
 from .tsla_arrival import event_priority_stress, stale_liquidity_stress
 from .tsla_cadence import DEVELOPMENT, FEED_STRESS_MS, ORDER_STRESS_MS, RECHECK, TARDIS_CHECK, tardis_inputs
-from .tsla_cryptohft import BN_SYMBOL, load_archive
+from .tsla_cryptohft import BN_SYMBOL, HL_SYMBOLS, load_archive
 from .tsla_events import polling_signals
 from .tsla_execution import EXECUTION, SYMBOL, execution_summary, published_model
 from .tsla_gate import AttemptReplay, evaluate, fit_gate, forecasts, predictors, sample
@@ -40,7 +41,7 @@ def load_day(root, provider, day, reference):
         delayed = rows[BN_SYMBOL].copy()
         delayed["receive"] += lag * US_PER_MS
         polls[lag] = polling_signals(day, {**rows, BN_SYMBOL: delayed}, reference, EXEC, *bounds(day, "regular")[:3])
-    return {key: rows[key] for key in (SYMBOL, BN_SYMBOL)}, states, prints, hashes, polls
+    return rows, states, prints, hashes, polls
 
 
 def summary(results):
@@ -121,7 +122,39 @@ def session(day, data, gate):
     return daily, outcomes, cohort
 
 
-def study(root, group, training=None):
+def session_dates(group, days):
+    """Keep archived study groups fixed. Later reports cover one selected week at a time."""
+    if group != "later":
+        if days:
+            raise ValueError("use --days only for the later group")
+        return GROUPS[group]
+    dates = [date.fromisoformat(d) for d in days]
+    if (not dates or dates != sorted(set(dates)) or dates[0] <= date.fromisoformat(HALF_DAY)
+            or any(d.weekday() >= 5 or d.isocalendar()[:2] != dates[0].isocalendar()[:2] for d in dates)):
+        raise ValueError("provide ordered, distinct weekdays from one later week after the last archive")
+    return tuple(d.isoformat() for d in dates)
+
+
+def coverage(day, rows):
+    """Flag slow or missing inputs on later archives before scoring any outcomes."""
+    _, start, stop, _ = bounds(day, "regular")
+    grid = np.arange(start, stop, EXEC.delay_ms * US_PER_MS)
+    stats = {}
+    for symbol in (*HL_SYMBOLS, BN_SYMBOL):
+        book = Book.observed(rows[symbol])
+        _, valid = book.asof(grid, EXEC.max_venue_age_ms * US_PER_MS)
+        arrivals = book.clock[(book.clock >= start) & (book.clock < stop)]
+        if len(arrivals) < 2:
+            raise ValueError(f"{day} {symbol}: missing regular-session quotes")
+        spacing = float(np.median(np.diff(arrivals)) / US_PER_MS)
+        if spacing > 2 * EXEC.delay_ms or valid.mean() < 0.9:
+            raise ValueError(f"{day} {symbol}: insufficient quote coverage for the 500 ms replay")
+        stats[symbol] = {"median_receipt_spacing_ms": spacing, "valid_fraction": float(valid.mean())}
+    return stats
+
+
+def study(root, group, training=None, *, days=()):
+    dates = session_dates(group, days)
     provider = "tardis" if group == "tardis" else "cryptohft"
     model = Path("results/tsla-execution-500ms.json").read_bytes()
     if hashlib.sha256(model).hexdigest() != TSLA_MODEL_SHA256:
@@ -131,6 +164,8 @@ def study(root, group, training=None):
         raise ValueError("provide a development report only for later CryptoHFTData groups")
     gate = None
     if training is not None:
+        if group == "later" and training != Path("results/follow-up/tsla-v4-development.json").read_bytes():
+            raise ValueError("use the archived V4 training report for later dates")
         source = json.loads(training)
         if (source["group"] != "development" or source["reference_sha256"] != TSLA_MODEL_SHA256
                 or tuple(source["gate"]["train_dates"]) != DEVELOPMENT):
@@ -145,15 +180,24 @@ def study(root, group, training=None):
         "summary": {}, "by_day": {},
     }
     cohort, aggregates = [], defaultdict(list)
-    for day in GROUPS[group]:
+    for day in dates:
         data = load_day(root, provider, day, reference)
+        quality = coverage(day, data[0]) if group == "later" else None
         daily, results, observations = session(day, data, gate)
+        if quality:
+            daily["coverage"] = quality
         del data
         report["by_day"][day] = daily
         cohort.append(observations)
         for key, result in results.items():
             aggregates[key].append(result)
     report["summary"] = {key: summary(results) for key, results in aggregates.items()}
+    if group == "later":
+        cash = EXEC.notional_usd * (1.04 ** (7 / 365) - 1)
+        report["cash_7d_usd"] = cash
+        report["excess_over_cash_7d_usd"] = {
+            k: v["net_usd"] - cash if v["scoreable"] else None for k, v in report["summary"].items()
+        }
     if group == "development":
         if not report["summary"]["v1"]["scoreable"]:
             raise ValueError("unscorable V1 training cohort")
@@ -167,11 +211,13 @@ def study(root, group, training=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, required=True)
-    parser.add_argument("--group", choices=GROUPS, required=True)
+    parser.add_argument("--group", choices=(*GROUPS, "later"), required=True)
+    parser.add_argument("--days", nargs="+", default=(), help="full-session ISO dates for one later week")
     parser.add_argument("--training", type=Path, help="frozen V4 development report")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    report = study(args.root, args.group, args.training.read_bytes() if args.training else None)
+    report = study(args.root, args.group, args.training.read_bytes() if args.training else None,
+                   days=args.days)
     args.output.parent.mkdir(exist_ok=True, parents=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

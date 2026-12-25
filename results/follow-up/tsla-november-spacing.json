@@ -1,0 +1,216 @@
+{
+  "source": "CryptoHFTData",
+  "symbol": "xyz:TSLA",
+  "timezone": "UTC",
+  "scope": "one hourly spacing probe per weekday plus holiday / transition probes; no trading results",
+  "rows": [
+    {
+      "file": "hyperliquid_futures/2026-11-02/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "e7312074eba379da151a0e79a1c9dbdcbb84acda47b86bed8e98f8ac01ab32f4",
+      "snapshot_count": 670,
+      "median_receipt_spacing_ms": 5382.459,
+      "median_venue_spacing_ms": 5400.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-03/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "52d43e7ff9e026296e3c558c54f4f8e0ce1ca4c99019ad6e4cad541f474cf2bf",
+      "snapshot_count": 670,
+      "median_receipt_spacing_ms": 5379.723,
+      "median_venue_spacing_ms": 5383.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-04/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "4df3bb53064ed565a01d7950d2a048d5c18c89072aeddcedaf3acc11665a0d4d",
+      "snapshot_count": 669,
+      "median_receipt_spacing_ms": 5370.5155,
+      "median_venue_spacing_ms": 5381.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-05/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "6df57484f4f9a9ae28724dd0e5c6f98a92d9a998cfce3eb7ada4bdb3f89813e1",
+      "snapshot_count": 670,
+      "median_receipt_spacing_ms": 5379.079,
+      "median_venue_spacing_ms": 5383.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-06/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "7908326625da60561243c158d40d0a338975c9d3f5e65b2be50e24f623981cdf",
+      "snapshot_count": 670,
+      "median_receipt_spacing_ms": 5359.775,
+      "median_venue_spacing_ms": 5374.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-09/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "2fe448cbe1998e60d118f784cbf9bdc8fb864b714dbb69bb99f42f08ef957521",
+      "snapshot_count": 670,
+      "median_receipt_spacing_ms": 5370.906,
+      "median_venue_spacing_ms": 5376.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-10/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "d8260b82372bd850ee0e9c020d63813861b90f5d9cb404418ad2b6d18b51da89",
+      "snapshot_count": 442,
+      "median_receipt_spacing_ms": 8145.245,
+      "median_venue_spacing_ms": 8123.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-11/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "ff8f418003db2a062b8cf3ee148edd220bfd5d001a71614f82a5aed39df2af79",
+      "snapshot_count": 440,
+      "median_receipt_spacing_ms": 8139.955,
+      "median_venue_spacing_ms": 8138.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-12/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "480447051032cef0eea73f6d78030c3b9ef67f415ad207a0f70713a83550691d",
+      "snapshot_count": 351,
+      "median_receipt_spacing_ms": 10268.092,
+      "median_venue_spacing_ms": 10268.5,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-13/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "8cc1b44021d3ca19c0e716acdb0e748c7d8ca70471c0eb3cd9e280dd72cfb78c",
+      "snapshot_count": 293,
+      "median_receipt_spacing_ms": 12360.568,
+      "median_venue_spacing_ms": 12367.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-16/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "ee5e71d07595b357f769cc3cb45b85a8ae74c7616399e974e2f973e017af661e",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12334.863,
+      "median_venue_spacing_ms": 12355.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-17/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "38b2971b59d447f78c784eb60ea2dd047ec766a2702d9f800362535153ae2fa7",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12365.721,
+      "median_venue_spacing_ms": 12378.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-18/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "c5d88b311cb23deac11314ba76c86b1d79647a5d87f1d950ba96dc650514973d",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12365.945,
+      "median_venue_spacing_ms": 12373.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-19/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "ff5c16973c38d86098c88dfd32f85d2f8c16d8ab2f4b5c4901022365276dc253",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12386.034,
+      "median_venue_spacing_ms": 12384.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-20/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "afda42aabf3b6ba156972124d5d551795b20cff5b7322388a02b6e3699d00d82",
+      "snapshot_count": 294,
+      "median_receipt_spacing_ms": 12337.315,
+      "median_venue_spacing_ms": 12358.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-23/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "b83cf4ff2f738f419590a1eeb2fc44b328756578b21270c7d74b3e1998a17db6",
+      "snapshot_count": 287,
+      "median_receipt_spacing_ms": 12408.341,
+      "median_venue_spacing_ms": 12372.5,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-24/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "ec59f8496d03c50251064a52fbb37a790a65dd9f51192b5fb2d74c9a87c12238",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12341.661,
+      "median_venue_spacing_ms": 12366.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-25/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "39fe557d82149d8c23a18ee80adc3c0a81a4c8fa2a2b8333747b7ef74aa0705c",
+      "snapshot_count": 293,
+      "median_receipt_spacing_ms": 12363.9365,
+      "median_venue_spacing_ms": 12380.5,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-26/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "0f18b9f6967a2471874431fd2b7831cbf7f71199ebe658a7c5ae85f7bb191179",
+      "snapshot_count": 291,
+      "median_receipt_spacing_ms": 12358.597,
+      "median_venue_spacing_ms": 12366.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-27/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "c04f710adfe14276f24aa8914a7392540713643a92c4e106f764e733e805ad83",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12358.735,
+      "median_venue_spacing_ms": 12366.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-27/15/xyz:TSLA_orderbook.parquet",
+      "sha256": "d866556deddb4f4e26c65caead15768085c07cb151d778ff9bcac71dd758b970",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12343.355,
+      "median_venue_spacing_ms": 12350.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-27/16/xyz:TSLA_orderbook.parquet",
+      "sha256": "74392a4f769ec2c5ff014bdd21155e5ede432586364ca85579c92190a6f0b388",
+      "snapshot_count": 291,
+      "median_receipt_spacing_ms": 12382.2475,
+      "median_venue_spacing_ms": 12382.5,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-27/17/xyz:TSLA_orderbook.parquet",
+      "sha256": "455e3d3e46f52a8f6a6ff8ec7003b259a7ade26f15eb2b54167703687125111f",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12369.893,
+      "median_venue_spacing_ms": 12376.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-28/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "ded11a8d2dceddf2a49a00a9814db350b70815b9eec4324129abadb61213de0e",
+      "snapshot_count": 292,
+      "median_receipt_spacing_ms": 12363.358,
+      "median_venue_spacing_ms": 12369.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-29/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "3c9ba105692994750ed9723c06a3d11de1ee91bcfb94cfd644a6ea8052f2041e",
+      "snapshot_count": 3937,
+      "median_receipt_spacing_ms": 554.027,
+      "median_venue_spacing_ms": 545.0,
+      "seeds_excluded": 1
+    },
+    {
+      "file": "hyperliquid_futures/2026-11-30/14/xyz:TSLA_orderbook.parquet",
+      "sha256": "8a6089166fe4df93d7d157ed05b1f1fb674e040aec9d4da4ae663f128e371cca",
+      "snapshot_count": 6360,
+      "median_receipt_spacing_ms": 538.567,
+      "median_venue_spacing_ms": 540.0,
+      "seeds_excluded": 1
+    }
+  ]
+}
