@@ -1,0 +1,318 @@
+{
+  "mode": "paper_only_post_decision_diagnostic",
+  "v9_sha256": "a1574259d9aef3a93a1bb9218cbb12f4eb470684f45744ac31b6c927b59980c6",
+  "summary": {
+    "250": {
+      "events": 7563,
+      "fills": 6036,
+      "outside_at_match": 1519,
+      "no_size": 8,
+      "unknown_at_send": 0,
+      "outside_at_send": 228,
+      "outside_at_both": 202,
+      "hit_screen_5s": {
+        "known": 6036,
+        "mean_bps": 0.1999882536059339
+      },
+      "miss_screen_5s": {
+        "known": 1527,
+        "mean_bps": 2.8060985171187713
+      },
+      "hit_vwap_5s": {
+        "known": 6036,
+        "mean_bps": -0.38401070570904966
+      },
+      "hit_screen_30s": {
+        "known": 6036,
+        "mean_bps": 0.266725467482899
+      },
+      "miss_screen_30s": {
+        "known": 1527,
+        "mean_bps": 2.8783785780739795
+      },
+      "hit_vwap_30s": {
+        "known": 6036,
+        "mean_bps": -0.31728782821174106
+      }
+    },
+    "500": {
+      "events": 7563,
+      "fills": 5808,
+      "outside_at_match": 1754,
+      "no_size": 1,
+      "unknown_at_send": 0,
+      "outside_at_send": 228,
+      "outside_at_both": 195,
+      "hit_screen_5s": {
+        "known": 5808,
+        "mean_bps": 0.045032132286185855
+      },
+      "miss_screen_5s": {
+        "known": 1755,
+        "mean_bps": 3.025914802219255
+      },
+      "hit_vwap_5s": {
+        "known": 5808,
+        "mean_bps": -0.5607752395796395
+      },
+      "hit_screen_30s": {
+        "known": 5808,
+        "mean_bps": 0.11124720620483705
+      },
+      "miss_screen_30s": {
+        "known": 1755,
+        "mean_bps": 3.0784632585812655
+      },
+      "hit_vwap_30s": {
+        "known": 5808,
+        "mean_bps": -0.4945708287798625
+      }
+    }
+  },
+  "by_day": {
+    "2026-09-01": {
+      "probes": {
+        "250": {
+          "events": 2126,
+          "fills": 1716,
+          "outside_at_match": 409,
+          "no_size": 1,
+          "unknown_at_send": 0,
+          "outside_at_send": 63,
+          "outside_at_both": 55,
+          "hit_screen_5s": {
+            "known": 1716,
+            "mean_bps": 0.17396529601977595
+          },
+          "miss_screen_5s": {
+            "known": 410,
+            "mean_bps": 2.618813714412486
+          },
+          "hit_vwap_5s": {
+            "known": 1716,
+            "mean_bps": -0.45374088903128634
+          },
+          "hit_screen_30s": {
+            "known": 1716,
+            "mean_bps": 0.412605403223028
+          },
+          "miss_screen_30s": {
+            "known": 410,
+            "mean_bps": 2.65611686472842
+          },
+          "hit_vwap_30s": {
+            "known": 1716,
+            "mean_bps": -0.21510422483985728
+          }
+        },
+        "500": {
+          "events": 2126,
+          "fills": 1633,
+          "outside_at_match": 493,
+          "no_size": 0,
+          "unknown_at_send": 0,
+          "outside_at_send": 63,
+          "outside_at_both": 53,
+          "hit_screen_5s": {
+            "known": 1633,
+            "mean_bps": -0.0061534445849295225
+          },
+          "miss_screen_5s": {
+            "known": 493,
+            "mean_bps": 2.7215721380142455
+          },
+          "hit_vwap_5s": {
+            "known": 1633,
+            "mean_bps": -0.667156968742405
+          },
+          "hit_screen_30s": {
+            "known": 1633,
+            "mean_bps": 0.32255596865711367
+          },
+          "miss_screen_30s": {
+            "known": 493,
+            "mean_bps": 2.5420699791010537
+          },
+          "hit_vwap_30s": {
+            "known": 1633,
+            "mean_bps": -0.3384472266472601
+          }
+        }
+      },
+      "submitted": {
+        "250": [],
+        "500": []
+      }
+    },
+    "2026-10-01": {
+      "probes": {
+        "250": {
+          "events": 2902,
+          "fills": 2420,
+          "outside_at_match": 481,
+          "no_size": 1,
+          "unknown_at_send": 0,
+          "outside_at_send": 49,
+          "outside_at_both": 44,
+          "hit_screen_5s": {
+            "known": 2420,
+            "mean_bps": 0.3549961376432145
+          },
+          "miss_screen_5s": {
+            "known": 482,
+            "mean_bps": 2.8534990857118667
+          },
+          "hit_vwap_5s": {
+            "known": 2420,
+            "mean_bps": -0.2633319708403657
+          },
+          "hit_screen_30s": {
+            "known": 2420,
+            "mean_bps": 0.24897943959829344
+          },
+          "miss_screen_30s": {
+            "known": 482,
+            "mean_bps": 2.9465778939074747
+          },
+          "hit_vwap_30s": {
+            "known": 2420,
+            "mean_bps": -0.369362602820248
+          }
+        },
+        "500": {
+          "events": 2902,
+          "fills": 2316,
+          "outside_at_match": 586,
+          "no_size": 0,
+          "unknown_at_send": 0,
+          "outside_at_send": 49,
+          "outside_at_both": 42,
+          "hit_screen_5s": {
+            "known": 2316,
+            "mean_bps": 0.19864935163945155
+          },
+          "miss_screen_5s": {
+            "known": 586,
+            "mean_bps": 3.139787437638775
+          },
+          "hit_vwap_5s": {
+            "known": 2316,
+            "mean_bps": -0.47009774407456056
+          },
+          "hit_screen_30s": {
+            "known": 2316,
+            "mean_bps": 0.07519990339554762
+          },
+          "miss_screen_30s": {
+            "known": 586,
+            "mean_bps": 3.1721172423457547
+          },
+          "hit_vwap_30s": {
+            "known": 2316,
+            "mean_bps": -0.593547351516926
+          }
+        }
+      },
+      "submitted": {
+        "250": [],
+        "500": []
+      }
+    },
+    "2026-12-01": {
+      "probes": {
+        "250": {
+          "events": 2535,
+          "fills": 1900,
+          "outside_at_match": 629,
+          "no_size": 6,
+          "unknown_at_send": 0,
+          "outside_at_send": 116,
+          "outside_at_both": 103,
+          "hit_screen_5s": {
+            "known": 1900,
+            "mean_bps": 0.026059998788895918
+          },
+          "miss_screen_5s": {
+            "known": 635,
+            "mean_bps": 2.8910429187687
+          },
+          "hit_vwap_5s": {
+            "known": 1900,
+            "mean_bps": -0.47473993928865865
+          },
+          "hit_screen_30s": {
+            "known": 1900,
+            "mean_bps": 0.15757568735168015
+          },
+          "miss_screen_30s": {
+            "known": 635,
+            "mean_bps": 2.970119101286475
+          },
+          "hit_vwap_30s": {
+            "known": 1900,
+            "mean_bps": -0.343248938124144
+          }
+        },
+        "500": {
+          "events": 2535,
+          "fills": 1859,
+          "outside_at_match": 675,
+          "no_size": 1,
+          "unknown_at_send": 0,
+          "outside_at_send": 116,
+          "outside_at_both": 100,
+          "hit_screen_5s": {
+            "known": 1859,
+            "mean_bps": -0.10138606727897388
+          },
+          "miss_screen_5s": {
+            "known": 676,
+            "mean_bps": 3.149156768339419
+          },
+          "hit_vwap_5s": {
+            "known": 1859,
+            "mean_bps": -0.5802952588733281
+          },
+          "hit_screen_30s": {
+            "known": 1859,
+            "mean_bps": -0.02946374364898411
+          },
+          "miss_screen_30s": {
+            "known": 676,
+            "mean_bps": 3.388464223518772
+          },
+          "hit_vwap_30s": {
+            "known": 1859,
+            "mean_bps": -0.5084063401426924
+          }
+        }
+      },
+      "submitted": {
+        "250": [
+          {
+            "decision": 1796136619100000,
+            "side": -1,
+            "forecast_5s_bps": 4.081741268402466,
+            "forecast_30s_bps": 3.709093339355001,
+            "filled": false,
+            "outside": true,
+            "visible": 418.87,
+            "limit": 418.786226,
+            "venue_at_send": 418.1,
+            "venue_at_match": 417.8,
+            "match": 1796136619369000,
+            "age_ms": 480.0,
+            "already_outside": true,
+            "unknown_at_send": false,
+            "approved": true,
+            "from_screen_5s": 20.77016735502646,
+            "from_fill_5s": null,
+            "from_screen_30s": 12.175615346049495,
+            "from_fill_30s": null
+          }
+        ],
+        "500": []
+      }
+    }
+  }
+}

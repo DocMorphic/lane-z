@@ -10,6 +10,7 @@ from .tsla_robustness import HOLD_MS
 from .tsla_v4 import EXEC
 from .tsla_v5 import WAIT_MS
 from .tsla_v7 import TracedSweep
+from .tsla_v8 import PathTiming
 
 
 RECOVERY_MS = 30_000
@@ -17,23 +18,28 @@ HEADROOM_MS = HOLD_MS + RECOVERY_MS + 2 * (EXEC.delay_ms + WAIT_MS)
 
 
 class V9Replay(TracedSweep):
-    """Use one fixed outbound latency and a 500 ms acknowledgment after matching.
+    """Use a 500 ms acknowledgment after matching at the modeled outbound delay.
 
     V1 and fade can use the same extended recovery budget and headroom.
     Disable recovery for the original ten-second exit retry schedule.
     """
 
     def __init__(self, day, books, signals, stop, flat_by, execution, states, prints, *,
-                 blocks, outbound_ms, skip_blocks=0, exit_rule="fade", recovery=True):
+                 blocks, outbound_ms=None, skip_blocks=0, exit_rule="fade", recovery=True, timing=None):
         if execution != EXEC:
             raise ValueError("use V1 execution costs, 30 s hold and 500 ms acknowledgment")
-        if not isinstance(outbound_ms, (int, np.integer)) or outbound_ms not in (250, 500):
-            raise ValueError("expected 250 or 500 ms outbound transport")
+        if timing is None:
+            if not isinstance(outbound_ms, (int, np.integer)) or outbound_ms not in (250, 500):
+                raise ValueError("expected 250 or 500 ms outbound transport")
+        elif (outbound_ms is not None or not isinstance(timing, PathTiming) or exit_rule != "v1"
+              or not np.all((timing.timings["half"] > 0) & (timing.timings["half"] <= EXEC.delay_ms * US_PER_MS))):
+            raise ValueError("the V8 route comparison requires V1 and the archived half round trip")
+        self.timing = timing
         if not isinstance(skip_blocks, (int, np.integer)) or skip_blocks not in (0, 1):
             raise ValueError("expected zero or one extra block")
         if exit_rule not in ("v1", "fade") or not isinstance(recovery, bool):
             raise ValueError("use v1 or fade and an explicit boolean recovery choice")
-        self.outbound_ms = int(outbound_ms)
+        self.outbound_ms = int(outbound_ms) if timing is None else None
         self.skip_blocks = int(skip_blocks)
         self.exit_rule = exit_rule
         self.recovery = recovery
@@ -51,6 +57,8 @@ class V9Replay(TracedSweep):
             self.selection &= allowed
 
     def transport_us(self, sends):
+        if self.timing is not None:
+            return self.timing.delay(sends, "half")
         return self.outbound_ms * US_PER_MS
 
     def _next(self, sends, matches, sent):
