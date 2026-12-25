@@ -16,7 +16,7 @@ from .replay import ENTRY_LIMIT_BPS, EXIT_LIMIT_BPS, price_limit, run_interleave
 from .tsla_arrival import EVENT_PRIORITY_MS, LIQUIDITY_AGE_MS, event_priority_stress, stale_liquidity_stress
 from .tsla_cryptohft import BN_SYMBOL, HL_SYMBOLS, load_archive
 from .tsla_depth import cryptohft_session, hold_comparison_mask
-from .tsla_depth_data import load_tape
+from .tsla_depth_data import EQUITY_TARGETS, load_tape
 from .tsla_execution import EXIT_RETRY_MS, REPLAY_FEATURES, check_quote_clocks, execution_summary, published_model
 from .tsla_robustness import CHECK_MS, HOLD_MS, ReversalExit, summarize_period
 
@@ -32,7 +32,7 @@ TARDIS_CHECK = ("2026-09-01", "2026-10-01", "2026-12-01")
 
 def tardis_inputs(root, day, *, target="TSLA"):
     """Validate all Tardis sources against the requested market before replay."""
-    if target not in ("TSLA", "NVDA"):
+    if target not in EQUITY_TARGETS:
         raise ValueError("unsupported Tardis replay target")
     rows, files = {}, []
     markets = [(target, HYPERLIQUID)]

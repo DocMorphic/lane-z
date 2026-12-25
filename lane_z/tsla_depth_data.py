@@ -13,6 +13,7 @@ from .data import DATA_ROOT, HYPERLIQUID
 
 
 LOTS_PER_UNIT = 1_000
+EQUITY_TARGETS = ("TSLA", "NVDA", "META", "AMZN", "GOOGL")
 CLOCK_FIELDS = ("exchange", "symbol", "timestamp", "local_timestamp")
 BOOK_FIELDS = ("is_snapshot", "side", "price", "amount")
 TRADE_FIELDS = ("id", "side", "price", "amount")
@@ -170,8 +171,8 @@ def _trades(path: Path, instrument: str) -> tuple[list[AggressiveTrade], dict]:
 
 def load_tape(root: Path, day: str, *, symbol="TSLA") -> tuple[list[DepthState], list[AggressiveTrade], dict]:
     """Return venue-time states and prints, preserving each local receipt time."""
-    if symbol not in ("TSLA", "NVDA"):
-        raise ValueError("only TSLA and NVDA are supported on the 0.001 lot grid")
+    if symbol not in EQUITY_TARGETS:
+        raise ValueError("unsupported equity for the 0.001 lot grid")
     file_symbol = f"XYZ-{symbol}"
     instrument = f"XYZ:{symbol}"
     day = date.fromisoformat(day).isoformat()

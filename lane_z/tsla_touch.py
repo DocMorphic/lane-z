@@ -8,7 +8,7 @@ from .tsla_depth_data import DepthState, LOTS_PER_UNIT
 
 
 def _check_price(price):
-    # For these two equity perps szDecimals=3. Hyperliquid accepts up to
+    # For the supported equity perps szDecimals=3. Hyperliquid accepts up to
     # five significant figures, three fractional digits, or any integer.
     decimals = 3 if price < 100 else 2 if price < 1_000 else 1 if price < 10_000 else 0
     if not isfinite(price) or price <= 0 or round(price, decimals) != price:
