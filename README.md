@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA paper update.** A correction removed stale prices from simulated fills. Across November 30 through December 11, the 30-second hold earned 0.07066 USDC after costs. Checking Binance once for a reversal after five seconds raised this to 0.22860 USDC on the same 14 fills. Both rules lost in the first week. [Corrected results and trade ledgers](docs/tsla-robustness.md)
+
 Every 250 ms, a ridge model estimates the move in the Hyperliquid midpoint after the simulated entry arrives. It combines the target's own book pressure, XYZ100 and peer moves, and, in the strongest version, the Binance perp's returns and short-term basis for the same stock. Its paper orders cross the book only when the forecast clears the observed spread, the fee reserve, and a slippage buffer. The Binance arm's reference policy uses a 5,000 ms hold and 250 ms execution delay per leg. It takes one position at a time per symbol.
 
 | Held-out experiment | Simulated round trips | Net P&L | Net bps on filled entry notional |

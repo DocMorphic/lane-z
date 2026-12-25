@@ -1,5 +1,7 @@
 # TSLA paper replay with depth and trades
 
+**Correction.** The historical tables below used exact-price debits. A buy that traded above an old ask could leave that cheaper ask available in the simulation. The same issue affected bids. The [corrected replay](tsla-robustness.md) removes levels traded through between snapshots. It supersedes the older estimates. The commands below use the legacy flag to reproduce the original calculations.
+
 The frozen TSLA model stayed flat on both historical holdout dates. The original, cost-matched midpoint signal completed ten paper round trips after adjusting displayed depth for trades observed before arrival. September lost approximately 0.1124 USDC and October gained approximately 0.1122 USDC. The combined result was effectively flat.
 
 ## Data and execution
@@ -56,9 +58,9 @@ The midpoint-only rule closed all positions with no funding crossings or unknown
 The reports list input hashes, clock diagnostics, and paper fills. For December 1, use the download loop below with the new date and fetch the five best-quote files listed under `quote_audit` in the December 1 ledger. For December 8 and 9, install `requirements-research.txt` and save the hourly CryptoHFTData Parquet files at the relative paths listed in that ledger.
 
 ```sh
-python -m lane_z.tsla_depth --quotes data/tardis --depth data/tsla-depth \
+python -m lane_z.tsla_depth --legacy-exact-prints --quotes data/tardis --depth data/tsla-depth \
   --fresh-30s 2026-12-01 --output data/tsla-fresh-30s-december-01.json
-python -m lane_z.tsla_depth --cryptohft data/tsla-fresh-cryptohft \
+python -m lane_z.tsla_depth --legacy-exact-prints --cryptohft data/tsla-fresh-cryptohft \
   --fresh-30s 2026-12-08 2026-12-09 --output data/tsla-fresh-30s-december-08-09.json
 ```
 
@@ -79,7 +81,7 @@ The expanded replay uses the same CryptoHFTData source as December 8 and 9. It a
 Gross profit was 0.40131 USDC. Modeled fees reduced it to 0.12403 USDC, and the 0.15404 USDC slippage reserve pushed the net below zero. Three sessions were profitable, two lost, and one had zero fills. Excluding the best session, the other five netted −0.13445 USDC. Including December 8 and 9 brings the same-archive results to +0.62156 USDC over 29 fills. The frozen fill-and-profit model stayed flat on the six added sessions. [Expanded replay and trade ledgers](../results/follow-up/tsla-depth-fresh-30s-cryptohft-expanded.json)
 
 ```sh
-python -m lane_z.tsla_depth --cryptohft data/tsla-fresh-cryptohft \
+python -m lane_z.tsla_depth --legacy-exact-prints --cryptohft data/tsla-fresh-cryptohft \
   --fresh-30s 2026-12-02 2026-12-03 2026-12-04 2026-12-07 2026-12-10 2026-12-11 \
   --output data/tsla-fresh-30s-december-expanded.json
 ```
@@ -97,8 +99,8 @@ for day in 2026-09-01 2026-10-01; do
       -o "data/tsla-depth/$day-XYZ-TSLA-$kind.csv.gz"
   done
 done
-python -m lane_z.tsla_depth --quotes data/tardis --depth data/tsla-depth \
+python -m lane_z.tsla_depth --legacy-exact-prints --quotes data/tardis --depth data/tsla-depth \
   --output data/tsla-depth-500ms-reproduction.json
-python -m lane_z.tsla_depth --quotes data/tardis --depth data/tsla-depth \
+python -m lane_z.tsla_depth --legacy-exact-prints --quotes data/tardis --depth data/tsla-depth \
   --compare-holds --output data/tsla-depth-hold-comparison-reproduction.json
 ```
