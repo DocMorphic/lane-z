@@ -1,0 +1,343 @@
+{
+  "mode": "paper_only_post_decision_diagnostic",
+  "symbol": "xyz:TSLA",
+  "v10_regular_sha256": "1444a3e3d7bcc6287f32a8a84f7b606b985cfa6b5cd5fb69d76087c1c8a135a5",
+  "original_runs_verified": true,
+  "clock": "placement_block_plus_seconds",
+  "max_age_ms": 2000,
+  "weighting": "one_per_accepted_entry",
+  "outbound_ms": [
+    250,
+    500
+  ],
+  "summary": {
+    "250": {
+      "filled": {
+        "orders": 40,
+        "partial": 9,
+        "fills_during_cancel": 15,
+        "1s": {
+          "priced": 40,
+          "unpriced": 0,
+          "first_fill_later": 14,
+          "mean_from_limit_bps": -0.7067041922861061,
+          "mean_from_placement_mid_bps": -1.4984521621513036
+        },
+        "5s": {
+          "priced": 40,
+          "unpriced": 0,
+          "first_fill_later": 0,
+          "mean_from_limit_bps": -1.346655388681478,
+          "mean_from_placement_mid_bps": -2.1383497815637695
+        }
+      },
+      "expired": {
+        "orders": 532,
+        "partial": 0,
+        "fills_during_cancel": 0,
+        "1s": {
+          "priced": 532,
+          "unpriced": 0,
+          "first_fill_later": 0,
+          "mean_from_limit_bps": 1.5290192739966415,
+          "mean_from_placement_mid_bps": 0.024674487135361925
+        },
+        "5s": {
+          "priced": 532,
+          "unpriced": 0,
+          "first_fill_later": 0,
+          "mean_from_limit_bps": 1.8424205346012843,
+          "mean_from_placement_mid_bps": 0.3381433386770501
+        }
+      }
+    },
+    "500": {
+      "filled": {
+        "orders": 45,
+        "partial": 9,
+        "fills_during_cancel": 18,
+        "1s": {
+          "priced": 45,
+          "unpriced": 0,
+          "first_fill_later": 16,
+          "mean_from_limit_bps": -0.7559336646195557,
+          "mean_from_placement_mid_bps": -1.6778099190860474
+        },
+        "5s": {
+          "priced": 45,
+          "unpriced": 0,
+          "first_fill_later": 0,
+          "mean_from_limit_bps": -0.7828294031797522,
+          "mean_from_placement_mid_bps": -1.7046542989414735
+        }
+      },
+      "expired": {
+        "orders": 482,
+        "partial": 0,
+        "fills_during_cancel": 0,
+        "1s": {
+          "priced": 482,
+          "unpriced": 0,
+          "first_fill_later": 0,
+          "mean_from_limit_bps": 1.6578391267253694,
+          "mean_from_placement_mid_bps": 0.026441080188806178
+        },
+        "5s": {
+          "priced": 482,
+          "unpriced": 0,
+          "first_fill_later": 0,
+          "mean_from_limit_bps": 1.866192053225157,
+          "mean_from_placement_mid_bps": 0.23488371193508203
+        }
+      }
+    }
+  },
+  "by_day": {
+    "2026-09-01": {
+      "250": {
+        "filled": {
+          "orders": 10,
+          "partial": 0,
+          "fills_during_cancel": 3,
+          "1s": {
+            "priced": 10,
+            "unpriced": 0,
+            "first_fill_later": 3,
+            "mean_from_limit_bps": 0.3774172739912096,
+            "mean_from_placement_mid_bps": -0.7688496289247615
+          },
+          "5s": {
+            "priced": 10,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": -0.4791572355000717,
+            "mean_from_placement_mid_bps": -1.6253601565484608
+          }
+        },
+        "expired": {
+          "orders": 127,
+          "partial": 0,
+          "fills_during_cancel": 0,
+          "1s": {
+            "priced": 127,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.3656431013095154,
+            "mean_from_placement_mid_bps": -0.12435172935462592
+          },
+          "5s": {
+            "priced": 127,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.3735069984376844,
+            "mean_from_placement_mid_bps": -0.11645985298525818
+          }
+        }
+      },
+      "500": {
+        "filled": {
+          "orders": 11,
+          "partial": 1,
+          "fills_during_cancel": 5,
+          "1s": {
+            "priced": 11,
+            "unpriced": 0,
+            "first_fill_later": 5,
+            "mean_from_limit_bps": 0.14241581821758134,
+            "mean_from_placement_mid_bps": -0.8883376604665568
+          },
+          "5s": {
+            "priced": 11,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": -0.7397760345759987,
+            "mean_from_placement_mid_bps": -1.77059262465665
+          }
+        },
+        "expired": {
+          "orders": 115,
+          "partial": 0,
+          "fills_during_cancel": 0,
+          "1s": {
+            "priced": 115,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.5544823820430225,
+            "mean_from_placement_mid_bps": -0.1202596694403407
+          },
+          "5s": {
+            "priced": 115,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.6831877712453878,
+            "mean_from_placement_mid_bps": 0.00849807450950897
+          }
+        }
+      }
+    },
+    "2026-10-01": {
+      "250": {
+        "filled": {
+          "orders": 2,
+          "partial": 0,
+          "fills_during_cancel": 2,
+          "1s": {
+            "priced": 2,
+            "unpriced": 0,
+            "first_fill_later": 1,
+            "mean_from_limit_bps": -0.9848521557759282,
+            "mean_from_placement_mid_bps": -1.1253574193481608
+          },
+          "5s": {
+            "priced": 2,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 0.42035878857205056,
+            "mean_from_placement_mid_bps": 0.27983377873574966
+          }
+        },
+        "expired": {
+          "orders": 72,
+          "partial": 0,
+          "fills_during_cancel": 0,
+          "1s": {
+            "priced": 72,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.7246889071228602,
+            "mean_from_placement_mid_bps": 0.0036785292586068627
+          },
+          "5s": {
+            "priced": 72,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.8578207257388988,
+            "mean_from_placement_mid_bps": 0.13699783399772256
+          }
+        }
+      },
+      "500": {
+        "filled": {
+          "orders": 3,
+          "partial": 0,
+          "fills_during_cancel": 1,
+          "1s": {
+            "priced": 3,
+            "unpriced": 0,
+            "first_fill_later": 1,
+            "mean_from_limit_bps": -0.18638422903949348,
+            "mean_from_placement_mid_bps": -0.23302058136424422
+          },
+          "5s": {
+            "priced": 3,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.6298539919993675,
+            "mean_from_placement_mid_bps": 1.5832287267958378
+          }
+        },
+        "expired": {
+          "orders": 67,
+          "partial": 0,
+          "fills_during_cancel": 0,
+          "1s": {
+            "priced": 67,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.9373764854623725,
+            "mean_from_placement_mid_bps": 0.05455079130759969
+          },
+          "5s": {
+            "priced": 67,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 2.1407649237461457,
+            "mean_from_placement_mid_bps": 0.2581153746299281
+          }
+        }
+      }
+    },
+    "2026-12-01": {
+      "250": {
+        "filled": {
+          "orders": 28,
+          "partial": 9,
+          "fills_during_cancel": 10,
+          "1s": {
+            "priced": 28,
+            "unpriced": 0,
+            "first_fill_later": 10,
+            "mean_from_limit_bps": -1.074022718564446,
+            "mean_from_placement_mid_bps": -1.785674119932436
+          },
+          "5s": {
+            "priced": 28,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": -1.7826914560500895,
+            "mean_from_placement_mid_bps": -2.4942877590906316
+          }
+        },
+        "expired": {
+          "orders": 333,
+          "partial": 0,
+          "fills_during_cancel": 0,
+          "1s": {
+            "priced": 333,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.5490209567178943,
+            "mean_from_placement_mid_bps": 0.08604997801030133
+          },
+          "5s": {
+            "priced": 333,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 2.017925655715005,
+            "mean_from_placement_mid_bps": 0.5550114518242715
+          }
+        }
+      },
+      "500": {
+        "filled": {
+          "orders": 31,
+          "partial": 8,
+          "fills_during_cancel": 12,
+          "1s": {
+            "priced": 31,
+            "unpriced": 0,
+            "first_fill_later": 10,
+            "mean_from_limit_bps": -1.129820523263062,
+            "mean_from_placement_mid_bps": -2.0977635596660407
+          },
+          "5s": {
+            "priced": 31,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": -1.0315918947984184,
+            "mean_from_placement_mid_bps": -1.9994390568235698
+          }
+        },
+        "expired": {
+          "orders": 300,
+          "partial": 0,
+          "fills_during_cancel": 0,
+          "1s": {
+            "priced": 300,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.635029202069005,
+            "mean_from_placement_mid_bps": 0.0763985320634486
+          },
+          "5s": {
+            "priced": 300,
+            "unpriced": 0,
+            "first_fill_later": 0,
+            "mean_from_limit_bps": 1.8750224202343808,
+            "mean_from_placement_mid_bps": 0.31647646827970277
+          }
+        }
+      }
+    }
+  }
+}
