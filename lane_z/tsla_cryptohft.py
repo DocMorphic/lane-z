@@ -57,13 +57,20 @@ def _source(root, path):
             "url": "https://api.cryptohftdata.com/v1/download?file=" + quote(name, safe="/")}
 
 
-def _clock(received_ns, venue_ms, start, name):
+def _receipt_us(received_ns, ceil_receipts):
+    # A decision exactly on the microsecond must not see a later message.
+    return (received_ns + (999 if ceil_receipts else 0)) // 1_000
+
+
+def _clock(received_ns, venue_ms, start, name, *, ceil_receipts=False):
     if received_ns is None or venue_ms is None:
         raise ValueError(f"{name}: missing archive timestamp")
-    received, venue = received_ns // 1_000, venue_ms * US_PER_MS
-    if not start <= received < start + US_PER_HOUR or not 0 < venue <= received:
+    venue = venue_ms * US_PER_MS
+    # Check the raw tape first. Rounding can move the last receipt into the
+    # next hour or hide an exchange timestamp just after the actual receipt.
+    if not start * 1_000 <= received_ns < (start + US_PER_HOUR) * 1_000 or not 0 < venue * 1_000 <= received_ns:
         raise ValueError(f"{name}: quote or trade outside the archive clock bounds")
-    return venue, received
+    return venue, _receipt_us(received_ns, ceil_receipts)
 
 
 def _price_quantity(raw_price, raw_quantity, path):
@@ -81,14 +88,15 @@ def _lots(quantity, path):
     return lots
 
 
-def _hl_hour(path, symbol, start):
+def _hl_hour(path, symbol, start, *, ceil_receipts=False):
     reader = _parquet(path, f"xyz:{symbol}")
     observations, states = [], []
     previous_receipt = previous_venue = 0
     receipt_reversals = venue_reversals = seeds = empty_messages = 0
     rows = _rows(reader, DEPTH_COLUMNS)
     for (received_ns, event, transaction, kind, _, _), group in groupby(rows, lambda row: row[:6]):
-        venue, received = _clock(received_ns, event if transaction is None else transaction, start, path.name)
+        venue, received = _clock(received_ns, event if transaction is None else transaction, start, path.name,
+                                 ceil_receipts=ceil_receipts)
         receipt_reversals += received_ns < previous_receipt
         venue_reversals += venue < previous_venue
         previous_receipt, previous_venue = received_ns, venue
@@ -139,7 +147,7 @@ def _hl_hour(path, symbol, start):
     return np.array(observations, dtype=QUOTE_DTYPE), states, audit
 
 
-def _binance_hour(path, start):
+def _binance_hour(path, start, *, ceil_receipts=False):
     reader = _parquet(path, BN_SYMBOL)
     observations = []
     previous_receipt = 0
@@ -149,7 +157,8 @@ def _binance_hour(path, start):
              "seed_snapshots_removed": 0, "pre_bridge_updates_discarded": 0, "sequence_bridges": 0}
     rows = _rows(reader, BINANCE_COLUMNS)
     for (received_ns, event, transaction, kind, first, final, previous), group in groupby(rows, lambda row: row[:7]):
-        venue, received = _clock(received_ns, event if transaction is None else transaction, start, path.name)
+        venue, received = _clock(received_ns, event if transaction is None else transaction, start, path.name,
+                                 ceil_receipts=ceil_receipts)
         buffered = received_ns < previous_receipt and kind == "update" and bridge_pending
         if (received_ns < previous_receipt and not buffered) or final is None or final <= 0:
             raise ValueError(f"{path.name}: invalid Binance receipt clock or update ID")
@@ -171,7 +180,7 @@ def _binance_hour(path, start):
                 # The stream update was buffered before the REST snapshot.
                 # Its reconstructed quote is only available after both arrive.
                 audit["buffered_bridge_updates"] = audit.get("buffered_bridge_updates", 0) + 1
-                received = previous_receipt // 1_000
+                received = _receipt_us(previous_receipt, ceil_receipts)
             bridge_pending = False
             audit["sequence_bridges"] += 1
         elif previous != last_id or final <= last_id:
@@ -197,11 +206,11 @@ def _binance_hour(path, start):
     return quotes, audit
 
 
-def _trade_hour(path, start, prints):
+def _trade_hour(path, start, prints, *, ceil_receipts=False):
     reader = _parquet(path, "xyz:TSLA")
     duplicate_count = 0
     for received_ns, venue_ms, identifier, raw_price, raw_size, buyer_maker in _rows(reader, TRADE_COLUMNS):
-        venue, received = _clock(received_ns, venue_ms, start, path.name)
+        venue, received = _clock(received_ns, venue_ms, start, path.name, ceil_receipts=ceil_receipts)
         price, size = _price_quantity(raw_price, raw_size, path)
         if identifier is None or identifier <= 0 or not isinstance(buyer_maker, bool):
             raise ValueError(f"{path.name}: invalid trade ID or aggressor side")
@@ -234,8 +243,12 @@ def _quote_audit(quotes):
     }
 
 
-def load_archive(root: Path, day: str, *, opening_only=False):
-    """Load complete session hours or just the hour containing the US equity open."""
+def load_archive(root: Path, day: str, *, opening_only=False, ceil_receipts=False):
+    """Load the complete session or only the hour containing the US equity open.
+
+    Set ceil_receipts=True for the first microsecond at which each message
+    was available. The default retains V1–V3's historical timestamp flooring.
+    """
     root = Path(root)
     day = date.fromisoformat(day).isoformat()
     start_utc = int(datetime.fromisoformat(day).replace(tzinfo=UTC).timestamp()) * 1_000_000
@@ -257,13 +270,13 @@ def load_archive(root: Path, day: str, *, opening_only=False):
     states, prints, files = [], {}, []
     for start, exchange, symbol, kind, path in jobs:
         if kind == "trades":
-            detail = _trade_hour(path, start, prints)
+            detail = _trade_hour(path, start, prints, ceil_receipts=ceil_receipts)
         elif exchange == BN:
-            quotes, detail = _binance_hour(path, start)
+            quotes, detail = _binance_hour(path, start, ceil_receipts=ceil_receipts)
             quote_parts[symbol].append(quotes)
         else:
             key = symbol.removeprefix("xyz:")
-            quotes, hourly_states, detail = _hl_hour(path, key, start)
+            quotes, hourly_states, detail = _hl_hour(path, key, start, ceil_receipts=ceil_receipts)
             quote_parts[key].append(quotes)
             states.extend(hourly_states)
         files.append({**_source(root, path), **detail})
@@ -278,6 +291,7 @@ def load_archive(root: Path, day: str, *, opening_only=False):
     trades = sorted(prints.values(), key=lambda trade: (trade.venue, trade.receipt))
     audit = {
         "day": day, "source": "CryptoHFTData public hourly Parquet",
+        **({"receipt_rounding": "ceil_us"} if ceil_receipts else {}),
         "hours_utc": list(hours), "files": files,
         "quote_coverage": {symbol: _quote_audit(rows) for symbol, rows in quotes.items()},
         "tsla_depth_snapshots": len(states), "tsla_unique_aggressor_prints": len(trades),
