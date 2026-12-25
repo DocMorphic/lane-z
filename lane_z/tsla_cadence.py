@@ -3,15 +3,16 @@
 import argparse
 import hashlib
 import json
+from copy import copy
 from dataclasses import asdict, replace
 from datetime import date
 from pathlib import Path
 
 import numpy as np
 
-from .data import BINANCE, HYPERLIQUID, US_PER_MS, quote_audit, read_quotes, sample_path, timestamp
+from .data import BINANCE, HYPERLIQUID, US_PER_MS, Book, quote_audit, read_quotes, sample_path, timestamp
 from .model import GRID_MS
-from .replay import ENTRY_LIMIT_BPS, EXIT_LIMIT_BPS, run_interleaved, sides
+from .replay import ENTRY_LIMIT_BPS, EXIT_LIMIT_BPS, price_limit, run_interleaved, sides
 from .tsla_cryptohft import BN_SYMBOL, HL_SYMBOLS, load_archive
 from .tsla_depth import cryptohft_session, hold_comparison_mask
 from .tsla_depth_data import load_tape
@@ -22,6 +23,7 @@ from .tsla_robustness import CHECK_MS, HOLD_MS, ReversalExit, summarize_period
 CADENCE_MS = 50
 FEED_STRESS_MS = 125
 ORDER_STRESS_MS = 750
+LEADER_AGE_MS = 250
 DEVELOPMENT = ("2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04")
 RECHECK = ("2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11")
 TARDIS_CHECK = ("2026-09-01", "2026-10-01", "2026-12-01")
@@ -87,13 +89,27 @@ def development_signals(session, forecast, execution):
     return {"basis": first(gap), "momentum": first(np.where(aligned, sign, 0))}
 
 
+def competing_prints_first(sim, print_times):
+    """Stress only. Give trades in the next 50 ms priority over our paper order.
+
+    This changes execution depth on both legs. It never credits newer displayed
+    liquidity or changes receipt-time features, order limits or the strategy.
+    """
+    stressed = copy(sim)
+    stressed.print_end = np.searchsorted(print_times, sim.arrival + CADENCE_MS * US_PER_MS, side="right")
+    return stressed
+
+
 def compare(day, rows, states, prints, reference, execution, window, *, screen=False, feed_delay_ms=0):
     warmup, _, stop, _ = window_bounds(day, window)
     if feed_delay_ms:
         delayed = rows[BN_SYMBOL].copy()
         delayed["receive"] += feed_delay_ms * US_PER_MS
         rows = {**rows, BN_SYMBOL: delayed}
-    schedules, results = [], {}
+    schedules, guarded, stressed, results = [], [], [], {}
+    leader = Book.observed(rows[BN_SYMBOL])
+    print_times = np.array([trade.venue for trade in prints], dtype=np.int64)
+    audit_arrival = not feed_delay_ms and execution.delay_ms == 500 and window != "close"
     for offset in range(0, GRID_MS, CADENCE_MS):
         # Each phase looks back on the training grid. Interleaving the raw
         # features first would accidentally shrink 5-second returns to 1 second.
@@ -104,16 +120,46 @@ def compare(day, rows, states, prints, reference, execution, window, *, screen=F
         sim = ReversalExit(session, execution, states, prints)
         signals = np.where(allowed, direction, 0)
         schedules.append((sim, signals))
+        if window != "close":
+            _, timely = leader.asof(session.grid, LEADER_AGE_MS * US_PER_MS)
+            guarded.append((sim, np.where(timely, signals, 0)))
+        if audit_arrival:
+            stressed.append((competing_prints_first(sim, print_times), signals))
         if offset == 0:
             results["250ms"] = sim.run(signals)
             if screen:
                 for name, trial in development_signals(session, forecast, execution).items():
                     results[name] = sim.run(np.where(allowed, trial, 0))
     results["50ms"] = run_interleaved(schedules)
+    if guarded:
+        results["50ms_age_guard"] = run_interleaved(guarded)
+    if stressed:
+        results["50ms_competing_trades"] = run_interleaved(stressed)
     return results
 
 
-def ledger(result, clocks):
+def next_snapshot(trade, states, index, observed, order):
+    """Ex-post data-quality check only. Never feed this back into a signal or fill."""
+    if index == len(states):
+        return None
+    state = states[index]
+    lag = state.venue - trade.entry_time
+    if lag > order.max_venue_age_ms * US_PER_MS or not state.asks or not state.bids:
+        return None
+    quote, valid = observed.asof(np.array([trade.decision]), order.max_venue_age_ms * US_PER_MS)
+    if not valid[0]:
+        raise ValueError("entry missing its decision quote")
+    reference = quote["ask" if trade.side > 0 else "bid"][0]
+    limit = price_limit(reference, trade.side, ENTRY_LIMIT_BPS)
+    levels = state.asks if trade.side > 0 else state.bids
+    lots = sum(size for price, size in levels if trade.side * (price - limit) <= 0)
+    return {
+        "lag_ms": lag / US_PER_MS,
+        "enough_size_within_original_limit": lots >= round(trade.size / order.lot_size),
+    }
+
+
+def ledger(result, clocks, states, observed, order):
     entries = []
     for trade in result.trades:
         index = np.searchsorted(clocks, trade.entry_time, side="right") - 1
@@ -122,8 +168,23 @@ def ledger(result, clocks):
         entries.append({
             **asdict(trade), "net_usd": trade.net_usd,
             "book_age_at_entry_ms": (trade.entry_time - int(clocks[index])) / US_PER_MS,
+            "next_snapshot_diagnostic": next_snapshot(trade, states, index + 1, observed, order),
         })
     return {**execution_summary([result]), "trades": entries}
+
+
+def sample_label(source, days):
+    if source == "tardis" and tuple(days) == TARDIS_CHECK:
+        return "secondary_source"
+    if source == "cryptohft":
+        if tuple(days) == DEVELOPMENT:
+            return "development"
+        if tuple(days) == RECHECK:
+            return "reused_second_week"
+        if tuple(days) == ("2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17",
+                           "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"):
+            return "excluded_date_mismatch_diagnostic"
+    return "custom_replay"
 
 
 def study(root, raw_model, source, days):
@@ -137,6 +198,7 @@ def study(root, raw_model, source, days):
     for day in days:
         rows, states, prints, audit = loader(root, day)
         clocks = np.array([s.venue for s in states], dtype=np.int64)
+        observed = Book.observed(rows["TSLA"])
         screen = source == "cryptohft" and day in DEVELOPMENT
         daily = {"sha256": {f["file"]: f["sha256"] for f in audit["files"]}, "scenarios": {}}
         scenarios = [("regular", "regular", execution, 0)]
@@ -145,27 +207,33 @@ def study(root, raw_model, source, days):
                 ("feed_lag", "regular", execution, FEED_STRESS_MS),
                 ("slower_orders", "regular", replace(execution, delay_ms=ORDER_STRESS_MS), 0),
                 ("open", "open", execution, 0), ("close", "close", execution, 0),
+                ("open_feed_lag", "open", execution, FEED_STRESS_MS),
+                ("open_slower_orders", "open", replace(execution, delay_ms=ORDER_STRESS_MS), 0),
             ]
+        else:
+            scenarios.append(("open", "open", execution, 0))
         for name, window, order, lag in scenarios:
             runs = compare(day, rows, states, prints, reference, order, window,
                            screen=screen and name == "regular", feed_delay_ms=lag)
             scenarios_out = {}
             for key, result in runs.items():
-                group = name if key in ("250ms", "50ms") else "development_only"
+                group = "development_only" if key in ("basis", "momentum") else name
                 totals.setdefault(group, {}).setdefault(key, []).append(result)
                 if group == "development_only":
                     scenarios_out[key] = execution_summary([result])
                 else:
-                    scenarios_out[key] = ledger(result, clocks)
+                    scenarios_out[key] = ledger(result, clocks, states, observed, order)
             daily["scenarios"][name] = scenarios_out
         by_day[day] = daily
     return {
         "mode": "paper_only_archive_replay", "source": source, "symbol": "xyz:TSLA",
+        "sample": sample_label(source, days),
         "model_sha256": hashlib.sha256(raw_model).hexdigest(),
         "execution": asdict(execution), "feature_step_ms": GRID_MS, "decision_step_ms": CADENCE_MS,
         "entry_limit_bps": ENTRY_LIMIT_BPS, "exit_limit_bps": EXIT_LIMIT_BPS, "exit_retry_ms": EXIT_RETRY_MS,
         "reversal_check_ms_after_fill": CHECK_MS, "extra_binance_feed_delay_ms": FEED_STRESS_MS,
         "slower_order_delay_ms": ORDER_STRESS_MS,
+        "exploratory_checks": {"max_binance_age_ms": LEADER_AGE_MS, "competing_prints_ms": CADENCE_MS},
         "summary": {name: {rule: summarize_period(results, execution) for rule, results in rules.items()}
                     for name, rules in totals.items()},
         "by_day": by_day,
