@@ -17,7 +17,7 @@ We [froze the implementation and V4 coefficients](https://github.com/DocMorphic/
 
 For scale, 100 USDC at 4% annual compound growth earns 0.07525 over seven calendar days and 0.10751 over ten. All three cleared the first comparison on December 7–11 and missed the second on December 14–23. The order budget is a comparison amount. These numbers do not estimate an annualized portfolio return.
 
-On [three separate Tardis sessions](../results/follow-up/tsla-v4-tardis.json) with [best-price updates between snapshots](tsla-open.md), V1 earned +0.31299 on ten fills. Passive entry lost 0.03587 on one. September 1, October 1 and December 1 precede the end of V4 training, so the model was excluded. December 1 also appears in the main archive. We keep the feeds separate.
+On [three separate Tardis sessions](../results/follow-up/tsla-v4-tardis.json) with [best-price updates between snapshots](tsla-open.md), V1 earned +0.31299 on ten fills. The subsequent [V5 block and quote check](tsla-v5.md) reduced those ten to two for +0.20868. Passive entry lost 0.03587 on one. September 1, October 1 and December 1 precede the end of V4 training, so the model was excluded. December 1 also appears in the main archive. We keep the feeds separate.
 
 ### How fragile were the five-session gains?
 

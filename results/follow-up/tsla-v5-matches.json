@@ -1,0 +1,61 @@
+{
+  "source": "https://rpc.hyperliquid.xyz/explorer",
+  "request_type": "blockDetails",
+  "description": "Post-replay times for both legs of every V1 TSLA fill after the December execution check.",
+  "sessions": {
+    "2026-10-01": {
+      "day": "2026-10-01",
+      "brackets": [
+        {
+          "arrival_ms": 1790862312800,
+          "before": {
+            "height": 1167864744,
+            "blockTime": 1790862312753
+          },
+          "after": {
+            "height": 1167864745,
+            "blockTime": 1790862312811
+          }
+        },
+        {
+          "arrival_ms": 1790862318311,
+          "before": {
+            "height": 1167864820,
+            "blockTime": 1790862318242
+          },
+          "after": {
+            "height": 1167864821,
+            "blockTime": 1790862318324
+          }
+        }
+      ]
+    },
+    "2026-12-01": {
+      "day": "2026-12-01",
+      "brackets": [
+        {
+          "arrival_ms": 1796135849150,
+          "before": {
+            "height": 1241652700,
+            "blockTime": 1796135849125
+          },
+          "after": {
+            "height": 1241652701,
+            "blockTime": 1796135849213
+          }
+        },
+        {
+          "arrival_ms": 1796135879713,
+          "before": {
+            "height": 1241653128,
+            "blockTime": 1796135879666
+          },
+          "after": {
+            "height": 1241653129,
+            "blockTime": 1796135879748
+          }
+        }
+      ]
+    }
+  }
+}

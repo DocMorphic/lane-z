@@ -3,9 +3,10 @@
 import hashlib
 import json
 import unittest
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from lane_z.data import US_PER_HOUR
+from lane_z.replay import ENTRY_LIMIT_BPS, EXIT_LIMIT_BPS
 from lane_z.tsla_execution import execution_summary
 from lane_z.tsla_v4 import summary
 from lane_z.tsla_v5 import GROUPS
@@ -130,6 +131,57 @@ class ArchivedBlockTests(unittest.TestCase):
         checked["by_day"]["2026-12-01"]["signals"]["0"]["v1"] += 1
         with self.assertRaises(ValueError):
             compare(original, checked, raw)
+
+    def test_trace_accounts_for_every_original_fill_and_block_attempt(self):
+        audit = published("audit")
+        original = published("tsla")
+        self.assertEqual(audit["block"], dict(comparison(REPORTS))["TSLA"]["v1"]["block"])
+        self.assertEqual(sum(audit["attempt_outcomes"].values()), audit["block"]["attempts"])
+        self.assertEqual(audit["attempt_outcomes"]["fill"], audit["block"]["round_trips"])
+        trades = [t for daily in original["by_day"].values()
+                  for t in daily["runs"]["v1"]["nominal"]["trades"]]
+        self.assertEqual([(t["decision"], t["net_usd"]) for t in trades],
+                         [(t["decision"], t["original_net_usd"]) for t in audit["original_fills"]])
+        self.assertEqual(Counter(t["outcome"] for t in audit["original_fills"]), audit["original_fill_outcomes"])
+        for t in audit["original_fills"]:
+            if t["outcome"] == "outside_limit":
+                self.assertGreater(t["touch_move_bps"], ENTRY_LIMIT_BPS)
+            elif t["outcome"] == "fill":
+                self.assertLessEqual(t["touch_move_bps"], ENTRY_LIMIT_BPS)
+
+    def test_all_surviving_fill_times_are_bracketed_by_explorer_heights(self):
+        matches = published("matches")["sessions"]
+        days = {**published("tsla")["by_day"], **published("tsla-check")["by_day"]}
+        for day, obs in days.items():
+            trades = obs["runs"]["v1"]["block"]["trades"]
+            if not trades:
+                self.assertNotIn(day, matches)
+                continue
+            self.assertEqual(day, matches[day]["day"])
+            self.assertEqual(len(gap_times(matches[day])), 4 * len(trades))
+            brackets = matches[day]["brackets"]
+            for t, entry, exit_order in zip(trades, brackets[::2], brackets[1::2], strict=True):
+                self.assertEqual(entry["arrival_ms"] * 1000, t["decision"] + 500_000)
+                self.assertEqual(entry["after"]["blockTime"] * 1000, t["entry_time"])
+                self.assertIn(exit_order["arrival_ms"] * 1000 - t["entry_time"], (5_500_000, 30_500_000))
+                self.assertEqual(exit_order["after"]["blockTime"] * 1000, t["exit_time"])
+
+    def test_single_wider_limit_replays_the_same_signals_and_costs(self):
+        audit = published("audit")
+        days = {**published("tsla")["by_day"], **published("tsla-check")["by_day"]}
+        self.assertEqual(audit["wider_entry_bps"], EXIT_LIMIT_BPS)
+        self.assertEqual(list(audit["wider_by_day"]), list(days))
+        for case in ("block", "slow", "lag"):
+            results = []
+            for day, daily in audit["wider_by_day"].items():
+                row = daily[case]
+                self.assertEqual(row["eligible"], days[day]["runs"]["v1"][case]["eligible"])
+                self.check_trades("v1", case, row)
+                result = reconstruct({**row["stats"], "trades": row["trades"]})
+                self.assertEqual(execution_summary([result]), row["stats"])
+                self.assertEqual(result.attempts, result.missed_entries + len(result.trades))
+                results.append(result)
+            self.assertEqual(audit["wider_summary"][case], summary(results))
 
     def check_trades(self, name, case, row):
         delay = 750_000 if case == "slow" else 500_000
