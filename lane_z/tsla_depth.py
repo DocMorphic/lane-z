@@ -26,8 +26,9 @@ HOLD_COMPARISON_MS = (5_000, 15_000, 30_000)
 class DepthReplay(IocReplay):
     """Sweep recorded TSLA levels, optionally capping size using intervening prints."""
 
-    def __init__(self, session, execution, states, trades=()):
+    def __init__(self, session, execution, states, trades=(), *, legacy_exact_prints=False):
         super().__init__(session, execution, exit_retry_ms=EXIT_RETRY_MS, require_capture=True)
+        self.legacy_exact_prints = legacy_exact_prints
         self.states = states
         self.trades = trades
         times = np.array([state.venue for state in states], dtype=np.int64)
@@ -54,14 +55,23 @@ class DepthReplay(IocReplay):
         state = self.states[self.state_index[index]]
         levels = state.asks if side > 0 else state.bids
         consumed = Counter()
+        # Signed prices increase from best to worst on either side. A later
+        # buy above an ask (sell below a bid) rules out that resting size.
+        # An opposing trade at the level also shows it changed sides.
+        swept = changed_side = -np.inf
         for trade in self.trades[self.print_start[index]:self.print_end[index]]:
             if trade.side == side:
                 consumed[trade.price] += trade.lots
+                swept = max(swept, side * trade.price)
+            else:
+                changed_side = max(changed_side, side * trade.price)
         filled = 0
         notional_lots = 0.0
         for price, size in levels:
             if side * (price - limit) > 0:
                 break
+            if not self.legacy_exact_prints and (side * price < swept or side * price <= changed_side):
+                continue
             already_used = debits.get(price, 0) if debits is not None else 0
             remaining = max(0, size - consumed[price] - already_used)
             lots = min(requested - filled, remaining)
@@ -82,8 +92,11 @@ def top_quote(state):
     return state.venue, state.receipt, bid, ask, bid_lots / LOTS_PER_UNIT, ask_lots / LOTS_PER_UNIT
 
 
-def reprice(tape, states, trades, *, execution=None):
-    simulator = DepthReplay(tape.simulator.session, execution or tape.simulator.execution, states, trades)
+def reprice(tape, states, trades, *, execution=None, legacy_exact_prints=False):
+    simulator = DepthReplay(
+        tape.simulator.session, execution or tape.simulator.execution, states, trades,
+        legacy_exact_prints=legacy_exact_prints,
+    )
     filled, net = labels(simulator, tape.indices, tape.direction)
     return replace(tape, simulator=simulator, filled=filled, net=net)
 
@@ -131,7 +144,7 @@ def hold_comparison_mask(session, execution, last_depth):
     )
 
 
-def compare_exit_holds(model, tape, states, prints, holds=HOLD_COMPARISON_MS):
+def compare_exit_holds(model, tape, states, prints, holds=HOLD_COMPARISON_MS, *, legacy_exact_prints=False):
     session, execution = tape.simulator.session, tape.simulator.execution
     longest = replace(execution, hold_ms=max(holds))
     eligible = hold_comparison_mask(session, longest, states[-1].venue)
@@ -148,7 +161,10 @@ def compare_exit_holds(model, tape, states, prints, holds=HOLD_COMPARISON_MS):
     )
     variants = {}
     for hold in holds:
-        trial = reprice(restricted, states, prints, execution=replace(execution, hold_ms=hold))
+        trial = reprice(
+            restricted, states, prints, execution=replace(execution, hold_ms=hold),
+            legacy_exact_prints=legacy_exact_prints,
+        )
         summary = results(model, trial)
         variants[str(hold)] = {
             "frozen_model": summary["model"],
@@ -164,17 +180,17 @@ def compare_exit_holds(model, tape, states, prints, holds=HOLD_COMPARISON_MS):
     }
 
 
-def score_fresh_30s(session, execution, reference, model, states, prints):
+def score_fresh_30s(session, execution, reference, model, states, prints, *, legacy_exact_prints=False):
     tape = prepare(session, reference, execution)
     usable = session.can_signal & np.isfinite(tape.midpoint_forecast)
     return {
         "decision_grid_rows": int(session.can_signal.sum()),
         "usable_forecast_rows": int(usable.sum()),
-        **compare_exit_holds(model, tape, states, prints, (30_000,)),
+        **compare_exit_holds(model, tape, states, prints, (30_000,), legacy_exact_prints=legacy_exact_prints),
     }
 
 
-def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=()):
+def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=(), legacy_exact_prints=False):
     publication = json.loads(raw_model)
     execution, reference, model = published_model(publication)
     holdout = tuple(publication["holdout_dates"])
@@ -191,15 +207,20 @@ def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=()):
         if fresh_sessions:
             by_day[day] = {
                 "depth_and_trades_audit": audit,
-                **score_fresh_30s(session, execution, reference, model, states, prints),
+                **score_fresh_30s(
+                    session, execution, reference, model, states, prints, legacy_exact_prints=legacy_exact_prints,
+                ),
             }
             continue
         tape = prepare(session, reference, execution)
         if compare_holds:
-            by_day[day] = {"depth_and_trades_audit": audit, **compare_exit_holds(model, tape, states, prints)}
+            by_day[day] = {
+                "depth_and_trades_audit": audit,
+                **compare_exit_holds(model, tape, states, prints, legacy_exact_prints=legacy_exact_prints),
+            }
             continue
         book = reprice(tape, states, ())
-        book_and_prints = reprice(tape, states, prints)
+        book_and_prints = reprice(tape, states, prints, legacy_exact_prints=legacy_exact_prints)
         by_day[day] = {
             "depth_and_trades_audit": audit,
             "bbo": results(model, tape),
@@ -212,6 +233,7 @@ def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=()):
         "mode": "paper_only",
         "symbol": SYMBOL,
         "execution": publication["execution"],
+        "print_adjustment": "exact_only" if legacy_exact_prints else "exact_and_trade_through",
         "execution_coverage": "sampled_five_level_depth_with_public_aggressor_prints",
         "frozen_model_sha256": hashlib.sha256(raw_model).hexdigest(),
         "frozen_model_qualified": publication["validation_qualified"],
@@ -231,7 +253,16 @@ def run(quotes, depth, raw_model, *, compare_holds=False, fresh_sessions=()):
     return report
 
 
-def run_cryptohft(root, raw_model, days):
+def cryptohft_session(day, rows):
+    start, end = timestamp(day, 9, 35), timestamp(day, 15, 55)
+    grid = np.arange(start, end + EXIT_BUFFER_MS * US_PER_MS, GRID_MS * US_PER_MS)
+    observed = {symbol: local_features(Book.observed(quotes), grid) for symbol, quotes in rows.items()}
+    local = features(observed[SYMBOL], observed["XYZ100"], [observed["AAPL"], observed["MSFT"]])
+    cross = binance_features(local, observed["TSLAUSDT"])
+    return Session(day, SYMBOL, grid, end, cross, Book.executed(rows[SYMBOL]))
+
+
+def run_cryptohft(root, raw_model, days, *, legacy_exact_prints=False):
     from .tsla_cryptohft import load_archive
 
     publication = json.loads(raw_model)
@@ -242,15 +273,12 @@ def run_cryptohft(root, raw_model, days):
     by_day = {}
     for day in days:
         rows, states, prints, audit = load_archive(root, day)
-        start, end = timestamp(day, 9, 35), timestamp(day, 15, 55)
-        grid = np.arange(start, end + EXIT_BUFFER_MS * US_PER_MS, GRID_MS * US_PER_MS)
-        observed = {symbol: local_features(Book.observed(quotes), grid) for symbol, quotes in rows.items()}
-        local = features(observed[SYMBOL], observed["XYZ100"], [observed["AAPL"], observed["MSFT"]])
-        cross = binance_features(local, observed["TSLAUSDT"])
-        session = Session(day, SYMBOL, grid, end, cross, Book.executed(rows[SYMBOL]))
+        session = cryptohft_session(day, rows)
         by_day[day] = {
             "depth_and_trades_audit": audit,
-            **score_fresh_30s(session, execution, reference, model, states, prints),
+            **score_fresh_30s(
+                session, execution, reference, model, states, prints, legacy_exact_prints=legacy_exact_prints,
+            ),
         }
     return {
         "mode": "paper_only",
@@ -258,6 +286,7 @@ def run_cryptohft(root, raw_model, days):
         "data_source": "cryptohft_depth_derived_quotes_and_trades",
         "execution": publication["execution"],
         "exit_hold_ms": 30_000,
+        "print_adjustment": "exact_only" if legacy_exact_prints else "exact_and_trade_through",
         "execution_coverage": "sampled_five_level_depth_with_intervening_prints_debited",
         "frozen_model_sha256": hashlib.sha256(raw_model).hexdigest(),
         "frozen_model_qualified": publication["validation_qualified"],
@@ -274,6 +303,8 @@ def main():
     parser.add_argument("--cryptohft", type=Path, help="root of the CryptoHFTData hourly Parquet files")
     parser.add_argument("--model", type=Path, default=Path("results/tsla-execution-500ms.json"))
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--legacy-exact-prints", action="store_true",
+                        help="reproduce older reports that only debit identical trade prices")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--compare-holds", action="store_true", help="compare 5, 15 and 30 second paper exits")
     mode.add_argument("--fresh-30s", nargs="+", type=date.fromisoformat, metavar="DATE",
@@ -283,11 +314,16 @@ def main():
     if args.cryptohft:
         if not days or args.quotes or args.depth:
             parser.error("--cryptohft requires --fresh-30s and replaces --quotes and --depth")
-        report = run_cryptohft(args.cryptohft, args.model.read_bytes(), days)
+        report = run_cryptohft(
+            args.cryptohft, args.model.read_bytes(), days, legacy_exact_prints=args.legacy_exact_prints,
+        )
     else:
         if not args.quotes or not args.depth:
             parser.error("--quotes and --depth are required for Tardis replay")
-        report = run(args.quotes, args.depth, args.model.read_bytes(), compare_holds=args.compare_holds, fresh_sessions=days)
+        report = run(
+            args.quotes, args.depth, args.model.read_bytes(), compare_holds=args.compare_holds,
+            fresh_sessions=days, legacy_exact_prints=args.legacy_exact_prints,
+        )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

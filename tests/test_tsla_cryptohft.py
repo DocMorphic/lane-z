@@ -1,4 +1,5 @@
 import unittest
+from importlib.util import find_spec
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -12,6 +13,16 @@ class CryptoHFTArchiveTest(unittest.TestCase):
     def setUp(self):
         self.path = Path("sample.parquet")
         self.start = 10_000_000
+
+    @unittest.skipUnless(find_spec("pyarrow"), "optional research dependency")
+    def test_bulk_conversion_keeps_nanoseconds_ids_nulls_and_aggressors(self):
+        import pyarrow as pa
+
+        for values in ([2**60 + 1, 2**60 + 2], [None, 2**60 + 3], [None] * 2,
+                       [True, False], ["bid", "ask"], ["302.1", "302.10"]):
+            column = pa.array(values)
+            self.assertEqual(archive._values(column), column.to_pylist())
+            self.assertIs(type(archive._values(column)[-1]), type(values[-1]))
 
     def test_binance_overlapping_first_update_and_noop_advance_sequence(self):
         messages = [

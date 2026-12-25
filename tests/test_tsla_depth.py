@@ -28,12 +28,12 @@ class TslaDepthReplayTest(unittest.TestCase):
         self.direction = np.zeros(len(self.grid), dtype=np.int8)
         self.direction[0] = 1
 
-    def simulator(self, states, trades=(), execution=EXECUTION, observed_before=()):
+    def simulator(self, states, trades=(), execution=EXECUTION, observed_before=(), **kwargs):
         observed = [*observed_before, *(top_quote(state) for state in states)]
         session = replace(make_session(observed, self.grid), symbol="TSLA")
-        return DepthReplay(session, execution, states, trades)
+        return DepthReplay(session, execution, states, trades, **kwargs)
 
-    def test_sweep_uses_price_cap_and_only_intervening_prints_on_same_side_and_price(self):
+    def test_legacy_sweep_only_debits_intervening_prints_on_same_side_and_price(self):
         bids = [(249.90, 600)]
         asks = [(250.00, 120), (250.025, 250), (250.035, 700)]
         states = [depth(0, bids, asks), depth(750_000, bids, asks)]
@@ -46,11 +46,43 @@ class TslaDepthReplayTest(unittest.TestCase):
             AggressiveTrade(START + 500_000, START + 600_000, 1, 250.025, 10),
             AggressiveTrade(START + 500_001, START + 600_001, 1, 250.025, 200),
         ]
-        sim = self.simulator(states, trades)
+        sim = self.simulator(states, trades, legacy_exact_prints=True)
 
         lots, price = sim.cross(0, 1, 250.03, 400)
         self.assertEqual(lots, 290)
         self.assertAlmostEqual(price, (100 * 250 + 190 * 250.025) / 290)
+
+    def test_trade_through_removes_better_prices_and_debits_boundary_on_both_sides(self):
+        bids = [(249.99, 150), (249.98, 220), (249.97, 500)]
+        asks = [(250.01, 150), (250.02, 220), (250.03, 500)]
+        states = [depth(0, bids, asks), depth(750_000, bids, asks)]
+        for side, boundary in ((1, 250.02), (-1, 249.98)):
+            beyond = boundary + side * .01
+            prints = [
+                AggressiveTrade(START, START, side, beyond, 1),
+                AggressiveTrade(START + 500_000, START + 600_000, side, boundary, 20),
+                AggressiveTrade(START + 500_001, START + 600_000, side, beyond, 1),
+            ]
+            sim = self.simulator(states, prints)
+            self.assertEqual(sim.cross(0, side, boundary, 400), (200, boundary))
+            self.assertEqual(sim.cross(0, side, 250 + side * .01, 400), (0, 0.0))
+            # The next published snapshot may display replenished liquidity.
+            self.assertEqual(sim.cross(1, side, boundary, 400)[0], 370)
+
+    def test_trade_at_opposite_touch_invalidates_level_even_on_equal_price(self):
+        bids, asks = [(249.99, 200)], [(250.01, 200)]
+        states = [depth(0, bids, asks), depth(750_000, bids, asks)]
+        for side, price in ((1, 250.01), (-1, 249.99)):
+            prints = [AggressiveTrade(START + 100_000, START + 200_000, -side, price, 1)]
+            self.assertEqual(self.simulator(states, prints).cross(0, side, price, 200)[0], 0)
+
+    def test_trade_through_at_exit_requires_fresh_liquidity(self):
+        bids, asks = [(249.99, 500)], [(250.01, 500)]
+        states = [depth(offset, bids, asks) for offset in (0, 500_000, 5_500_000, 7_000_000)]
+        prints = [AggressiveTrade(START + 5_900_000, START + 6_100_000, -1, 249.98, 1)]
+        result = self.simulator(states, prints).run(self.direction)
+        self.assertEqual(result.delayed_exits, 1)
+        self.assertEqual(result.trades[0].exit_time, START + 7_000_000)
 
     def test_exit_retry_does_not_reuse_depth_and_charges_both_legs_on_actual_notional(self):
         states = [

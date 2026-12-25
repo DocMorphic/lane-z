@@ -34,9 +34,19 @@ def _parquet(path, symbol):
     return reader
 
 
+def _values(column):
+    # Avoid per-row Arrow scalar conversion on the millions of repeated
+    # levels. Mixed-null integer columns must keep None and exact 64-bit IDs.
+    if column.null_count == len(column):
+        return [None] * len(column)
+    if column.null_count:
+        return column.to_pylist()
+    return column.to_numpy(zero_copy_only=False).tolist()
+
+
 def _rows(reader, columns):
     for batch in reader.iter_batches(columns=columns):
-        yield from zip(*(column.to_pylist() for column in batch.columns))
+        yield from zip(*(_values(column) for column in batch.columns))
 
 
 def _source(root, path):

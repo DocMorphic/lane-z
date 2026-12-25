@@ -150,6 +150,10 @@ class IocReplay:
     def cross(self, index, side, limit, requested, debits=None):
         return fill(self.quotes[index], self.valid[index], side, limit, requested, self.execution.lot_size)
 
+    def exit_send_index(self, index, side):
+        """First planned exit submission, before order latency or retries."""
+        return index + self.holding_steps
+
     def close(self, index, side, lots, entry_px):
         execution = self.execution
         grid = self.session.grid
@@ -158,7 +162,7 @@ class IocReplay:
         exit_midpoint_usd = 0.0
         last_consumed = None
         debits = {}
-        first_exit = index + self.holding_steps
+        first_exit = self.exit_send_index(index, side)
         end = len(grid)
         if self.exit_retry_ms is not None:
             end = min(end, first_exit + self.exit_retry_ms // GRID_MS + 1)
@@ -219,7 +223,7 @@ class IocReplay:
             if trade is None:
                 result.unresolved_positions += 1
                 break
-            result.delayed_exits += int(trade.exit_time > self.arrival[index + self.holding_steps])
+            result.delayed_exits += int(trade.exit_time > self.arrival[self.exit_send_index(index, side)])
             available_after = trade.exit_time + self.delay
             if trade.entry_time // US_PER_HOUR != trade.exit_time // US_PER_HOUR:
                 result.funding_crossings += 1
