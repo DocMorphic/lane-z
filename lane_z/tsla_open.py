@@ -38,10 +38,10 @@ SEEDS = range(32)
 class OpeningOrders:
     """Bind the time-indexed entry limits to one fixed or variable replay clock."""
 
-    def bind(self, orders, fixed_exit):
+    def bind(self, orders, fixed_exit, *, guarded=True):
         self.cushions = dict(zip(self.entries, orders.cushion_bps[self.selection]))
         self.fixed_exit = fixed_exit
-        return self.policy(orders.signals)
+        return self.policy(orders.signals, guarded=guarded)
 
     def entry_limit(self, index, side, reference):
         return price_limit(reference, side, self.cushions[index])

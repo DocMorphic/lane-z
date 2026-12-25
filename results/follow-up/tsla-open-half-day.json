@@ -1,0 +1,1284 @@
+{
+  "mode": "paper_only_archive_replay",
+  "symbol": "xyz:TSLA",
+  "group": "half-day",
+  "source": "cryptohft",
+  "v2_model_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "execution_book": "snapshots",
+  "v3": {
+    "order_delay_ms": 500,
+    "entry_limit_bps": 10.0,
+    "hold_ms": 5000,
+    "decision_ms": 50,
+    "notional_usd": 100.0,
+    "fee_bps_per_leg": 0.9,
+    "slippage_bps_per_leg": 0.5
+  },
+  "jitter": {
+    "delays_ms": [
+      500,
+      625,
+      750
+    ],
+    "weights": [
+      8,
+      1,
+      1
+    ],
+    "ack_ms": 500
+  },
+  "summary": {
+    "v3": {
+      "500ms": {
+        "attempts": 1,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.66457,
+        "midpoint_move_usd": 0.06902500000001055,
+        "spread_cost_usd": 0.011295000000004052,
+        "gross_before_fees_usd": 0.0577300000000065,
+        "fees_usd": 0.017934426899999998,
+        "slippage_reserve_usd": 0.0099635705,
+        "net_usd": 0.029832002600006506,
+        "net_bps_per_entry_notional": 2.993240486564735,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 5500.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 1,
+        "negative_days": 0,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.27141,
+        "after_fees_before_reserve_usd": 0.039795573100006504,
+        "break_even_slippage_bps_per_leg": 1.9970538222219885,
+        "net_at_1bp_slippage_per_leg_usd": 0.0198684321000065,
+        "net_at_9bp_fee_per_leg_usd": -0.1315778394999935
+      },
+      "priority": {
+        "attempts": 1,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.66457,
+        "midpoint_move_usd": 0.06902500000001055,
+        "spread_cost_usd": 0.011295000000004052,
+        "gross_before_fees_usd": 0.0577300000000065,
+        "fees_usd": 0.017934426899999998,
+        "slippage_reserve_usd": 0.0099635705,
+        "net_usd": 0.029832002600006506,
+        "net_bps_per_entry_notional": 2.993240486564735,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 5500.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 1,
+        "negative_days": 0,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.27141,
+        "after_fees_before_reserve_usd": 0.039795573100006504,
+        "break_even_slippage_bps_per_leg": 1.9970538222219885,
+        "net_at_1bp_slippage_per_leg_usd": 0.0198684321000065,
+        "net_at_9bp_fee_per_leg_usd": -0.1315778394999935
+      },
+      "expiry": {
+        "attempts": 1,
+        "missed_entries": 1,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 1,
+        "net_without_best_day_usd": 0,
+        "net_without_best_trade_usd": 0,
+        "turnover_usd": 0,
+        "after_fees_before_reserve_usd": 0,
+        "break_even_slippage_bps_per_leg": null,
+        "net_at_1bp_slippage_per_leg_usd": 0.0,
+        "net_at_9bp_fee_per_leg_usd": 0.0
+      },
+      "750ms": {
+        "attempts": 1,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.66708,
+        "midpoint_move_usd": 0.070280000000011,
+        "spread_cost_usd": 0.007530000000002701,
+        "gross_before_fees_usd": 0.0627500000000083,
+        "fees_usd": 0.017934426899999998,
+        "slippage_reserve_usd": 0.0099635705,
+        "net_usd": 0.03485200260000831,
+        "net_bps_per_entry_notional": 3.496841946208147,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 5750.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 1,
+        "negative_days": 0,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.27141,
+        "after_fees_before_reserve_usd": 0.044815573100008305,
+        "break_even_slippage_bps_per_leg": 2.2489715458935278,
+        "net_at_1bp_slippage_per_leg_usd": 0.024888432100008302,
+        "net_at_9bp_fee_per_leg_usd": -0.1265578394999917
+      }
+    },
+    "v3_tight": {
+      "500ms": {
+        "attempts": 1,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.66457,
+        "midpoint_move_usd": 0.06902500000001055,
+        "spread_cost_usd": 0.011295000000004052,
+        "gross_before_fees_usd": 0.0577300000000065,
+        "fees_usd": 0.017934426899999998,
+        "slippage_reserve_usd": 0.0099635705,
+        "net_usd": 0.029832002600006506,
+        "net_bps_per_entry_notional": 2.993240486564735,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 5500.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 1,
+        "negative_days": 0,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.27141,
+        "after_fees_before_reserve_usd": 0.039795573100006504,
+        "break_even_slippage_bps_per_leg": 1.9970538222219885,
+        "net_at_1bp_slippage_per_leg_usd": 0.0198684321000065,
+        "net_at_9bp_fee_per_leg_usd": -0.1315778394999935
+      },
+      "priority": {
+        "attempts": 1,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.66457,
+        "midpoint_move_usd": 0.06902500000001055,
+        "spread_cost_usd": 0.011295000000004052,
+        "gross_before_fees_usd": 0.0577300000000065,
+        "fees_usd": 0.017934426899999998,
+        "slippage_reserve_usd": 0.0099635705,
+        "net_usd": 0.029832002600006506,
+        "net_bps_per_entry_notional": 2.993240486564735,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 5500.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 1,
+        "negative_days": 0,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.27141,
+        "after_fees_before_reserve_usd": 0.039795573100006504,
+        "break_even_slippage_bps_per_leg": 1.9970538222219885,
+        "net_at_1bp_slippage_per_leg_usd": 0.0198684321000065,
+        "net_at_9bp_fee_per_leg_usd": -0.1315778394999935
+      },
+      "expiry": {
+        "attempts": 1,
+        "missed_entries": 1,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 1,
+        "net_without_best_day_usd": 0,
+        "net_without_best_trade_usd": 0,
+        "turnover_usd": 0,
+        "after_fees_before_reserve_usd": 0,
+        "break_even_slippage_bps_per_leg": null,
+        "net_at_1bp_slippage_per_leg_usd": 0.0,
+        "net_at_9bp_fee_per_leg_usd": 0.0
+      },
+      "750ms": {
+        "attempts": 1,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.66708,
+        "midpoint_move_usd": 0.070280000000011,
+        "spread_cost_usd": 0.007530000000002701,
+        "gross_before_fees_usd": 0.0627500000000083,
+        "fees_usd": 0.017934426899999998,
+        "slippage_reserve_usd": 0.0099635705,
+        "net_usd": 0.03485200260000831,
+        "net_bps_per_entry_notional": 3.496841946208147,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 5750.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 1,
+        "negative_days": 0,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.27141,
+        "after_fees_before_reserve_usd": 0.044815573100008305,
+        "break_even_slippage_bps_per_leg": 2.2489715458935278,
+        "net_at_1bp_slippage_per_leg_usd": 0.024888432100008302,
+        "net_at_9bp_fee_per_leg_usd": -0.1265578394999917
+      }
+    },
+    "v2_bybit": {
+      "500ms": {
+        "attempts": 15,
+        "missed_entries": 14,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.6025,
+        "midpoint_move_usd": 0.013750000000015916,
+        "spread_cost_usd": 0.003750000000025011,
+        "gross_before_fees_usd": 0.009999999999990905,
+        "fees_usd": 0.01792935,
+        "slippage_reserve_usd": 0.00996075,
+        "net_usd": -0.017890100000009096,
+        "net_bps_per_entry_notional": -1.7961496950386884,
+        "win_rate": 0.0,
+        "realized_drawdown_usd": 0.017890100000009096,
+        "hold_ms_p50": 5500.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 1,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.215,
+        "after_fees_before_reserve_usd": -0.007929350000009095,
+        "break_even_slippage_bps_per_leg": -0.39802976683528324,
+        "net_at_1bp_slippage_per_leg_usd": -0.027850850000009093,
+        "net_at_9bp_fee_per_leg_usd": -0.1792542500000091
+      },
+      "priority": {
+        "attempts": 15,
+        "missed_entries": 14,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.6025,
+        "midpoint_move_usd": 0.013750000000015916,
+        "spread_cost_usd": 0.003750000000025011,
+        "gross_before_fees_usd": 0.009999999999990905,
+        "fees_usd": 0.01792935,
+        "slippage_reserve_usd": 0.00996075,
+        "net_usd": -0.017890100000009096,
+        "net_bps_per_entry_notional": -1.7961496950386884,
+        "win_rate": 0.0,
+        "realized_drawdown_usd": 0.017890100000009096,
+        "hold_ms_p50": 5500.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 1,
+        "zero_fill_days": 0,
+        "net_without_best_day_usd": 0.0,
+        "net_without_best_trade_usd": 0.0,
+        "turnover_usd": 199.215,
+        "after_fees_before_reserve_usd": -0.007929350000009095,
+        "break_even_slippage_bps_per_leg": -0.39802976683528324,
+        "net_at_1bp_slippage_per_leg_usd": -0.027850850000009093,
+        "net_at_9bp_fee_per_leg_usd": -0.1792542500000091
+      },
+      "expiry": {
+        "attempts": 15,
+        "missed_entries": 15,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 1,
+        "net_without_best_day_usd": 0,
+        "net_without_best_trade_usd": 0,
+        "turnover_usd": 0,
+        "after_fees_before_reserve_usd": 0,
+        "break_even_slippage_bps_per_leg": null,
+        "net_at_1bp_slippage_per_leg_usd": 0.0,
+        "net_at_9bp_fee_per_leg_usd": 0.0
+      },
+      "750ms": {
+        "attempts": 15,
+        "missed_entries": 15,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 1,
+        "net_without_best_day_usd": 0,
+        "net_without_best_trade_usd": 0,
+        "turnover_usd": 0,
+        "after_fees_before_reserve_usd": 0,
+        "break_even_slippage_bps_per_leg": null,
+        "net_at_1bp_slippage_per_leg_usd": 0.0,
+        "net_at_9bp_fee_per_leg_usd": 0.0
+      }
+    }
+  },
+  "by_day": {
+    "2026-12-24": {
+      "sha256": {
+        "bybit/2026-12-24/14/TSLAUSDT_orderbook.parquet": "a43e9d0a7f908dd736cbd6fc3ed8823a2c2430534e716ef1888a452edde339c3",
+        "hyperliquid_futures/2026-12-24/14/xyz:TSLA_orderbook.parquet": "479ea27839d015c505d50328c8a2f5c026813cf76c8cb12dbc3d873e2c35e772",
+        "hyperliquid_futures/2026-12-24/14/xyz:XYZ100_orderbook.parquet": "d418e13daf139998521d73e9194003472075c82738387a19c2a36446548e4d18",
+        "hyperliquid_futures/2026-12-24/14/xyz:AAPL_orderbook.parquet": "2ba46841bf67470de9a96a9f8013a31ae7510f05735d633ff5b5a247bdf24491",
+        "hyperliquid_futures/2026-12-24/14/xyz:MSFT_orderbook.parquet": "c60c6653ac5a53b42578a0014a03aa838f3da0b986aa8d320dc1e468b25bb0a6",
+        "binance_futures/2026-12-24/14/TSLAUSDT_orderbook.parquet": "216a6a2126ddecba6871c86ca2e71446fd4416321da141130d76bdc536926afc",
+        "hyperliquid_futures/2026-12-24/14/xyz:TSLA_trades.parquet": "d5869082b5ae5ac8876dd3f65e611861a1b54d9a6a6a0b01d4f7bcca210ae5f8"
+      },
+      "rules": {
+        "v3": {
+          "signals": 1,
+          "runs": {
+            "500ms": {
+              "attempts": 1,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.66457,
+              "midpoint_move_usd": 0.06902500000001055,
+              "spread_cost_usd": 0.011295000000004052,
+              "gross_before_fees_usd": 0.0577300000000065,
+              "fees_usd": 0.017934426899999998,
+              "slippage_reserve_usd": 0.0099635705,
+              "net_usd": 0.029832002600006506,
+              "net_bps_per_entry_notional": 2.993240486564735,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5500.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122793300000,
+                  "entry_time": 1798122793800000,
+                  "exit_time": 1798122799300000,
+                  "side": -1,
+                  "size": 0.251,
+                  "entry_usd": 99.66457,
+                  "gross_usd": 0.0577300000000065,
+                  "midpoint_move_usd": 0.06902500000001055,
+                  "fees_usd": 0.017934426899999998,
+                  "slippage_usd": 0.0099635705,
+                  "net_usd": 0.029832002600006506,
+                  "entry_limit": 396.64296,
+                  "arrival_book_age_ms": 540.0
+                }
+              ]
+            },
+            "priority": {
+              "attempts": 1,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.66457,
+              "midpoint_move_usd": 0.06902500000001055,
+              "spread_cost_usd": 0.011295000000004052,
+              "gross_before_fees_usd": 0.0577300000000065,
+              "fees_usd": 0.017934426899999998,
+              "slippage_reserve_usd": 0.0099635705,
+              "net_usd": 0.029832002600006506,
+              "net_bps_per_entry_notional": 2.993240486564735,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5500.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122793300000,
+                  "entry_time": 1798122793800000,
+                  "exit_time": 1798122799300000,
+                  "side": -1,
+                  "size": 0.251,
+                  "entry_usd": 99.66457,
+                  "gross_usd": 0.0577300000000065,
+                  "midpoint_move_usd": 0.06902500000001055,
+                  "fees_usd": 0.017934426899999998,
+                  "slippage_usd": 0.0099635705,
+                  "net_usd": 0.029832002600006506,
+                  "entry_limit": 396.64296,
+                  "arrival_book_age_ms": 540.0
+                }
+              ]
+            },
+            "expiry": {
+              "attempts": 1,
+              "missed_entries": 1,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": []
+            },
+            "750ms": {
+              "attempts": 1,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.66708,
+              "midpoint_move_usd": 0.070280000000011,
+              "spread_cost_usd": 0.007530000000002701,
+              "gross_before_fees_usd": 0.0627500000000083,
+              "fees_usd": 0.017934426899999998,
+              "slippage_reserve_usd": 0.0099635705,
+              "net_usd": 0.03485200260000831,
+              "net_bps_per_entry_notional": 3.496841946208147,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5750.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122793300000,
+                  "entry_time": 1798122794050000,
+                  "exit_time": 1798122799800000,
+                  "side": -1,
+                  "size": 0.251,
+                  "entry_usd": 99.66708,
+                  "gross_usd": 0.0627500000000083,
+                  "midpoint_move_usd": 0.070280000000011,
+                  "fees_usd": 0.017934426899999998,
+                  "slippage_usd": 0.0099635705,
+                  "net_usd": 0.03485200260000831,
+                  "entry_limit": 396.64296,
+                  "arrival_book_age_ms": 247.0
+                }
+              ]
+            }
+          }
+        },
+        "v3_tight": {
+          "signals": 1,
+          "runs": {
+            "500ms": {
+              "attempts": 1,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.66457,
+              "midpoint_move_usd": 0.06902500000001055,
+              "spread_cost_usd": 0.011295000000004052,
+              "gross_before_fees_usd": 0.0577300000000065,
+              "fees_usd": 0.017934426899999998,
+              "slippage_reserve_usd": 0.0099635705,
+              "net_usd": 0.029832002600006506,
+              "net_bps_per_entry_notional": 2.993240486564735,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5500.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122793300000,
+                  "entry_time": 1798122793800000,
+                  "exit_time": 1798122799300000,
+                  "side": -1,
+                  "size": 0.251,
+                  "entry_usd": 99.66457,
+                  "gross_usd": 0.0577300000000065,
+                  "midpoint_move_usd": 0.06902500000001055,
+                  "fees_usd": 0.017934426899999998,
+                  "slippage_usd": 0.0099635705,
+                  "net_usd": 0.029832002600006506,
+                  "entry_limit": 396.960592,
+                  "arrival_book_age_ms": 540.0
+                }
+              ]
+            },
+            "priority": {
+              "attempts": 1,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.66457,
+              "midpoint_move_usd": 0.06902500000001055,
+              "spread_cost_usd": 0.011295000000004052,
+              "gross_before_fees_usd": 0.0577300000000065,
+              "fees_usd": 0.017934426899999998,
+              "slippage_reserve_usd": 0.0099635705,
+              "net_usd": 0.029832002600006506,
+              "net_bps_per_entry_notional": 2.993240486564735,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5500.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122793300000,
+                  "entry_time": 1798122793800000,
+                  "exit_time": 1798122799300000,
+                  "side": -1,
+                  "size": 0.251,
+                  "entry_usd": 99.66457,
+                  "gross_usd": 0.0577300000000065,
+                  "midpoint_move_usd": 0.06902500000001055,
+                  "fees_usd": 0.017934426899999998,
+                  "slippage_usd": 0.0099635705,
+                  "net_usd": 0.029832002600006506,
+                  "entry_limit": 396.960592,
+                  "arrival_book_age_ms": 540.0
+                }
+              ]
+            },
+            "expiry": {
+              "attempts": 1,
+              "missed_entries": 1,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": []
+            },
+            "750ms": {
+              "attempts": 1,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.66708,
+              "midpoint_move_usd": 0.070280000000011,
+              "spread_cost_usd": 0.007530000000002701,
+              "gross_before_fees_usd": 0.0627500000000083,
+              "fees_usd": 0.017934426899999998,
+              "slippage_reserve_usd": 0.0099635705,
+              "net_usd": 0.03485200260000831,
+              "net_bps_per_entry_notional": 3.496841946208147,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5750.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122793300000,
+                  "entry_time": 1798122794050000,
+                  "exit_time": 1798122799800000,
+                  "side": -1,
+                  "size": 0.251,
+                  "entry_usd": 99.66708,
+                  "gross_usd": 0.0627500000000083,
+                  "midpoint_move_usd": 0.070280000000011,
+                  "fees_usd": 0.017934426899999998,
+                  "slippage_usd": 0.0099635705,
+                  "net_usd": 0.03485200260000831,
+                  "entry_limit": 396.960592,
+                  "arrival_book_age_ms": 247.0
+                }
+              ]
+            }
+          }
+        },
+        "v2_bybit": {
+          "signals": 72,
+          "runs": {
+            "500ms": {
+              "attempts": 15,
+              "missed_entries": 14,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.6025,
+              "midpoint_move_usd": 0.013750000000015916,
+              "spread_cost_usd": 0.003750000000025011,
+              "gross_before_fees_usd": 0.009999999999990905,
+              "fees_usd": 0.01792935,
+              "slippage_reserve_usd": 0.00996075,
+              "net_usd": -0.017890100000009096,
+              "net_bps_per_entry_notional": -1.7961496950386884,
+              "win_rate": 0.0,
+              "realized_drawdown_usd": 0.017890100000009096,
+              "hold_ms_p50": 5500.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122632050000,
+                  "entry_time": 1798122632550000,
+                  "exit_time": 1798122638050000,
+                  "side": 1,
+                  "size": 0.25,
+                  "entry_usd": 99.6025,
+                  "gross_usd": 0.009999999999990905,
+                  "midpoint_move_usd": 0.013750000000015916,
+                  "fees_usd": 0.01792935,
+                  "slippage_usd": 0.00996075,
+                  "net_usd": -0.017890100000009096,
+                  "entry_limit": 398.489682,
+                  "arrival_book_age_ms": 464.0
+                }
+              ]
+            },
+            "priority": {
+              "attempts": 15,
+              "missed_entries": 14,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.6025,
+              "midpoint_move_usd": 0.013750000000015916,
+              "spread_cost_usd": 0.003750000000025011,
+              "gross_before_fees_usd": 0.009999999999990905,
+              "fees_usd": 0.01792935,
+              "slippage_reserve_usd": 0.00996075,
+              "net_usd": -0.017890100000009096,
+              "net_bps_per_entry_notional": -1.7961496950386884,
+              "win_rate": 0.0,
+              "realized_drawdown_usd": 0.017890100000009096,
+              "hold_ms_p50": 5500.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": [
+                {
+                  "decision": 1798122632050000,
+                  "entry_time": 1798122632550000,
+                  "exit_time": 1798122638050000,
+                  "side": 1,
+                  "size": 0.25,
+                  "entry_usd": 99.6025,
+                  "gross_usd": 0.009999999999990905,
+                  "midpoint_move_usd": 0.013750000000015916,
+                  "fees_usd": 0.01792935,
+                  "slippage_usd": 0.00996075,
+                  "net_usd": -0.017890100000009096,
+                  "entry_limit": 398.489682,
+                  "arrival_book_age_ms": 464.0
+                }
+              ]
+            },
+            "expiry": {
+              "attempts": 15,
+              "missed_entries": 15,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": []
+            },
+            "750ms": {
+              "attempts": 15,
+              "missed_entries": 15,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true,
+              "trades": []
+            }
+          }
+        }
+      }
+    }
+  },
+  "delay_sensitivity": {
+    "v3": {
+      "paths": [
+        {
+          "seed": 0,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 1,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 2,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 3,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 4,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 5,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 6,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 7,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 8,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 9,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 10,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 11,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 12,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 13,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 14,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 15,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 16,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 17,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 18,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 19,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 20,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 21,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 22,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 23,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 24,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 25,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 26,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 27,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.0323416512000074
+        },
+        {
+          "seed": 28,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 29,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 30,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        },
+        {
+          "seed": 31,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": 0.029832002600006506
+        }
+      ],
+      "scoreable": true,
+      "positive_paths": 32,
+      "min_net_usd": 0.029832002600006506,
+      "median_net_usd": 0.029832002600006506,
+      "max_net_usd": 0.0323416512000074
+    },
+    "v2_bybit": {
+      "paths": [
+        {
+          "seed": 0,
+          "scoreable": true,
+          "fills": 0,
+          "net_usd": 0
+        },
+        {
+          "seed": 1,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 2,
+          "scoreable": true,
+          "fills": 0,
+          "net_usd": 0
+        },
+        {
+          "seed": 3,
+          "scoreable": true,
+          "fills": 0,
+          "net_usd": 0
+        },
+        {
+          "seed": 4,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 5,
+          "scoreable": true,
+          "fills": 0,
+          "net_usd": 0
+        },
+        {
+          "seed": 6,
+          "scoreable": true,
+          "fills": 0,
+          "net_usd": 0
+        },
+        {
+          "seed": 7,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 8,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 9,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 10,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 11,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 12,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 13,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 14,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 15,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 16,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 17,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 18,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 19,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 20,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 21,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 22,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 23,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 24,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 25,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 26,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 27,
+          "scoreable": true,
+          "fills": 0,
+          "net_usd": 0
+        },
+        {
+          "seed": 28,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 29,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 30,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        },
+        {
+          "seed": 31,
+          "scoreable": true,
+          "fills": 1,
+          "net_usd": -0.017890100000009096
+        }
+      ],
+      "scoreable": true,
+      "positive_paths": 0,
+      "min_net_usd": -0.017890100000009096,
+      "median_net_usd": -0.017890100000009096,
+      "max_net_usd": 0
+    }
+  }
+}

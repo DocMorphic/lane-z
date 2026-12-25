@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**December 25 TSLA update.** Faster best quotes removed the Bybit-confirmed V2 opening winner on the one date shared by both archives. V2 lost 0.6690 USDC across eight additional openings. The new five-second breakout made 0.0856 in development and lost 0.4714 the next week. V1 regular hours remain worth investigating, with 0.3130 earned across three dates on the finer feed and only 0.0017 left under extra Binance delay. All results are historical paper replays. [Same-signal fill comparison, corrected TSLA and NVDA results, and V3](docs/tsla-open.md)
+
 **TSLA V2 paper update.** Filtering late prices and thin quotes cut regular-session attempts from 1,141 to 943 over the same ten dates. Net P&L slipped from +1.63914 to +1.61412 USDC. Giving competing trades priority reduced V2 to +0.49342. With 125 ms of extra Binance delay on that archive V2 avoided trading entirely. The reserved December 24 half-day produced one opening loss of 0.01789 USDC and no regular fills. [V2 rules, stress tests, Bybit confirmation and NVDA transfer](docs/tsla-v2.md)
 
 **V1 baseline.** Checking the same signal every 50 ms with 500 ms per order raised net simulated P&L from 0.22860 USDC on 14 trades to 1.63914 USDC on 31 trades over ten regular sessions. An extra 125 ms of Binance feed delay turned the result into a 0.62299 USDC loss. [Timing comparison and fill uncertainty](docs/tsla-cadence.md) · [Earlier exit and fill correction](docs/tsla-robustness.md)

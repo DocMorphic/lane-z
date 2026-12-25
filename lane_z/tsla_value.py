@@ -30,6 +30,11 @@ class Orders:
 def control(day, rows, books, bybit, execution, reference):
     warm, start, stop, _ = window_bounds(day, "open")
     poll = polling_signals(day, rows, reference, execution, warm, start, stop)
+    return confirmed_orders(poll, books, bybit)
+
+
+def confirmed_orders(poll, books, bybit):
+    """Apply V2 size, feed health and Bybit gates to the original V1 signals."""
     take = poll.liquid & healthy_feed(books[BN_SYMBOL], poll.times) & confirms(bybit, poll.times, poll.direction)
     chosen = Signals(poll.times[take], poll.direction[take], poll.forecast[take],
                      np.ones(take.sum(), dtype=bool), poll.events, poll.usable)

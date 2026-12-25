@@ -23,6 +23,7 @@ from .tsla_execution import EXIT_RETRY_MS, SYMBOL, check_quote_clocks, published
 from .tsla_liquidity import healthy_feed, support_holds
 from .tsla_robustness import CHECK_MS, HOLD_MS, summarize_period
 from .tsla_transfer import nvda_inputs, nvda_model
+from .tsla_touch import touch_states
 
 
 V1_COMMIT = "bb45098ad2821487ebc846b3a2082607bd9814a3"
@@ -117,13 +118,15 @@ def run_policies(day, rows, states, prints, reference, execution, window, *,
     return outputs, stats
 
 
-def study(root, raw_model, source, days, windows=("regular", "open"), *, with_bybit=False):
+def study(root, raw_model, source, days, windows=("regular", "open"), *, with_bybit=False, touch=False):
     if not days or list(days) != sorted(set(days)) or min(days) <= "2026-07-01":
         raise ValueError("use distinct increasing dates after validation")
     if not windows or len(set(windows)) != len(windows) or set(windows) - {"regular", "open", "premarket"}:
         raise ValueError("use distinct regular, open or premarket windows")
     if source not in PROVIDERS:
         raise ValueError("unknown source")
+    if touch and source == "cryptohft":
+        raise ValueError("the independent best quote stream is available on Tardis tapes only")
     if with_bybit and source != "cryptohft":
         raise ValueError("--bybit adds the independent TSLA feed to CryptoHFTData only")
     digest = hashlib.sha256(raw_model).hexdigest()
@@ -145,6 +148,8 @@ def study(root, raw_model, source, days, windows=("regular", "open"), *, with_by
     by_day, totals = {}, {}
     for day in days:
         rows, states, prints, hashes, bybit = load_inputs(root, day, source, with_bybit=with_bybit)
+        if touch:
+            states = touch_states(states, rows[SYMBOL])
         observed = Book.observed(rows[SYMBOL])
         clocks = np.array([s.venue for s in states], dtype=np.int64)
         daily = {"sha256": hashes, "scenarios": {}}
@@ -165,6 +170,7 @@ def study(root, raw_model, source, days, windows=("regular", "open"), *, with_by
     return {
         "mode": "paper_only_archive_replay", "source": "cryptohft" if source == "cryptohft" else "tardis",
         "symbol": "xyz:NVDA" if source == "nvda" else "xyz:TSLA", "sample": sample,
+        **({"execution_book": "depth_plus_best_quotes"} if touch else {}),
         "baseline_commit": V1_COMMIT, "model_sha256": digest, "execution": asdict(execution),
         "entry_limit_bps": ENTRY_LIMIT_BPS, "exit_limit_bps": EXIT_LIMIT_BPS, "exit_retry_ms": EXIT_RETRY_MS,
         "decision_step_ms": CADENCE_MS, "reversal_check_ms": CHECK_MS,
@@ -184,11 +190,13 @@ def main():
     parser.add_argument("--windows", nargs="+", choices=("regular", "open", "premarket"), default=["regular", "open"])
     parser.add_argument("--bybit", action="store_true",
                         help="also load Bybit TSLAUSDT on full CryptoHFTData days")
+    parser.add_argument("--touch", action="store_true",
+                        help="use Tardis best quote updates between depth snapshots on both legs")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     model = "binance.json" if args.source == "nvda" else "tsla-execution-500ms.json"
     report = study(args.root, (Path("results") / model).read_bytes(), args.source,
-                   [d.isoformat() for d in args.days], args.windows, with_bybit=args.bybit)
+                   [d.isoformat() for d in args.days], args.windows, with_bybit=args.bybit, touch=args.touch)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

@@ -1,5 +1,7 @@
 # TSLA V2 paper replay
 
+> **December 25 correction.** The [updated replay](tsla-open.md) supersedes this report’s Tardis TSLA and NVDA fill estimates. It uses best-price changes between snapshots on both entry and exit. It also checks the CryptoHFTData signals against independent execution data on December 1 and reports eight additional Bybit-confirmed opening sessions. The original figures below are kept for comparison.
+
 **Keep the timing checks. Profitability is still unproven.** On the same ten 2026 regular sessions, V2 submitted 198 fewer orders than V1 and gave up 0.02503 USDC. When we delayed Binance by 125 ms on those CryptoHFTData tapes, V2 avoided the loss by skipping every entry. The one new trading date produced a small loss.
 
 All amounts below are net USDC after the spread, a modeled fee and a slippage reserve. A fill means a simulated entry followed by a completed exit. The system placed no real orders. These historical replays cannot measure future returns.
