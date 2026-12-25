@@ -13,6 +13,7 @@ import numpy as np
 from .data import BINANCE, HYPERLIQUID, US_PER_MS, Book, quote_audit, read_quotes, sample_path, timestamp
 from .model import GRID_MS
 from .replay import ENTRY_LIMIT_BPS, EXIT_LIMIT_BPS, price_limit, run_interleaved, sides
+from .tsla_arrival import EVENT_PRIORITY_MS, LIQUIDITY_AGE_MS, event_priority_stress, stale_liquidity_stress
 from .tsla_cryptohft import BN_SYMBOL, HL_SYMBOLS, load_archive
 from .tsla_depth import cryptohft_session, hold_comparison_mask
 from .tsla_depth_data import load_tape
@@ -29,17 +30,22 @@ RECHECK = ("2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11")
 TARDIS_CHECK = ("2026-09-01", "2026-10-01", "2026-12-01")
 
 
-def tardis_inputs(root, day):
+def tardis_inputs(root, day, *, target="TSLA"):
+    """Validate all Tardis sources against the requested market before replay."""
+    if target not in ("TSLA", "NVDA"):
+        raise ValueError("unsupported Tardis replay target")
     rows, files = {}, []
-    markets = [(symbol, HYPERLIQUID) for symbol in HL_SYMBOLS] + [("TSLA", BINANCE)]
+    markets = [(target, HYPERLIQUID)]
+    markets.extend((symbol, HYPERLIQUID) for symbol in HL_SYMBOLS if symbol != "TSLA")
+    markets.append((target, BINANCE))
     for symbol, venue in markets:
         path = sample_path(root / "tardis", day, symbol, venue)
         data = read_quotes(path, symbol, venue)
         audit = quote_audit(path, data, day, symbol, venue, window=(timestamp(day, 9, 0), timestamp(day, 16, 0)))
         check_quote_clocks([audit])
-        rows[symbol if venue == HYPERLIQUID else BN_SYMBOL] = data
+        rows[symbol if venue == HYPERLIQUID else symbol + "USDT"] = data
         files.append({"file": path.relative_to(root).as_posix(), "sha256": audit["sha256"]})
-    states, prints, tape = load_tape(root / "tsla-depth", day)
+    states, prints, tape = load_tape(root / "tsla-depth", day, symbol=target)
     for source in tape["files"].values():
         files.append({"file": "tsla-depth/" + source["file"], "sha256": source["sha256"]})
     return rows, states, prints, {"files": files}
@@ -100,7 +106,8 @@ def competing_prints_first(sim, print_times):
     return stressed
 
 
-def compare(day, rows, states, prints, reference, execution, window, *, screen=False, feed_delay_ms=0):
+def compare(day, rows, states, prints, reference, execution, window, *, screen=False, feed_delay_ms=0,
+            arrival_stress=False):
     warmup, _, stop, _ = window_bounds(day, window)
     if feed_delay_ms:
         delayed = rows[BN_SYMBOL].copy()
@@ -135,6 +142,9 @@ def compare(day, rows, states, prints, reference, execution, window, *, screen=F
         results["50ms_age_guard"] = run_interleaved(guarded)
     if stressed:
         results["50ms_competing_trades"] = run_interleaved(stressed)
+    if arrival_stress and audit_arrival:
+        for label, stress in (("stale_liquidity", stale_liquidity_stress), ("event_priority", event_priority_stress)):
+            results[f"50ms_{label}"] = run_interleaved([(stress(sim), signals) for sim, signals in schedules])
     return results
 
 
@@ -187,7 +197,7 @@ def sample_label(source, days):
     return "custom_replay"
 
 
-def study(root, raw_model, source, days):
+def study(root, raw_model, source, days, *, arrival_stress=False):
     published = json.loads(raw_model)
     execution, reference, _ = published_model(published)
     execution = replace(execution, hold_ms=HOLD_MS)
@@ -214,7 +224,7 @@ def study(root, raw_model, source, days):
             scenarios.append(("open", "open", execution, 0))
         for name, window, order, lag in scenarios:
             runs = compare(day, rows, states, prints, reference, order, window,
-                           screen=screen and name == "regular", feed_delay_ms=lag)
+                           screen=screen and name == "regular", feed_delay_ms=lag, arrival_stress=arrival_stress)
             scenarios_out = {}
             for key, result in runs.items():
                 group = "development_only" if key in ("basis", "momentum") else name
@@ -225,6 +235,9 @@ def study(root, raw_model, source, days):
                     scenarios_out[key] = ledger(result, clocks, states, observed, order)
             daily["scenarios"][name] = scenarios_out
         by_day[day] = daily
+    checks = {"max_binance_age_ms": LEADER_AGE_MS, "competing_prints_ms": CADENCE_MS}
+    if arrival_stress:
+        checks.update({"liquidity_age_ms": LIQUIDITY_AGE_MS, "event_priority_ms": EVENT_PRIORITY_MS})
     return {
         "mode": "paper_only_archive_replay", "source": source, "symbol": "xyz:TSLA",
         "sample": sample_label(source, days),
@@ -233,7 +246,7 @@ def study(root, raw_model, source, days):
         "entry_limit_bps": ENTRY_LIMIT_BPS, "exit_limit_bps": EXIT_LIMIT_BPS, "exit_retry_ms": EXIT_RETRY_MS,
         "reversal_check_ms_after_fill": CHECK_MS, "extra_binance_feed_delay_ms": FEED_STRESS_MS,
         "slower_order_delay_ms": ORDER_STRESS_MS,
-        "exploratory_checks": {"max_binance_age_ms": LEADER_AGE_MS, "competing_prints_ms": CADENCE_MS},
+        "exploratory_checks": checks,
         "summary": {name: {rule: summarize_period(results, execution) for rule, results in rules.items()}
                     for name, rules in totals.items()},
         "by_day": by_day,
@@ -246,9 +259,12 @@ def main():
     parser.add_argument("--source", choices=("cryptohft", "tardis"), default="cryptohft")
     parser.add_argument("--model", type=Path, default=Path("results/tsla-execution-500ms.json"))
     parser.add_argument("--days", nargs="+", type=date.fromisoformat, required=True)
+    parser.add_argument("--arrival-stress", action="store_true",
+                        help="also stress stale liquidity and event priority in regular and opening sessions")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    report = study(args.root, args.model.read_bytes(), args.source, [d.isoformat() for d in args.days])
+    report = study(args.root, args.model.read_bytes(), args.source, [d.isoformat() for d in args.days],
+                   arrival_stress=args.arrival_stress)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

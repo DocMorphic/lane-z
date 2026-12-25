@@ -125,12 +125,14 @@ def relative_basis(target_mid: np.ndarray, source_mid: np.ndarray) -> np.ndarray
     return centered
 
 
-def binance_features(base: Features, external) -> Features:
+def binance_features(base: Features, external, *, basis=None) -> Features:
     lead, lead_mid, _ = external
+    if basis is None:
+        basis = relative_basis(base.mid, lead_mid)
     gap = lead[:, :3] - base.local[:, :3]
     impulse = gap[:, 1]
     cross = np.column_stack([
-        base.cross, lead[:, [0, 1, 2, 4]], gap, relative_basis(base.mid, lead_mid),
+        base.cross, lead[:, [0, 1, 2, 4]], gap, basis,
         np.sign(impulse) * np.maximum(abs(impulse) - 2, 0),
     ])
     return Features(base.cross, cross, base.mid, base.quote)

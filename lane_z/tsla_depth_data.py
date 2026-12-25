@@ -1,4 +1,4 @@
-"""Reconstruct local Tardis TSLA depth and trade tapes for paper replay."""
+"""Reconstruct local Tardis TSLA and NVDA depth and trades for paper replay."""
 
 import csv
 import gzip
@@ -12,8 +12,6 @@ from pathlib import Path
 from .data import DATA_ROOT, HYPERLIQUID
 
 
-SYMBOL = "XYZ:TSLA"
-FILE_SYMBOL = "XYZ-TSLA"
 LOTS_PER_UNIT = 1_000
 CLOCK_FIELDS = ("exchange", "symbol", "timestamp", "local_timestamp")
 BOOK_FIELDS = ("is_snapshot", "side", "price", "amount")
@@ -43,14 +41,14 @@ class AggressiveTrade:
     lots: int
 
 
-def _records(path: Path, fields: tuple[str, ...]):
+def _records(path: Path, fields: tuple[str, ...], instrument: str):
     header = CLOCK_FIELDS + fields
     with gzip.open(path, "rt", newline="") as source:
         rows = csv.reader(source)
         if next(rows, []) != list(header):
             raise ValueError(f"{path.name}: unexpected CSV header")
         for exchange, symbol, venue, receipt, *values in rows:
-            if exchange != HYPERLIQUID or symbol != SYMBOL:
+            if exchange != HYPERLIQUID or symbol != instrument:
                 raise ValueError(f"{path.name}: unexpected instrument {exchange}/{symbol}")
             venue, receipt = int(venue), int(receipt)
             if venue <= 0 or receipt <= 0 or len(values) != len(fields):
@@ -62,16 +60,16 @@ def _level(price: str, amount: str) -> tuple[float, int]:
     price = float(price)
     scaled = float(amount) * LOTS_PER_UNIT
     if not math.isfinite(price) or price <= 0 or not math.isfinite(scaled) or scaled < 0:
-        raise ValueError("invalid TSLA price or size")
+        raise ValueError("invalid price or size")
     lots = round(scaled)
     if not math.isclose(scaled, lots, rel_tol=0, abs_tol=1e-7):
-        raise ValueError("TSLA size is outside the 0.001 lot grid")
+        raise ValueError("size is outside the 0.001 lot grid")
     return price, lots
 
 
-def _snapshots(path: Path) -> dict:
+def _snapshots(path: Path, instrument: str) -> dict:
     expected = {}
-    for clock, fields in _records(path, SNAPSHOT_FIELDS):
+    for clock, fields in _records(path, SNAPSHOT_FIELDS, instrument):
         bids, asks = [], []
         for offset in range(0, len(fields), 4):
             for side, index in ((asks, offset), (bids, offset + 2)):
@@ -89,13 +87,13 @@ def _snapshots(path: Path) -> dict:
     return expected
 
 
-def _depth(path: Path, expected: dict) -> tuple[list[DepthState], dict]:
+def _depth(path: Path, expected: dict, instrument: str) -> tuple[list[DepthState], dict]:
     book = {"bid": {}, "ask": {}}
     states, seen = [], set()
     previous = (0, 0)
     audit = dict(rows=0, messages=0, snapshot_resets=0, updates_before_snapshot=0,
                  snapshots_verified=0, backwards_venue=0, backwards_receipt=0, negative_age=0)
-    for clock, group in groupby(_records(path, BOOK_FIELDS), key=lambda row: row[0]):
+    for clock, group in groupby(_records(path, BOOK_FIELDS, instrument), key=lambda row: row[0]):
         if clock in seen:
             raise ValueError(f"{path.name}: noncontiguous depth message at {clock}")
         seen.add(clock)
@@ -141,11 +139,11 @@ def _depth(path: Path, expected: dict) -> tuple[list[DepthState], dict]:
     return states, audit
 
 
-def _trades(path: Path) -> tuple[list[AggressiveTrade], dict]:
+def _trades(path: Path, instrument: str) -> tuple[list[AggressiveTrade], dict]:
     trades = {}
     previous = (0, 0)
     audit = dict(rows=0, duplicate_prints=0, backwards_venue=0, backwards_receipt=0, negative_age=0)
-    for (venue, receipt), (identifier, side, price, amount) in _records(path, TRADE_FIELDS):
+    for (venue, receipt), (identifier, side, price, amount) in _records(path, TRADE_FIELDS, instrument):
         price, lots = _level(price, amount)
         if not identifier or side not in ("buy", "sell") or not lots:
             raise ValueError(f"{path.name}: invalid trade at {(venue, receipt)}")
@@ -170,22 +168,26 @@ def _trades(path: Path) -> tuple[list[AggressiveTrade], dict]:
     return sorted(trades.values(), key=lambda trade: (trade.venue, trade.receipt)), audit
 
 
-def load_tape(root: Path, day: str) -> tuple[list[DepthState], list[AggressiveTrade], dict]:
+def load_tape(root: Path, day: str, *, symbol="TSLA") -> tuple[list[DepthState], list[AggressiveTrade], dict]:
     """Return venue-time states and prints, preserving each local receipt time."""
+    if symbol not in ("TSLA", "NVDA"):
+        raise ValueError("only TSLA and NVDA are supported on the 0.001 lot grid")
+    file_symbol = f"XYZ-{symbol}"
+    instrument = f"XYZ:{symbol}"
     day = date.fromisoformat(day).isoformat()
     market_path = day.replace("-", "/")
     kinds = ("incremental_book_L2", "book_snapshot_5", "trades")
-    paths = {kind: root / f"{day}-{FILE_SYMBOL}-{kind}.csv.gz" for kind in kinds}
+    paths = {kind: root / f"{day}-{file_symbol}-{kind}.csv.gz" for kind in kinds}
     files = {}
     for kind, path in paths.items():
         with path.open("rb") as source:
             digest = hashlib.file_digest(source, "sha256").hexdigest()
         files[kind] = {
             "file": path.name,
-            "url": f"{DATA_ROOT}/{HYPERLIQUID}/{kind}/{market_path}/{FILE_SYMBOL}.csv.gz",
+            "url": f"{DATA_ROOT}/{HYPERLIQUID}/{kind}/{market_path}/{file_symbol}.csv.gz",
             "sha256": digest,
         }
-    snapshots = _snapshots(paths["book_snapshot_5"])
-    states, depth_audit = _depth(paths["incremental_book_L2"], snapshots)
-    trades, trade_audit = _trades(paths["trades"])
+    snapshots = _snapshots(paths["book_snapshot_5"], instrument)
+    states, depth_audit = _depth(paths["incremental_book_L2"], snapshots, instrument)
+    trades, trade_audit = _trades(paths["trades"], instrument)
     return states, trades, {"day": day, "files": files, "depth": depth_audit, "trades": trade_audit}

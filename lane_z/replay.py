@@ -123,6 +123,8 @@ def exit_delay_steps(execution: Execution) -> int:
 class IocReplay:
     """Share the same fill mechanics between independent labels and position replay."""
 
+    require_known_exit = False
+
     def __init__(self, session, execution, *, exit_retry_ms=None, require_capture=False):
         self.session = session
         self.execution = execution
@@ -155,6 +157,13 @@ class IocReplay:
         """First planned exit submission, before order latency or retries."""
         return index + self.holding_steps
 
+    def exit_attempts(self, first_exit):
+        """Return submission indices for the initial close and any retries."""
+        end = len(self.session.grid)
+        if self.exit_retry_ms is not None:
+            end = min(end, first_exit + self.exit_retry_ms // GRID_MS + 1)
+        return range(first_exit, end, self.retry_step)
+
     def close(self, index, side, lots, entry_px):
         execution = self.execution
         grid = self.session.grid
@@ -164,13 +173,14 @@ class IocReplay:
         last_consumed = None
         debits = {}
         first_exit = self.exit_send_index(index, side)
-        end = len(grid)
-        if self.exit_retry_ms is not None:
-            end = min(end, first_exit + self.exit_retry_ms // GRID_MS + 1)
-        for cursor in range(first_exit, end, self.retry_step):
+        for cursor in self.exit_attempts(first_exit):
             # Each retry is a new order using only the quote visible when sent.
             if self.arrival[cursor] >= grid[-1] or not np.isfinite(self.session.features.mid[cursor]):
                 continue
+            # A sent exit into a gap may have filled. In strict replays we
+            # cannot assume a miss and silently try the entire size again.
+            if self.require_known_exit and not self.valid[cursor]:
+                return None
             quote = self.quotes[cursor]
             if quote["venue"] == last_consumed:
                 continue

@@ -26,6 +26,8 @@ HOLD_COMPARISON_MS = (5_000, 15_000, 30_000)
 class DepthReplay(IocReplay):
     """Sweep recorded TSLA levels, optionally capping size using intervening prints."""
 
+    max_liquidity_age_ms = None
+
     def __init__(self, session, execution, states, trades=(), *, legacy_exact_prints=False):
         super().__init__(session, execution, exit_retry_ms=EXIT_RETRY_MS, require_capture=True)
         self.legacy_exact_prints = legacy_exact_prints
@@ -53,6 +55,9 @@ class DepthReplay(IocReplay):
         if not self.valid[index]:
             return 0, 0.0
         state = self.states[self.state_index[index]]
+        if self.max_liquidity_age_ms is not None:
+            if self.arrival[index] - state.venue > self.max_liquidity_age_ms * US_PER_MS:
+                return 0, 0.0
         levels = state.asks if side > 0 else state.bids
         consumed = Counter()
         # Signed prices increase from best to worst on either side. A later
