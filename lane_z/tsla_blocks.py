@@ -33,10 +33,13 @@ class BlockReplay(LatencyReplay):
     The fixed acknowledgment lag equals one transport delay, as in V1.
     """
 
+    transport_ms = (500, 750)
+
     def __init__(self, day, books, signals, stop, flat_by, execution, states, prints, *,
                  blocks, fixed_exit=False, max_wait_ms=500):
-        if execution.hold_ms != HOLD_MS or execution.delay_ms not in (500, 750):
-            raise ValueError("use V1's 30 s hold and 500 or 750 ms transport")
+        if (execution.hold_ms != HOLD_MS or not isinstance(execution.delay_ms, (int, np.integer))
+                or execution.delay_ms not in self.transport_ms):
+            raise ValueError(f"use V1's 30 s hold and a transport delay from {self.transport_ms} ms")
         if not isinstance(max_wait_ms, (int, np.integer)) or max_wait_ms < 0:
             raise ValueError("use a nonnegative integer block wait limit")
         clock = np.asarray(blocks)
@@ -105,3 +108,13 @@ class BlockReplay(LatencyReplay):
         if self.fixed_exit:
             return self.scheduled(self.arrival[index] + CHECK_MS * US_PER_MS)
         return super().exit_send_index(index, side)
+
+
+class SweepReplay(BlockReplay):
+    """Rerun the same rule with one symmetric delay on orders and acknowledgments.
+
+    Only transport changes. The additional wait for an observed block, including
+    on a retry, remains a property of the archived Hyperliquid clock.
+    """
+
+    transport_ms = (50, 100, 250, 500, 750)
