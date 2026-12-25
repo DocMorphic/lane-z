@@ -41,7 +41,7 @@ def bounds(day, window):
     return window_bounds(day, window)
 
 
-def load_inputs(root, day, source):
+def load_inputs(root, day, source, *, with_bybit=False):
     loader = {"cryptohft": load_archive, "tardis": tardis_inputs, "nvda": nvda_inputs}[source]
     rows, states, prints, audit = loader(root, day)
     hashes = {f["file"]: f["sha256"] for f in audit["files"]}
@@ -53,8 +53,9 @@ def load_inputs(root, day, source):
         check_quote_clocks([info])
         hashes[path.relative_to(root).as_posix()] = info["sha256"]
         bybit = Book.observed(quotes)
-    elif source == "cryptohft" and day == HALF_DAY:
-        quotes, extra = bybit_quotes(root, day, range(14, 18))
+    elif source == "cryptohft" and (day == HALF_DAY or with_bybit):
+        hours = range(14, 18) if day == HALF_DAY else audit["hours_utc"]
+        quotes, extra = bybit_quotes(root, day, hours)
         hashes.update(extra)
         bybit = Book.observed(quotes)
     return rows, states, prints, hashes, bybit
@@ -90,13 +91,15 @@ def run_policies(day, rows, states, prints, reference, execution, window, *,
     proposed = sim.policy(guarded)
     evaluate("v1", [baseline], stress=not delayed)
     evaluate("v2", [proposed], stress=not delayed)
+    if bybit is not None:
+        evaluate("v2_bybit", [sim.policy(guarded, confirmation=bybit)], stress=not delayed)
     if delayed:
         return outputs, stats
     slower = simulate(replace(execution, delay_ms=ORDER_STRESS_MS), poll)
     evaluate("v1_slower", [slower.policy(poll, guarded=False)])
     evaluate("v2_slower", [slower.policy(guarded)])
     if bybit is not None:
-        evaluate("v2_bybit", [sim.policy(guarded, confirmation=bybit)], stress=True)
+        evaluate("v2_bybit_slower", [slower.policy(guarded, confirmation=bybit)])
 
     # Development alternatives stay separate from the fixed comparisons.
     if development:
@@ -114,13 +117,15 @@ def run_policies(day, rows, states, prints, reference, execution, window, *,
     return outputs, stats
 
 
-def study(root, raw_model, source, days, windows=("regular", "open")):
+def study(root, raw_model, source, days, windows=("regular", "open"), *, with_bybit=False):
     if not days or list(days) != sorted(set(days)) or min(days) <= "2026-07-01":
         raise ValueError("use distinct increasing dates after validation")
     if not windows or len(set(windows)) != len(windows) or set(windows) - {"regular", "open", "premarket"}:
         raise ValueError("use distinct regular, open or premarket windows")
     if source not in PROVIDERS:
         raise ValueError("unknown source")
+    if with_bybit and source != "cryptohft":
+        raise ValueError("--bybit adds the independent TSLA feed to CryptoHFTData only")
     digest = hashlib.sha256(raw_model).hexdigest()
     if source == "nvda":
         execution, reference = nvda_model(raw_model)
@@ -139,7 +144,7 @@ def study(root, raw_model, source, days, windows=("regular", "open")):
 
     by_day, totals = {}, {}
     for day in days:
-        rows, states, prints, hashes, bybit = load_inputs(root, day, source)
+        rows, states, prints, hashes, bybit = load_inputs(root, day, source, with_bybit=with_bybit)
         observed = Book.observed(rows[SYMBOL])
         clocks = np.array([s.venue for s in states], dtype=np.int64)
         daily = {"sha256": hashes, "scenarios": {}}
@@ -177,11 +182,13 @@ def main():
     parser.add_argument("--source", choices=PROVIDERS, default="cryptohft")
     parser.add_argument("--days", nargs="+", type=date.fromisoformat, required=True)
     parser.add_argument("--windows", nargs="+", choices=("regular", "open", "premarket"), default=["regular", "open"])
+    parser.add_argument("--bybit", action="store_true",
+                        help="also load Bybit TSLAUSDT on full CryptoHFTData days")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     model = "binance.json" if args.source == "nvda" else "tsla-execution-500ms.json"
     report = study(args.root, (Path("results") / model).read_bytes(), args.source,
-                   [d.isoformat() for d in args.days], args.windows)
+                   [d.isoformat() for d in args.days], args.windows, with_bybit=args.bybit)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x") as handle:
         json.dump(report, handle, indent=2, allow_nan=False)

@@ -34,12 +34,12 @@ def candidates(offsets):
                    np.ones(len(times), dtype=bool), len(times), len(times))
 
 
-def paper(tape, *, leader=None, prints=(), execution=EXEC, flat_by=None):
+def paper(tape, *, leader=None, prints=(), execution=EXEC, flat_by=None, first=FIRST):
     states = [depth(int(t - START), [(250, 500)], [(250.01, 500)])
-              for t in FIRST + np.arange(240) * STEP]
+              for t in first + np.arange(240) * STEP]
     target = make_book([top_quote(state) for state in states])
     books = {"TSLA": target, "TSLAUSDT": leader or target}
-    return EventReplay("2026-12-03", books, tape, FIRST + 15_000_000, flat_by, execution, states, prints)
+    return EventReplay("2026-12-03", books, tape, first + 15_000_000, flat_by, execution, states, prints)
 
 
 class EventFeaturesTests(unittest.TestCase):
@@ -156,8 +156,10 @@ class EventReplayTests(unittest.TestCase):
         tape = candidates([0, 1])
         sim = paper(tape, flat_by=FIRST + 41_000_001)
         np.testing.assert_array_equal(sim.selection, [True, False])
-        tape = replace(tape, times=np.array([3 * US_PER_HOUR - 41_000_000]))
-        self.assertFalse(paper(tape).entries.size)
+        boundary = 3 * US_PER_HOUR - 41_000_000
+        tape = replace(tape, times=np.array([boundary - 1, boundary]))
+        sim = paper(tape, first=boundary - 1)
+        np.testing.assert_array_equal(sim.selection, [True, False])
         empty = candidates([])
         self.assertEqual(run_interleaved([paper(empty).policy(empty)]).attempts, 0)
 
@@ -192,6 +194,28 @@ class EventReplayTests(unittest.TestCase):
         self.assertGreater(results["v1"].attempts, 0)
         self.assertEqual(results["v2"].attempts, 0)
         self.assertEqual(leader["receive"][0] - grid[0], 150_000)
+
+    def test_bybit_is_an_optional_veto_on_normal_slow_and_delayed_orders(self):
+        day = "2026-12-03"
+        start = timestamp(day, 9, 30)
+        grid = np.arange(start - 60_000_000, start + 310_000_000, 100_000)
+        states = [depth(int(t - START), [(250, 500)], [(250.01, 500)]) for t in grid]
+        quotes = np.array([top_quote(state) for state in states], dtype=QUOTE_DTYPE)
+        rows = {k: quotes for k in MARKETS}
+
+        class Forecast:
+            def predict(self, x):
+                return np.full(len(x), 10.)
+
+        for delayed in (False, True):
+            results, _ = run_policies(day, rows, states, [], Forecast(), EXEC, "open",
+                                      delayed=delayed, bybit=Book.observed(quotes))
+            self.assertGreater(results["v2"].attempts, 0)
+            self.assertEqual(results["v2_bybit"].attempts, 0)
+            if not delayed:
+                self.assertGreater(results["v2_slower"].attempts, 0)
+                self.assertEqual(results["v2_bybit_slower"].attempts, 0)
+
 
 
 if __name__ == "__main__":

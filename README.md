@@ -24,9 +24,11 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
-**TSLA paper update.** Checking the same signal every 50 ms with 500 ms per order raised net simulated P&L from 0.22860 USDC on 14 trades to 1.63914 USDC on 31 trades over ten regular sessions. An extra 125 ms of Binance feed delay turned the result into a 0.62299 USDC loss. [Timing comparison and fill uncertainty](docs/tsla-cadence.md) · [Earlier exit and fill correction](docs/tsla-robustness.md)
+**TSLA V2 paper update.** Filtering late prices and thin quotes cut regular-session attempts from 1,141 to 943 over the same ten dates. Net P&L slipped from +1.63914 to +1.61412 USDC. Giving competing trades priority reduced V2 to +0.49342. With 125 ms of extra Binance delay on that archive V2 avoided trading entirely. The reserved December 24 half-day produced one opening loss of 0.01789 USDC and no regular fills. [V2 rules, stress tests, Bybit confirmation and NVDA transfer](docs/tsla-v2.md)
 
-Every 250 ms, a ridge model estimates the move in the Hyperliquid midpoint after the simulated entry arrives. It combines the target's own book pressure, XYZ100 and peer moves, and, in the strongest version, the Binance perp's returns and short-term basis for the same stock. Its paper orders cross the book only when the forecast clears the observed spread, the fee reserve, and a slippage buffer. The Binance arm's reference policy uses a 5,000 ms hold and 250 ms execution delay per leg. It takes one position at a time per symbol.
+**V1 baseline.** Checking the same signal every 50 ms with 500 ms per order raised net simulated P&L from 0.22860 USDC on 14 trades to 1.63914 USDC on 31 trades over ten regular sessions. An extra 125 ms of Binance feed delay turned the result into a 0.62299 USDC loss. [Timing comparison and fill uncertainty](docs/tsla-cadence.md) · [Earlier exit and fill correction](docs/tsla-robustness.md)
+
+In the original study below, a ridge model runs every 250 ms and estimates the move in the Hyperliquid midpoint after the simulated entry arrives. It combines the target's own book pressure, XYZ100 and peer moves, and, in the strongest version, the Binance perp's returns and short-term basis for the same stock. Its paper orders cross the book only when the forecast clears the observed spread, the fee reserve, and a slippage buffer. The Binance arm's reference policy uses a 5,000 ms hold and 250 ms execution delay per leg. It takes one position at a time per symbol.
 
 | Held-out experiment | Simulated round trips | Net P&L | Net bps on filled entry notional |
 | --- | ---: | ---: | ---: |
