@@ -9,7 +9,7 @@ import numpy as np
 from lane_z.tsla_depth import top_quote
 from lane_z.tsla_v6 import SubmittedReplay, run_policy, session_dates
 from lane_z.tsla_v6_features import FEATURES, features
-from lane_z.tsla_v6_model import Examples, examples, predict, score, train
+from lane_z.tsla_v6_model import Examples, calibration, examples, predict, score, train
 from test_tsla_blocks import replay, run
 from test_tsla_depth import depth
 from test_tsla_events import FIRST, START, candidates, make_book
@@ -48,6 +48,19 @@ class BlockModelTests(unittest.TestCase):
             bad[idx] = .01
             with self.assertRaises(ValueError):
                 train([replace(rows[0], net=bad), rows[1]])
+
+    def test_calibration_sorts_predictions_before_observing_fill_and_net(self):
+        net = np.arange(1000, dtype=float) / 1000
+        pred = -net
+        filled = np.ones(1000)
+        filled[998:] = [0, np.nan]
+        net[997:] = [np.nan, 0, np.nan]
+        bins = calibration(np.full(1000, .6), pred, filled, net)
+        self.assertEqual(len(bins), 10)
+        self.assertEqual((bins[0]["known"], bins[0]["closed"]), (99, 97))
+        self.assertAlmostEqual(bins[0]["realized_net_per_close"], .948)
+        self.assertAlmostEqual(bins[-1]["predicted_net_per_close"], -.0495)
+        self.assertAlmostEqual(bins[-1]["realized_net_per_close"], .0495)
 
     def test_dates_and_schema_are_locked(self):
         a, b = synthetic("2026-04-01"), synthetic("2026-05-01")

@@ -29,7 +29,7 @@ We [set one wider limit before rerunning](https://github.com/DocMorphic/lane-z/c
 
 **Reject the wider entry.** It lost on all three dates. Of the 121 trades, 52 filled only part of the requested size. The midpoint moved in our favor by 0.88788 USDC in total, but crossing the book cost 1.52066. We were down 0.63278 before another 1.52086 in fees and 0.84492 in slippage. At 750 ms it lost 3.28644 on 119 trades. With the extra 125 ms of Binance delay it lost 3.07206 on 128 trades. [Full wider-limit ledger](../results/follow-up/tsla-v5-audit.json)
 
-The next useful change to [V4](tsla-v4.md) would be to train its fill and profit estimates on **orders priced at the next block**. At the strict limit these sessions provide only two fills. Fitting another filter to those two outcomes would give little evidence about future trades. Reserve new dates for evaluation.
+The [V6 study](tsla-v6.md) now trains fill and profit estimates on **orders priced at the next observed block**. At the strict limit these sessions provide only two fills. Fitting another filter to those two outcomes would give little evidence about future trades. Reserve new dates for evaluation.
 
 ## Can we trade after other people hit the book?
 

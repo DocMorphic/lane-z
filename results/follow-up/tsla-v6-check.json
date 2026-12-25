@@ -1,0 +1,3259 @@
+{
+  "group": "check",
+  "settings": {
+    "mode": "paper_only_archive_replay",
+    "version": 6,
+    "symbol": "xyz:TSLA",
+    "execution": {
+      "hold_ms": 30000,
+      "delay_ms": 500,
+      "fee_bps": 0.9,
+      "slippage_bps": 0.5,
+      "notional_usd": 100.0,
+      "max_venue_age_ms": 2000,
+      "lot_size": 0.001,
+      "min_order_usd": 10.0,
+      "fee_per_unit_usd": 0.0
+    },
+    "max_block_wait_ms": 500,
+    "probe_ms": 1000,
+    "probe_min_gap_bps": 1.0,
+    "spread_cap_bps": 5.0,
+    "entry_limit_bps": 2.0,
+    "exit_limit_bps": 10.0,
+    "regularization": 0.1,
+    "minimum_expected_net_usd": 0.0
+  },
+  "by_day": {
+    "2026-09-01": {
+      "aws": {
+        "day": "2026-09-01",
+        "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+        "sources": [
+          {
+            "key": "date=2026-09-01/node_fills_by_block-13.parquet",
+            "etag": "\"cfd9e9f454236a64956fecd3bc2d3252\"",
+            "object_bytes": 64466041,
+            "column_bytes": 1612922,
+            "column_sha256": "f3009fdcb390233f131c19b67a6d1841c2e76c4bc7bfc8ae30d9076cf640871c",
+            "footer_sha256": "8737a749faac9a38892961e07f8706fbeefa23f44d6a530935bacdd5311eace2",
+            "count": 40421,
+            "first_us": 1788267599830000,
+            "last_us": 1788271199777000,
+            "max_gap_ms": 522,
+            "gaps_above_500ms": 1,
+            "file": "2026-09-01-13.i64",
+            "sha256": "7646976aeafed63941ebd6ab0a135a08f4001b503ebe886964e2731b74a20891"
+          },
+          {
+            "key": "date=2026-09-01/node_fills_by_block-14.parquet",
+            "etag": "\"de5fd54609ace02c9398689f0be8d9df\"",
+            "object_bytes": 46690183,
+            "column_bytes": 1257697,
+            "column_sha256": "a11b093ee7ac4df287a09180507f17a29bae981f56fcf57d18af0979f49b1f6c",
+            "footer_sha256": "c273291be4b442d0569515ece76a51a4b84533eecd5d8d2b37d1e19e66e26929",
+            "count": 39274,
+            "first_us": 1788271199848000,
+            "last_us": 1788274799774000,
+            "max_gap_ms": 412,
+            "gaps_above_500ms": 0,
+            "file": "2026-09-01-14.i64",
+            "sha256": "b4cc6d5a27aa5c15f9eff698d2b24e358b96910fcc2e94b4b26813deccf704d0"
+          },
+          {
+            "key": "date=2026-09-01/node_fills_by_block-15.parquet",
+            "etag": "\"60232065754b3b6e02d6ea86d1b7e802\"",
+            "object_bytes": 39690614,
+            "column_bytes": 1089302,
+            "column_sha256": "4e253d054fafc3cd9733e6e7cda645754f82cd957710524db6a97e050faecc41",
+            "footer_sha256": "b071f879f0c224c0514fa4cb4eeefadb952e7e63d0f4f090f2fac4284e8f96e4",
+            "count": 38345,
+            "first_us": 1788274799842000,
+            "last_us": 1788278399770000,
+            "max_gap_ms": 536,
+            "gaps_above_500ms": 2,
+            "file": "2026-09-01-15.i64",
+            "sha256": "651be8b01fcb540a42234bf0071692e76192c754dd821ea02111429f00f182cc"
+          },
+          {
+            "key": "date=2026-09-01/node_fills_by_block-16.parquet",
+            "etag": "\"4898d97b43054e74420ffdc2d6dde86e\"",
+            "object_bytes": 48565617,
+            "column_bytes": 1247991,
+            "column_sha256": "2caedbdb36ecba408e6b940363879dd1f06e09a53c250ffc09b7c9ca59dfdde0",
+            "footer_sha256": "36462b4bf73778b063d8187ddff7d7faa7f5810f6a0a67005cd4b8d43b93cb86",
+            "count": 39044,
+            "first_us": 1788278399843000,
+            "last_us": 1788281999784000,
+            "max_gap_ms": 515,
+            "gaps_above_500ms": 1,
+            "file": "2026-09-01-16.i64",
+            "sha256": "916df2181006a023521b4626bec89c46fa505c428e0d9aa28011f8df8384e360"
+          },
+          {
+            "key": "date=2026-09-01/node_fills_by_block-17.parquet",
+            "etag": "\"0b4038896f773445696c17b772eb1707\"",
+            "object_bytes": 35248087,
+            "column_bytes": 945687,
+            "column_sha256": "ade2eb104e5946da8968c3e573144f3d9c66e9be5fd76288dc18711881741987",
+            "footer_sha256": "490535e738d1878b0fdd06c523eb2abeff68b181b6a19a36e0a0af4f7378a57f",
+            "count": 36261,
+            "first_us": 1788281999921000,
+            "last_us": 1788285599614000,
+            "max_gap_ms": 807,
+            "gaps_above_500ms": 1,
+            "file": "2026-09-01-17.i64",
+            "sha256": "610d455e6d5d00a329b64e77c001f077a8dc7e4aec4686b95d0fd162ece2d219"
+          },
+          {
+            "key": "date=2026-09-01/node_fills_by_block-18.parquet",
+            "etag": "\"ecc720c69a0ca0e3bd3e99df2907c08a\"",
+            "object_bytes": 57614173,
+            "column_bytes": 1397450,
+            "column_sha256": "99fb24b45e1e51d28bf052753dbc9ebeac67fa9ec5e36289bd9da527023a3580",
+            "footer_sha256": "e9435cb3903db286c670fc3a6afb2ee733065ec1df4288c5d7a89720f5c62d88",
+            "count": 39942,
+            "first_us": 1788285599814000,
+            "last_us": 1788289199808000,
+            "max_gap_ms": 607,
+            "gaps_above_500ms": 1,
+            "file": "2026-09-01-18.i64",
+            "sha256": "ad3321f5c7a665f30856e177622587ac540297049411dbe165ff7007e2eb5e45"
+          },
+          {
+            "key": "date=2026-09-01/node_fills_by_block-19.parquet",
+            "etag": "\"6003fdada43f84c0b33048295a6499df\"",
+            "object_bytes": 39762916,
+            "column_bytes": 1087686,
+            "column_sha256": "a08b93b7264cf92a87572d254ff81022a9f9a855423e5097abcada88a831e36d",
+            "footer_sha256": "51aee3759c6f1c0f5fe22f48131867ce9ea98f040cbf3446008b00f3d955f9e2",
+            "count": 38037,
+            "first_us": 1788289200007000,
+            "last_us": 1788292799729000,
+            "max_gap_ms": 527,
+            "gaps_above_500ms": 1,
+            "file": "2026-09-01-19.i64",
+            "sha256": "0a2d571cecf2b2ffe9cb6721231d769758425354758f281ba917ae7411b2e40a"
+          }
+        ],
+        "manifest": "2026-09-01.json",
+        "manifest_sha256": "f223ba932db78df65a5ca62cda6b797186652a135e100e011e5b6621dc0fdf1f",
+        "sha256": "78b22675be8e4065a600a28b0cbb791fd7e5992914ff42750ccd0de3c3351306",
+        "count": 271324,
+        "max_gap_ms": 807,
+        "gaps_above_500ms": 7
+      },
+      "sha256": {
+        "tardis/2026-09-01-XYZ-TSLA.csv.gz": "15509ded6844e9bf652160e83ba517e69fede2b929da2347a7a381f02132c7e2",
+        "tardis/2026-09-01-XYZ-XYZ100.csv.gz": "993933be54fc5d9859f66a7a14277b2d7ba5e7358c05180596e3e1e436dbb3e4",
+        "tardis/2026-09-01-XYZ-AAPL.csv.gz": "f13a549db6eedbe849ea7d8855549d7b66ca4f55f77afe017ef0dbfa8e7f9785",
+        "tardis/2026-09-01-XYZ-MSFT.csv.gz": "5485ee9f83054ec0c17b57e726d88a20563f51c38b4e07b239a10662a0822f75",
+        "tardis/2026-09-01-TSLAUSDT.csv.gz": "64db714cbb3df2a5f521c6b02196996ae53ca765f37454b021919f2f63b2fc0b",
+        "tsla-depth/2026-09-01-XYZ-TSLA-incremental_book_L2.csv.gz": "03a45d029fc9682400d711579c9ec0ae465f722a65308289896e75ec2e24ff8d",
+        "tsla-depth/2026-09-01-XYZ-TSLA-book_snapshot_5.csv.gz": "13a52d0516fc5d1aa88d4ec3a53c99424574b22ac4d49d9acf04e1d09204d91d",
+        "tsla-depth/2026-09-01-XYZ-TSLA-trades.csv.gz": "881d713f9ee7ec69fc1070a612c954479e5e18f66157141182b1de47e86b3c35"
+      },
+      "clock_sha256": {
+        "2026-09-01-BTC.csv.gz": "e73c03b28a3a4ad146ddf15b8f35380a1d43dbc383f79ccd5de29d2a56db9fb0",
+        "2026-09-01-ETH.csv.gz": "cb194b6aa17ff383eb50ab766ef288310c0e0ad4e624586bb867187b57cd7548"
+      },
+      "old_gaps_over_500ms": 14,
+      "combined_gaps_over_500ms": 0,
+      "runs": {
+        "v1": {
+          "block": {
+            "stats": {
+              "attempts": 49,
+              "missed_entries": 49,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.25650198798111,
+            "predicted_net_usd": -0.0225408876467361,
+            "trades": [],
+            "orders": [
+              {
+                "decision": 1788269824500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.06735754454360576,
+                "conditional_net_usd": -0.02101684309062774,
+                "expected_net_usd": -0.0014156429446429309
+              },
+              {
+                "decision": 1788269861850000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.07391110162952846,
+                "conditional_net_usd": -0.016666662180807118,
+                "expected_net_usd": -0.0012318513622706533
+              },
+              {
+                "decision": 1788269894350000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.016876708340099505,
+                "conditional_net_usd": -0.02466894673829511,
+                "expected_net_usd": -0.00041633061915965553
+              },
+              {
+                "decision": 1788269899300000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.01903724271331631,
+                "conditional_net_usd": -0.01583081472519671,
+                "expected_net_usd": -0.00030137506227311163
+              },
+              {
+                "decision": 1788269917550000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.06206185213377428,
+                "conditional_net_usd": -0.018700769925372507,
+                "expected_net_usd": -0.0011606044178962016
+              },
+              {
+                "decision": 1788269975250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.01789823818330814,
+                "conditional_net_usd": -0.013257964741059145,
+                "expected_net_usd": -0.00023729421076137781
+              },
+              {
+                "decision": 1788270032250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.030853481804301443,
+                "conditional_net_usd": -0.012111021849692094,
+                "expected_net_usd": -0.00037366719227097225
+              },
+              {
+                "decision": 1788270215850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.03846388917458928,
+                "conditional_net_usd": -0.018053820591529705,
+                "expected_net_usd": -0.0006944201544105164
+              },
+              {
+                "decision": 1788270288450000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.02082405153833907,
+                "conditional_net_usd": -0.016927728426806284,
+                "expected_net_usd": -0.00035250388918682145
+              },
+              {
+                "decision": 1788270306950000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04694116193246917,
+                "conditional_net_usd": -0.019990625854785542,
+                "expected_net_usd": -0.0009383832053808932
+              },
+              {
+                "decision": 1788270309350000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.011072840450937675,
+                "conditional_net_usd": -0.014732805983870945,
+                "expected_net_usd": -0.00016313401005402283
+              },
+              {
+                "decision": 1788270376900000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.033934396188514696,
+                "conditional_net_usd": -0.015485322891986494,
+                "expected_net_usd": -0.0005254850821237459
+              },
+              {
+                "decision": 1788270380650000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.05407435642379131,
+                "conditional_net_usd": -0.01892932805861613,
+                "expected_net_usd": -0.0010235912323044824
+              },
+              {
+                "decision": 1788270425800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.014423484316907528,
+                "conditional_net_usd": -0.014889513488396938,
+                "expected_net_usd": -0.00021475866428627633
+              },
+              {
+                "decision": 1788270444850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.030318877256285192,
+                "conditional_net_usd": -0.014768380901596045,
+                "expected_net_usd": -0.00044776072782955694
+              },
+              {
+                "decision": 1788270485150000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.003186742355663872,
+                "conditional_net_usd": -0.016197405040802557,
+                "expected_net_usd": -5.161695669536901e-05
+              },
+              {
+                "decision": 1788270561800000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.05449866741764241,
+                "conditional_net_usd": -0.015998704407526463,
+                "expected_net_usd": -0.0008719080706189544
+              },
+              {
+                "decision": 1788270661650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.04179415492284925,
+                "conditional_net_usd": -0.019731848742606844,
+                "expected_net_usd": -0.0008246759432627386
+              },
+              {
+                "decision": 1788270685750000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.031376758642938735,
+                "conditional_net_usd": -0.014475174752099078,
+                "expected_net_usd": -0.0004541840645109733
+              },
+              {
+                "decision": 1788270701200000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0254325188184743,
+                "conditional_net_usd": -0.018594392746293365,
+                "expected_net_usd": -0.00047290224343820805
+              },
+              {
+                "decision": 1788270837850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.016306843464550955,
+                "conditional_net_usd": -0.019465764747214127,
+                "expected_net_usd": -0.00031742517865059505
+              },
+              {
+                "decision": 1788270858600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.016382171245459327,
+                "conditional_net_usd": -0.018376353591227874,
+                "expected_net_usd": -0.00030104457139860653
+              },
+              {
+                "decision": 1788270980100000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.006253437636887267,
+                "conditional_net_usd": -0.020644383134025335,
+                "expected_net_usd": -0.00012909836248063474
+              },
+              {
+                "decision": 1788270982750000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.020415821108439047,
+                "conditional_net_usd": -0.015371240447791642,
+                "expected_net_usd": -0.00031381649519691664
+              },
+              {
+                "decision": 1788271034550000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0031962122037453257,
+                "conditional_net_usd": -0.024555298069804797,
+                "expected_net_usd": -7.848394335731413e-05
+              },
+              {
+                "decision": 1788271061150000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.016851575038410768,
+                "conditional_net_usd": -0.01989827237135922,
+                "expected_net_usd": -0.00033531723000069564
+              },
+              {
+                "decision": 1788271138700000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0024207341763968883,
+                "conditional_net_usd": -0.03131954781929062,
+                "expected_net_usd": -7.581629979545343e-05
+              },
+              {
+                "decision": 1788271145550000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0008099881342051982,
+                "conditional_net_usd": -0.02286994973552282,
+                "expected_net_usd": -1.8524387915642795e-05
+              },
+              {
+                "decision": 1788271325150000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0034108230043941377,
+                "conditional_net_usd": -0.019537333785949473,
+                "expected_net_usd": -6.663838752164327e-05
+              },
+              {
+                "decision": 1788271328650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.005650372330535915,
+                "conditional_net_usd": -0.018163708809647752,
+                "expected_net_usd": -0.00010263171767794511
+              },
+              {
+                "decision": 1788271406700000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.004592110499276205,
+                "conditional_net_usd": -0.02279792623571838,
+                "expected_net_usd": -0.00010469059642876682
+              },
+              {
+                "decision": 1788271466300000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.012846543851775263,
+                "conditional_net_usd": -0.01992119154270308,
+                "expected_net_usd": -0.0002559184607329497
+              },
+              {
+                "decision": 1788271475150000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.018743214430698464,
+                "conditional_net_usd": -0.01808799389554818,
+                "expected_net_usd": -0.0003390271482054244
+              },
+              {
+                "decision": 1788271521450000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.02694963281777381,
+                "conditional_net_usd": -0.019775497927155793,
+                "expected_net_usd": -0.0005329424079254957
+              },
+              {
+                "decision": 1788271539150000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.026907975354109274,
+                "conditional_net_usd": -0.015775791725880665,
+                "expected_net_usd": -0.00042449461495155797
+              },
+              {
+                "decision": 1788271592900000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.016269809151625857,
+                "conditional_net_usd": -0.017015438825274943,
+                "expected_net_usd": -0.0002768379423183882
+              },
+              {
+                "decision": 1788271672300000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.006629104282776849,
+                "conditional_net_usd": -0.017720910734260097,
+                "expected_net_usd": -0.00011747376524318984
+              },
+              {
+                "decision": 1788271787000000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.029129303249412274,
+                "conditional_net_usd": -0.019327809103552165,
+                "expected_net_usd": -0.0005630056125241222
+              },
+              {
+                "decision": 1788271808200000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0911474153414346,
+                "conditional_net_usd": -0.020334982577200643,
+                "expected_net_usd": -0.0018534811029249432
+              },
+              {
+                "decision": 1788273047600000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.049220794699978865,
+                "conditional_net_usd": -0.01969955115898852,
+                "expected_net_usd": -0.0009696275632783047
+              },
+              {
+                "decision": 1788273108900000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0553525492711828,
+                "conditional_net_usd": -0.01713809804078202,
+                "expected_net_usd": -0.0009486374162167482
+              },
+              {
+                "decision": 1788273216700000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.023704398019497957,
+                "conditional_net_usd": -0.015819305036516695,
+                "expected_net_usd": -0.0003749871029774404
+              },
+              {
+                "decision": 1788274161550000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.002863743910164256,
+                "conditional_net_usd": -0.01396022667696091,
+                "expected_net_usd": -3.9978514130659394e-05
+              },
+              {
+                "decision": 1788276241900000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.03281387245781193,
+                "conditional_net_usd": -0.015413882118869775,
+                "expected_net_usd": -0.0005057891619283407
+              },
+              {
+                "decision": 1788277043000000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.04657337330093348,
+                "conditional_net_usd": -0.0167834208024096,
+                "expected_net_usd": -0.0007816605222972749
+              },
+              {
+                "decision": 1788280018450000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.007722427195048128,
+                "conditional_net_usd": -0.019672851794435356,
+                "expected_net_usd": -0.00015192216570149896
+              },
+              {
+                "decision": 1788283546650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.017196165988685928,
+                "conditional_net_usd": -0.020384112426415513,
+                "expected_net_usd": -0.0003505285808166766
+              },
+              {
+                "decision": 1788292370100000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0003458346814115603,
+                "conditional_net_usd": -0.01596515868043454,
+                "expected_net_usd": -5.521305565933085e-06
+              },
+              {
+                "decision": 1788292490300000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.001457672347151098,
+                "conditional_net_usd": -0.02296609060390458,
+                "expected_net_usd": -3.3477035195478366e-05
+              }
+            ]
+          },
+          "slow": {
+            "stats": {
+              "attempts": 49,
+              "missed_entries": 48,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.77142,
+              "midpoint_move_usd": -0.04447999999999297,
+              "spread_cost_usd": 0.013900000000006685,
+              "gross_before_fees_usd": -0.058379999999999654,
+              "fees_usd": 0.0179536014,
+              "slippage_reserve_usd": 0.009974223,
+              "net_usd": -0.08630782439999966,
+              "net_bps_per_entry_notional": -8.650555880631915,
+              "win_rate": 0.0,
+              "realized_drawdown_usd": 0.08630782439999966,
+              "hold_ms_p50": 5854.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.25650198798111,
+            "predicted_net_usd": -0.0225408876467361,
+            "trades": [
+              {
+                "decision": 1788271521450000,
+                "entry_time": 1788271522332000,
+                "exit_time": 1788271528186000,
+                "side": 1,
+                "size": 0.278,
+                "entry_usd": 99.77142,
+                "gross_usd": -0.058379999999999654,
+                "midpoint_move_usd": -0.04447999999999297,
+                "fees_usd": 0.0179536014,
+                "slippage_usd": 0.009974223,
+                "net_usd": -0.08630782439999966
+              }
+            ]
+          },
+          "lag": {
+            "stats": {
+              "attempts": 51,
+              "missed_entries": 51,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.6634943276061291,
+            "predicted_net_usd": -0.028909103294156416,
+            "trades": []
+          }
+        },
+        "v6": {
+          "block": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": [],
+            "orders": []
+          },
+          "slow": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          }
+        },
+        "v6_gap": {
+          "block": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": [],
+            "orders": []
+          },
+          "slow": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          }
+        }
+      },
+      "coverage": {
+        "examples": 3868,
+        "unknown_arrivals": 0,
+        "misses": 778,
+        "unresolved_fills": 0,
+        "closed": 3090
+      }
+    },
+    "2026-10-01": {
+      "aws": {
+        "day": "2026-10-01",
+        "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+        "sources": [
+          {
+            "key": "date=2026-10-01/node_fills_by_block-13.parquet",
+            "etag": "\"f1b402532d9e4f4d57cea076ae846b5f\"",
+            "object_bytes": 66387802,
+            "column_bytes": 1577821,
+            "column_sha256": "677d37f7969f4247df088e496d3fc03980394d2ca1647ac1a6010fb2372785ae",
+            "footer_sha256": "68392da17313d96c8c53b64e1febf2855d0e6f98f61970c2173f1c602ba79a2f",
+            "count": 40117,
+            "first_us": 1790859600006000,
+            "last_us": 1790863199734000,
+            "max_gap_ms": 554,
+            "gaps_above_500ms": 1,
+            "file": "2026-10-01-13.i64",
+            "sha256": "f633a0b5022fbbd44f13ba766b0ad4dde556b38d91562c261470634819ee79f0"
+          },
+          {
+            "key": "date=2026-10-01/node_fills_by_block-14.parquet",
+            "etag": "\"4833e0fc5ad8cc7ba3a4838ed3577f1d-2\"",
+            "object_bytes": 68349423,
+            "column_bytes": 1688919,
+            "column_sha256": "ce0ddbc176b49cbe1d93af72f71853622c03f443f2c0142de13eb0d1df5b8090",
+            "footer_sha256": "fc759bb34ef095c77f4977953b7b583ab7b6448043d467d63a42a33d987cccf6",
+            "count": 40447,
+            "first_us": 1790863199822000,
+            "last_us": 1790866799745000,
+            "max_gap_ms": 361,
+            "gaps_above_500ms": 0,
+            "file": "2026-10-01-14.i64",
+            "sha256": "33a1b532d613168a510e9d7f4a9e58e7ef72bdf7573d35b622cdd96f3398a7e8"
+          },
+          {
+            "key": "date=2026-10-01/node_fills_by_block-15.parquet",
+            "etag": "\"779243cd72119ff54cb574480ec56e39\"",
+            "object_bytes": 49522386,
+            "column_bytes": 1263967,
+            "column_sha256": "a6aa32e0dbc54f5c975905866343b72aa5792904fadb635dd3e1942bfbf478cd",
+            "footer_sha256": "7a0e07893fde4eb63e9084d81a46d250f3bd70cc8f057b5bd177b1e22c08ca5e",
+            "count": 38796,
+            "first_us": 1790866799810000,
+            "last_us": 1790870399779000,
+            "max_gap_ms": 477,
+            "gaps_above_500ms": 0,
+            "file": "2026-10-01-15.i64",
+            "sha256": "a17407bd3ad4ef90469e85738298cf8ccb0217bdb0f863ef288108279a23dd7b"
+          },
+          {
+            "key": "date=2026-10-01/node_fills_by_block-16.parquet",
+            "etag": "\"dee1e91b289f43c22337c4f641729757\"",
+            "object_bytes": 45772347,
+            "column_bytes": 1165541,
+            "column_sha256": "b36f0c7d05cedccaf76b51dfc2505a3e2f37aaf6d5324909596e1a6dfe16f9a3",
+            "footer_sha256": "01c3b6dca5f306ed20cb01a829131834990fc03d2337a8f4b8663e5886ed51dd",
+            "count": 38394,
+            "first_us": 1790870399899000,
+            "last_us": 1790873999788000,
+            "max_gap_ms": 604,
+            "gaps_above_500ms": 2,
+            "file": "2026-10-01-16.i64",
+            "sha256": "f82521669e9fc61e99b87a7dd3fcf30cb0ef62e08ad4e35b0516d0a4459a36c1"
+          },
+          {
+            "key": "date=2026-10-01/node_fills_by_block-17.parquet",
+            "etag": "\"521c031e9db1947213c465e5e0bd625d\"",
+            "object_bytes": 55873043,
+            "column_bytes": 1414318,
+            "column_sha256": "0bdd45227bf58ee42355665b62592ecfc9ef07100051c20358268f3cceff009f",
+            "footer_sha256": "405ec047faca5489db148734569c8d14997af5ed3cb1b5f0369e312f11789f78",
+            "count": 39611,
+            "first_us": 1790873999923000,
+            "last_us": 1790877599739000,
+            "max_gap_ms": 479,
+            "gaps_above_500ms": 0,
+            "file": "2026-10-01-17.i64",
+            "sha256": "d09d004342c48de744ef8f2a4a3d2a3e4e8747a50954f7e36ba26eb6e9b698b3"
+          },
+          {
+            "key": "date=2026-10-01/node_fills_by_block-18.parquet",
+            "etag": "\"c87c701b1755b50541ab78687570590c\"",
+            "object_bytes": 43926692,
+            "column_bytes": 1137619,
+            "column_sha256": "7d1cc4be899e0ab1ca1434d90b949bd3d4f4a088adf10a9c5480711a005112a5",
+            "footer_sha256": "e8d11da3e45b0eb7229d5af4501d7394574760e604f4c59df52bf310ca6ed613",
+            "count": 38363,
+            "first_us": 1790877599804000,
+            "last_us": 1790881199741000,
+            "max_gap_ms": 543,
+            "gaps_above_500ms": 1,
+            "file": "2026-10-01-18.i64",
+            "sha256": "50242cfa44102772623754959afb4fe2661c9ae8101e14550798102af3053c07"
+          },
+          {
+            "key": "date=2026-10-01/node_fills_by_block-19.parquet",
+            "etag": "\"7ec65c3a24ee84e89095e478836436ab\"",
+            "object_bytes": 43774612,
+            "column_bytes": 1127165,
+            "column_sha256": "50819e94d175426a191f0d4d27fdee6a1d66e8037ed331390d248642b856903b",
+            "footer_sha256": "109152ae088f56a1b0f967683d251006609c3ce9ae09fbc81e050d8f56365c8c",
+            "count": 37654,
+            "first_us": 1790881199818000,
+            "last_us": 1790884799765000,
+            "max_gap_ms": 641,
+            "gaps_above_500ms": 2,
+            "file": "2026-10-01-19.i64",
+            "sha256": "6dadb37717f808e2b8f3451b566c3d978e266ba10972df1f35428322dabe45ad"
+          }
+        ],
+        "manifest": "2026-10-01.json",
+        "manifest_sha256": "9b4b51da808b8430ab069e58b7998aa57fdc716dca36804826e1a4a7ac2b49c7",
+        "sha256": "baad48e0bac32e1f1703ab42d4a72fd2727027148d68123cb348564604353580",
+        "count": 273382,
+        "max_gap_ms": 641,
+        "gaps_above_500ms": 6
+      },
+      "sha256": {
+        "tardis/2026-10-01-XYZ-TSLA.csv.gz": "4eb95b1d08a19e728d59028748f00d65c16e364f77ad8de104efbe6b14acf219",
+        "tardis/2026-10-01-XYZ-XYZ100.csv.gz": "6251cd84db731a5d7ac1d1aa7860f16f2d65d2c8aefda837658f1d250c226ce2",
+        "tardis/2026-10-01-XYZ-AAPL.csv.gz": "4053a748af03949d63f4a91676ee3d3dfcc0d5803423d06e92c59b9b0d58823f",
+        "tardis/2026-10-01-XYZ-MSFT.csv.gz": "a64982c471cc27d6dc8f3ea947ee5fc0cd5f17142e9ae9252e9c2e155398fd1f",
+        "tardis/2026-10-01-TSLAUSDT.csv.gz": "9fa053f6a41e139e056a500dc6c9caad5adfe7148f89248c323582a9c4fb627b",
+        "tsla-depth/2026-10-01-XYZ-TSLA-incremental_book_L2.csv.gz": "feaed4e71abc1059541a018beef4cb660c0ecacb2077e50ef91687f1750d7912",
+        "tsla-depth/2026-10-01-XYZ-TSLA-book_snapshot_5.csv.gz": "647448d3dfe2c6b3a0db87a3b2bd8e9e5c6aaf4bdc6c91c9b7cf12536334d165",
+        "tsla-depth/2026-10-01-XYZ-TSLA-trades.csv.gz": "5b0ce2efef406c8553a38e644f64693e041e437126145ced5821adb2ba03e149"
+      },
+      "clock_sha256": {
+        "2026-10-01-BTC.csv.gz": "18f498f6bf8395bc08e9eaeccab19a74aa0028a1da58d4df523b0bd4fbcef29f",
+        "2026-10-01-ETH.csv.gz": "12f38928da813681fcff7cf1f09b017b88b204874ff59d0c1e25856db04c0359"
+      },
+      "old_gaps_over_500ms": 29,
+      "combined_gaps_over_500ms": 2,
+      "runs": {
+        "v1": {
+          "block": {
+            "stats": {
+              "attempts": 51,
+              "missed_entries": 50,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.65043000000001,
+              "midpoint_move_usd": 0.0697500000000133,
+              "spread_cost_usd": 0.008369999999999322,
+              "gross_before_fees_usd": 0.06138000000001398,
+              "fees_usd": 0.017931553200000002,
+              "slippage_reserve_usd": 0.009961974,
+              "net_usd": 0.033486472800013975,
+              "net_bps_per_entry_notional": 3.360394210041439,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 5513.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.3323514874904991,
+            "predicted_net_usd": -0.02311797388309872,
+            "trades": [
+              {
+                "decision": 1790862312300000,
+                "entry_time": 1790862312811000,
+                "exit_time": 1790862318324000,
+                "side": -1,
+                "size": 0.279,
+                "entry_usd": 99.65043000000001,
+                "gross_usd": 0.06138000000001398,
+                "midpoint_move_usd": 0.0697500000000133,
+                "fees_usd": 0.017931553200000002,
+                "slippage_usd": 0.009961974,
+                "net_usd": 0.033486472800013975
+              }
+            ],
+            "orders": [
+              {
+                "decision": 1790861765950000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0012562306756496442,
+                "conditional_net_usd": -0.01499886985839062,
+                "expected_net_usd": -1.884204041618713e-05
+              },
+              {
+                "decision": 1790861826100000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.06325645851510912,
+                "conditional_net_usd": -0.02137450443931677,
+                "expected_net_usd": -0.001352075453346657
+              },
+              {
+                "decision": 1790861875150000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.019508241122365128,
+                "conditional_net_usd": -0.015172633992251976,
+                "expected_net_usd": -0.000295991402382245
+              },
+              {
+                "decision": 1790861896450000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.02497739939949738,
+                "conditional_net_usd": -0.014502845731395524,
+                "expected_net_usd": -0.0003622433702623617
+              },
+              {
+                "decision": 1790861965650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.01764190547878433,
+                "conditional_net_usd": -0.01553661618256412,
+                "expected_net_usd": -0.00027409551415294724
+              },
+              {
+                "decision": 1790861971300000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.1603864436607572,
+                "conditional_net_usd": -0.024353848251245792,
+                "expected_net_usd": -0.003906027110471063
+              },
+              {
+                "decision": 1790861972350000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.06629674670552056,
+                "conditional_net_usd": -0.011730934969271606,
+                "expected_net_usd": -0.0007777228242767332
+              },
+              {
+                "decision": 1790861978400000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.03587147433947664,
+                "conditional_net_usd": -0.012275769615513715,
+                "expected_net_usd": -0.0004403499547602273
+              },
+              {
+                "decision": 1790862081300000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04019792339845019,
+                "conditional_net_usd": -0.016768838690812787,
+                "expected_net_usd": -0.0006740724931742602
+              },
+              {
+                "decision": 1790862083850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.017175162780620503,
+                "conditional_net_usd": -0.015652397621577108,
+                "expected_net_usd": -0.000268832477057584
+              },
+              {
+                "decision": 1790862097000000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.006149487231359481,
+                "conditional_net_usd": -0.015195148260465592,
+                "expected_net_usd": -9.34423702063474e-05
+              },
+              {
+                "decision": 1790862119600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.00764703640415285,
+                "conditional_net_usd": -0.01626004164759306,
+                "expected_net_usd": -0.00012434113041218562
+              },
+              {
+                "decision": 1790862135600000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.06256851580384068,
+                "conditional_net_usd": -0.015183564358358416,
+                "expected_net_usd": -0.0009500130865145806
+              },
+              {
+                "decision": 1790862179150000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04132535215736739,
+                "conditional_net_usd": -0.01667374357336191,
+                "expected_net_usd": -0.0006890483249508224
+              },
+              {
+                "decision": 1790862310950000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.01669570316574583,
+                "conditional_net_usd": -0.021939499981528502,
+                "expected_net_usd": -0.00036629537929648597
+              },
+              {
+                "decision": 1790862312300000,
+                "side": -1,
+                "filled": true,
+                "fill_probability": 0.027864157185709667,
+                "conditional_net_usd": -0.008726673124932489,
+                "expected_net_usd": -0.00024316139166142704
+              },
+              {
+                "decision": 1790862336350000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.006222241259724972,
+                "conditional_net_usd": -0.020874487748054824,
+                "expected_net_usd": -0.00012988609894157014
+              },
+              {
+                "decision": 1790862368850000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.043649470293618035,
+                "conditional_net_usd": -0.012948803633638165,
+                "expected_net_usd": -0.0005652084195443823
+              },
+              {
+                "decision": 1790862371450000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.02362083184499027,
+                "conditional_net_usd": -0.015416666915329575,
+                "expected_net_usd": -0.0003641544968172247
+              },
+              {
+                "decision": 1790862431400000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0015708058573328646,
+                "conditional_net_usd": -0.022209199419799205,
+                "expected_net_usd": -3.488634053529425e-05
+              },
+              {
+                "decision": 1790862441750000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.03703390583817732,
+                "conditional_net_usd": -0.017206476487885283,
+                "expected_net_usd": -0.0006372230300591555
+              },
+              {
+                "decision": 1790862488500000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.010592603392126988,
+                "conditional_net_usd": -0.01600740255049568,
+                "expected_net_usd": -0.00016956006655552275
+              },
+              {
+                "decision": 1790862568750000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.019695134739919882,
+                "conditional_net_usd": -0.015554427862387699,
+                "expected_net_usd": -0.00030634655255208973
+              },
+              {
+                "decision": 1790862571150000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.021188532071595472,
+                "conditional_net_usd": -0.017725934740560667,
+                "expected_net_usd": -0.00037558653674937804
+              },
+              {
+                "decision": 1790862816450000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.015304346745952883,
+                "conditional_net_usd": -0.017255580200342815,
+                "expected_net_usd": -0.00026408538268864553
+              },
+              {
+                "decision": 1790862842350000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.009758919129097435,
+                "conditional_net_usd": -0.013780528512772137,
+                "expected_net_usd": -0.00013448306331236465
+              },
+              {
+                "decision": 1790862853150000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04527026099578265,
+                "conditional_net_usd": -0.02108593947024154,
+                "expected_net_usd": -0.0009545659831591096
+              },
+              {
+                "decision": 1790862905900000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.02422682851734163,
+                "conditional_net_usd": -0.017096954012319473,
+                "expected_net_usd": -0.0004142049730253398
+              },
+              {
+                "decision": 1790863309500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.006075155499527769,
+                "conditional_net_usd": -0.015879093028732826,
+                "expected_net_usd": -9.646795934101927e-05
+              },
+              {
+                "decision": 1790863504700000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.02949997833732533,
+                "conditional_net_usd": -0.01793346198905547,
+                "expected_net_usd": -0.0005290367401903836
+              },
+              {
+                "decision": 1790863611850000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.004786885850362665,
+                "conditional_net_usd": -0.012658311844181633,
+                "expected_net_usd": -6.059389385639119e-05
+              },
+              {
+                "decision": 1790863687850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.025939249713438993,
+                "conditional_net_usd": -0.013792325778448258,
+                "expected_net_usd": -0.00035776258249627124
+              },
+              {
+                "decision": 1790863721800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.018779879657410823,
+                "conditional_net_usd": -0.008302124383936856,
+                "expected_net_usd": -0.00015591289683119012
+              },
+              {
+                "decision": 1790863850350000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.017730858803581797,
+                "conditional_net_usd": -0.01418873971112853,
+                "expected_net_usd": -0.00025157854041879394
+              },
+              {
+                "decision": 1790864692700000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.025816784642412795,
+                "conditional_net_usd": -0.019200740532475797,
+                "expected_net_usd": -0.0004957013833017741
+              },
+              {
+                "decision": 1790865548600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.017282819186225182,
+                "conditional_net_usd": -0.021916414937817305,
+                "expected_net_usd": -0.0003787774365805811
+              },
+              {
+                "decision": 1790865630950000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.06683677010803313,
+                "conditional_net_usd": -0.014585388102997424,
+                "expected_net_usd": -0.0009748402315764803
+              },
+              {
+                "decision": 1790865691800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.00741865414784295,
+                "conditional_net_usd": -0.016425050673297525,
+                "expected_net_usd": -0.00012185177030598932
+              },
+              {
+                "decision": 1790865772500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.016062829251151444,
+                "conditional_net_usd": -0.01631548490708347,
+                "expected_net_usd": -0.00026207284821222026
+              },
+              {
+                "decision": 1790865846250000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.005761816664224917,
+                "conditional_net_usd": -0.020079670002441565,
+                "expected_net_usd": -0.00011569537723220498
+              },
+              {
+                "decision": 1790865963400000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.013403845745789846,
+                "conditional_net_usd": -0.01449179252706196,
+                "expected_net_usd": -0.00019424575161272853
+              },
+              {
+                "decision": 1790865977350000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0028297879749434444,
+                "conditional_net_usd": -0.012033218888881318,
+                "expected_net_usd": -3.405145811161867e-05
+              },
+              {
+                "decision": 1790865987900000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0022974786151333526,
+                "conditional_net_usd": -0.014614878294914119,
+                "expected_net_usd": -3.357737034534178e-05
+              },
+              {
+                "decision": 1790866273300000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.008608444316177102,
+                "conditional_net_usd": -0.020762880043033012,
+                "expected_net_usd": -0.00017873609669391452
+              },
+              {
+                "decision": 1790866401200000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.013268604450268876,
+                "conditional_net_usd": -0.018063975130564295,
+                "expected_net_usd": -0.0002396837408069517
+              },
+              {
+                "decision": 1790867460750000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.02435226857626966,
+                "conditional_net_usd": -0.01748952581902049,
+                "expected_net_usd": -0.00042590963001638957
+              },
+              {
+                "decision": 1790868006450000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.05812535441612252,
+                "conditional_net_usd": -0.01578327633929335,
+                "expected_net_usd": -0.0009174085310690268
+              },
+              {
+                "decision": 1790868049050000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.06762741553467413,
+                "conditional_net_usd": -0.0224756199353561,
+                "expected_net_usd": -0.0015199680887677328
+              },
+              {
+                "decision": 1790868209850000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.020388799645146068,
+                "conditional_net_usd": -0.015842331381454446,
+                "expected_net_usd": -0.0003230061204484848
+              },
+              {
+                "decision": 1790870185500000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.00970878515381191,
+                "conditional_net_usd": -0.02068292702498706,
+                "expected_net_usd": -0.00020080609483756953
+              },
+              {
+                "decision": 1790875800350000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.002796902490557143,
+                "conditional_net_usd": -0.02271944516407154,
+                "expected_net_usd": -6.354407276346813e-05
+              }
+            ]
+          },
+          "slow": {
+            "stats": {
+              "attempts": 50,
+              "missed_entries": 50,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.243460695301885,
+            "predicted_net_usd": -0.02213311679888642,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 56,
+              "missed_entries": 55,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.67690000000002,
+              "midpoint_move_usd": 0.0,
+              "spread_cost_usd": 0.013900000000006685,
+              "gross_before_fees_usd": -0.013900000000006685,
+              "fees_usd": 0.017940591000000002,
+              "slippage_reserve_usd": 0.009966995000000001,
+              "net_usd": -0.04180758600000669,
+              "net_bps_per_entry_notional": -4.194310416957859,
+              "win_rate": 0.0,
+              "realized_drawdown_usd": 0.04180758600000669,
+              "hold_ms_p50": 30532.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.7292700150252749,
+            "predicted_net_usd": -0.028678439633049835,
+            "trades": [
+              {
+                "decision": 1790865735650000,
+                "entry_time": 1790865736153000,
+                "exit_time": 1790865766685000,
+                "side": 1,
+                "size": 0.278,
+                "entry_usd": 99.67690000000002,
+                "gross_usd": -0.013900000000006685,
+                "midpoint_move_usd": 0.0,
+                "fees_usd": 0.017940591000000002,
+                "slippage_usd": 0.009966995000000001,
+                "net_usd": -0.04180758600000669
+              }
+            ]
+          }
+        },
+        "v6": {
+          "block": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": [],
+            "orders": []
+          },
+          "slow": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          }
+        },
+        "v6_gap": {
+          "block": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": [],
+            "orders": []
+          },
+          "slow": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          }
+        }
+      },
+      "coverage": {
+        "examples": 4201,
+        "unknown_arrivals": 0,
+        "misses": 817,
+        "unresolved_fills": 0,
+        "closed": 3384
+      }
+    },
+    "2026-12-01": {
+      "block_evidence_sha256": "c701d45d2bf218fd365fd0978aa30064a36028a65735bd583e984af0c48e4ee5",
+      "additional_execution_sha256": {
+        "hyperliquid_futures/2026-12-01/14/xyz:TSLA_orderbook.parquet": "c64a40c22336af2ca485f564ba093ba50900c77fffc9cad56094ed9d44ae4d16",
+        "hyperliquid_futures/2026-12-01/15/xyz:TSLA_orderbook.parquet": "f9d73a7cc75aa513b645b4e2c7ed0d3fed35e8bf0cf049139946ad10a418bc63",
+        "hyperliquid_futures/2026-12-01/16/xyz:TSLA_orderbook.parquet": "a712b203a36e50dbf8fe35fea53e618185aa6864afa04d809a50b258806927ca",
+        "hyperliquid_futures/2026-12-01/17/xyz:TSLA_orderbook.parquet": "a4622be3bcab53bca3b316c99c1257129d47f630465b381c072949f8dadfcf22",
+        "hyperliquid_futures/2026-12-01/18/xyz:TSLA_orderbook.parquet": "7f03e9cbb094e66144d4f7efb7ac03892cfb787a4c97f57a1395e8da4ccb1f7e",
+        "hyperliquid_futures/2026-12-01/19/xyz:TSLA_orderbook.parquet": "9718db2bc3d22ad4cae78e76f11a493de354759e031a44559b8727e7622e1141",
+        "hyperliquid_futures/2026-12-01/20/xyz:TSLA_orderbook.parquet": "953cf73b12bee9410345d13c541f4b7e0d971e5502d7dfa012485e75102b34dc"
+      },
+      "aws": {
+        "day": "2026-12-01",
+        "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+        "sources": [
+          {
+            "key": "date=2026-12-01/node_fills_by_block-14.parquet",
+            "etag": "\"bb9476da20f917069eb2dedf67a5aac1-2\"",
+            "object_bytes": 87849180,
+            "column_bytes": 1970799,
+            "column_sha256": "f42e05e5212e874bdbc2d3626b2ecac19808117830422af2de54dd3ca27c1d08",
+            "footer_sha256": "5b7a2db249e7938226161f022f4f6971b40de699e8103cfd53155f45a17808a8",
+            "count": 40956,
+            "first_us": 1796133599834000,
+            "last_us": 1796137199773000,
+            "max_gap_ms": 519,
+            "gaps_above_500ms": 1,
+            "file": "2026-12-01-14.i64",
+            "sha256": "898fe29e363ed692cd3c1ad2b2fad5dd7116333f056f44307f6d0f1d49b8a0cb"
+          },
+          {
+            "key": "date=2026-12-01/node_fills_by_block-15.parquet",
+            "etag": "\"21149f67c0aed9beecbfded19fbed165-2\"",
+            "object_bytes": 77239820,
+            "column_bytes": 1845135,
+            "column_sha256": "a805d3e1ac7960f4bac1a7fe2323e8bb1a5efdbb5b1182e7119a67adcd89abf2",
+            "footer_sha256": "0378df086d1fdfdb40a31ddc499b7c9e6cd5f720f393ceb3041ba29bec7b33c7",
+            "count": 41356,
+            "first_us": 1796137199861000,
+            "last_us": 1796140799792000,
+            "max_gap_ms": 487,
+            "gaps_above_500ms": 0,
+            "file": "2026-12-01-15.i64",
+            "sha256": "17619ccb3ab486eb16888e8b24123db706747c65b5c483c488cb62bfd860cac4"
+          },
+          {
+            "key": "date=2026-12-01/node_fills_by_block-16.parquet",
+            "etag": "\"f71bc835f5a9b9d3651cac0f5c58a669\"",
+            "object_bytes": 56918101,
+            "column_bytes": 1408297,
+            "column_sha256": "2bd1c362ef507f30d5c5c145eed7b7c2c4fcf521c1cfe854b96fcbeabf4d3b48",
+            "footer_sha256": "2aebf213c2f6821e73a85c86649d491148dec3d45853ae992903eaf74dfada09",
+            "count": 40367,
+            "first_us": 1796140799859000,
+            "last_us": 1796144399762000,
+            "max_gap_ms": 418,
+            "gaps_above_500ms": 0,
+            "file": "2026-12-01-16.i64",
+            "sha256": "5aa88ae1b7a758f87aa413b8e538c719fcd753a947ffea4504dd671d7744ea02"
+          },
+          {
+            "key": "date=2026-12-01/node_fills_by_block-17.parquet",
+            "etag": "\"57adbca07f71c73d48846d27df2e9359\"",
+            "object_bytes": 39307009,
+            "column_bytes": 1021335,
+            "column_sha256": "f70fcede0048a838db5b8937d5dd9711955eb67cd266bb25389870b879151c5c",
+            "footer_sha256": "89112adac8ca584c3bf0e9bf3951fae083dc75b4ccd209d7436a94f8ea1e9fe0",
+            "count": 37856,
+            "first_us": 1796144399857000,
+            "last_us": 1796147999798000,
+            "max_gap_ms": 487,
+            "gaps_above_500ms": 0,
+            "file": "2026-12-01-17.i64",
+            "sha256": "b208ff77d830685f997bfae694c6c1d11774dd038f0647151768099e197e4652"
+          },
+          {
+            "key": "date=2026-12-01/node_fills_by_block-18.parquet",
+            "etag": "\"798a06ffd002013c61a78a62bf087913\"",
+            "object_bytes": 36084537,
+            "column_bytes": 945898,
+            "column_sha256": "a37be53e4394d9c003efe30754e24d8528eda634a5c9b703f215e44a392f21de",
+            "footer_sha256": "480a2983cef2b21f6427d8f04d55cda3715019e25b6257cab09cbe485e5e91c8",
+            "count": 37499,
+            "first_us": 1796147999920000,
+            "last_us": 1796151599800000,
+            "max_gap_ms": 604,
+            "gaps_above_500ms": 3,
+            "file": "2026-12-01-18.i64",
+            "sha256": "e9ad9e5a639ab6943cdb256bb16d6091fda50c7f90e7b07d1b9abf51c608a01e"
+          },
+          {
+            "key": "date=2026-12-01/node_fills_by_block-19.parquet",
+            "etag": "\"29aade25a9f4794ad4a338884e1d8d06\"",
+            "object_bytes": 27483614,
+            "column_bytes": 751520,
+            "column_sha256": "e7a6d4946678d7b9567b5f10382d86363d18b4859b8f5b3ee46b33eea2750387",
+            "footer_sha256": "ce085f98290ebbbff70a76a2b2e9b333aed0dd0f4d52b4c74ef42b7179f26713",
+            "count": 35106,
+            "first_us": 1796151599863000,
+            "last_us": 1796155199784000,
+            "max_gap_ms": 685,
+            "gaps_above_500ms": 10,
+            "file": "2026-12-01-19.i64",
+            "sha256": "db0f7459933adf60ddf65871ab1de47ba4d21f130965581eb693fa8a97d19a3f"
+          },
+          {
+            "key": "date=2026-12-01/node_fills_by_block-20.parquet",
+            "etag": "\"f1a3f46c62928bdd64ca6097bc5b5c21\"",
+            "object_bytes": 31468134,
+            "column_bytes": 836037,
+            "column_sha256": "06e0bcf01d0d340178557a224405c566aa822630de631a90e14615d08916460c",
+            "footer_sha256": "b83af925d4eca6527a587f62ec48dbaa1f43cee3ca20f8c732075ab85504c12b",
+            "count": 36259,
+            "first_us": 1796155199847000,
+            "last_us": 1796158799658000,
+            "max_gap_ms": 747,
+            "gaps_above_500ms": 6,
+            "file": "2026-12-01-20.i64",
+            "sha256": "f66756f763c0a1ea81f46b501116474696803af621f001d4175ebb6bf0d1c9bd"
+          }
+        ],
+        "manifest": "2026-12-01.json",
+        "manifest_sha256": "b230722ead7e18b503d9c057e0814c7a4708ed090d002f9de5b313acd7c165e7",
+        "sha256": "f7df38a4193e0ab7acf90193a778f5e6c294f92a99ca9f55d4e8a5f772ec44d7",
+        "count": 269399,
+        "max_gap_ms": 747,
+        "gaps_above_500ms": 20
+      },
+      "sha256": {
+        "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+        "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+        "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+        "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+        "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+        "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+        "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+        "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+      },
+      "clock_sha256": {
+        "2026-12-01-BTC.csv.gz": "cb7b5e0c919462e3567f16af5969fff09a5b52b73e9b5aee7fa5ee1065d7304d",
+        "2026-12-01-ETH.csv.gz": "35bac410792bee99f1ca24407d16710bd9c0ade74480691dafb044395f3b3cd4"
+      },
+      "old_gaps_over_500ms": 12,
+      "combined_gaps_over_500ms": 0,
+      "runs": {
+        "v1": {
+          "block": {
+            "stats": {
+              "attempts": 86,
+              "missed_entries": 85,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 1,
+              "entry_notional_usd": 99.96175000000001,
+              "midpoint_move_usd": 0.21748999999998375,
+              "spread_cost_usd": 0.014339999999975817,
+              "gross_before_fees_usd": 0.20315000000000794,
+              "fees_usd": 0.0179748315,
+              "slippage_reserve_usd": 0.0099860175,
+              "net_usd": 0.17518915100000793,
+              "net_bps_per_entry_notional": 17.525618649134085,
+              "win_rate": 1.0,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": 30535.0,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.9502489276963153,
+            "predicted_net_usd": -0.0331043508210679,
+            "trades": [
+              {
+                "decision": 1796135848650000,
+                "entry_time": 1796135849213000,
+                "exit_time": 1796135879748000,
+                "side": -1,
+                "size": 0.23900000000000002,
+                "entry_usd": 99.96175000000001,
+                "gross_usd": 0.20315000000000794,
+                "midpoint_move_usd": 0.21748999999998375,
+                "fees_usd": 0.0179748315,
+                "slippage_usd": 0.0099860175,
+                "net_usd": 0.17518915100000793
+              }
+            ],
+            "orders": [
+              {
+                "decision": 1796135772550000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0034860736650762793,
+                "conditional_net_usd": -0.02279872276367539,
+                "expected_net_usd": -7.947802702382387e-05
+              },
+              {
+                "decision": 1796135776650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.003750786555179483,
+                "conditional_net_usd": -0.021317706506162402,
+                "expected_net_usd": -7.995816695057614e-05
+              },
+              {
+                "decision": 1796135800600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.009472531707882504,
+                "conditional_net_usd": -0.017415597632887702,
+                "expected_net_usd": -0.00016496980078925224
+              },
+              {
+                "decision": 1796135803600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.028485463769031376,
+                "conditional_net_usd": -0.015030443576975833,
+                "expected_net_usd": -0.00042814915594441543
+              },
+              {
+                "decision": 1796135825900000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0007310683895971399,
+                "conditional_net_usd": -0.02130171642953326,
+                "expected_net_usd": -1.557301152579382e-05
+              },
+              {
+                "decision": 1796135841950000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.002937782722397402,
+                "conditional_net_usd": -0.021739747448456498,
+                "expected_net_usd": -6.38666544433585e-05
+              },
+              {
+                "decision": 1796135847450000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.001934610455180978,
+                "conditional_net_usd": -0.008837489948534519,
+                "expected_net_usd": -1.7097100451991684e-05
+              },
+              {
+                "decision": 1796135848650000,
+                "side": -1,
+                "filled": true,
+                "fill_probability": 0.2509593035112102,
+                "conditional_net_usd": -0.014602838476369784,
+                "expected_net_usd": -0.003664718173316463
+              },
+              {
+                "decision": 1796135882900000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0012169418836869266,
+                "conditional_net_usd": -0.023888083960827946,
+                "expected_net_usd": -2.9070409892961418e-05
+              },
+              {
+                "decision": 1796135909250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.006040009885458637,
+                "conditional_net_usd": -0.015381446980469515,
+                "expected_net_usd": -9.290409181469376e-05
+              },
+              {
+                "decision": 1796135931950000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.03817552196205941,
+                "conditional_net_usd": -0.014390321899765024,
+                "expected_net_usd": -0.0005493580497255841
+              },
+              {
+                "decision": 1796135944300000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.03353491768162282,
+                "conditional_net_usd": -0.01517129719759119,
+                "expected_net_usd": -0.0005087682026446556
+              },
+              {
+                "decision": 1796135970900000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.04465132784872572,
+                "conditional_net_usd": -0.015150360370110302,
+                "expected_net_usd": -0.0006764837079121366
+              },
+              {
+                "decision": 1796135992250000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.018891492060007002,
+                "conditional_net_usd": -0.019245078735387538,
+                "expected_net_usd": -0.00036356825212378326
+              },
+              {
+                "decision": 1796136002750000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.005917327629490259,
+                "conditional_net_usd": -0.01742853560415174,
+                "expected_net_usd": -0.00010313035527200181
+              },
+              {
+                "decision": 1796136016100000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.006746894505889233,
+                "conditional_net_usd": -0.017537256919901226,
+                "expected_net_usd": -0.00011832202236124951
+              },
+              {
+                "decision": 1796136044100000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.001161878601336802,
+                "conditional_net_usd": -0.027703139143958437,
+                "expected_net_usd": -3.218768456122124e-05
+              },
+              {
+                "decision": 1796136047000000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0009267312473799808,
+                "conditional_net_usd": -0.01589840618443471,
+                "expected_net_usd": -1.473354979465478e-05
+              },
+              {
+                "decision": 1796136065900000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0008691779306243626,
+                "conditional_net_usd": -0.026663377631308043,
+                "expected_net_usd": -2.3175219393036244e-05
+              },
+              {
+                "decision": 1796136077950000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.07632170971670388,
+                "conditional_net_usd": -0.019574768424225182,
+                "expected_net_usd": -0.0014939797934454154
+              },
+              {
+                "decision": 1796136079250000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.021379178423693124,
+                "conditional_net_usd": -0.013779545084876062,
+                "expected_net_usd": -0.00029459535296688893
+              },
+              {
+                "decision": 1796136090400000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.005268362398335337,
+                "conditional_net_usd": -0.02297168121552013,
+                "expected_net_usd": -0.00012102314154239245
+              },
+              {
+                "decision": 1796136134050000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.004838193206480147,
+                "conditional_net_usd": -0.019603707708331922,
+                "expected_net_usd": -9.484652545627401e-05
+              },
+              {
+                "decision": 1796136205200000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.008694274479036763,
+                "conditional_net_usd": -0.018186243772931043,
+                "expected_net_usd": -0.00015811619510453564
+              },
+              {
+                "decision": 1796136209400000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.01919729207958737,
+                "conditional_net_usd": -0.020087113475920855,
+                "expected_net_usd": -0.00038561818443306816
+              },
+              {
+                "decision": 1796136248050000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0021090364751374926,
+                "conditional_net_usd": -0.02257138356698974,
+                "expected_net_usd": -4.7603871237100366e-05
+              },
+              {
+                "decision": 1796136283800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.003884696977313614,
+                "conditional_net_usd": -0.01705913549757101,
+                "expected_net_usd": -6.626957210299748e-05
+              },
+              {
+                "decision": 1796136349550000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0005689878994241963,
+                "conditional_net_usd": -0.030529964752950514,
+                "expected_net_usd": -1.7371180514276067e-05
+              },
+              {
+                "decision": 1796136360950000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.016369563021044437,
+                "conditional_net_usd": -0.015718667736077968,
+                "expected_net_usd": -0.00025730772211258617
+              },
+              {
+                "decision": 1796136381250000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.004051685484226373,
+                "conditional_net_usd": -0.030346164446605206,
+                "expected_net_usd": -0.00012295311399025674
+              },
+              {
+                "decision": 1796136383450000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0020610753773705266,
+                "conditional_net_usd": -0.013678017143329446,
+                "expected_net_usd": -2.819142434536827e-05
+              },
+              {
+                "decision": 1796136399400000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.033955979132105206,
+                "conditional_net_usd": -0.019951731647964505,
+                "expected_net_usd": -0.0006774805834876457
+              },
+              {
+                "decision": 1796136406750000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.025143152462586964,
+                "conditional_net_usd": -0.012071993811205564,
+                "expected_net_usd": -0.0003035279809225478
+              },
+              {
+                "decision": 1796136422100000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.01830425710790002,
+                "conditional_net_usd": -0.01757517437453464,
+                "expected_net_usd": -0.00032170051046765796
+              },
+              {
+                "decision": 1796136457800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.011028864800999018,
+                "conditional_net_usd": -0.01704573951962938,
+                "expected_net_usd": -0.00018799515659503836
+              },
+              {
+                "decision": 1796136482200000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.026772743066618938,
+                "conditional_net_usd": -0.020309642229135342,
+                "expected_net_usd": -0.0005437448331755945
+              },
+              {
+                "decision": 1796136618600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.00040171094681890724,
+                "conditional_net_usd": -0.02336870785064228,
+                "expected_net_usd": -9.387465756615941e-06
+              },
+              {
+                "decision": 1796136633250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0006583076433794078,
+                "conditional_net_usd": -0.014243923168347189,
+                "expected_net_usd": -9.376883493431986e-06
+              },
+              {
+                "decision": 1796136669850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04482721357163002,
+                "conditional_net_usd": -0.014254300962025155,
+                "expected_net_usd": -0.0006389805935389928
+              },
+              {
+                "decision": 1796136711200000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.02611704249011327,
+                "conditional_net_usd": -0.017587760588355813,
+                "expected_net_usd": -0.00045934029059202834
+              },
+              {
+                "decision": 1796136713800000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.010529985149006016,
+                "conditional_net_usd": -0.017461356526666312,
+                "expected_net_usd": -0.00018386782490729554
+              },
+              {
+                "decision": 1796136750250000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0008277685232509869,
+                "conditional_net_usd": -0.020338056768266385,
+                "expected_net_usd": -1.6835203216862606e-05
+              },
+              {
+                "decision": 1796136771950000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.026163145062812206,
+                "conditional_net_usd": -0.01488466136442694,
+                "expected_net_usd": -0.0003894295544883383
+              },
+              {
+                "decision": 1796136811200000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04401664940369202,
+                "conditional_net_usd": -0.015947700057460094,
+                "expected_net_usd": -0.0007019643222244601
+              },
+              {
+                "decision": 1796136896250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04871960540362655,
+                "conditional_net_usd": -0.017955390881524643,
+                "expected_net_usd": -0.0008747795586157549
+              },
+              {
+                "decision": 1796136898250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0596654426479056,
+                "conditional_net_usd": -0.013093675934695327,
+                "expected_net_usd": -0.0007812399705318258
+              },
+              {
+                "decision": 1796136939700000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.06551277058022706,
+                "conditional_net_usd": -0.014903935148849468,
+                "expected_net_usd": -0.0009763980841491574
+              },
+              {
+                "decision": 1796136952650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0010439016210237058,
+                "conditional_net_usd": -0.030809598108305317,
+                "expected_net_usd": -3.216218940834882e-05
+              },
+              {
+                "decision": 1796136954600000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.15532839669535248,
+                "conditional_net_usd": -0.018688432084946624,
+                "expected_net_usd": -0.0029028441925047425
+              },
+              {
+                "decision": 1796136965050000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.023914257970338363,
+                "conditional_net_usd": -0.01757705685535593,
+                "expected_net_usd": -0.00042034227199828607
+              },
+              {
+                "decision": 1796137038500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.009904679416854564,
+                "conditional_net_usd": -0.014006631169733996,
+                "expected_net_usd": -0.00013873119144633788
+              },
+              {
+                "decision": 1796137059800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.006229733235439648,
+                "conditional_net_usd": -0.01723653570350389,
+                "expected_net_usd": -0.00010737901933596031
+              },
+              {
+                "decision": 1796137283350000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.005591819165284217,
+                "conditional_net_usd": -0.018201634245854907,
+                "expected_net_usd": -0.00010178024721546501
+              },
+              {
+                "decision": 1796137288850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0013448871682325246,
+                "conditional_net_usd": -0.012515072936057463,
+                "expected_net_usd": -1.683136100119783e-05
+              },
+              {
+                "decision": 1796137315400000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.008483152019292922,
+                "conditional_net_usd": -0.020835636910939762,
+                "expected_net_usd": -0.0001767518753342928
+              },
+              {
+                "decision": 1796137334150000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.006411284443118954,
+                "conditional_net_usd": -0.023983368148508936,
+                "expected_net_usd": -0.00015376419510412996
+              },
+              {
+                "decision": 1796137383550000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.027575890588864057,
+                "conditional_net_usd": -0.023150590115765916,
+                "expected_net_usd": -0.0006383981400999986
+              },
+              {
+                "decision": 1796137387350000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.05375030716857169,
+                "conditional_net_usd": -0.017953970942683715,
+                "expected_net_usd": -0.0009650314530648604
+              },
+              {
+                "decision": 1796137410450000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.05921148381567462,
+                "conditional_net_usd": -0.021695915450558212,
+                "expected_net_usd": -0.0012846473465669725
+              },
+              {
+                "decision": 1796137504400000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.015253782485319299,
+                "conditional_net_usd": -0.01424634856758665,
+                "expected_net_usd": -0.00021731070226000692
+              },
+              {
+                "decision": 1796138067650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.012585275661714778,
+                "conditional_net_usd": -0.017141030916844612,
+                "expected_net_usd": -0.00021572459921446506
+              },
+              {
+                "decision": 1796138171250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.06098946696761938,
+                "conditional_net_usd": -0.021596905946026368,
+                "expected_net_usd": -0.0013171837817979577
+              },
+              {
+                "decision": 1796138174650000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.036831708603946606,
+                "conditional_net_usd": -0.015463454343388347,
+                "expected_net_usd": -0.0005695454443861121
+              },
+              {
+                "decision": 1796138447950000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.005168515460577076,
+                "conditional_net_usd": -0.021862340825783345,
+                "expected_net_usd": -0.00011299584656246661
+              },
+              {
+                "decision": 1796138510500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.058756551584327604,
+                "conditional_net_usd": -0.013999356705210186,
+                "expected_net_usd": -0.0008225539243970849
+              },
+              {
+                "decision": 1796138902850000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.038377585638809254,
+                "conditional_net_usd": -0.016701832263843353,
+                "expected_net_usd": -0.0006409759980306757
+              },
+              {
+                "decision": 1796140883500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.03376237878051857,
+                "conditional_net_usd": -0.01964880359070639,
+                "expected_net_usd": -0.0006633903494134424
+              },
+              {
+                "decision": 1796140994650000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.004485259338906242,
+                "conditional_net_usd": -0.010732327463062796,
+                "expected_net_usd": -4.813727198190234e-05
+              },
+              {
+                "decision": 1796141024700000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0009636244734052792,
+                "conditional_net_usd": -0.01692071662838268,
+                "expected_net_usd": -1.6305216650665212e-05
+              },
+              {
+                "decision": 1796141026300000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.006702613441789868,
+                "conditional_net_usd": -0.004682810981874723,
+                "expected_net_usd": -3.138707183247473e-05
+              },
+              {
+                "decision": 1796141032500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.027041836457920135,
+                "conditional_net_usd": -0.018610324480259205,
+                "expected_net_usd": -0.000503257351023997
+              },
+              {
+                "decision": 1796141097850000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.004689111577792989,
+                "conditional_net_usd": -0.02151258367022879,
+                "expected_net_usd": -0.00010087490515631021
+              },
+              {
+                "decision": 1796141674850000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.034372899224509104,
+                "conditional_net_usd": -0.018270981150726093,
+                "expected_net_usd": -0.0006280265938268134
+              },
+              {
+                "decision": 1796141743800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.04686013631130133,
+                "conditional_net_usd": -0.015126814280415905,
+                "expected_net_usd": -0.0007088445791360288
+              },
+              {
+                "decision": 1796142760800000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.018609046775263257,
+                "conditional_net_usd": -0.017027291501827004,
+                "expected_net_usd": -0.00031686166401354124
+              },
+              {
+                "decision": 1796142767100000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.029970788146050777,
+                "conditional_net_usd": -0.017394477213328707,
+                "expected_net_usd": -0.0005213261914719824
+              },
+              {
+                "decision": 1796142772500000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.007752575705472293,
+                "conditional_net_usd": -0.01705016066926212,
+                "expected_net_usd": -0.0001321826613789207
+              },
+              {
+                "decision": 1796142960250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0014968659950545288,
+                "conditional_net_usd": -0.021433807082349,
+                "expected_net_usd": -3.208353696612714e-05
+              },
+              {
+                "decision": 1796143149650000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0008072770617031785,
+                "conditional_net_usd": -0.02482505044126825,
+                "expected_net_usd": -2.0040693776860225e-05
+              },
+              {
+                "decision": 1796144012250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.051980380421751834,
+                "conditional_net_usd": -0.016530209671987726,
+                "expected_net_usd": -0.0008592465872012436
+              },
+              {
+                "decision": 1796157965200000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0019175475322661983,
+                "conditional_net_usd": -0.01523390183588564,
+                "expected_net_usd": -2.9211730872188015e-05
+              },
+              {
+                "decision": 1796158244350000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.01701162823530418,
+                "conditional_net_usd": -0.018639297406020834,
+                "expected_net_usd": -0.000317084798038496
+              },
+              {
+                "decision": 1796158340150000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0014515673656118422,
+                "conditional_net_usd": -0.022868673556830064,
+                "expected_net_usd": -3.319542022992501e-05
+              },
+              {
+                "decision": 1796158342750000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.005244327714234624,
+                "conditional_net_usd": -0.01779348635466302,
+                "expected_net_usd": -9.331487362261488e-05
+              },
+              {
+                "decision": 1796158480250000,
+                "side": 1,
+                "filled": false,
+                "fill_probability": 0.0005060680557102447,
+                "conditional_net_usd": -0.022084307524104344,
+                "expected_net_usd": -1.1176162570430614e-05
+              },
+              {
+                "decision": 1796158490150000,
+                "side": -1,
+                "filled": false,
+                "fill_probability": 0.0005917798285250495,
+                "conditional_net_usd": -0.023679166039570647,
+                "expected_net_usd": -1.4012852818513293e-05
+              }
+            ]
+          },
+          "slow": {
+            "stats": {
+              "attempts": 86,
+              "missed_entries": 86,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.6808821632311959,
+            "predicted_net_usd": -0.02919176555310058,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 85,
+              "missed_entries": 85,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 1.9997778543765528,
+            "predicted_net_usd": -0.03443152971689753,
+            "trades": []
+          }
+        },
+        "v6": {
+          "block": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": [],
+            "orders": []
+          },
+          "slow": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          }
+        },
+        "v6_gap": {
+          "block": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": [],
+            "orders": []
+          },
+          "slow": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          },
+          "lag": {
+            "stats": {
+              "attempts": 0,
+              "missed_entries": 0,
+              "partial_entries": 0,
+              "delayed_exits": 0,
+              "unresolved_positions": 0,
+              "funding_crossings": 0,
+              "round_trips": 0,
+              "entry_notional_usd": 0,
+              "midpoint_move_usd": 0,
+              "spread_cost_usd": 0,
+              "gross_before_fees_usd": 0,
+              "fees_usd": 0,
+              "slippage_reserve_usd": 0,
+              "net_usd": 0,
+              "net_bps_per_entry_notional": null,
+              "win_rate": null,
+              "realized_drawdown_usd": 0.0,
+              "hold_ms_p50": null,
+              "complete": true,
+              "unknown_entry_attempts": 0,
+              "scoreable": true
+            },
+            "predicted_fills": 0.0,
+            "predicted_net_usd": 0.0,
+            "trades": []
+          }
+        }
+      },
+      "coverage": {
+        "examples": 3322,
+        "unknown_arrivals": 0,
+        "misses": 1102,
+        "unresolved_fills": 0,
+        "closed": 2220
+      }
+    }
+  },
+  "v1_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "training_sha256": "2548726b2deb29c8d1d05b1ce9ed19a5afe6c186afba59f1a557b7becab53621",
+  "v1_cadence_ms": 50,
+  "slow_order_ms": 750,
+  "feed_stress_ms": 125,
+  "forecast_errors": {
+    "v1": {
+      "examples": 186,
+      "known": 186,
+      "closed": 2,
+      "resolved": 186,
+      "positive_forecasts": 0,
+      "predicted_fills": 4.539102403167924,
+      "observed_fills": 2,
+      "by_conditional_net_ascending": [
+        {
+          "decisions": 186,
+          "known": 186,
+          "closed": 2,
+          "mean_probability": 0.02440377636111787,
+          "fill_rate": 0.010752688172043012,
+          "predicted_net_per_close": -0.011664755800651136,
+          "realized_net_per_close": 0.10433781190001096
+        }
+      ],
+      "no_fill_brier": 0.010752688172043012,
+      "zero_net_rmse_usd": 0.013078049920540062,
+      "fill_brier": 0.009215183713459477,
+      "constant_fill_brier": 0.5091442982107585,
+      "closed_net_rmse_usd": 0.13748263337287783,
+      "constant_closed_net_rmse_usd": 0.15771160871420342,
+      "expected_net_rmse_usd": 0.013360016650323442,
+      "constant_expected_net_rmse_usd": 0.030277495080909465
+    },
+    "v6": {
+      "examples": 0,
+      "known": 0,
+      "closed": 0,
+      "resolved": 0,
+      "positive_forecasts": 0,
+      "predicted_fills": 0.0,
+      "observed_fills": 0,
+      "by_conditional_net_ascending": [],
+      "no_fill_brier": null,
+      "zero_net_rmse_usd": null,
+      "fill_brier": null,
+      "constant_fill_brier": null,
+      "closed_net_rmse_usd": null,
+      "constant_closed_net_rmse_usd": null,
+      "expected_net_rmse_usd": null,
+      "constant_expected_net_rmse_usd": null
+    },
+    "probes": {
+      "examples": 11391,
+      "known": 11391,
+      "closed": 8694,
+      "resolved": 11391,
+      "positive_forecasts": 0,
+      "predicted_fills": 7831.946616651835,
+      "observed_fills": 8694,
+      "by_conditional_net_ascending": [
+        {
+          "decisions": 1140,
+          "known": 1140,
+          "closed": 993,
+          "mean_probability": 0.7837178277393951,
+          "fill_rate": 0.8710526315789474,
+          "predicted_net_per_close": -0.041146985918053235,
+          "realized_net_per_close": -0.0356514827830812
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 953,
+          "mean_probability": 0.7625376522747003,
+          "fill_rate": 0.8366988586479368,
+          "predicted_net_per_close": -0.03562099139584679,
+          "realized_net_per_close": -0.03267595543168967
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 910,
+          "mean_probability": 0.7306015715028534,
+          "fill_rate": 0.7989464442493416,
+          "predicted_net_per_close": -0.03324088872614365,
+          "realized_net_per_close": -0.02966325175714283
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 909,
+          "mean_probability": 0.7246191235342481,
+          "fill_rate": 0.7980684811237928,
+          "predicted_net_per_close": -0.03158773970249831,
+          "realized_net_per_close": -0.027590738288669047
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 928,
+          "mean_probability": 0.7339862143179897,
+          "fill_rate": 0.8147497805092186,
+          "predicted_net_per_close": -0.030223001621038317,
+          "realized_net_per_close": -0.025877872108405864
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 925,
+          "mean_probability": 0.7269838851269675,
+          "fill_rate": 0.8121158911325724,
+          "predicted_net_per_close": -0.029041445555947985,
+          "realized_net_per_close": -0.025313727638487073
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 913,
+          "mean_probability": 0.707272833385846,
+          "fill_rate": 0.8015803336259877,
+          "predicted_net_per_close": -0.027994261933550143,
+          "realized_net_per_close": -0.024630862210953404
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 915,
+          "mean_probability": 0.6899573028074223,
+          "fill_rate": 0.8033362598770851,
+          "predicted_net_per_close": -0.02688876596339441,
+          "realized_net_per_close": -0.01996930402295125
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 778,
+          "mean_probability": 0.6218888571324277,
+          "fill_rate": 0.6830553116769096,
+          "predicted_net_per_close": -0.025483893173546913,
+          "realized_net_per_close": -0.021363166261182752
+        },
+        {
+          "decisions": 1139,
+          "known": 1139,
+          "closed": 470,
+          "mean_probability": 0.3939069875109821,
+          "fill_rate": 0.41264266900790164,
+          "predicted_net_per_close": -0.02275627680073782,
+          "realized_net_per_close": -0.014411450321277093
+        }
+      ],
+      "no_fill_brier": 0.7632341322096392,
+      "zero_net_rmse_usd": 0.055556096676708994,
+      "fill_brier": 0.12950980309386073,
+      "constant_fill_brier": 0.18286362934717976,
+      "closed_net_rmse_usd": 0.05777498152592133,
+      "constant_closed_net_rmse_usd": 0.0586905030316713,
+      "expected_net_rmse_usd": 0.05101344044596797,
+      "constant_expected_net_rmse_usd": 0.05209679733945284
+    },
+    "v6_gap": {
+      "examples": 0,
+      "known": 0,
+      "closed": 0,
+      "resolved": 0,
+      "positive_forecasts": 0,
+      "predicted_fills": 0.0,
+      "observed_fills": 0,
+      "by_conditional_net_ascending": [],
+      "no_fill_brier": null,
+      "zero_net_rmse_usd": null,
+      "fill_brier": null,
+      "constant_fill_brier": null,
+      "closed_net_rmse_usd": null,
+      "constant_closed_net_rmse_usd": null,
+      "expected_net_rmse_usd": null,
+      "constant_expected_net_rmse_usd": null
+    }
+  },
+  "summary": {
+    "v1": {
+      "block": {
+        "attempts": 186,
+        "missed_entries": 184,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 2,
+        "entry_notional_usd": 199.61218000000002,
+        "midpoint_move_usd": 0.28723999999999705,
+        "spread_cost_usd": 0.02270999999997514,
+        "gross_before_fees_usd": 0.2645300000000219,
+        "fees_usd": 0.0359063847,
+        "slippage_reserve_usd": 0.019947991499999998,
+        "net_usd": 0.20867562380002191,
+        "net_bps_per_entry_notional": 10.45405264348207,
+        "win_rate": 1.0,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": 18024.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 2,
+        "negative_days": 0,
+        "zero_fill_days": 1,
+        "net_without_best_trade_usd": 0.03348647280001399,
+        "net_without_best_day_usd": 0.03348647280001399,
+        "net_at_1bp_slippage_usd": 0.1887276323000219,
+        "net_at_10x_fees_usd": -0.11448183849997812
+      },
+      "slow": {
+        "attempts": 185,
+        "missed_entries": 184,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.77142,
+        "midpoint_move_usd": -0.04447999999999297,
+        "spread_cost_usd": 0.013900000000006685,
+        "gross_before_fees_usd": -0.058379999999999654,
+        "fees_usd": 0.0179536014,
+        "slippage_reserve_usd": 0.009974223,
+        "net_usd": -0.08630782439999966,
+        "net_bps_per_entry_notional": -8.650555880631915,
+        "win_rate": 0.0,
+        "realized_drawdown_usd": 0.08630782439999966,
+        "hold_ms_p50": 5854.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 1,
+        "zero_fill_days": 2,
+        "net_without_best_trade_usd": 0.0,
+        "net_without_best_day_usd": -0.08630782439999966,
+        "net_at_1bp_slippage_usd": -0.09628204739999965,
+        "net_at_10x_fees_usd": -0.24789023699999968
+      },
+      "lag": {
+        "attempts": 192,
+        "missed_entries": 191,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 1,
+        "entry_notional_usd": 99.67690000000002,
+        "midpoint_move_usd": 0.0,
+        "spread_cost_usd": 0.013900000000006685,
+        "gross_before_fees_usd": -0.013900000000006685,
+        "fees_usd": 0.017940591000000002,
+        "slippage_reserve_usd": 0.009966995000000001,
+        "net_usd": -0.04180758600000669,
+        "net_bps_per_entry_notional": -4.194310416957859,
+        "win_rate": 0.0,
+        "realized_drawdown_usd": 0.04180758600000669,
+        "hold_ms_p50": 30532.0,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 1,
+        "zero_fill_days": 2,
+        "net_without_best_trade_usd": 0.0,
+        "net_without_best_day_usd": -0.04180758600000669,
+        "net_at_1bp_slippage_usd": -0.05177458100000669,
+        "net_at_10x_fees_usd": -0.20327290500000672
+      }
+    },
+    "v6": {
+      "block": {
+        "attempts": 0,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 3,
+        "net_without_best_trade_usd": 0,
+        "net_without_best_day_usd": 0,
+        "net_at_1bp_slippage_usd": 0.0,
+        "net_at_10x_fees_usd": 0
+      },
+      "slow": {
+        "attempts": 0,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 3,
+        "net_without_best_trade_usd": 0,
+        "net_without_best_day_usd": 0,
+        "net_at_1bp_slippage_usd": 0.0,
+        "net_at_10x_fees_usd": 0
+      },
+      "lag": {
+        "attempts": 0,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 3,
+        "net_without_best_trade_usd": 0,
+        "net_without_best_day_usd": 0,
+        "net_at_1bp_slippage_usd": 0.0,
+        "net_at_10x_fees_usd": 0
+      }
+    },
+    "v6_gap": {
+      "block": {
+        "attempts": 0,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 3,
+        "net_without_best_trade_usd": 0,
+        "net_without_best_day_usd": 0,
+        "net_at_1bp_slippage_usd": 0.0,
+        "net_at_10x_fees_usd": 0
+      },
+      "slow": {
+        "attempts": 0,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 3,
+        "net_without_best_trade_usd": 0,
+        "net_without_best_day_usd": 0,
+        "net_at_1bp_slippage_usd": 0.0,
+        "net_at_10x_fees_usd": 0
+      },
+      "lag": {
+        "attempts": 0,
+        "missed_entries": 0,
+        "partial_entries": 0,
+        "delayed_exits": 0,
+        "unresolved_positions": 0,
+        "funding_crossings": 0,
+        "round_trips": 0,
+        "entry_notional_usd": 0,
+        "midpoint_move_usd": 0,
+        "spread_cost_usd": 0,
+        "gross_before_fees_usd": 0,
+        "fees_usd": 0,
+        "slippage_reserve_usd": 0,
+        "net_usd": 0,
+        "net_bps_per_entry_notional": null,
+        "win_rate": null,
+        "realized_drawdown_usd": 0.0,
+        "hold_ms_p50": null,
+        "complete": true,
+        "unknown_entry_attempts": 0,
+        "scoreable": true,
+        "positive_days": 0,
+        "negative_days": 0,
+        "zero_fill_days": 3,
+        "net_without_best_trade_usd": 0,
+        "net_without_best_day_usd": 0,
+        "net_at_1bp_slippage_usd": 0.0,
+        "net_at_10x_fees_usd": 0
+      }
+    }
+  }
+}

@@ -24,7 +24,9 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
-**Latest TSLA paper result.** After a 500 ms order delay and a wait for the next observed Hyperliquid block, just 2 of 186 attempts filled across three sessions. V1 earned +0.20868 USDC on 100 USDC requests. Both slower timing scenarios lost money. Widening the price limit produced 121 trades and lost 2.99856 USDC. Neither following nor fading recent trades showed a repeatable advantage across five equity perpetuals. [V5 fill audit, costs and five-market comparison](docs/tsla-v5.md)
+**TSLA V6 paper result.** The new model predicts the chance of a fill and what remains after execution costs. It declined every entry across three later sessions, including both V1 winners. Even the best-ranked tenth of the broader opportunities lost an average 0.01441 USDC per completed trade. V1 remains the reference for fast trading. Its two profitable fills do not establish repeatability. [V1 in plain language, an example TSLA short and the V6 model](docs/tsla-v6.md)
+
+**TSLA V5 timing check.** After a 500 ms order delay and a wait for the next observed Hyperliquid block, just 2 of 186 attempts filled across three sessions. V1 earned +0.20868 USDC on 100 USDC requests. Both slower timing scenarios lost money. Widening the price limit produced 121 trades and lost 2.99856 USDC. Neither following nor fading recent trades showed a repeatable advantage across five equity perpetuals. [V5 fill audit, costs and five-market comparison](docs/tsla-v5.md)
 
 **Earlier TSLA regular hours.** V1 remains the research baseline. A new filter estimating fill probability and net profit made +0.60 USDC in the five-session recheck, behind V1's +0.86. Passive orders made +0.25 on two fills. All three lost money over the next eight archived sessions. A separate order-level audit found that 184 of 4,314 apparent full fills lacked the required displayed size. [V4 rules, order-book check and later-week replay](docs/tsla-v4.md)
 

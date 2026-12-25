@@ -90,6 +90,28 @@ def predict(gate, day, matrix):
     return probability, conditional, expected
 
 
+def calibration(probability, conditional, filled, net):
+    """Describe forecast quality after the replay. Quantiles never drive an order."""
+    if not len(filled):
+        return []
+    # Rank by the profit estimate on a fill. Multiplying a loss by tiny fill
+    # probability can otherwise make an unattractive trade appear highly ranked.
+    order = np.argsort(conditional, kind="stable")
+    bins = 10 if len(order) >= 1_000 else 1
+    rows = []
+    for ids in np.array_split(order, bins):
+        known = ids[np.isfinite(filled[ids])]
+        closed = ids[(filled[ids] == 1) & np.isfinite(net[ids])]
+        rows.append({
+            "decisions": len(ids), "known": len(known), "closed": len(closed),
+            "mean_probability": float(probability[known].mean()) if len(known) else None,
+            "fill_rate": float(filled[known].mean()) if len(known) else None,
+            "predicted_net_per_close": float(conditional[closed].mean()) if len(closed) else None,
+            "realized_net_per_close": float(net[closed].mean()) if len(closed) else None,
+        })
+    return rows
+
+
 def score(gate, samples):
     """Forecast errors against training constants, including rejected decisions."""
     x, filled, net = stack(samples)
@@ -109,6 +131,8 @@ def score(gate, samples):
         "examples": len(net), "known": int(known.sum()), "closed": int(closed.sum()),
         "resolved": int(resolved.sum()), "positive_forecasts": int((expected > 0).sum()),
         "predicted_fills": float(probability[known].sum()), "observed_fills": int(filled[known].sum()),
+        "by_conditional_net_ascending": calibration(probability, conditional, filled, net),
+        "no_fill_brier": loss(filled, known), "zero_net_rmse_usd": loss(net, resolved, root=True),
         "fill_brier": loss(probability - filled, known),
         "constant_fill_brier": loss(gate["base_fill"] - filled, known),
         "closed_net_rmse_usd": loss(conditional - net, closed, root=True),
