@@ -117,3 +117,32 @@ class ValueReports(unittest.TestCase):
         self.assertEqual(result["actual_delta_usd"], 0)
         self.assertEqual(result["predicted_delta_usd"], 2.5)
         self.assertEqual((result["better"], result["worse"]), (1, 1))
+
+    def test_wide_sensitivity_and_second_archive(self):
+        from lane_z.tsla_v18_wide import PRIMARY, paired
+
+        folder = MODEL.parent / "wide"
+        report = json.loads((folder / "summary.json").read_bytes())
+        self.assertTrue(report["exploratory"])
+        self.assertEqual(report["replay_sha256"], PRIMARY)
+        self.assertEqual(frozen(self.folder / "summary.json", PRIMARY), self.report)
+        daily = report["daily"]
+        self.assertEqual(tuple(daily), TARDIS_CHECK)
+        expected = {"wide_500", "alternate_500", *STRESSES}
+        for day, row in daily.items():
+            runs = read_ledger(folder / f"{day}.json.gz", row["ledger_sha256"])
+            self.assertEqual(set(runs), expected - {"wide_500"})
+            self.assertEqual(row["intervals"]["wide_500"], self.daily[day]["intervals"]["wide_500"])
+            for name, paths in runs.items():
+                intervals = [summarize(path) for path in paths]
+                self.assertEqual(intervals, row["intervals"][name])
+                self.assertEqual(totals(intervals), row["summary"][name])
+                for path, part in zip(paths, intervals, strict=True):
+                    c = path["counts"]
+                    self.assertEqual(c.get("eligible_checks"), c.get("widen_ask"))
+                    self.assertEqual(c.get("eligible_checks"), c.get("widen_bid"))
+                    if not path["failure"]:
+                        self.check_interval(path, part)
+        self.assertEqual(report["paired_intervals_only"], paired(daily))
+        for key in expected:
+            self.assertEqual(report["summary"][key], totals([p for r in daily.values() for p in r["intervals"][key]]))

@@ -19,3 +19,7 @@ Require 80% two-sided coverage every comparison date, better net and net per tur
 ## Follow-up prompted by the always-wide control
 
 The fixed wider quotes earned 0.325 USDC in the original three sessions combined, ahead of the learned model. They lost money on each complete later December date. Keep the primary decision unchanged. Test this exact control at one and two seconds and under the primary 500 ms stresses. On the same three dates, seek an independent reconstruction using CryptoHFTData snapshots, trade prints and AWS clocks. Keep policy, funding guards and costs fixed. Compare full results only when every required interval completes. For coverage gaps, show matched intervals separately. This check is exploratory and cannot qualify the rule for forward trading.
+
+## Last check on the one-second result
+
+In the exploratory stresses, the 1,000 ms wide rule earned more than daily cash on each of the three dates, even at twice the slippage allowance. Check the same 1,000 ms rule on all thirteen later dates without changing pricing, costs or guardrails. No further delay or width choices. Also check the September, October and December 1 executions at 500 and 1,000 ms with only the trade prints replaced by the second archive, keeping the original quote and block feeds. This isolates differences in recorded trades because the second quote source had no complete September or October interval. It cannot certify quote availability. Report incomplete paths separately and keep the original V18 decision.
