@@ -1,0 +1,2093 @@
+{
+  "mode": "paper_only_post_trade_audit",
+  "sha256": {
+    "nov30": "bfb6e9eb072a8504faa342faff111c3d94967ae16c340a97d33acf37de523135",
+    "dec07": "a5235bbb6848e7057f5c0a92822fb3f69793c0f5dc8a766c9070324f47ab5376",
+    "dec14": "3ca2e9a6d271d53e0e3391f8411ef8ac7929fe0a9fa357ff06428b09260c7933"
+  },
+  "summary": {
+    "nov30": {
+      "250": {
+        "fills": 37,
+        "book_at_or_before_decision": 25,
+        "net_from_these_usd": 1.360449824199955,
+        "next_snapshot": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 31,
+            "original_net_usd": 1.2538309863999828
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 6,
+            "original_net_usd": 0.5578593973999917
+          }
+        },
+        "same_order_at_500ms": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 31,
+            "original_net_usd": 1.7232368071999822
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 6,
+            "original_net_usd": 0.0884535765999922
+          }
+        }
+      },
+      "500": {
+        "fills": 6,
+        "book_at_or_before_decision": 0,
+        "net_from_these_usd": 0,
+        "next_snapshot": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 4,
+            "original_net_usd": 0.2810030275999862
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 2,
+            "original_net_usd": -0.2022094706000049
+          }
+        }
+      }
+    },
+    "dec07": {
+      "250": {
+        "fills": 65,
+        "book_at_or_before_decision": 49,
+        "net_from_these_usd": 1.6308878779999645,
+        "next_snapshot": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 60,
+            "original_net_usd": 2.1003911595999623
+          },
+          "smaller": {
+            "count": 1,
+            "original_net_usd": 0.017706735200005895
+          },
+          "enough": {
+            "count": 4,
+            "original_net_usd": -0.4059151764000226
+          }
+        },
+        "same_order_at_500ms": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 57,
+            "original_net_usd": 2.031536933199969
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 8,
+            "original_net_usd": -0.31935421480002363
+          }
+        }
+      },
+      "500": {
+        "fills": 10,
+        "book_at_or_before_decision": 0,
+        "net_from_these_usd": 0,
+        "next_snapshot": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 6,
+            "original_net_usd": 0.13345492099999903
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 4,
+            "original_net_usd": -0.6013788264000194
+          }
+        }
+      }
+    },
+    "dec14": {
+      "250": {
+        "fills": 58,
+        "book_at_or_before_decision": 46,
+        "net_from_these_usd": 1.499679145800009,
+        "next_snapshot": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 55,
+            "original_net_usd": 1.608814680599939
+          },
+          "smaller": {
+            "count": 1,
+            "original_net_usd": 0.10084049400002032
+          },
+          "enough": {
+            "count": 2,
+            "original_net_usd": -0.08808432839998738
+          }
+        },
+        "same_order_at_500ms": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 56,
+            "original_net_usd": 1.6586562881999825
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 2,
+            "original_net_usd": -0.03708544200001056
+          }
+        }
+      },
+      "500": {
+        "fills": 6,
+        "book_at_or_before_decision": 0,
+        "net_from_these_usd": 0,
+        "next_snapshot": {
+          "unknown": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "gone": {
+            "count": 3,
+            "original_net_usd": -0.09753420660001108
+          },
+          "smaller": {
+            "count": 0,
+            "original_net_usd": 0
+          },
+          "enough": {
+            "count": 3,
+            "original_net_usd": -0.05733250559999019
+          }
+        }
+      }
+    }
+  },
+  "by_day": {
+    "2026-11-30": {
+      "250": [
+        {
+          "decision": 1796049502800000,
+          "entry_lots": 241,
+          "net_usd": 0.3456088937999945,
+          "book_age_us": 131000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 405000,
+          "next_lots": 241,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796049689500000,
+          "entry_lots": 243,
+          "net_usd": -0.044916946199999086,
+          "book_age_us": 474000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 80000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796049705250000,
+          "entry_lots": 243,
+          "net_usd": 0.0109965275999776,
+          "book_age_us": 420000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 134000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796050455300000,
+          "entry_lots": 247,
+          "net_usd": -0.0008048742000018611,
+          "book_age_us": 404000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 104000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796051355750000,
+          "entry_lots": 245,
+          "net_usd": -0.055427617400000226,
+          "book_age_us": 354000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 207000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796052551500000,
+          "entry_lots": 245,
+          "net_usd": 0.03330887700000113,
+          "book_age_us": 469000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 52000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796052993150000,
+          "entry_lots": 245,
+          "net_usd": 0.12151024900000165,
+          "book_age_us": 182000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 289000,
+          "next_lots": 245,
+          "at_500ms_lots": 245
+        },
+        {
+          "decision": 1796071800350000,
+          "entry_lots": 243,
+          "net_usd": 0.2878627571999992,
+          "book_age_us": 364000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 165000,
+          "next_lots": 243,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1796052993150000,
+          "entry_lots": 245,
+          "net_usd": 0.11660956299999528,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 500000,
+          "next_lots": 0
+        }
+      ]
+    },
+    "2026-12-01": {
+      "250": [
+        {
+          "decision": 1796135810200000,
+          "entry_lots": 239,
+          "net_usd": -0.0638128566000106,
+          "book_age_us": 415000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 90000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796137000700000,
+          "entry_lots": 237,
+          "net_usd": 0.1522421640000023,
+          "book_age_us": 278000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 214000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796141097950000,
+          "entry_lots": 236,
+          "net_usd": 0.028666353600001575,
+          "book_age_us": 477000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 50000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796143395600000,
+          "entry_lots": 236,
+          "net_usd": 0.090044855999995,
+          "book_age_us": 199000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 336000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": []
+    },
+    "2026-12-02": {
+      "250": [
+        {
+          "decision": 1796222345700000,
+          "entry_lots": 239,
+          "net_usd": 0.06290298359999369,
+          "book_age_us": 403000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 179000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796223816250000,
+          "entry_lots": 238,
+          "net_usd": 0.045806860399999295,
+          "book_age_us": 401000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 111000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": []
+    },
+    "2026-12-03": {
+      "250": [
+        {
+          "decision": 1796308593450000,
+          "entry_lots": 236,
+          "net_usd": 0.22934730159999592,
+          "book_age_us": 615000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 44000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796308766750000,
+          "entry_lots": 237,
+          "net_usd": 0.009922052400013941,
+          "book_age_us": 409000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 100000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796309278100000,
+          "entry_lots": 235,
+          "net_usd": 0.002637311000005185,
+          "book_age_us": 403000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 136000,
+          "next_lots": 235,
+          "at_500ms_lots": 235
+        },
+        {
+          "decision": 1796309341600000,
+          "entry_lots": 134,
+          "net_usd": -0.025251898000000165,
+          "book_age_us": 202000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 320000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796309404650000,
+          "entry_lots": 236,
+          "net_usd": 0.16552190399999236,
+          "book_age_us": 302000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 248000,
+          "next_lots": 0,
+          "at_500ms_lots": 236
+        },
+        {
+          "decision": 1796309488800000,
+          "entry_lots": 236,
+          "net_usd": 0.31893148560001144,
+          "book_age_us": 475000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 43000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796309562000000,
+          "entry_lots": 235,
+          "net_usd": -0.037293277999999416,
+          "book_age_us": 574000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 41000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796310394950000,
+          "entry_lots": 235,
+          "net_usd": -0.03735315599999941,
+          "book_age_us": 438000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 68000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796314275050000,
+          "entry_lots": 234,
+          "net_usd": 0.04925246039998274,
+          "book_age_us": 334000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 203000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796314685550000,
+          "entry_lots": 234,
+          "net_usd": -0.05600593439998856,
+          "book_age_us": 214000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 302000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796317458050000,
+          "entry_lots": 198,
+          "net_usd": 0.012878237199984996,
+          "book_age_us": 223000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 366000,
+          "next_lots": 198,
+          "at_500ms_lots": 198
+        },
+        {
+          "decision": 1796321142850000,
+          "entry_lots": 233,
+          "net_usd": -0.004596624000008116,
+          "book_age_us": 403000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 57000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796321718650000,
+          "entry_lots": 233,
+          "net_usd": 0.011682386999996146,
+          "book_age_us": 452000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 96000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1796309278100000,
+          "entry_lots": 235,
+          "net_usd": 0.002637311000005185,
+          "book_age_us": 84000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 526000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796309404650000,
+          "entry_lots": 236,
+          "net_usd": 0.1608025647999863,
+          "book_age_us": 496000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 54000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796317458050000,
+          "entry_lots": 198,
+          "net_usd": 0.012878237199984996,
+          "book_age_us": 386000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 203000,
+          "next_lots": 198
+        }
+      ]
+    },
+    "2026-12-04": {
+      "250": [
+        {
+          "decision": 1796395094500000,
+          "entry_lots": 236,
+          "net_usd": -0.05387516559999776,
+          "book_age_us": 488000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 97000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796395290200000,
+          "entry_lots": 238,
+          "net_usd": -0.20317669759997387,
+          "book_age_us": 325000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 210000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796395323450000,
+          "entry_lots": 238,
+          "net_usd": 0.014223951199979806,
+          "book_age_us": 363000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 235000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796395414400000,
+          "entry_lots": 238,
+          "net_usd": 0.17674851040001038,
+          "book_age_us": 465000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 68000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796396032350000,
+          "entry_lots": 241,
+          "net_usd": 0.16240368220000784,
+          "book_age_us": 488000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 82000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796396101450000,
+          "entry_lots": 241,
+          "net_usd": -0.001456073799998188,
+          "book_age_us": 109000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 487000,
+          "next_lots": 0,
+          "at_500ms_lots": 241
+        },
+        {
+          "decision": 1796396865550000,
+          "entry_lots": 243,
+          "net_usd": 0.12997365299999958,
+          "book_age_us": 376000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 145000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796414202700000,
+          "entry_lots": 243,
+          "net_usd": 0.06196291020000327,
+          "book_age_us": 252000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 313000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796414303700000,
+          "entry_lots": 243,
+          "net_usd": 0.08386318799999598,
+          "book_age_us": 488000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 118000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796417400300000,
+          "entry_lots": 243,
+          "net_usd": -0.21263805079999382,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 541000,
+          "next_lots": 243,
+          "at_500ms_lots": 243
+        }
+      ],
+      "500": [
+        {
+          "decision": 1796396101450000,
+          "entry_lots": 241,
+          "net_usd": 0.0009535887999993931,
+          "book_age_us": 379000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 217000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796417400300000,
+          "entry_lots": 243,
+          "net_usd": -0.2150877077999899,
+          "book_age_us": 124000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 417000,
+          "next_lots": 243
+        }
+      ]
+    },
+    "2026-12-07": {
+      "250": [
+        {
+          "decision": 1796654180800000,
+          "entry_lots": 276,
+          "net_usd": -0.04453149599999836,
+          "book_age_us": 354000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 195000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796654310850000,
+          "entry_lots": 278,
+          "net_usd": -0.025161835599984455,
+          "book_age_us": 249000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 277000,
+          "next_lots": 0,
+          "at_500ms_lots": 278
+        },
+        {
+          "decision": 1796654352900000,
+          "entry_lots": 276,
+          "net_usd": 0.47720858159999247,
+          "book_age_us": 339000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 198000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796654451900000,
+          "entry_lots": 278,
+          "net_usd": -0.24139413160000078,
+          "book_age_us": 491000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 53000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796654600600000,
+          "entry_lots": 275,
+          "net_usd": 0.010909059000010707,
+          "book_age_us": 471000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 70000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796654718900000,
+          "entry_lots": 275,
+          "net_usd": -0.030672894999991818,
+          "book_age_us": 72000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 386000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796654816650000,
+          "entry_lots": 274,
+          "net_usd": 0.07344356280000602,
+          "book_age_us": 402000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 114000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796655145150000,
+          "entry_lots": 276,
+          "net_usd": -0.11629149599999596,
+          "book_age_us": 324000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 226000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796655210800000,
+          "entry_lots": 275,
+          "net_usd": -0.05103192980000415,
+          "book_age_us": 462000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 74000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796655752200000,
+          "entry_lots": 277,
+          "net_usd": 0.3653803956000091,
+          "book_age_us": 417000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 203000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796655829350000,
+          "entry_lots": 276,
+          "net_usd": -0.11354038320000098,
+          "book_age_us": 247000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 202000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796656523550000,
+          "entry_lots": 276,
+          "net_usd": 0.12384125519999438,
+          "book_age_us": 202000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 336000,
+          "next_lots": 0,
+          "at_500ms_lots": 276
+        },
+        {
+          "decision": 1796656635150000,
+          "entry_lots": 275,
+          "net_usd": 0.2415497699999936,
+          "book_age_us": 407000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 143000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796657110400000,
+          "entry_lots": 274,
+          "net_usd": -0.044362244000002896,
+          "book_age_us": 402000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 94000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796657659400000,
+          "entry_lots": 272,
+          "net_usd": 0.2603700415999988,
+          "book_age_us": 444000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 44000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796658003100000,
+          "entry_lots": 271,
+          "net_usd": 0.017706735200005895,
+          "book_age_us": 504000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 35000,
+          "next_lots": 152,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796658158200000,
+          "entry_lots": 271,
+          "net_usd": -0.06318077739999854,
+          "book_age_us": 465000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 150000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796659236350000,
+          "entry_lots": 272,
+          "net_usd": -0.10682881600001227,
+          "book_age_us": 272000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 272000,
+          "next_lots": 272,
+          "at_500ms_lots": 272
+        },
+        {
+          "decision": 1796660679750000,
+          "entry_lots": 272,
+          "net_usd": 0.03188166399997991,
+          "book_age_us": 467000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 68000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796665838550000,
+          "entry_lots": 272,
+          "net_usd": 0.14618335359998935,
+          "book_age_us": 480000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 80000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796666669200000,
+          "entry_lots": 273,
+          "net_usd": 0.1494932165999932,
+          "book_age_us": 497000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 100000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796667040700000,
+          "entry_lots": 273,
+          "net_usd": 0.053970352799976105,
+          "book_age_us": 397000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 135000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1796654310850000,
+          "entry_lots": 278,
+          "net_usd": 0.024885170000011187,
+          "book_age_us": 423000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 103000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796655716300000,
+          "entry_lots": 277,
+          "net_usd": 0.046579603999986244,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 565000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796656523550000,
+          "entry_lots": 276,
+          "net_usd": 0.0824470511999985,
+          "book_age_us": 436000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 102000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796659236350000,
+          "entry_lots": 272,
+          "net_usd": -0.10138805440001927,
+          "book_age_us": 456000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 88000,
+          "next_lots": 272
+        }
+      ]
+    },
+    "2026-12-08": {
+      "250": [
+        {
+          "decision": 1796740596850000,
+          "entry_lots": 281,
+          "net_usd": -0.13478771960001476,
+          "book_age_us": 290000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 248000,
+          "next_lots": 281,
+          "at_500ms_lots": 281
+        },
+        {
+          "decision": 1796740607050000,
+          "entry_lots": 280,
+          "net_usd": -0.19873195999999985,
+          "book_age_us": 352000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 195000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796740845150000,
+          "entry_lots": 279,
+          "net_usd": -0.15627102479999433,
+          "book_age_us": 453000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 165000,
+          "next_lots": 279,
+          "at_500ms_lots": 279
+        },
+        {
+          "decision": 1796740881000000,
+          "entry_lots": 279,
+          "net_usd": -0.01683742679999617,
+          "book_age_us": 312000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 233000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796740988000000,
+          "entry_lots": 277,
+          "net_usd": -0.06946578300000088,
+          "book_age_us": 468000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 137000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796741031300000,
+          "entry_lots": 277,
+          "net_usd": -0.005746088000000489,
+          "book_age_us": 338000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 203000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796741173000000,
+          "entry_lots": 276,
+          "net_usd": 0.1431554591999877,
+          "book_age_us": 235000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 270000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796741246000000,
+          "entry_lots": 77,
+          "net_usd": 0.05304091100000283,
+          "book_age_us": 108000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 412000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796741360300000,
+          "entry_lots": 32,
+          "net_usd": -0.008027616000001247,
+          "book_age_us": 206000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 354000,
+          "next_lots": 277,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796741484750000,
+          "entry_lots": 278,
+          "net_usd": -0.06686455999999029,
+          "book_age_us": 458000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 70000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796741548450000,
+          "entry_lots": 278,
+          "net_usd": 0.08602103959998375,
+          "book_age_us": 456000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 87000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796742233550000,
+          "entry_lots": 280,
+          "net_usd": 3.785599999158763e-05,
+          "book_age_us": 308000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 295000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796742246250000,
+          "entry_lots": 280,
+          "net_usd": -0.12315665599999129,
+          "book_age_us": 404000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 137000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796742354250000,
+          "entry_lots": 280,
+          "net_usd": 0.10918885599999288,
+          "book_age_us": 405000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 135000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796743222350000,
+          "entry_lots": 279,
+          "net_usd": -0.002862037799987822,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 535000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796743313100000,
+          "entry_lots": 279,
+          "net_usd": 0.18128343060001148,
+          "book_age_us": 399000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 127000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796743400300000,
+          "entry_lots": 279,
+          "net_usd": 0.04457460239998938,
+          "book_age_us": 328000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 202000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796743693200000,
+          "entry_lots": 278,
+          "net_usd": 0.06649068680000102,
+          "book_age_us": 481000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 93000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796743990250000,
+          "entry_lots": 278,
+          "net_usd": 0.008178704400003166,
+          "book_age_us": 358000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 167000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796752403800000,
+          "entry_lots": 278,
+          "net_usd": -0.06964417079999163,
+          "book_age_us": 397000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 154000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796756972850000,
+          "entry_lots": 276,
+          "net_usd": 0.043834871999997596,
+          "book_age_us": 332000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 200000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796760626250000,
+          "entry_lots": 275,
+          "net_usd": -0.008709085000000455,
+          "book_age_us": 452000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 66000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796762553200000,
+          "entry_lots": 274,
+          "net_usd": 0.06791522920000032,
+          "book_age_us": 293000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 262000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796763097100000,
+          "entry_lots": 274,
+          "net_usd": -0.0033439508000027637,
+          "book_age_us": 265000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 257000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1796740582200000,
+          "entry_lots": 281,
+          "net_usd": -0.1371592767999871,
+          "book_age_us": 62000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 485000,
+          "next_lots": 281
+        },
+        {
+          "decision": 1796740596850000,
+          "entry_lots": 281,
+          "net_usd": -0.2065620328000187,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 566000,
+          "next_lots": 281
+        },
+        {
+          "decision": 1796740845150000,
+          "entry_lots": 279,
+          "net_usd": -0.15626946239999434,
+          "book_age_us": 195000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 234000,
+          "next_lots": 279
+        }
+      ]
+    },
+    "2026-12-09": {
+      "250": [
+        {
+          "decision": 1796828226200000,
+          "entry_lots": 279,
+          "net_usd": 0.04179592979999909,
+          "book_age_us": 399000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 147000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796828441800000,
+          "entry_lots": 63,
+          "net_usd": -0.005998373400001077,
+          "book_age_us": 153000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 385000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796828688600000,
+          "entry_lots": 280,
+          "net_usd": 0.005606496000006955,
+          "book_age_us": 265000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 273000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796835949200000,
+          "entry_lots": 281,
+          "net_usd": -0.022357034400006703,
+          "book_age_us": 202000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 361000,
+          "next_lots": 0,
+          "at_500ms_lots": 281
+        },
+        {
+          "decision": 1796837569800000,
+          "entry_lots": 281,
+          "net_usd": 0.13222483099999371,
+          "book_age_us": 403000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 193000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796838346050000,
+          "entry_lots": 281,
+          "net_usd": 0.05633240720001314,
+          "book_age_us": 469000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 69000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796845209900000,
+          "entry_lots": 282,
+          "net_usd": -0.0533717147999984,
+          "book_age_us": 212000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 341000,
+          "next_lots": 0,
+          "at_500ms_lots": 282
+        },
+        {
+          "decision": 1796848310650000,
+          "entry_lots": 285,
+          "net_usd": -0.007981995000005643,
+          "book_age_us": 335000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 202000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1796835949200000,
+          "entry_lots": 281,
+          "net_usd": -0.019547427799981636,
+          "book_age_us": 497000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 66000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1796845209900000,
+          "entry_lots": 282,
+          "net_usd": -0.04209013559999912,
+          "book_age_us": 386000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 167000,
+          "next_lots": 0
+        }
+      ]
+    },
+    "2026-12-10": {
+      "250": [
+        {
+          "decision": 1796914468800000,
+          "entry_lots": 277,
+          "net_usd": -0.011345033599996817,
+          "book_age_us": 454000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 69000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796914669000000,
+          "entry_lots": 277,
+          "net_usd": -0.014155752599994974,
+          "book_age_us": 565000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 42000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796915128600000,
+          "entry_lots": 279,
+          "net_usd": 0.016717568400001125,
+          "book_age_us": 348000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 197000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1796915701150000,
+          "entry_lots": 280,
+          "net_usd": 0.15406960800000216,
+          "book_age_us": 489000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 130000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": []
+    },
+    "2026-12-11": {
+      "250": [
+        {
+          "decision": 1796999807200000,
+          "entry_lots": 165,
+          "net_usd": 0.009923967599990192,
+          "book_age_us": 231000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 212000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797000423800000,
+          "entry_lots": 288,
+          "net_usd": 0.05558267519999293,
+          "book_age_us": 266000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 325000,
+          "next_lots": 0,
+          "at_500ms_lots": 288
+        },
+        {
+          "decision": 1797000854800000,
+          "entry_lots": 288,
+          "net_usd": 0.07855816320000177,
+          "book_age_us": 476000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 61000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797001754000000,
+          "entry_lots": 288,
+          "net_usd": 0.17073429119999445,
+          "book_age_us": 481000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 48000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797005529050000,
+          "entry_lots": 290,
+          "net_usd": 0.018404676000005546,
+          "book_age_us": 407000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 131000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797006322950000,
+          "entry_lots": 287,
+          "net_usd": 0.04959985659999739,
+          "book_age_us": 424000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 119000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797007994550000,
+          "entry_lots": 290,
+          "net_usd": -0.016373399999998612,
+          "book_age_us": 405000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 139000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1797000423800000,
+          "entry_lots": 288,
+          "net_usd": 0.04118065919998386,
+          "book_age_us": 543000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 48000,
+          "next_lots": 0
+        }
+      ]
+    },
+    "2026-12-14": {
+      "250": [
+        {
+          "decision": 1797258992650000,
+          "entry_lots": 271,
+          "net_usd": 0.3432539658000098,
+          "book_age_us": 496000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 71000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797259101650000,
+          "entry_lots": 271,
+          "net_usd": 0.007284534199998537,
+          "book_age_us": 368000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 140000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797259550500000,
+          "entry_lots": 272,
+          "net_usd": -0.0810889820000148,
+          "book_age_us": 193000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 352000,
+          "next_lots": 0,
+          "at_500ms_lots": 272
+        },
+        {
+          "decision": 1797259681950000,
+          "entry_lots": 271,
+          "net_usd": -0.0008534331999956561,
+          "book_age_us": 274000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 215000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797259820450000,
+          "entry_lots": 271,
+          "net_usd": 0.00722307140001275,
+          "book_age_us": 363000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 206000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797259840500000,
+          "entry_lots": 271,
+          "net_usd": 0.04789242079999795,
+          "book_age_us": 344000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 269000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797260095650000,
+          "entry_lots": 274,
+          "net_usd": 0.16933090400000633,
+          "book_age_us": 347000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 201000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797260268200000,
+          "entry_lots": 275,
+          "net_usd": -0.0389664000000099,
+          "book_age_us": 439000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 62000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797260430300000,
+          "entry_lots": 274,
+          "net_usd": -0.01699983680000281,
+          "book_age_us": 343000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 177000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797260659600000,
+          "entry_lots": 272,
+          "net_usd": -0.0006943615999923415,
+          "book_age_us": 479000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 66000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797260677200000,
+          "entry_lots": 273,
+          "net_usd": 0.03209060399999289,
+          "book_age_us": 400000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 119000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797260832050000,
+          "entry_lots": 275,
+          "net_usd": -0.04722448499998534,
+          "book_age_us": 474000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 71000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797261001350000,
+          "entry_lots": 274,
+          "net_usd": 0.22131686920000368,
+          "book_age_us": 266000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 304000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797261726100000,
+          "entry_lots": 274,
+          "net_usd": 0.007614514800008637,
+          "book_age_us": 338000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 125000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797264726950000,
+          "entry_lots": 273,
+          "net_usd": 0.015777106800009044,
+          "book_age_us": 359000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 179000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797265639350000,
+          "entry_lots": 274,
+          "net_usd": 0.01043545439998307,
+          "book_age_us": 472000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 64000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797267287700000,
+          "entry_lots": 275,
+          "net_usd": -0.0004263599999965919,
+          "book_age_us": 390000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 118000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797267750100000,
+          "entry_lots": 275,
+          "net_usd": 0.01601588999999693,
+          "book_age_us": 474000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 71000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797281400300000,
+          "entry_lots": 274,
+          "net_usd": 0.10084049400002032,
+          "book_age_us": 506000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 50000,
+          "next_lots": 48,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1797259550500000,
+          "entry_lots": 272,
+          "net_usd": -0.08688817000000838,
+          "book_age_us": 405000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 140000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1797259576500000,
+          "entry_lots": 272,
+          "net_usd": -0.13131681279999502,
+          "book_age_us": 121000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 413000,
+          "next_lots": 272
+        },
+        {
+          "decision": 1797260121050000,
+          "entry_lots": 274,
+          "net_usd": -0.025237098799997155,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 523000,
+          "next_lots": 274
+        }
+      ]
+    },
+    "2026-12-15": {
+      "250": [
+        {
+          "decision": 1797345409550000,
+          "entry_lots": 264,
+          "net_usd": -0.08074471679999062,
+          "book_age_us": 66000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 446000,
+          "next_lots": 264,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345433500000,
+          "entry_lots": 264,
+          "net_usd": 0.027499348799990164,
+          "book_age_us": 461000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 88000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345505900000,
+          "entry_lots": 265,
+          "net_usd": -0.014677025000014892,
+          "book_age_us": 405000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 147000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345527250000,
+          "entry_lots": 266,
+          "net_usd": -0.08652522480000147,
+          "book_age_us": 351000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 201000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345645400000,
+          "entry_lots": 265,
+          "net_usd": -0.033229622000019624,
+          "book_age_us": 61000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 470000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345692350000,
+          "entry_lots": 265,
+          "net_usd": 0.21047317600000195,
+          "book_age_us": 289000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 246000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345739900000,
+          "entry_lots": 265,
+          "net_usd": -0.014736385000000683,
+          "book_age_us": 398000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 237000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345866550000,
+          "entry_lots": 265,
+          "net_usd": 0.01441918000000066,
+          "book_age_us": 480000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 121000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797345902450000,
+          "entry_lots": 264,
+          "net_usd": 0.059221483199998745,
+          "book_age_us": 134000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 425000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797346047250000,
+          "entry_lots": 265,
+          "net_usd": 0.05687408800000132,
+          "book_age_us": 339000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 199000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797346105650000,
+          "entry_lots": 130,
+          "net_usd": -0.016261284000001045,
+          "book_age_us": 302000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 204000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797346283300000,
+          "entry_lots": 265,
+          "net_usd": -0.006738526000006776,
+          "book_age_us": 394000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 126000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797346414450000,
+          "entry_lots": 265,
+          "net_usd": 0.11779997299999248,
+          "book_age_us": 331000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 210000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797346445900000,
+          "entry_lots": 265,
+          "net_usd": -0.07227786500000855,
+          "book_age_us": 256000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 198000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797348157900000,
+          "entry_lots": 268,
+          "net_usd": 0.12746658879998446,
+          "book_age_us": 379000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 210000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797348439700000,
+          "entry_lots": 269,
+          "net_usd": 0.03933000580000136,
+          "book_age_us": 323000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 204000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797351082550000,
+          "entry_lots": 270,
+          "net_usd": -0.03333117600000873,
+          "book_age_us": 279000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 208000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797363564750000,
+          "entry_lots": 271,
+          "net_usd": -0.014349178999990726,
+          "book_age_us": 405000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 133000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797367800300000,
+          "entry_lots": 137,
+          "net_usd": 0.028400127400001564,
+          "book_age_us": 82000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 446000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": [
+        {
+          "decision": 1797345437700000,
+          "entry_lots": 264,
+          "net_usd": -0.06749777760000719,
+          "book_age_us": 151000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 472000,
+          "next_lots": 0
+        },
+        {
+          "decision": 1797345934100000,
+          "entry_lots": 265,
+          "net_usd": 0.09922140600000198,
+          "book_age_us": 0,
+          "book_at_or_before_decision": false,
+          "next_after_us": 537000,
+          "next_lots": 265
+        }
+      ]
+    },
+    "2026-12-16": {
+      "250": [
+        {
+          "decision": 1797431827450000,
+          "entry_lots": 273,
+          "net_usd": 0.1413639863999942,
+          "book_age_us": 487000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 59000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797433231100000,
+          "entry_lots": 275,
+          "net_usd": 0.029811704999998634,
+          "book_age_us": 344000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 261000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797454410450000,
+          "entry_lots": 273,
+          "net_usd": 0.04850270880000517,
+          "book_age_us": 453000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 91000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": []
+    },
+    "2026-12-17": {
+      "250": [
+        {
+          "decision": 1797518226750000,
+          "entry_lots": 46,
+          "net_usd": 0.0011773700000045366,
+          "book_age_us": 333000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 179000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797518297200000,
+          "entry_lots": 267,
+          "net_usd": 0.004049855999994962,
+          "book_age_us": 472000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 88000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797519751500000,
+          "entry_lots": 262,
+          "net_usd": -0.020076588400006243,
+          "book_age_us": 494000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 128000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797520075450000,
+          "entry_lots": 264,
+          "net_usd": 0.019558281600005778,
+          "book_age_us": 391000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 119000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797521900800000,
+          "entry_lots": 265,
+          "net_usd": -0.009356248999995275,
+          "book_age_us": 551000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 55000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797540600450000,
+          "entry_lots": 266,
+          "net_usd": -0.025282289199994125,
+          "book_age_us": 341000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 223000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        }
+      ],
+      "500": []
+    },
+    "2026-12-18": {
+      "250": [
+        {
+          "decision": 1797604806150000,
+          "entry_lots": 262,
+          "net_usd": 0.05586783199999503,
+          "book_age_us": 109000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 433000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797605045000000,
+          "entry_lots": 259,
+          "net_usd": 0.00308800520000288,
+          "book_age_us": 489000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 57000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797605158450000,
+          "entry_lots": 259,
+          "net_usd": 0.09637224239999731,
+          "book_age_us": 484000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 59000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797605813750000,
+          "entry_lots": 258,
+          "net_usd": 0.06488772239999385,
+          "book_age_us": 533000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 65000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797605835100000,
+          "entry_lots": 257,
+          "net_usd": -0.0073396115999967565,
+          "book_age_us": 284000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 267000,
+          "next_lots": 257,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797605855650000,
+          "entry_lots": 257,
+          "net_usd": 0.028591455599998258,
+          "book_age_us": 419000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 177000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797605914750000,
+          "entry_lots": 257,
+          "net_usd": -0.027942068000000004,
+          "book_age_us": 470000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 67000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797606437950000,
+          "entry_lots": 258,
+          "net_usd": 0.02109382199999873,
+          "book_age_us": 140000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 397000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797608331450000,
+          "entry_lots": 258,
+          "net_usd": -0.020189067600001696,
+          "book_age_us": 330000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 206000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797625800600000,
+          "entry_lots": 256,
+          "net_usd": 0.07195325440000037,
+          "book_age_us": 372000,
+          "book_at_or_before_decision": true,
+          "next_after_us": 176000,
+          "next_lots": 0,
+          "at_500ms_lots": 0
+        },
+        {
+          "decision": 1797626432300000,
+          "entry_lots": 257,
+          "net_usd": 0.04400354000000424,
+          "book_age_us": 283000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 272000,
+          "next_lots": 0,
+          "at_500ms_lots": 257
+        }
+      ],
+      "500": [
+        {
+          "decision": 1797626432300000,
+          "entry_lots": 257,
+          "net_usd": 0.056851741000004494,
+          "book_age_us": 489000,
+          "book_at_or_before_decision": false,
+          "next_after_us": 66000,
+          "next_lots": 0
+        }
+      ]
+    }
+  }
+}
