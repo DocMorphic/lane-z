@@ -1,0 +1,1073 @@
+{
+  "mode": "paper_only_archive_replay",
+  "version": 14,
+  "delay_ms": 500,
+  "groups": {
+    "nov30": {
+      "ledger_sha256": "3bb7acaeed22bad444303d4a2e3a4e86ce1b863fa8baffc9df48f47e154bea8a",
+      "transitions": {
+        "outside_limit_to_outside_limit": 4
+      },
+      "by_day": {
+        "2026-11-30": [
+          {
+            "decision": 1796071802000000,
+            "side": 1,
+            "limit": 412.035915,
+            "requested_lots": 242,
+            "local_touch": 411.83,
+            "local_venue_us": 1796071801360000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796071801909000,
+              "touch": 412.18,
+              "lots": 0
+            },
+            "match": 1796071802589000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796071802456000,
+              "touch": 412.15,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-01": [
+          {
+            "decision": 1796141026000000,
+            "side": 1,
+            "limit": 422.21099999999996,
+            "requested_lots": 236,
+            "local_touch": 422.0,
+            "local_venue_us": 1796141024813000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796141025939000,
+              "touch": 422.74,
+              "lots": 0
+            },
+            "match": 1796141026553000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796141026395000,
+              "touch": 422.79,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-02": [],
+        "2026-12-03": [
+          {
+            "decision": 1796309514000000,
+            "side": 1,
+            "limit": 424.03191,
+            "requested_lots": 235,
+            "local_touch": 423.82,
+            "local_venue_us": 1796309512981000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796309513493000,
+              "touch": 424.22,
+              "lots": 0
+            },
+            "match": 1796309514503000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796309514065000,
+              "touch": 424.22,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-04": [
+          {
+            "decision": 1796417402000000,
+            "side": 1,
+            "limit": 411.115455,
+            "requested_lots": 243,
+            "local_touch": 410.91,
+            "local_venue_us": 1796417400701000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796417401752000,
+              "touch": 411.39,
+              "lots": 0
+            },
+            "match": 1796417402576000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796417402319000,
+              "touch": 411.38,
+              "lots": 0
+            }
+          }
+        ]
+      }
+    },
+    "dec07": {
+      "ledger_sha256": "8b4d5987b8b1ad3ba36a3c9c011215ca3306dfcc0d4c5621cdb5f8bdb5fabb13",
+      "transitions": {
+        "filled_to_outside_limit": 1,
+        "outside_limit_to_outside_limit": 19
+      },
+      "by_day": {
+        "2026-12-07": [
+          {
+            "decision": 1796654562000000,
+            "side": -1,
+            "limit": 362.60860500000007,
+            "requested_lots": 275,
+            "local_touch": 362.79,
+            "local_venue_us": 1796654560933000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796654561525000,
+              "touch": 362.27,
+              "lots": 0
+            },
+            "match": 1796654562630000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796654562540000,
+              "touch": 362.03,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796654681000000,
+            "side": 1,
+            "limit": 362.58119999999997,
+            "requested_lots": 275,
+            "local_touch": 362.4,
+            "local_venue_us": 1796654680298000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796654680800000,
+              "touch": 362.66,
+              "lots": 0
+            },
+            "match": 1796654681534000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796654681392000,
+              "touch": 362.73,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796654767000000,
+            "side": 1,
+            "limit": 364.40211,
+            "requested_lots": 274,
+            "local_touch": 364.22,
+            "local_venue_us": 1796654765669000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796654766741000,
+              "touch": 364.51,
+              "lots": 0
+            },
+            "match": 1796654767568000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796654767289000,
+              "touch": 364.51,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796656117000000,
+            "side": 1,
+            "limit": 362.58119999999997,
+            "requested_lots": 275,
+            "local_touch": 362.4,
+            "local_venue_us": 1796656116303000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796656116852000,
+              "touch": 362.69,
+              "lots": 0
+            },
+            "match": 1796656117514000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796656117421000,
+              "touch": 362.74,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796656525000000,
+            "side": 1,
+            "limit": 361.69075499999997,
+            "requested_lots": 276,
+            "local_touch": 361.51,
+            "local_venue_us": 1796656523659000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796656524746000,
+              "touch": 361.87,
+              "lots": 0
+            },
+            "match": 1796656525530000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796656525351000,
+              "touch": 361.97,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796656676000000,
+            "side": -1,
+            "limit": 363.03839000000005,
+            "requested_lots": 275,
+            "local_touch": 363.22,
+            "local_venue_us": 1796656674782000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796656675883000,
+              "touch": 362.79,
+              "lots": 0
+            },
+            "match": 1796656676530000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796656676449000,
+              "touch": 362.83,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796657826000000,
+            "side": 1,
+            "limit": 368.254035,
+            "requested_lots": 271,
+            "local_touch": 368.07,
+            "local_venue_us": 1796657824812000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796657825819000,
+              "touch": 368.43,
+              "lots": 0
+            },
+            "match": 1796657826542000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796657826465000,
+              "touch": 368.43,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796663628000000,
+            "side": 1,
+            "limit": 366.553185,
+            "requested_lots": 272,
+            "local_touch": 366.37,
+            "local_venue_us": 1796663626799000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796663627869000,
+              "touch": 366.67,
+              "lots": 0
+            },
+            "match": 1796663628514000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796663628425000,
+              "touch": 366.66,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-08": [
+          {
+            "decision": 1796740979000000,
+            "side": 1,
+            "limit": 359.67974999999996,
+            "requested_lots": 278,
+            "local_touch": 359.5,
+            "local_venue_us": 1796740978258000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796740978874000,
+              "touch": 359.86,
+              "lots": 0
+            },
+            "match": 1796740979562000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796740979362000,
+              "touch": 360.12,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796741517000000,
+            "side": 1,
+            "limit": 359.41962,
+            "requested_lots": 278,
+            "local_touch": 359.24,
+            "local_venue_us": 1796741515952000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1796741516518000,
+              "touch": 359.32,
+              "lots": 278
+            },
+            "match": 1796741517543000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796741517044000,
+              "touch": 359.47,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796747045000000,
+            "side": -1,
+            "limit": 356.58162,
+            "requested_lots": 280,
+            "local_touch": 356.76,
+            "local_venue_us": 1796747043789000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796747044958000,
+              "touch": 356.45,
+              "lots": 0
+            },
+            "match": 1796747045561000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796747045487000,
+              "touch": 356.45,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-09": [
+          {
+            "decision": 1796827758000000,
+            "side": 1,
+            "limit": 358.929375,
+            "requested_lots": 278,
+            "local_touch": 358.75,
+            "local_venue_us": 1796827756666000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796827757749000,
+              "touch": 359.2,
+              "lots": 0
+            },
+            "match": 1796827758562000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796827758253000,
+              "touch": 359.19,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796831451000000,
+            "side": -1,
+            "limit": 358.74054,
+            "requested_lots": 278,
+            "local_touch": 358.92,
+            "local_venue_us": 1796831449886000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796831450962000,
+              "touch": 358.43,
+              "lots": 0
+            },
+            "match": 1796831451590000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796831451590000,
+              "touch": 358.29,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1796848312000000,
+            "side": -1,
+            "limit": 349.695065,
+            "requested_lots": 285,
+            "local_touch": 349.87,
+            "local_venue_us": 1796848311119000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796848311668000,
+              "touch": 349.59,
+              "lots": 0
+            },
+            "match": 1796848312537000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796848312198000,
+              "touch": 349.59,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-10": [
+          {
+            "decision": 1796914142000000,
+            "side": 1,
+            "limit": 357.288555,
+            "requested_lots": 280,
+            "local_touch": 357.11,
+            "local_venue_us": 1796914140990000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1796914141609000,
+              "touch": 357.61,
+              "lots": 0
+            },
+            "match": 1796914142577000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1796914142100000,
+              "touch": 357.62,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-11": [
+          {
+            "decision": 1797000246000000,
+            "side": -1,
+            "limit": 347.52615000000003,
+            "requested_lots": 287,
+            "local_touch": 347.7,
+            "local_venue_us": 1797000244793000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797000245800000,
+              "touch": 347.35,
+              "lots": 0
+            },
+            "match": 1797000246560000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797000246357000,
+              "touch": 347.21,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797000602000000,
+            "side": 1,
+            "limit": 347.583705,
+            "requested_lots": 287,
+            "local_touch": 347.41,
+            "local_venue_us": 1797000600573000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797000601625000,
+              "touch": 347.64,
+              "lots": 0
+            },
+            "match": 1797000602511000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797000602131000,
+              "touch": 347.65,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797008701000000,
+            "side": 1,
+            "limit": 346.443135,
+            "requested_lots": 288,
+            "local_touch": 346.27,
+            "local_venue_us": 1797008699654000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797008700802000,
+              "touch": 346.53,
+              "lots": 0
+            },
+            "match": 1797008701603000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797008701325000,
+              "touch": 346.67,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797016284000000,
+            "side": 1,
+            "limit": 350.3751,
+            "requested_lots": 285,
+            "local_touch": 350.2,
+            "local_venue_us": 1797016282877000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797016283944000,
+              "touch": 350.64,
+              "lots": 0
+            },
+            "match": 1797016284546000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797016284474000,
+              "touch": 350.6,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797016586000000,
+            "side": -1,
+            "limit": 351.38422,
+            "requested_lots": 284,
+            "local_touch": 351.56,
+            "local_venue_us": 1797016584920000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797016585985000,
+              "touch": 351.1,
+              "lots": 0
+            },
+            "match": 1797016586524000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797016586524000,
+              "touch": 351.11,
+              "lots": 0
+            }
+          }
+        ]
+      }
+    },
+    "dec14": {
+      "ledger_sha256": "79ae12665461ec2af310003967d9f0ef27c5e2c3787459f11d1f7ec9b1b32c51",
+      "transitions": {
+        "outside_limit_to_outside_limit": 9
+      },
+      "by_day": {
+        "2026-12-14": [
+          {
+            "decision": 1797261273000000,
+            "side": -1,
+            "limit": 364.93744000000004,
+            "requested_lots": 273,
+            "local_touch": 365.12,
+            "local_venue_us": 1797261272030000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797261272581000,
+              "touch": 364.42,
+              "lots": 0
+            },
+            "match": 1797261273520000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797261273125000,
+              "touch": 364.44,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797281402000000,
+            "side": 1,
+            "limit": 364.12197,
+            "requested_lots": 274,
+            "local_touch": 363.94,
+            "local_venue_us": 1797281400676000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797281401644000,
+              "touch": 364.27,
+              "lots": 0
+            },
+            "match": 1797281402577000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797281402242000,
+              "touch": 364.45,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-15": [
+          {
+            "decision": 1797345627000000,
+            "side": 1,
+            "limit": 375.62771999999995,
+            "requested_lots": 266,
+            "local_touch": 375.44,
+            "local_venue_us": 1797345625803000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797345626908000,
+              "touch": 375.75,
+              "lots": 0
+            },
+            "match": 1797345627629000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797345627377000,
+              "touch": 375.9,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797345689000000,
+            "side": 1,
+            "limit": 376.94838,
+            "requested_lots": 265,
+            "local_touch": 376.76,
+            "local_venue_us": 1797345687529000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797345688638000,
+              "touch": 377.07,
+              "lots": 0
+            },
+            "match": 1797345689533000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797345689143000,
+              "touch": 377.34,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797348298000000,
+            "side": -1,
+            "limit": 372.743535,
+            "requested_lots": 268,
+            "local_touch": 372.93,
+            "local_venue_us": 1797348296709000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797348297780000,
+              "touch": 372.47,
+              "lots": 0
+            },
+            "match": 1797348298588000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797348298386000,
+              "touch": 372.49,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797348726000000,
+            "side": 1,
+            "limit": 370.40511,
+            "requested_lots": 270,
+            "local_touch": 370.22,
+            "local_venue_us": 1797348724689000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797348725713000,
+              "touch": 370.48,
+              "lots": 0
+            },
+            "match": 1797348726526000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797348726277000,
+              "touch": 370.69,
+              "lots": 0
+            }
+          },
+          {
+            "decision": 1797349913000000,
+            "side": -1,
+            "limit": 369.19531,
+            "requested_lots": 270,
+            "local_touch": 369.38,
+            "local_venue_us": 1797349912200000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797349912728000,
+              "touch": 369.03,
+              "lots": 0
+            },
+            "match": 1797349913529000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797349913262000,
+              "touch": 368.98,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-16": [
+          {
+            "decision": 1797432948000000,
+            "side": 1,
+            "limit": 362.44113,
+            "requested_lots": 276,
+            "local_touch": 362.26,
+            "local_venue_us": 1797432946922000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797432947978000,
+              "touch": 362.76,
+              "lots": 0
+            },
+            "match": 1797432948537000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797432948537000,
+              "touch": 362.79,
+              "lots": 0
+            }
+          }
+        ],
+        "2026-12-17": [],
+        "2026-12-18": [
+          {
+            "decision": 1797604921000000,
+            "side": 1,
+            "limit": 383.361585,
+            "requested_lots": 260,
+            "local_touch": 383.17,
+            "local_venue_us": 1797604919748000,
+            "at_send": {
+              "status": "outside_limit",
+              "snapshot_us": 1797604920814000,
+              "touch": 383.57,
+              "lots": 0
+            },
+            "match": 1797604921564000,
+            "at_match": {
+              "status": "outside_limit",
+              "snapshot_us": 1797604921338000,
+              "touch": 383.71,
+              "lots": 0
+            }
+          }
+        ]
+      }
+    },
+    "apr27": {
+      "ledger_sha256": "76c47662c2a87ca2fe44c95e9e1f4f7977e5b187ba8d2a009f70b8c2e107e6dd",
+      "transitions": {
+        "filled_to_filled": 12
+      },
+      "by_day": {
+        "2026-04-27": [
+          {
+            "decision": 1777313084000000,
+            "side": 1,
+            "limit": 380.159985,
+            "requested_lots": 263,
+            "local_touch": 379.97,
+            "local_venue_us": 1777313083200000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777313083758000,
+              "touch": 379.97,
+              "lots": 263
+            },
+            "match": 1777313084650000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777313084307000,
+              "touch": 379.97,
+              "lots": 263
+            }
+          },
+          {
+            "decision": 1777315180000000,
+            "side": 1,
+            "limit": 378.31906499999997,
+            "requested_lots": 264,
+            "local_touch": 378.13,
+            "local_venue_us": 1777315179363000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777315179897000,
+              "touch": 378.13,
+              "lots": 264
+            },
+            "match": 1777315180506000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777315180441000,
+              "touch": 378.12,
+              "lots": 264
+            }
+          }
+        ],
+        "2026-04-28": [
+          {
+            "decision": 1777384518000000,
+            "side": 1,
+            "limit": 376.60821,
+            "requested_lots": 265,
+            "local_touch": 376.42,
+            "local_venue_us": 1777384517447000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777384517987000,
+              "touch": 376.46,
+              "lots": 265
+            },
+            "match": 1777384518529000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777384518529000,
+              "touch": 376.46,
+              "lots": 265
+            }
+          },
+          {
+            "decision": 1777385976000000,
+            "side": 1,
+            "limit": 379.71976499999994,
+            "requested_lots": 263,
+            "local_touch": 379.53,
+            "local_venue_us": 1777385975410000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777385975944000,
+              "touch": 379.53,
+              "lots": 263
+            },
+            "match": 1777385976578000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777385976490000,
+              "touch": 379.56,
+              "lots": 263
+            }
+          },
+          {
+            "decision": 1777387607000000,
+            "side": 1,
+            "limit": 375.25753499999996,
+            "requested_lots": 266,
+            "local_touch": 375.07,
+            "local_venue_us": 1777387606470000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777387606470000,
+              "touch": 375.07,
+              "lots": 266
+            },
+            "match": 1777387607533000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777387607533000,
+              "touch": 375.15,
+              "lots": 266
+            }
+          },
+          {
+            "decision": 1777387975000000,
+            "side": -1,
+            "limit": 374.27277,
+            "requested_lots": 267,
+            "local_touch": 374.46,
+            "local_venue_us": 1777387974570000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777387974570000,
+              "touch": 374.46,
+              "lots": 267
+            },
+            "match": 1777387975580000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777387975096000,
+              "touch": 374.46,
+              "lots": 267
+            }
+          },
+          {
+            "decision": 1777389359000000,
+            "side": 1,
+            "limit": 376.378095,
+            "requested_lots": 265,
+            "local_touch": 376.19,
+            "local_venue_us": 1777389358435000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777389358969000,
+              "touch": 376.19,
+              "lots": 265
+            },
+            "match": 1777389359518000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777389359518000,
+              "touch": 376.19,
+              "lots": 265
+            }
+          },
+          {
+            "decision": 1777389624000000,
+            "side": 1,
+            "limit": 376.38809999999995,
+            "requested_lots": 265,
+            "local_touch": 376.2,
+            "local_venue_us": 1777389623035000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777389623582000,
+              "touch": 376.2,
+              "lots": 265
+            },
+            "match": 1777389624661000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777389624661000,
+              "touch": 376.2,
+              "lots": 265
+            }
+          },
+          {
+            "decision": 1777390304000000,
+            "side": 1,
+            "limit": 374.66724,
+            "requested_lots": 267,
+            "local_touch": 374.48,
+            "local_venue_us": 1777390303416000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777390303945000,
+              "touch": 374.48,
+              "lots": 267
+            },
+            "match": 1777390304624000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777390304476000,
+              "touch": 374.48,
+              "lots": 267
+            }
+          },
+          {
+            "decision": 1777393664000000,
+            "side": 1,
+            "limit": 375.33757499999996,
+            "requested_lots": 266,
+            "local_touch": 375.15,
+            "local_venue_us": 1777393663248000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777393663786000,
+              "touch": 375.15,
+              "lots": 266
+            },
+            "match": 1777393664595000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777393664308000,
+              "touch": 375.15,
+              "lots": 266
+            }
+          },
+          {
+            "decision": 1777395507000000,
+            "side": 1,
+            "limit": 376.93837499999995,
+            "requested_lots": 265,
+            "local_touch": 376.75,
+            "local_venue_us": 1777395506531000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777395506531000,
+              "touch": 376.75,
+              "lots": 265
+            },
+            "match": 1777395507544000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777395507066000,
+              "touch": 376.73,
+              "lots": 265
+            }
+          },
+          {
+            "decision": 1777397895000000,
+            "side": 1,
+            "limit": 376.06793999999996,
+            "requested_lots": 266,
+            "local_touch": 375.88,
+            "local_venue_us": 1777397894138000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1777397894676000,
+              "touch": 375.92,
+              "lots": 266
+            },
+            "match": 1777397895692000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1777397895213000,
+              "touch": 375.91,
+              "lots": 266
+            }
+          }
+        ],
+        "2026-04-29": [],
+        "2026-04-30": [],
+        "2026-05-01": []
+      }
+    },
+    "jun01": {
+      "ledger_sha256": "7158838add750d554fc59a01ce8c6dada608f3aafdc093467908e6da39a7adc3",
+      "transitions": {},
+      "by_day": {
+        "2026-06-01": [],
+        "2026-06-02": [],
+        "2026-06-03": [],
+        "2026-06-04": [],
+        "2026-06-05": []
+      }
+    },
+    "fine_binance": {
+      "ledger_sha256": "c57b8e4ff96028f12e2ab255e47d1b08c7f2ad06016dbd4df37945b565b4ae6e",
+      "transitions": {
+        "filled_to_filled": 1
+      },
+      "by_day": {
+        "2026-09-01": [],
+        "2026-10-01": [
+          {
+            "decision": 1790863722000000,
+            "side": 1,
+            "limit": 356.55818999999997,
+            "requested_lots": 280,
+            "local_touch": 356.38,
+            "local_venue_us": 1790863721043000,
+            "at_send": {
+              "status": "filled",
+              "snapshot_us": 1790863721977000,
+              "touch": 356.47,
+              "lots": 40
+            },
+            "match": 1790863722561000,
+            "at_match": {
+              "status": "filled",
+              "snapshot_us": 1790863722561000,
+              "touch": 356.54,
+              "lots": 42
+            }
+          }
+        ],
+        "2026-12-01": []
+      }
+    },
+    "fine_bybit": {
+      "ledger_sha256": "269ab4145669b36b21dc0d3f62ad2afe772983e5489705ea56444b57673cbfc1",
+      "transitions": {},
+      "by_day": {
+        "2026-09-01": [],
+        "2026-10-01": [],
+        "2026-12-01": []
+      }
+    }
+  }
+}

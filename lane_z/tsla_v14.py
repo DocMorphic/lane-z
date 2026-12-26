@@ -53,7 +53,7 @@ def _overlap(states, alternate, prints, blocks, phase, stop, runs, failures):
     return comparison
 
 
-def session(day, root, group, capture, download):
+def session(day, root, group, capture, download, *, postprocess=None):
     rows, states, prints, blocks, source, alternate = load_day(root, group, day, capture)
     bounds = window_bounds(day, "regular")
     warm, _, stop, _ = bounds
@@ -82,13 +82,16 @@ def session(day, root, group, capture, download):
     else:
         raise ValueError("block clock repair did not converge")
     _, signals, counts = phases[None]
-    return {
+    record = {
         "inputs": source, "clock_checks": checks, "filter_counts": counts,
         "signals": [asdict(s) for s in signals], "lag_signals": [asdict(s) for s in slow[1]],
         "trace": trace, "overlap": overlap,
         "marks": {str(d): marks(runs[f"base_{d}"]["trades"], signals, hl, ref) for d in DELAYS},
         "runs": {k: {**summary([r]), "trades": r["trades"]} for k, r in runs.items()},
     }
+    if postprocess is not None:
+        return postprocess(record, states, prints, blocks, phases[None], stop)
+    return record
 
 
 def assess(totals, timing, delay, cash):
