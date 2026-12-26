@@ -33,6 +33,10 @@ MAX_BYTES = 8 * 1024 * 1024
 def _files(day):
     if day not in DAYS:
         raise ValueError("use the June 8–12 TSLA archive")
+    yield from _hourly_files(day)
+
+
+def _hourly_files(day):
     for hour, start in _hours(day).items():
         folder = Path(HL) / day / f"{hour:02d}"
         for kind in ("orderbook", "trades"):
@@ -85,16 +89,19 @@ def _fetch(root, name):
 
 def download(root):
     """Acquire the fixed week's TSLA depth and trades plus AWS clock columns."""
-    base = root / DIRECTORY
+    _download_archive(root / DIRECTORY, DAYS)
+
+
+def _download_archive(base, days):
     aws = base / "aws"
     aws.mkdir(parents=True, exist_ok=True)
-    files = [name for day in DAYS for _, _, name in _files(day)]
+    files = [name for day in days for _, _, name in _hourly_files(day)]
     for name in files:
         if not (base / name).exists():
             _fetch(base, name)
             time.sleep(1)
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda day: _download_day(aws, day), DAYS))
+        list(pool.map(lambda day: _download_day(aws, day), days))
 
 
 def _session(day, quotes, states, prints, aws, audit):
@@ -146,9 +153,12 @@ def _session(day, quotes, states, prints, aws, audit):
 
 def load_day(root: Path, day: str):
     """Read one Hyperliquid-only day from the local data root. No network."""
-    base = Path(root) / DIRECTORY
+    return _load_archive(Path(root) / DIRECTORY, day, _files(day))
+
+
+def _load_archive(base, day, files):
     parts, states, prints, sources = [], [], {}, []
-    for start, kind, name in _files(day):
+    for start, kind, name in files:
         path = base / name
         if kind == "orderbook":
             rows, depth, details = _hl_hour(path, SYMBOL, start, ceil_receipts=True)
