@@ -1,0 +1,196 @@
+"""Full-session paired maker quotes with delayed reports, inventory limits and real print queues."""
+
+from collections import Counter
+from itertools import groupby
+from math import ceil, floor
+
+import numpy as np
+
+from .data import BPS, US_PER_HOUR
+from .replay import SPREAD_CAP_BPS
+from .tsla_events import MAX_AGE
+from .tsla_v4 import EXEC
+from .tsla_v10_replay import ACK, aggressive
+from .tsla_v15_schedule import SECOND
+from .tsla_v16_match import UnknownBook, consume, post
+
+
+SIZE, STOP_LOTS, LIMIT = 50, 200, 300
+HALF_WIDTH, TOLERANCE = 5, 2
+GUARD, RESERVE = 30 * SECOND, 60 * SECOND
+SIDES = (1, -1)
+
+
+def targets(bid, ask, inventory, skew=True):
+    """Shift the center away from the long side. Use cents for this TSLA price range."""
+    if not 100 <= bid < ask < 999:
+        raise ValueError("outside supported cent price range")
+    mid = (bid + ask) / 2
+    adjustment = max(-4, min(4, inventory / SIZE)) if skew else 0
+    low = floor(mid * (1 - (HALF_WIDTH + adjustment)/BPS) * 100 + 1e-8) / 100
+    high = ceil(mid * (1 + (HALF_WIDTH - adjustment)/BPS) * 100 - 1e-8) / 100
+    if min(low, bid) * SIZE * EXEC.lot_size < EXEC.min_order_usd:
+        raise ValueError("quote below minimum order value")
+    return {1: min(low, bid), -1: max(high, ask)}
+
+
+def coverage(orders, start, stop):
+    """Integrate actual resting time. Same-side intervals cannot overlap."""
+    times = {1: [], -1: []}
+    for o in orders:
+        times[o["side"]].append((o["placed"], o["end"]))
+    for intervals in times.values():
+        intervals.sort()
+        last = start
+        for a, b in intervals:
+            if not last <= a <= b <= stop:
+                raise ValueError("invalid or overlapping quote lifetime")
+            last = b
+    bids, asks = times[1], times[-1]
+    both = i = j = 0
+    while i < len(bids) and j < len(asks):
+        a, b = bids[i]
+        c, d = asks[j]
+        both += max(0, min(b, d) - max(a, c))
+        if b <= d:
+            i += 1
+        else:
+            j += 1
+    bid, ask = (sum(b - a for a, b in intervals) - both for intervals in (bids, asks))
+    return dict(both_us=both, bid_us=bid, ask_us=ask, idle_us=stop-start-both-bid-ask)
+
+
+class _Portfolio:
+    def __init__(self, book, start, through_only):
+        self.book = book
+        self.cursor = start - ACK
+        self.through_only = through_only
+        self.counts = Counter()
+        self.inventory = self.peak = 0
+        self.live, self.orders, self.fills = {}, [], []
+
+    def fill(self, stamp, side, lots, usd, maker):
+        self.inventory += side * lots
+        self.peak = max(self.peak, abs(self.inventory))
+        if self.peak > LIMIT:
+            raise ValueError("inventory limit breached")
+        self.fills.append(dict(time=stamp, side=side, lots=lots, usd=usd, maker=maker))
+
+    def retire(self, side, stamp):
+        order = self.live.pop(side)
+        self.orders.append(dict(placed=order.placed, end=stamp, side=side, price=order.price,
+                                filled=SIZE-order.remaining))
+
+    def advance(self, until, cancel=(), sent=None, include_cancel=False):
+        """Apply each print once. At the action block only the old canceled sides exclude ties."""
+        if until < self.cursor:
+            raise ValueError("cannot go back in time")
+        events = []
+        for side, order in list(self.live.items()):
+            last = until - int(side in cancel and not include_cancel)
+            hits = consume(order, self.book.prints, self.cursor, last, through_only=self.through_only)
+            for stamp, lots in hits:
+                events.append((stamp, side, lots, order.price * lots * EXEC.lot_size))
+                if side in cancel and stamp >= sent:
+                    self.counts["late_fill_lots"] += lots
+            if not order.remaining:
+                self.retire(side, hits[-1][0])
+            elif side in cancel:
+                self.retire(side, until)
+        # No within-block ordering is observable. Count the largest possible
+        # peak first when both sides fill, then apply the offsetting trade.
+        for _, group in groupby(sorted(events), key=lambda event: event[0]):
+            for event in sorted(group, key=lambda e: abs(self.inventory + e[1] * e[2]), reverse=True):
+                self.fill(*event, maker=True)
+        self.cursor = until
+
+    def send(self, t, changes, separate, include_cancel):
+        """Send immutable instructions. No in-flight fill can alter a requested price or size."""
+        cancel = tuple(s for s in changes if s in self.live)
+        replacements = {s: px for s, px in changes.items() if px is not None}
+        when = self.book.arrival(t)
+        if when is None:
+            return None
+        self.counts["cancel_requests"] += len(cancel)
+        self.advance(when, cancel, t, include_cancel)
+        if separate and cancel and replacements:
+            when = self.book.arrival(when + ACK)
+            if when is None:
+                return None
+            self.advance(when)
+        for side, price in replacements.items():
+            self.counts["posted"] += 1
+            q = post(self.book.states, when, side, price, SIZE)
+            if q is None:
+                self.counts["rejected"] += 1
+            else:
+                self.live[side] = q
+        if len(self.live) == 2 and self.live[1].price >= self.live[-1].price:
+            raise ValueError("crossed own quotes")
+        return when + ACK
+
+
+def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False):
+    """Replay one independent interval between funding boundaries, initially and finally flat."""
+    if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
+        raise ValueError("split at hourly funding boundaries")
+    account = _Portfolio(book, start, through_only)
+    counts, live = account.counts, account.live
+    ready = start
+    grid = np.arange(start, stop, SECOND, dtype=np.int64)
+    rows, valid = local.book.asof(grid, MAX_AGE)
+
+    def result(failure=None):
+        data = dict(start=start, stop=stop, counts=dict(counts), failure=failure, peak_lots=account.peak,
+                    orders=account.orders, fills=account.fills)
+        if not failure:
+            if live or account.inventory:
+                raise ValueError("open position at session boundary")
+            data.update(coverage(account.orders, start, stop))
+        return data
+
+    for idx, t in enumerate(range(start, stop, SECOND)):
+        if t < ready:
+            continue
+        # The local inventory clock trails the venue. Only acknowledged fills can change intent.
+        account.advance(t - ACK)
+        boundary = t + RESERVE >= stop
+        bid, ask = float(rows["bid"][idx]), float(rows["ask"][idx])
+        if boundary or t % US_PER_HOUR < GUARD:
+            reason = "boundary"
+        elif abs(account.inventory) >= STOP_LOTS:
+            reason = "inventory"
+        elif not valid[idx] or (ask - bid) * BPS > SPREAD_CAP_BPS * (ask + bid) / 2 + 1e-8:
+            reason = "feed"
+        else:
+            reason = None
+        if reason:
+            changes = {side: None for side in live}
+        else:
+            desired = targets(bid, ask, account.inventory, skew)
+            changes = {side: price for side, price in desired.items() if side not in live or
+                       abs(live[side].price - price) * BPS > TOLERANCE * (bid + ask) / 2 + 1e-8}
+        if changes:
+            try:
+                ready = account.send(t, changes, separate, include_cancel)
+            except UnknownBook:
+                return result("unknown_book")
+            if ready is None:
+                return result("unknown_order")
+        if reason and account.inventory:
+            # Both sides have been canceled. The final inventory is known only after confirmation.
+            side = -1 if account.inventory > 0 else 1
+            lots = abs(account.inventory)
+            close = aggressive(book, local, max(t, ready), side, lots, counts)
+            if close is None:
+                return result("unresolved_inventory")
+            when, usd = close
+            if when >= stop:
+                return result("late_close")
+            counts[reason + "_exits"] += 1
+            account.fill(when, side, lots, float(usd), maker=False)
+            account.cursor = when
+            ready = when + ACK
+        if boundary:
+            break
+    return result()
