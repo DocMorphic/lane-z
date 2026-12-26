@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V13 paper result.** A ten-minute pullback trade kept 45 of 46 fills when order travel increased from 500 ms to two seconds. Across both reserved weeks the strategy lost 2.07 USDC at 500 ms and 2.54 USDC at two seconds. Even before fees and extra slippage, the trades lost money at 500 ms. Run `python -m lane_z.tsla_v13_review` for the offline comparison. [Slower execution, matched trades and all six periods](docs/tsla-v13.md)
+
 **TSLA V12 paper result.** On December 1, adding more frequent prices erased all four of the original 250 ms fills. We could check one of the 15 full weekdays directly. In a separate three-date replay, more frequent execution quotes cut the 250 ms profit from 1.14 to 0.24 USDC. Varying quote delays turned that into a median loss of 0.02 USDC. At 500 ms the result fell short of cash. [Matched orders, order-level evidence and additional hours](docs/tsla-v12.md)
 
 **TSLA V11 paper result.** The three-minute reversal lost 5.04 USDC on 89 trades at 500 ms across two previously unused May weeks. On 15 previously studied sessions, the original short V1 exit earned 5.15 USDC at 250 ms and lost 0.54 at 500 ms. Of 160 faster fills, 144 found no size within the same price limit at the slower arrival. The archive cannot verify that the faster fills were executable. [Weekly results, trade examples and fill checks](docs/tsla-v11.md)
