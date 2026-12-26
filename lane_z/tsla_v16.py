@@ -12,6 +12,7 @@ from .data import BPS, US_PER_HOUR
 from .tsla_cadence import TARDIS_CHECK, window_bounds
 from .tsla_execution import SYMBOL
 from .tsla_passive import MAKER_FEE_BPS
+from .tsla_touch import touch_states
 from .tsla_v4 import EXEC
 from .tsla_v5_data import EARLY
 from .tsla_v6 import REPORTS, TRAINING, TRAINING_SHA256, load_day
@@ -97,7 +98,7 @@ def evaluate(states, prints, blocks, local, start, stop):
     return intervals, ledger, failures
 
 
-def session(day, root, capture, download):
+def session(day, root, capture, download, *, extra=None):
     if day in EARLY:
         base = root / "tsla-next"
         data = load_day(root, base / "v5-new/clock", base / "v6/aws", None, day)
@@ -109,6 +110,10 @@ def session(day, root, capture, download):
     rows, states, prints, blocks, source = data
     if source != expected:
         raise ValueError(f"{day} market inputs changed")
+    if extra is not None:
+        if day not in EARLY:
+            raise ValueError("execution cross-check is only for early sessions")
+        states = touch_states(states, extra)
     _, start, stop, _ = window_bounds(day, "regular")
     local = LocalQuotes(observe(rows[SYMBOL], capture, start))
     checks = []
@@ -153,7 +158,7 @@ def study(root, output, workers, download):
     for day, record in daily.items():
         record["ledger_sha256"] = save_ledger(output / f"{day}.json.gz", record.pop("ledger"))
     save(output / "summary.json", {
-        "mode": "paper_only_archive_replay", "version": 16, "symbol": SYMBOL,
+        "mode": "paper_only_archive_replay", "version": 16, "symbol": "xyz:TSLA",
         "assumptions": {"capital_usd": PAPER_BALANCE, "daily_cash_usd": CASH, "size_lots": SIZE,
                         "lot_size": EXEC.lot_size, "stop_lots": STOP_LOTS, "limit_lots": LIMIT,
                         "delays_ms": DELAYS, "ack_us": ACK, "half_width_bps": HALF_WIDTH,
