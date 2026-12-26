@@ -1,0 +1,4828 @@
+{
+  "mode": "paper_only_archive_replay",
+  "version": 16,
+  "symbol": "xyz:TSLA",
+  "execution_cross_check_only": true,
+  "primary_sha256": "fc75d5675300ab9a3a1d08e42dd76ac3a32b8e74fd6b561f80f6cdd57216c908",
+  "assumptions": {
+    "capital_usd": 200,
+    "daily_cash_usd": 0.021491956405572665,
+    "size_lots": 50,
+    "lot_size": 0.001,
+    "stop_lots": 200,
+    "limit_lots": 300,
+    "delays_ms": [
+      500,
+      1000,
+      2000
+    ],
+    "ack_us": 500000,
+    "half_width_bps": 5,
+    "tolerance_bps": 2,
+    "maker_fee_bps": 0.3,
+    "taker_fee_bps": 0.9,
+    "slippage_bps": 0.5
+  },
+  "daily": {
+    "2026-05-01": {
+      "intervals": {
+        "base_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 651,
+              "posted": 704,
+              "ioc_orders": 23,
+              "feed_exits": 22,
+              "late_fill_lots": 846,
+              "rejected": 7,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 1257532000,
+            "bid_us": 52043000,
+            "ask_us": 54326000,
+            "idle_us": 136099000,
+            "maker_usd": 1703.3455000000001,
+            "taker_usd": 547.33577,
+            "gross_usd": -0.2446700000000206,
+            "filled_orders": 92
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1564,
+              "posted": 1631,
+              "late_fill_lots": 2682,
+              "ioc_orders": 28,
+              "feed_exits": 24,
+              "rejected": 12,
+              "inventory_exits": 2,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3262562000,
+            "bid_us": 74615000,
+            "ask_us": 79543000,
+            "idle_us": 183280000,
+            "maker_usd": 2962.32608,
+            "taker_usd": 771.60553,
+            "gross_usd": -0.3537699999999946,
+            "filled_orders": 157
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1134,
+              "posted": 1189,
+              "late_fill_lots": 751,
+              "ioc_orders": 28,
+              "feed_exits": 25,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "rejected": 2
+            },
+            "peak_lots": 250,
+            "both_us": 3265852000,
+            "bid_us": 51256000,
+            "ask_us": 49144000,
+            "idle_us": 233748000,
+            "maker_usd": 1695.07345,
+            "taker_usd": 642.26089,
+            "gross_usd": -0.19436000000000675,
+            "filled_orders": 88
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 843,
+              "posted": 867,
+              "late_fill_lots": 431,
+              "ioc_orders": 14,
+              "feed_exits": 13,
+              "rejected": 2,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3346344000,
+            "bid_us": 19918000,
+            "ask_us": 30278000,
+            "idle_us": 203460000,
+            "maker_usd": 815.26793,
+            "taker_usd": 381.28302,
+            "gross_usd": -0.04911000000000065,
+            "filled_orders": 42
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 656,
+              "posted": 671,
+              "late_fill_lots": 242,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3297471000,
+            "bid_us": 18519000,
+            "ask_us": 9747000,
+            "idle_us": 274263000,
+            "maker_usd": 510.95724,
+            "taker_usd": 392.42282,
+            "gross_usd": -0.03657999999999806,
+            "filled_orders": 26
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 713,
+              "posted": 719,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "late_fill_lots": 85,
+              "stale_waits": 2
+            },
+            "peak_lots": 100,
+            "both_us": 3310456000,
+            "bid_us": 6538000,
+            "ask_us": 6345000,
+            "idle_us": 276661000,
+            "maker_usd": 231.37740000000002,
+            "taker_usd": 231.29700000000003,
+            "gross_usd": -0.05759999999999188,
+            "filled_orders": 12
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 640,
+              "posted": 646,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "stale_waits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50,
+            "both_us": 2968278000,
+            "bid_us": 8045000,
+            "ask_us": 4817000,
+            "idle_us": 318860000,
+            "maker_usd": 196.63850000000002,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.012000000000000455,
+            "filled_orders": 10
+          }
+        ],
+        "base_1000": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 650,
+              "posted": 698,
+              "ioc_orders": 21,
+              "feed_exits": 19,
+              "rejected": 20,
+              "late_fill_lots": 1644,
+              "boundary_exits": 1
+            },
+            "peak_lots": 162,
+            "both_us": 1213122000,
+            "bid_us": 67827000,
+            "ask_us": 71960000,
+            "idle_us": 147091000,
+            "maker_usd": 1677.12038,
+            "taker_usd": 516.21918,
+            "gross_usd": -0.08703999999999201,
+            "filled_orders": 89
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1568,
+              "posted": 1639,
+              "late_fill_lots": 3698,
+              "ioc_orders": 25,
+              "feed_exits": 24,
+              "rejected": 23,
+              "boundary_exits": 1
+            },
+            "peak_lots": 165,
+            "both_us": 3169013000,
+            "bid_us": 111435000,
+            "ask_us": 121893000,
+            "idle_us": 197659000,
+            "maker_usd": 3142.3266200000003,
+            "taker_usd": 645.37059,
+            "gross_usd": -0.31739000000000184,
+            "filled_orders": 165
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1120,
+              "posted": 1171,
+              "late_fill_lots": 1351,
+              "ioc_orders": 29,
+              "feed_exits": 25,
+              "inventory_exits": 2,
+              "rejected": 3,
+              "stale_waits": 1
+            },
+            "peak_lots": 250,
+            "both_us": 3208838000,
+            "bid_us": 68637000,
+            "ask_us": 62204000,
+            "idle_us": 260321000,
+            "maker_usd": 1815.4614900000001,
+            "taker_usd": 644.76196,
+            "gross_usd": -0.16759000000002722,
+            "filled_orders": 94
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 839,
+              "posted": 862,
+              "late_fill_lots": 781,
+              "ioc_orders": 16,
+              "feed_exits": 15,
+              "stale_waits": 2,
+              "rejected": 2,
+              "inventory_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3311885000,
+            "bid_us": 30156000,
+            "ask_us": 38898000,
+            "idle_us": 219061000,
+            "maker_usd": 920.14423,
+            "taker_usd": 406.91982,
+            "gross_usd": -0.11840999999998836,
+            "filled_orders": 47
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 652,
+              "posted": 665,
+              "late_fill_lots": 342,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 3,
+              "rejected": 2,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3276504000,
+            "bid_us": 24400000,
+            "ask_us": 11729000,
+            "idle_us": 287367000,
+            "maker_usd": 471.50324,
+            "taker_usd": 352.93032000000005,
+            "gross_usd": -0.014080000000007864,
+            "filled_orders": 24
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 713,
+              "posted": 719,
+              "late_fill_lots": 235,
+              "ioc_orders": 12,
+              "feed_exits": 12,
+              "stale_waits": 2
+            },
+            "peak_lots": 100,
+            "both_us": 3289808000,
+            "bid_us": 9810000,
+            "ask_us": 10421000,
+            "idle_us": 289961000,
+            "maker_usd": 310.5504,
+            "taker_usd": 270.81095000000005,
+            "gross_usd": -0.07954999999999224,
+            "filled_orders": 16
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 646,
+              "posted": 649,
+              "late_fill_lots": 100,
+              "ioc_orders": 9,
+              "feed_exits": 9,
+              "stale_waits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 2962167000,
+            "bid_us": 6671000,
+            "ask_us": 5498000,
+            "idle_us": 325664000,
+            "maker_usd": 176.91500000000002,
+            "taker_usd": 176.899,
+            "gross_usd": -0.038999999999997925,
+            "filled_orders": 9
+          }
+        ],
+        "base_2000": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 562,
+              "posted": 616,
+              "late_fill_lots": 2814,
+              "ioc_orders": 16,
+              "feed_exits": 15,
+              "rejected": 39,
+              "boundary_exits": 1
+            },
+            "peak_lots": 190,
+            "both_us": 1086146000,
+            "bid_us": 141230000,
+            "ask_us": 109661000,
+            "idle_us": 162963000,
+            "maker_usd": 1679.44301,
+            "taker_usd": 567.76526,
+            "gross_usd": 0.006950000000006007,
+            "filled_orders": 90
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1318,
+              "posted": 1410,
+              "rejected": 51,
+              "late_fill_lots": 4836,
+              "ioc_orders": 19,
+              "feed_exits": 16,
+              "inventory_exits": 3
+            },
+            "peak_lots": 200,
+            "both_us": 2910330000,
+            "bid_us": 201128000,
+            "ask_us": 257701000,
+            "idle_us": 230841000,
+            "maker_usd": 3336.59801,
+            "taker_usd": 614.8868600000001,
+            "gross_usd": -0.6309699999999907,
+            "filled_orders": 176
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1019,
+              "posted": 1067,
+              "rejected": 17,
+              "late_fill_lots": 3333,
+              "ioc_orders": 21,
+              "feed_exits": 18,
+              "inventory_exits": 2,
+              "stale_waits": 1
+            },
+            "peak_lots": 250,
+            "both_us": 3077910000,
+            "bid_us": 136510000,
+            "ask_us": 110398000,
+            "idle_us": 275182000,
+            "maker_usd": 2219.0820400000002,
+            "taker_usd": 618.86762,
+            "gross_usd": -0.4251400000000196,
+            "filled_orders": 115
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 776,
+              "posted": 798,
+              "late_fill_lots": 950,
+              "rejected": 5,
+              "ioc_orders": 14,
+              "feed_exits": 12,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3221256000,
+            "bid_us": 52756000,
+            "ask_us": 63777000,
+            "idle_us": 262211000,
+            "maker_usd": 908.2805000000001,
+            "taker_usd": 355.0239,
+            "gross_usd": -0.15060000000000073,
+            "filled_orders": 46
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 622,
+              "posted": 636,
+              "late_fill_lots": 659,
+              "ioc_orders": 17,
+              "feed_exits": 14,
+              "rejected": 3,
+              "inventory_exits": 1,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3174879000,
+            "bid_us": 42860000,
+            "ask_us": 16183000,
+            "idle_us": 366078000,
+            "maker_usd": 551.76264,
+            "taker_usd": 368.96176,
+            "gross_usd": 0.005799999999999361,
+            "filled_orders": 29
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 694,
+              "posted": 701,
+              "late_fill_lots": 550,
+              "ioc_orders": 13,
+              "feed_exits": 13,
+              "stale_waits": 1,
+              "rejected": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3197001000,
+            "bid_us": 23313000,
+            "ask_us": 23806000,
+            "idle_us": 355880000,
+            "maker_usd": 454.971,
+            "taker_usd": 335.9525,
+            "gross_usd": -0.0365000000000002,
+            "filled_orders": 23
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 616,
+              "posted": 622,
+              "stale_waits": 1,
+              "ioc_orders": 11,
+              "feed_exits": 11,
+              "late_fill_lots": 281,
+              "rejected": 1
+            },
+            "peak_lots": 50,
+            "both_us": 2880611000,
+            "bid_us": 13935000,
+            "ask_us": 14796000,
+            "idle_us": 390658000,
+            "maker_usd": 267.54378,
+            "taker_usd": 204.03335,
+            "gross_usd": -0.036130000000005325,
+            "filled_orders": 14
+          }
+        ],
+        "strict_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 649,
+              "posted": 701,
+              "ioc_orders": 23,
+              "feed_exits": 22,
+              "late_fill_lots": 846,
+              "rejected": 7,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 1259168000,
+            "bid_us": 50407000,
+            "ask_us": 54326000,
+            "idle_us": 136099000,
+            "maker_usd": 1684.249,
+            "taker_usd": 528.23727,
+            "gross_usd": -0.2386700000000168,
+            "filled_orders": 91
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1564,
+              "posted": 1629,
+              "late_fill_lots": 2682,
+              "ioc_orders": 28,
+              "feed_exits": 24,
+              "rejected": 11,
+              "inventory_exits": 2,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3267183000,
+            "bid_us": 71739000,
+            "ask_us": 77798000,
+            "idle_us": 183280000,
+            "maker_usd": 2924.02258,
+            "taker_usd": 771.60553,
+            "gross_usd": -0.3942699999999997,
+            "filled_orders": 155
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1134,
+              "posted": 1189,
+              "late_fill_lots": 751,
+              "ioc_orders": 28,
+              "feed_exits": 25,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "rejected": 2
+            },
+            "peak_lots": 250,
+            "both_us": 3265852000,
+            "bid_us": 51256000,
+            "ask_us": 49144000,
+            "idle_us": 233748000,
+            "maker_usd": 1695.07345,
+            "taker_usd": 642.26089,
+            "gross_usd": -0.19436000000000675,
+            "filled_orders": 88
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 843,
+              "posted": 867,
+              "late_fill_lots": 431,
+              "ioc_orders": 14,
+              "feed_exits": 13,
+              "rejected": 2,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3346344000,
+            "bid_us": 19918000,
+            "ask_us": 30278000,
+            "idle_us": 203460000,
+            "maker_usd": 815.26793,
+            "taker_usd": 381.28302,
+            "gross_usd": -0.04911000000000065,
+            "filled_orders": 42
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 656,
+              "posted": 671,
+              "late_fill_lots": 242,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3297471000,
+            "bid_us": 18519000,
+            "ask_us": 9747000,
+            "idle_us": 274263000,
+            "maker_usd": 510.95724,
+            "taker_usd": 392.42282,
+            "gross_usd": -0.03657999999999806,
+            "filled_orders": 26
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 713,
+              "posted": 719,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "late_fill_lots": 85,
+              "stale_waits": 2
+            },
+            "peak_lots": 100,
+            "both_us": 3310456000,
+            "bid_us": 6538000,
+            "ask_us": 6345000,
+            "idle_us": 276661000,
+            "maker_usd": 231.37740000000002,
+            "taker_usd": 231.29700000000003,
+            "gross_usd": -0.05759999999999188,
+            "filled_orders": 12
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 640,
+              "posted": 646,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "stale_waits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50,
+            "both_us": 2968278000,
+            "bid_us": 8045000,
+            "ask_us": 4817000,
+            "idle_us": 318860000,
+            "maker_usd": 196.63850000000002,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.012000000000000455,
+            "filled_orders": 10
+          }
+        ],
+        "cancel_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 657,
+              "posted": 706,
+              "ioc_orders": 23,
+              "feed_exits": 22,
+              "late_fill_lots": 1126,
+              "rejected": 8,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 1259940000,
+            "bid_us": 48157000,
+            "ask_us": 55804000,
+            "idle_us": 136099000,
+            "maker_usd": 1705.35786,
+            "taker_usd": 549.28612,
+            "gross_usd": -0.1929800000000137,
+            "filled_orders": 91
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1562,
+              "posted": 1634,
+              "late_fill_lots": 3132,
+              "ioc_orders": 28,
+              "feed_exits": 24,
+              "rejected": 12,
+              "inventory_exits": 2,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3254979000,
+            "bid_us": 78984000,
+            "ask_us": 82757000,
+            "idle_us": 183280000,
+            "maker_usd": 3213.96708,
+            "taker_usd": 791.00003,
+            "gross_usd": -0.39227000000000434,
+            "filled_orders": 170
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1133,
+              "posted": 1189,
+              "late_fill_lots": 751,
+              "ioc_orders": 28,
+              "feed_exits": 25,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "rejected": 2
+            },
+            "peak_lots": 250,
+            "both_us": 3264841000,
+            "bid_us": 51256000,
+            "ask_us": 50155000,
+            "idle_us": 233748000,
+            "maker_usd": 1714.62645,
+            "taker_usd": 661.76289,
+            "gross_usd": -0.2453600000000069,
+            "filled_orders": 89
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 843,
+              "posted": 867,
+              "late_fill_lots": 431,
+              "ioc_orders": 14,
+              "feed_exits": 13,
+              "rejected": 2,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3346344000,
+            "bid_us": 19918000,
+            "ask_us": 30278000,
+            "idle_us": 203460000,
+            "maker_usd": 815.26793,
+            "taker_usd": 381.28302,
+            "gross_usd": -0.04911000000000065,
+            "filled_orders": 42
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 656,
+              "posted": 671,
+              "late_fill_lots": 242,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3297471000,
+            "bid_us": 18519000,
+            "ask_us": 9747000,
+            "idle_us": 274263000,
+            "maker_usd": 510.95724,
+            "taker_usd": 392.42282,
+            "gross_usd": -0.03657999999999806,
+            "filled_orders": 26
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 715,
+              "posted": 721,
+              "late_fill_lots": 135,
+              "stale_waits": 2,
+              "ioc_orders": 9,
+              "feed_exits": 9
+            },
+            "peak_lots": 100,
+            "both_us": 3311331000,
+            "bid_us": 6538000,
+            "ask_us": 6345000,
+            "idle_us": 275786000,
+            "maker_usd": 251.2159,
+            "taker_usd": 211.4515,
+            "gross_usd": -0.054599999999988214,
+            "filled_orders": 13
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 640,
+              "posted": 646,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "stale_waits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50,
+            "both_us": 2968278000,
+            "bid_us": 8045000,
+            "ask_us": 4817000,
+            "idle_us": 318860000,
+            "maker_usd": 196.63850000000002,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.012000000000000455,
+            "filled_orders": 10
+          }
+        ],
+        "extra_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 653,
+              "posted": 701,
+              "ioc_orders": 25,
+              "feed_exits": 22,
+              "late_fill_lots": 1126,
+              "rejected": 9,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 1252873000,
+            "bid_us": 50196000,
+            "ask_us": 59101000,
+            "idle_us": 137830000,
+            "maker_usd": 1680.56456,
+            "taker_usd": 535.91003,
+            "gross_usd": -0.18337000000001513,
+            "filled_orders": 90
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1561,
+              "posted": 1633,
+              "late_fill_lots": 3032,
+              "ioc_orders": 26,
+              "feed_exits": 24,
+              "rejected": 14,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3246919000,
+            "bid_us": 85903000,
+            "ask_us": 87571000,
+            "idle_us": 179607000,
+            "maker_usd": 3117.22572,
+            "taker_usd": 708.76991,
+            "gross_usd": -0.40430999999999884,
+            "filled_orders": 164
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1129,
+              "posted": 1186,
+              "late_fill_lots": 801,
+              "ioc_orders": 28,
+              "feed_exits": 25,
+              "inventory_exits": 1,
+              "rejected": 2,
+              "stale_waits": 1
+            },
+            "peak_lots": 250,
+            "both_us": 3254459000,
+            "bid_us": 57812000,
+            "ask_us": 52545000,
+            "idle_us": 235184000,
+            "maker_usd": 1759.5809,
+            "taker_usd": 667.60716,
+            "gross_usd": -0.2357400000000025,
+            "filled_orders": 91
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 841,
+              "posted": 865,
+              "late_fill_lots": 431,
+              "ioc_orders": 15,
+              "feed_exits": 14,
+              "rejected": 2,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3343227000,
+            "bid_us": 21284000,
+            "ask_us": 32658000,
+            "idle_us": 202831000,
+            "maker_usd": 835.07143,
+            "taker_usd": 401.06976000000003,
+            "gross_usd": -0.06387000000000498,
+            "filled_orders": 43
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 656,
+              "posted": 671,
+              "late_fill_lots": 242,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3293896000,
+            "bid_us": 19917000,
+            "ask_us": 10269000,
+            "idle_us": 275918000,
+            "maker_usd": 510.95724,
+            "taker_usd": 392.42532000000006,
+            "gross_usd": -0.040080000000007665,
+            "filled_orders": 26
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 716,
+              "posted": 722,
+              "late_fill_lots": 135,
+              "stale_waits": 2,
+              "ioc_orders": 9,
+              "feed_exits": 9
+            },
+            "peak_lots": 100,
+            "both_us": 3310240000,
+            "bid_us": 6966000,
+            "ask_us": 7082000,
+            "idle_us": 275712000,
+            "maker_usd": 251.2159,
+            "taker_usd": 211.44865000000001,
+            "gross_usd": -0.055749999999999744,
+            "filled_orders": 13
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 643,
+              "posted": 649,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "stale_waits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50,
+            "both_us": 2965922000,
+            "bid_us": 8447000,
+            "ask_us": 4885000,
+            "idle_us": 320746000,
+            "maker_usd": 196.63850000000002,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.013000000000001677,
+            "filled_orders": 10
+          }
+        ],
+        "refresh_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 653,
+              "posted": 704,
+              "ioc_orders": 24,
+              "feed_exits": 22,
+              "late_fill_lots": 996,
+              "rejected": 9,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 1251946000,
+            "bid_us": 51196000,
+            "ask_us": 59097000,
+            "idle_us": 137761000,
+            "maker_usd": 1670.99956,
+            "taker_usd": 553.0603,
+            "gross_usd": -0.26850000000001906,
+            "filled_orders": 90
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1564,
+              "posted": 1631,
+              "late_fill_lots": 2732,
+              "ioc_orders": 26,
+              "feed_exits": 24,
+              "rejected": 13,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3258404000,
+            "bid_us": 79860000,
+            "ask_us": 81380000,
+            "idle_us": 180356000,
+            "maker_usd": 2923.98358,
+            "taker_usd": 694.04616,
+            "gross_usd": -0.2568999999999937,
+            "filled_orders": 155
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1135,
+              "posted": 1189,
+              "late_fill_lots": 751,
+              "ioc_orders": 28,
+              "feed_exits": 25,
+              "inventory_exits": 1,
+              "rejected": 2,
+              "stale_waits": 1
+            },
+            "peak_lots": 250,
+            "both_us": 3260398000,
+            "bid_us": 53856000,
+            "ask_us": 50245000,
+            "idle_us": 235501000,
+            "maker_usd": 1695.07345,
+            "taker_usd": 642.23789,
+            "gross_usd": -0.18536000000000286,
+            "filled_orders": 88
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 841,
+              "posted": 865,
+              "late_fill_lots": 431,
+              "ioc_orders": 14,
+              "feed_exits": 13,
+              "rejected": 2,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3345325000,
+            "bid_us": 20809000,
+            "ask_us": 30975000,
+            "idle_us": 202891000,
+            "maker_usd": 815.26643,
+            "taker_usd": 381.28252000000003,
+            "gross_usd": -0.050110000000001875,
+            "filled_orders": 42
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 656,
+              "posted": 671,
+              "late_fill_lots": 242,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3300291000,
+            "bid_us": 19927000,
+            "ask_us": 10075000,
+            "idle_us": 269707000,
+            "maker_usd": 510.95724,
+            "taker_usd": 392.42032,
+            "gross_usd": -0.03507999999999445,
+            "filled_orders": 26
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 714,
+              "posted": 720,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "late_fill_lots": 85,
+              "stale_waits": 2
+            },
+            "peak_lots": 100,
+            "both_us": 3311215000,
+            "bid_us": 6738000,
+            "ask_us": 6886000,
+            "idle_us": 275161000,
+            "maker_usd": 231.37740000000002,
+            "taker_usd": 231.29715000000002,
+            "gross_usd": -0.05974999999999753,
+            "filled_orders": 12
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 644,
+              "posted": 650,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "late_fill_lots": 50,
+              "stale_waits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 2969898000,
+            "bid_us": 8307000,
+            "ask_us": 5089000,
+            "idle_us": 316706000,
+            "maker_usd": 196.63850000000002,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.012000000000000455,
+            "filled_orders": 10
+          }
+        ],
+        "separate_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 564,
+              "posted": 622,
+              "ioc_orders": 20,
+              "feed_exits": 19,
+              "late_fill_lots": 596,
+              "rejected": 24,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 948871000,
+            "bid_us": 81424000,
+            "ask_us": 56913000,
+            "idle_us": 412792000,
+            "maker_usd": 1185.1942,
+            "taker_usd": 511.71532,
+            "gross_usd": -0.05431999999999526,
+            "filled_orders": 64
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1317,
+              "posted": 1418,
+              "late_fill_lots": 1633,
+              "ioc_orders": 17,
+              "feed_exits": 17,
+              "rejected": 33
+            },
+            "peak_lots": 150,
+            "both_us": 2501263000,
+            "bid_us": 125298000,
+            "ask_us": 136305000,
+            "idle_us": 837134000,
+            "maker_usd": 2595.72017,
+            "taker_usd": 408.20819,
+            "gross_usd": -0.25354000000003474,
+            "filled_orders": 137
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1028,
+              "posted": 1083,
+              "late_fill_lots": 973,
+              "ioc_orders": 23,
+              "feed_exits": 22,
+              "rejected": 12,
+              "stale_waits": 2,
+              "inventory_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 2710194000,
+            "bid_us": 116765000,
+            "ask_us": 100167000,
+            "idle_us": 672874000,
+            "maker_usd": 1562.65066,
+            "taker_usd": 592.80582,
+            "gross_usd": -0.17844000000002858,
+            "filled_orders": 82
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 798,
+              "posted": 823,
+              "late_fill_lots": 350,
+              "ioc_orders": 12,
+              "feed_exits": 11,
+              "rejected": 5,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 2909804000,
+            "bid_us": 91075000,
+            "ask_us": 86840000,
+            "idle_us": 512281000,
+            "maker_usd": 762.17665,
+            "taker_usd": 327.97033000000005,
+            "gross_usd": -0.03732000000000468,
+            "filled_orders": 39
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 642,
+              "posted": 657,
+              "late_fill_lots": 242,
+              "ioc_orders": 15,
+              "feed_exits": 13,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "rejected": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 2982134000,
+            "bid_us": 82522000,
+            "ask_us": 72859000,
+            "idle_us": 462485000,
+            "maker_usd": 451.52074,
+            "taker_usd": 372.67332000000005,
+            "gross_usd": -0.03658000000001849,
+            "filled_orders": 23
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 703,
+              "posted": 710,
+              "late_fill_lots": 135,
+              "stale_waits": 2,
+              "ioc_orders": 8,
+              "feed_exits": 8,
+              "rejected": 1
+            },
+            "peak_lots": 100,
+            "both_us": 2969090000,
+            "bid_us": 61945000,
+            "ask_us": 71372000,
+            "idle_us": 497593000,
+            "maker_usd": 271.0769,
+            "taker_usd": 191.71300000000002,
+            "gross_usd": -0.03509999999999103,
+            "filled_orders": 14
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 634,
+              "posted": 640,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "stale_waits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50,
+            "both_us": 2684058000,
+            "bid_us": 71013000,
+            "ask_us": 59718000,
+            "idle_us": 485211000,
+            "maker_usd": 196.638,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.011499999999998067,
+            "filled_orders": 10
+          }
+        ],
+        "unskewed_500": [
+          {
+            "start": 1777642500000000,
+            "stop": 1777644000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 644,
+              "posted": 691,
+              "ioc_orders": 23,
+              "feed_exits": 21,
+              "late_fill_lots": 796,
+              "rejected": 7,
+              "inventory_exits": 1,
+              "stale_waits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1259677000,
+            "bid_us": 50456000,
+            "ask_us": 49892000,
+            "idle_us": 139975000,
+            "maker_usd": 1617.4997600000002,
+            "taker_usd": 713.29662,
+            "gross_usd": -0.13537999999999872,
+            "filled_orders": 87
+          },
+          {
+            "start": 1777644000000000,
+            "stop": 1777647600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1523,
+              "posted": 1582,
+              "late_fill_lots": 2588,
+              "ioc_orders": 29,
+              "feed_exits": 22,
+              "rejected": 13,
+              "inventory_exits": 7
+            },
+            "peak_lots": 237,
+            "both_us": 3265688000,
+            "bid_us": 71331000,
+            "ask_us": 70785000,
+            "idle_us": 192196000,
+            "maker_usd": 2732.24092,
+            "taker_usd": 1184.6221500000001,
+            "gross_usd": -0.4269300000000307,
+            "filled_orders": 144
+          },
+          {
+            "start": 1777647600000000,
+            "stop": 1777651200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1139,
+              "posted": 1187,
+              "late_fill_lots": 901,
+              "ioc_orders": 30,
+              "feed_exits": 24,
+              "inventory_exits": 4,
+              "stale_waits": 3,
+              "rejected": 2
+            },
+            "peak_lots": 250,
+            "both_us": 3266987000,
+            "bid_us": 46277000,
+            "ask_us": 46990000,
+            "idle_us": 239746000,
+            "maker_usd": 1616.0845,
+            "taker_usd": 956.3158900000001,
+            "gross_usd": -0.35731000000004975,
+            "filled_orders": 84
+          },
+          {
+            "start": 1777651200000000,
+            "stop": 1777654800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 831,
+              "posted": 851,
+              "late_fill_lots": 300,
+              "ioc_orders": 15,
+              "feed_exits": 14,
+              "rejected": 2,
+              "inventory_exits": 1,
+              "stale_waits": 2
+            },
+            "peak_lots": 200,
+            "both_us": 3351607000,
+            "bid_us": 13259000,
+            "ask_us": 30765000,
+            "idle_us": 204369000,
+            "maker_usd": 684.8487,
+            "taker_usd": 420.21905000000004,
+            "gross_usd": 0.05175000000001795,
+            "filled_orders": 35
+          },
+          {
+            "start": 1777654800000000,
+            "stop": 1777658400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 660,
+              "posted": 676,
+              "late_fill_lots": 192,
+              "ioc_orders": 16,
+              "feed_exits": 14,
+              "stale_waits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3296671000,
+            "bid_us": 22081000,
+            "ask_us": 7089000,
+            "idle_us": 274159000,
+            "maker_usd": 525.21288,
+            "taker_usd": 485.80036,
+            "gross_usd": -0.009480000000007038,
+            "filled_orders": 27
+          },
+          {
+            "start": 1777658400000000,
+            "stop": 1777662000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 705,
+              "posted": 712,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "late_fill_lots": 185,
+              "stale_waits": 2
+            },
+            "peak_lots": 150,
+            "both_us": 3309012000,
+            "bid_us": 6538000,
+            "ask_us": 7789000,
+            "idle_us": 276661000,
+            "maker_usd": 270.8214,
+            "taker_usd": 270.726,
+            "gross_usd": -0.0726000000000031,
+            "filled_orders": 14
+          },
+          {
+            "start": 1777662000000000,
+            "stop": 1777665300000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 639,
+              "posted": 645,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "stale_waits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50,
+            "both_us": 2968278000,
+            "bid_us": 8045000,
+            "ask_us": 4817000,
+            "idle_us": 318860000,
+            "maker_usd": 196.63850000000002,
+            "taker_usd": 196.57250000000002,
+            "gross_usd": 0.012000000000000455,
+            "filled_orders": 10
+          }
+        ]
+      },
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "extra_500_6": [
+              1777662509500000,
+              1
+            ]
+          },
+          "added_blocks": 7,
+          "before_sha256": "fe68752994b6fef5f9f4adb5aaa8d05486104425bdc93f54a58b2f87936bd392",
+          "after_sha256": "3530d4db2b01ae7e391e375a0a5a7a500f1965b96b057497a972baff871d44e7",
+          "brackets": [
+            {
+              "start_us": 1777662509470000,
+              "end_us": 1777662509857000,
+              "left": [
+                980172723,
+                1777662509470000
+              ],
+              "right": [
+                980172729,
+                1777662509857000
+              ],
+              "added": [
+                [
+                  980172724,
+                  1777662509538000
+                ],
+                [
+                  980172725,
+                  1777662509590000
+                ],
+                [
+                  980172726,
+                  1777662509670000
+                ],
+                [
+                  980172727,
+                  1777662509739000
+                ],
+                [
+                  980172728,
+                  1777662509790000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777662509857000,
+              "end_us": 1777662510074000,
+              "left": [
+                980172729,
+                1777662509857000
+              ],
+              "right": [
+                980172732,
+                1777662510074000
+              ],
+              "added": [
+                [
+                  980172730,
+                  1777662509939000
+                ],
+                [
+                  980172731,
+                  1777662509993000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-01/node_fills_by_block-19.parquet",
+                "etag": "\"0856a415e52481f6383c6aa5cae6c365\"",
+                "object_bytes": 20298765,
+                "column_bytes": 597471,
+                "column_sha256": "4f4942002c914260bb2abe77435bb796e04b916df0ee5bea3a6c9e389a836713",
+                "footer_sha256": "a41a294d8ff5561b139929413e675f0b8fee1f236cff49018404a4def08ca7f7",
+                "count": 32425,
+                "first_us": 1777661999964000,
+                "last_us": 1777665599809000,
+                "max_gap_ms": 757,
+                "gaps_above_500ms": 47,
+                "file": "2026-05-01-19.i64",
+                "sha256": "aa8357efb9733de0c6035f15d3d1675ca861507a229489706b75c6d438b70a91"
+              },
+              "block_number_sha256": "23e70ec32a13bb64b18d913fb6d1bbcd4fd15be1715f66456dd532abf6ad88d1",
+              "block_number_bytes": 560652,
+              "pairs_sha256": "26a5cfcb6cf1b0d556f0bcb715652327669b1344d2c1f03cefc91d2ee609f59b",
+              "manifest_sha256": "b717675ccef0ea28271373cd8810894298025c3470b4d201d4903a3dd14c078a"
+            }
+          ],
+          "shards": [
+            {
+              "file": "980172800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/980100000/980172800.rmp.lz4",
+              "sha256": "33b31b1f14d6acb1a6788ebc87d46efd3186b2669f540630c715dff111edcc4a",
+              "first_height": 980172701,
+              "last_height": 980172800
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "base_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20708495000,
+          "bid_us": 230934000,
+          "ask_us": 234200000,
+          "idle_us": 1626371000,
+          "filled_orders": 427,
+          "maker_usd": 8114.9861,
+          "taker_usd": 3162.7775300000003,
+          "gross_usd": -0.9240900000000121,
+          "counts": {
+            "cancel_requests": 6201,
+            "posted": 6427,
+            "ioc_orders": 129,
+            "feed_exits": 118,
+            "late_fill_lots": 5087,
+            "rejected": 23,
+            "stale_waits": 12,
+            "boundary_exits": 3,
+            "inventory_exits": 5
+          },
+          "peak_lots": 250,
+          "both_share": 0.9082673245614035,
+          "one_share": 0.02040061403508772,
+          "idle_share": 0.07133206140350877,
+          "turnover_usd": 11277.763630000001,
+          "fees_usd": 0.5280995607000001,
+          "slippage_usd": 0.5638881815000001,
+          "net_usd": -2.0160777422000122,
+          "net_double_usd": -2.579965923700012,
+          "net_bps": -1.7876573834523717
+        },
+        "base_1000": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20431337000,
+          "bid_us": 318936000,
+          "ask_us": 322603000,
+          "idle_us": 1727124000,
+          "filled_orders": 444,
+          "maker_usd": 8514.02136,
+          "taker_usd": 3013.9118200000003,
+          "gross_usd": -0.8230600000000075,
+          "counts": {
+            "cancel_requests": 6188,
+            "posted": 6403,
+            "ioc_orders": 128,
+            "feed_exits": 118,
+            "rejected": 50,
+            "late_fill_lots": 8151,
+            "boundary_exits": 3,
+            "inventory_exits": 3,
+            "stale_waits": 9
+          },
+          "peak_lots": 250,
+          "both_share": 0.8961112719298245,
+          "one_share": 0.02813767543859649,
+          "idle_share": 0.07575105263157894,
+          "turnover_usd": 11527.93318,
+          "fees_usd": 0.5266727046,
+          "slippage_usd": 0.576396659,
+          "net_usd": -1.9261293636000076,
+          "net_double_usd": -2.5025260226000077,
+          "net_bps": -1.6708366829725219
+        },
+        "base_2000": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 19548133000,
+          "bid_us": 611732000,
+          "ask_us": 596322000,
+          "idle_us": 2043813000,
+          "filled_orders": 493,
+          "maker_usd": 9417.680980000001,
+          "taker_usd": 3065.49125,
+          "gross_usd": -1.2665900000000112,
+          "counts": {
+            "cancel_requests": 5607,
+            "posted": 5850,
+            "late_fill_lots": 13423,
+            "ioc_orders": 111,
+            "feed_exits": 99,
+            "rejected": 117,
+            "boundary_exits": 2,
+            "inventory_exits": 7,
+            "stale_waits": 5
+          },
+          "peak_lots": 250,
+          "both_share": 0.8573742543859649,
+          "one_share": 0.05298482456140351,
+          "idle_share": 0.08964092105263158,
+          "turnover_usd": 12483.17223,
+          "fees_usd": 0.5584246419,
+          "slippage_usd": 0.6241586115,
+          "net_usd": -2.4491732534000112,
+          "net_double_usd": -3.073331864900011,
+          "net_bps": -1.9619798623895228
+        },
+        "strict_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20714752000,
+          "bid_us": 226422000,
+          "ask_us": 232455000,
+          "idle_us": 1626371000,
+          "filled_orders": 424,
+          "maker_usd": 8057.5861,
+          "taker_usd": 3143.6790300000002,
+          "gross_usd": -0.9585900000000134,
+          "counts": {
+            "cancel_requests": 6199,
+            "posted": 6422,
+            "ioc_orders": 129,
+            "feed_exits": 118,
+            "late_fill_lots": 5087,
+            "rejected": 22,
+            "stale_waits": 12,
+            "boundary_exits": 3,
+            "inventory_exits": 5
+          },
+          "peak_lots": 250,
+          "both_share": 0.908541754385965,
+          "one_share": 0.020126184210526317,
+          "idle_share": 0.07133206140350877,
+          "turnover_usd": 11201.26513,
+          "fees_usd": 0.5246586957,
+          "slippage_usd": 0.5600632565,
+          "net_usd": -2.043311952200013,
+          "net_double_usd": -2.603375208700013,
+          "net_bps": -1.824179615860957
+        },
+        "cancel_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20703184000,
+          "bid_us": 231417000,
+          "ask_us": 239903000,
+          "idle_us": 1625496000,
+          "filled_orders": 441,
+          "maker_usd": 8408.03096,
+          "taker_usd": 3183.77888,
+          "gross_usd": -0.9589000000000114,
+          "counts": {
+            "cancel_requests": 6206,
+            "posted": 6434,
+            "ioc_orders": 128,
+            "feed_exits": 117,
+            "late_fill_lots": 5867,
+            "rejected": 24,
+            "stale_waits": 12,
+            "boundary_exits": 3,
+            "inventory_exits": 5
+          },
+          "peak_lots": 250,
+          "both_share": 0.9080343859649123,
+          "one_share": 0.020671929824561404,
+          "idle_share": 0.07129368421052631,
+          "turnover_usd": 11591.80984,
+          "fees_usd": 0.5387810279999999,
+          "slippage_usd": 0.579590492,
+          "net_usd": -2.077271520000011,
+          "net_double_usd": -2.656862012000011,
+          "net_bps": -1.7920165605477283
+        },
+        "extra_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20667536000,
+          "bid_us": 250525000,
+          "ask_us": 254111000,
+          "idle_us": 1627828000,
+          "filled_orders": 437,
+          "maker_usd": 8351.25425,
+          "taker_usd": 3113.80333,
+          "gross_usd": -0.9701200000000272,
+          "counts": {
+            "cancel_requests": 6199,
+            "posted": 6427,
+            "ioc_orders": 129,
+            "feed_exits": 118,
+            "late_fill_lots": 5817,
+            "rejected": 27,
+            "stale_waits": 11,
+            "boundary_exits": 3,
+            "inventory_exits": 4
+          },
+          "peak_lots": 250,
+          "both_share": 0.9064708771929825,
+          "one_share": 0.02213315789473684,
+          "idle_share": 0.0713959649122807,
+          "turnover_usd": 11465.05758,
+          "fees_usd": 0.5307799272,
+          "slippage_usd": 0.573252879,
+          "net_usd": -2.0741528062000274,
+          "net_double_usd": -2.6474056852000274,
+          "net_bps": -1.8091080587490842
+        },
+        "refresh_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20697477000,
+          "bid_us": 240693000,
+          "ask_us": 243747000,
+          "idle_us": 1618083000,
+          "filled_orders": 423,
+          "maker_usd": 8044.29616,
+          "taker_usd": 3090.91684,
+          "gross_usd": -0.843700000000009,
+          "counts": {
+            "cancel_requests": 6207,
+            "posted": 6430,
+            "ioc_orders": 128,
+            "feed_exits": 118,
+            "late_fill_lots": 5287,
+            "rejected": 26,
+            "stale_waits": 10,
+            "boundary_exits": 3,
+            "inventory_exits": 4
+          },
+          "peak_lots": 250,
+          "both_share": 0.9077840789473685,
+          "one_share": 0.021247368421052633,
+          "idle_share": 0.07096855263157895,
+          "turnover_usd": 11135.213,
+          "fees_usd": 0.5195114003999999,
+          "slippage_usd": 0.55676065,
+          "net_usd": -1.9199720504000088,
+          "net_double_usd": -2.476732700400009,
+          "net_bps": -1.7242346872035665
+        },
+        "separate_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 17705414000,
+          "bid_us": 630042000,
+          "ask_us": 584174000,
+          "idle_us": 3880370000,
+          "filled_orders": 369,
+          "maker_usd": 7024.97732,
+          "taker_usd": 2601.65848,
+          "gross_usd": -0.5838000000000747,
+          "counts": {
+            "cancel_requests": 5686,
+            "posted": 5953,
+            "ioc_orders": 105,
+            "feed_exits": 100,
+            "late_fill_lots": 3979,
+            "rejected": 76,
+            "stale_waits": 12,
+            "boundary_exits": 2,
+            "inventory_exits": 3
+          },
+          "peak_lots": 200,
+          "both_share": 0.776553245614035,
+          "one_share": 0.053255087719298246,
+          "idle_share": 0.17019166666666666,
+          "turnover_usd": 9626.6358,
+          "fees_usd": 0.4448985828,
+          "slippage_usd": 0.48133179,
+          "net_usd": -1.5100303728000748,
+          "net_double_usd": -1.9913621628000748,
+          "net_bps": -1.5685961369807662
+        },
+        "unskewed_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20717920000,
+          "bid_us": 217987000,
+          "ask_us": 218127000,
+          "idle_us": 1645966000,
+          "filled_orders": 401,
+          "maker_usd": 7643.34666,
+          "taker_usd": 4227.55257,
+          "gross_usd": -0.9379500000000709,
+          "counts": {
+            "cancel_requests": 6141,
+            "posted": 6344,
+            "ioc_orders": 133,
+            "feed_exits": 115,
+            "late_fill_lots": 5012,
+            "rejected": 24,
+            "inventory_exits": 14,
+            "stale_waits": 14,
+            "boundary_exits": 2
+          },
+          "peak_lots": 250,
+          "both_share": 0.908680701754386,
+          "one_share": 0.01912780701754386,
+          "idle_share": 0.07219149122807017,
+          "turnover_usd": 11870.899229999999,
+          "fees_usd": 0.6097801311000001,
+          "slippage_usd": 0.5935449614999999,
+          "net_usd": -2.141275092600071,
+          "net_double_usd": -2.734820054100071,
+          "net_bps": -1.8038019286598486
+        }
+      },
+      "books_sha256": {
+        "hyperliquid_futures/2026-05-01/13/xyz:TSLA_orderbook.parquet": "b8aff2573e13716379279a78418f7ca6199631ab2f2a5421d7ec788da7b23a3f",
+        "hyperliquid_futures/2026-05-01/14/xyz:TSLA_orderbook.parquet": "26e6c2a7353dd411ff670fc1779ba922642e4a506926c08ae4981dacee6d5bc9",
+        "hyperliquid_futures/2026-05-01/15/xyz:TSLA_orderbook.parquet": "b3443de5f2e8fc1a5c14f4fccce18c250a6f5eb889146ceaf39ffe823919acaa",
+        "hyperliquid_futures/2026-05-01/16/xyz:TSLA_orderbook.parquet": "a253d48af77f1eb236986773c8914ba8b69650f8f4d4ea5f79cbe6b18eaa8c8a",
+        "hyperliquid_futures/2026-05-01/17/xyz:TSLA_orderbook.parquet": "66b98127fddc35be2b2cdc7a2d05a410af36aa7132859cedc979f5f3c2e9238e",
+        "hyperliquid_futures/2026-05-01/18/xyz:TSLA_orderbook.parquet": "8d1d7790bb7374c385e3ecf0e3d1820507d7e55bfca7b3c19b20551e19b9bdbd",
+        "hyperliquid_futures/2026-05-01/19/xyz:TSLA_orderbook.parquet": "e5ce4f01567bd806e15ac087aab8e9274f884c8cee712e807a0e79a525d6e625"
+      },
+      "ledger_sha256": "d79e9f61d8390b9d1a36d8a8e09bb455344f6562b7ab993bbd60574cf05a7950"
+    },
+    "2026-06-01": {
+      "intervals": {
+        "base_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 613,
+              "posted": 628,
+              "late_fill_lots": 300,
+              "rejected": 8,
+              "ioc_orders": 5,
+              "feed_exits": 3,
+              "boundary_exits": 1
+            },
+            "peak_lots": 154,
+            "both_us": 1390954000,
+            "bid_us": 12453000,
+            "ask_us": 17606000,
+            "idle_us": 78987000,
+            "maker_usd": 380.56472,
+            "taker_usd": 129.19536000000002,
+            "gross_usd": -0.08511999999999886,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 917,
+              "posted": 926,
+              "ioc_orders": 10,
+              "feed_exits": 9,
+              "stale_waits": 3,
+              "rejected": 1,
+              "late_fill_lots": 50,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3424562000,
+            "bid_us": 9260000,
+            "ask_us": 15097000,
+            "idle_us": 151081000,
+            "maker_usd": 422.4635,
+            "taker_usd": 211.03000000000003,
+            "gross_usd": -0.03749999999999787,
+            "filled_orders": 20
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 729,
+              "posted": 738,
+              "late_fill_lots": 400,
+              "stale_waits": 5,
+              "ioc_orders": 10,
+              "feed_exits": 8,
+              "rejected": 1
+            },
+            "peak_lots": 127,
+            "both_us": 3323218000,
+            "bid_us": 7925000,
+            "ask_us": 7951000,
+            "idle_us": 260906000,
+            "maker_usd": 370.83882,
+            "taker_usd": 201.45608000000001,
+            "gross_usd": -0.0212599999999874,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 586,
+              "late_fill_lots": 100,
+              "rejected": 1,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3451475000,
+            "bid_us": 3876000,
+            "ask_us": 3138000,
+            "idle_us": 141511000,
+            "maker_usd": 118.78943,
+            "taker_usd": 7.1298,
+            "gross_usd": -0.03277000000000019,
+            "filled_orders": 6
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 677,
+              "posted": 678,
+              "late_fill_lots": 100,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 150,
+            "both_us": 3260174000,
+            "bid_us": 3774000,
+            "ask_us": 0,
+            "idle_us": 336052000,
+            "maker_usd": 139.31412,
+            "taker_usd": 101.47539,
+            "gross_usd": -0.054870000000006414,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 556,
+              "posted": 557,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3129928000,
+            "bid_us": 1478000,
+            "ask_us": 0,
+            "idle_us": 468594000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 554,
+              "posted": 555,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3029050000,
+            "bid_us": 696000,
+            "ask_us": 2754000,
+            "idle_us": 267500000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ],
+        "base_1000": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 597,
+              "posted": 616,
+              "late_fill_lots": 552,
+              "rejected": 11,
+              "ioc_orders": 5,
+              "feed_exits": 3,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 202,
+            "both_us": 1366524000,
+            "bid_us": 19737000,
+            "ask_us": 25689000,
+            "idle_us": 88050000,
+            "maker_usd": 487.51292,
+            "taker_usd": 192.16948,
+            "gross_usd": -0.1973999999999836,
+            "filled_orders": 23
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 916,
+              "posted": 927,
+              "ioc_orders": 12,
+              "feed_exits": 11,
+              "rejected": 5,
+              "late_fill_lots": 600,
+              "stale_waits": 3,
+              "boundary_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3397085000,
+            "bid_us": 16968000,
+            "ask_us": 24885000,
+            "idle_us": 161062000,
+            "maker_usd": 632.863,
+            "taker_usd": 253.03750000000002,
+            "gross_usd": 0.05850000000000932,
+            "filled_orders": 30
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 727,
+              "posted": 737,
+              "late_fill_lots": 550,
+              "ioc_orders": 10,
+              "feed_exits": 10,
+              "rejected": 3,
+              "stale_waits": 2
+            },
+            "peak_lots": 100,
+            "both_us": 3301918000,
+            "bid_us": 13670000,
+            "ask_us": 13343000,
+            "idle_us": 271069000,
+            "maker_usd": 401.459,
+            "taker_usd": 232.14600000000002,
+            "gross_usd": -0.018000000000000682,
+            "filled_orders": 19
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 586,
+              "posted": 590,
+              "late_fill_lots": 350,
+              "rejected": 1,
+              "ioc_orders": 3,
+              "feed_exits": 3
+            },
+            "peak_lots": 100,
+            "both_us": 3443335000,
+            "bid_us": 5239000,
+            "ask_us": 4642000,
+            "idle_us": 146784000,
+            "maker_usd": 209.834,
+            "taker_usd": 83.9505,
+            "gross_usd": -0.08050000000000068,
+            "filled_orders": 10
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 670,
+              "posted": 673,
+              "late_fill_lots": 200,
+              "ioc_orders": 5,
+              "feed_exits": 4,
+              "rejected": 2
+            },
+            "peak_lots": 150,
+            "both_us": 3248364000,
+            "bid_us": 10106000,
+            "ask_us": 137000,
+            "idle_us": 341393000,
+            "maker_usd": 181.40662,
+            "taker_usd": 101.4921,
+            "gross_usd": -0.08207999999999593,
+            "filled_orders": 9
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 555,
+              "posted": 556,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3127852000,
+            "bid_us": 1963000,
+            "ask_us": 0,
+            "idle_us": 470185000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 554,
+              "posted": 555,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3021129000,
+            "bid_us": 1232000,
+            "ask_us": 4225000,
+            "idle_us": 273414000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.5925,
+            "gross_usd": -0.03749999999999787,
+            "filled_orders": 4
+          }
+        ],
+        "base_2000": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 510,
+              "posted": 535,
+              "late_fill_lots": 804,
+              "rejected": 15,
+              "ioc_orders": 8,
+              "feed_exits": 6,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1298898000,
+            "bid_us": 43013000,
+            "ask_us": 47491000,
+            "idle_us": 110598000,
+            "maker_usd": 573.8435000000001,
+            "taker_usd": 318.718,
+            "gross_usd": -0.17950000000000998,
+            "filled_orders": 27
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 844,
+              "posted": 855,
+              "rejected": 7,
+              "ioc_orders": 9,
+              "feed_exits": 8,
+              "late_fill_lots": 1302,
+              "boundary_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3351613000,
+            "bid_us": 43133000,
+            "ask_us": 31123000,
+            "idle_us": 174131000,
+            "maker_usd": 802.0600000000001,
+            "taker_usd": 210.901,
+            "gross_usd": -0.20400000000000684,
+            "filled_orders": 38
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 664,
+              "posted": 672,
+              "ioc_orders": 12,
+              "feed_exits": 12,
+              "late_fill_lots": 526,
+              "rejected": 4,
+              "stale_waits": 2
+            },
+            "peak_lots": 50,
+            "both_us": 3235739000,
+            "bid_us": 19318000,
+            "ask_us": 21856000,
+            "idle_us": 323087000,
+            "maker_usd": 327.93062000000003,
+            "taker_usd": 243.26960000000003,
+            "gross_usd": -0.031019999999985615,
+            "filled_orders": 16
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 559,
+              "posted": 564,
+              "late_fill_lots": 600,
+              "rejected": 2,
+              "ioc_orders": 5,
+              "feed_exits": 5
+            },
+            "peak_lots": 100,
+            "both_us": 3399923000,
+            "bid_us": 19373000,
+            "ask_us": 9718000,
+            "idle_us": 170986000,
+            "maker_usd": 335.8355,
+            "taker_usd": 126.0575,
+            "gross_usd": -0.07400000000000517,
+            "filled_orders": 16
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 608,
+              "posted": 610,
+              "late_fill_lots": 350,
+              "ioc_orders": 8,
+              "feed_exits": 8,
+              "rejected": 2,
+              "stale_waits": 2
+            },
+            "peak_lots": 100,
+            "both_us": 3174971000,
+            "bid_us": 13765000,
+            "ask_us": 1051000,
+            "idle_us": 410213000,
+            "maker_usd": 183.53982,
+            "taker_usd": 183.56014000000002,
+            "gross_usd": -0.09832000000000285,
+            "filled_orders": 9
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 502,
+              "posted": 503,
+              "late_fill_lots": 50,
+              "ioc_orders": 2,
+              "feed_exits": 2
+            },
+            "peak_lots": 50,
+            "both_us": 3022283000,
+            "bid_us": 2964000,
+            "ask_us": 258000,
+            "idle_us": 574495000,
+            "maker_usd": 42.055,
+            "taker_usd": 42.05800000000001,
+            "gross_usd": -0.015000000000004121,
+            "filled_orders": 2
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 494,
+              "posted": 495,
+              "ioc_orders": 3,
+              "feed_exits": 3,
+              "late_fill_lots": 150
+            },
+            "peak_lots": 100,
+            "both_us": 2961999000,
+            "bid_us": 2460000,
+            "ask_us": 8707000,
+            "idle_us": 326834000,
+            "maker_usd": 125.3605,
+            "taker_usd": 83.634,
+            "gross_usd": -0.031499999999990536,
+            "filled_orders": 6
+          }
+        ],
+        "strict_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 613,
+              "posted": 628,
+              "late_fill_lots": 300,
+              "rejected": 8,
+              "ioc_orders": 5,
+              "feed_exits": 3,
+              "boundary_exits": 1
+            },
+            "peak_lots": 154,
+            "both_us": 1390954000,
+            "bid_us": 12453000,
+            "ask_us": 17606000,
+            "idle_us": 78987000,
+            "maker_usd": 380.56472,
+            "taker_usd": 129.19536000000002,
+            "gross_usd": -0.08511999999999886,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 917,
+              "posted": 926,
+              "ioc_orders": 10,
+              "feed_exits": 9,
+              "stale_waits": 3,
+              "rejected": 1,
+              "late_fill_lots": 50,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3424562000,
+            "bid_us": 9260000,
+            "ask_us": 15097000,
+            "idle_us": 151081000,
+            "maker_usd": 422.4635,
+            "taker_usd": 211.03000000000003,
+            "gross_usd": -0.03749999999999787,
+            "filled_orders": 20
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 729,
+              "posted": 738,
+              "late_fill_lots": 400,
+              "stale_waits": 5,
+              "ioc_orders": 10,
+              "feed_exits": 8,
+              "rejected": 1
+            },
+            "peak_lots": 127,
+            "both_us": 3323218000,
+            "bid_us": 7925000,
+            "ask_us": 7951000,
+            "idle_us": 260906000,
+            "maker_usd": 370.83882,
+            "taker_usd": 201.45608000000001,
+            "gross_usd": -0.0212599999999874,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 586,
+              "late_fill_lots": 100,
+              "rejected": 1,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3451475000,
+            "bid_us": 3876000,
+            "ask_us": 3138000,
+            "idle_us": 141511000,
+            "maker_usd": 118.78943,
+            "taker_usd": 7.1298,
+            "gross_usd": -0.03277000000000019,
+            "filled_orders": 6
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 677,
+              "posted": 678,
+              "late_fill_lots": 100,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 150,
+            "both_us": 3260174000,
+            "bid_us": 3774000,
+            "ask_us": 0,
+            "idle_us": 336052000,
+            "maker_usd": 139.31412,
+            "taker_usd": 101.47539,
+            "gross_usd": -0.054870000000006414,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 556,
+              "posted": 557,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3129928000,
+            "bid_us": 1478000,
+            "ask_us": 0,
+            "idle_us": 468594000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 554,
+              "posted": 555,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3029050000,
+            "bid_us": 696000,
+            "ask_us": 2754000,
+            "idle_us": 267500000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ],
+        "cancel_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 612,
+              "posted": 623,
+              "late_fill_lots": 400,
+              "rejected": 5,
+              "ioc_orders": 6,
+              "inventory_exits": 1,
+              "feed_exits": 3,
+              "boundary_exits": 1
+            },
+            "peak_lots": 204,
+            "both_us": 1393523000,
+            "bid_us": 12326000,
+            "ask_us": 10177000,
+            "idle_us": 83974000,
+            "maker_usd": 401.72756000000004,
+            "taker_usd": 193.08794,
+            "gross_usd": -0.2885399999999928,
+            "filled_orders": 19
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 919,
+              "posted": 928,
+              "ioc_orders": 10,
+              "feed_exits": 9,
+              "stale_waits": 3,
+              "rejected": 1,
+              "late_fill_lots": 150,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3424320000,
+            "bid_us": 9260000,
+            "ask_us": 15361000,
+            "idle_us": 151059000,
+            "maker_usd": 464.5305,
+            "taker_usd": 211.02450000000002,
+            "gross_usd": -0.022999999999999687,
+            "filled_orders": 22
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 729,
+              "posted": 738,
+              "late_fill_lots": 400,
+              "stale_waits": 5,
+              "ioc_orders": 10,
+              "feed_exits": 8,
+              "rejected": 1
+            },
+            "peak_lots": 127,
+            "both_us": 3323218000,
+            "bid_us": 7925000,
+            "ask_us": 7951000,
+            "idle_us": 260906000,
+            "maker_usd": 370.83882,
+            "taker_usd": 201.45608000000001,
+            "gross_usd": -0.0212599999999874,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 586,
+              "late_fill_lots": 100,
+              "rejected": 1,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3451475000,
+            "bid_us": 3876000,
+            "ask_us": 3138000,
+            "idle_us": 141511000,
+            "maker_usd": 118.78943,
+            "taker_usd": 7.1298,
+            "gross_usd": -0.03277000000000019,
+            "filled_orders": 6
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 677,
+              "posted": 678,
+              "late_fill_lots": 100,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 150,
+            "both_us": 3260174000,
+            "bid_us": 3774000,
+            "ask_us": 0,
+            "idle_us": 336052000,
+            "maker_usd": 139.31412,
+            "taker_usd": 101.47539,
+            "gross_usd": -0.054870000000006414,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 556,
+              "posted": 557,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3129928000,
+            "bid_us": 1478000,
+            "ask_us": 0,
+            "idle_us": 468594000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 554,
+              "posted": 555,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3029050000,
+            "bid_us": 696000,
+            "ask_us": 2754000,
+            "idle_us": 267500000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ],
+        "extra_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 612,
+              "posted": 623,
+              "late_fill_lots": 400,
+              "rejected": 5,
+              "ioc_orders": 6,
+              "inventory_exits": 1,
+              "feed_exits": 3,
+              "boundary_exits": 1
+            },
+            "peak_lots": 204,
+            "both_us": 1392259000,
+            "bid_us": 13069000,
+            "ask_us": 10834000,
+            "idle_us": 83838000,
+            "maker_usd": 401.72756000000004,
+            "taker_usd": 193.0885,
+            "gross_usd": -0.28797999999999624,
+            "filled_orders": 19
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 918,
+              "posted": 926,
+              "ioc_orders": 10,
+              "feed_exits": 9,
+              "stale_waits": 3,
+              "late_fill_lots": 150,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3424872000,
+            "bid_us": 9907000,
+            "ask_us": 14383000,
+            "idle_us": 150838000,
+            "maker_usd": 464.5305,
+            "taker_usd": 211.0235,
+            "gross_usd": -0.023999999999997357,
+            "filled_orders": 22
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 729,
+              "posted": 738,
+              "late_fill_lots": 400,
+              "stale_waits": 5,
+              "ioc_orders": 10,
+              "feed_exits": 8,
+              "rejected": 1
+            },
+            "peak_lots": 127,
+            "both_us": 3320990000,
+            "bid_us": 8364000,
+            "ask_us": 8803000,
+            "idle_us": 261843000,
+            "maker_usd": 370.83882,
+            "taker_usd": 201.45751,
+            "gross_usd": -0.01968999999998644,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 586,
+              "late_fill_lots": 100,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3451260000,
+            "bid_us": 3884000,
+            "ask_us": 3365000,
+            "idle_us": 141491000,
+            "maker_usd": 139.75143,
+            "taker_usd": 13.841520000000001,
+            "gross_usd": -0.04209000000000174,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 677,
+              "posted": 678,
+              "late_fill_lots": 100,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 150,
+            "both_us": 3259680000,
+            "bid_us": 4088000,
+            "ask_us": 0,
+            "idle_us": 336232000,
+            "maker_usd": 139.31412,
+            "taker_usd": 101.47434000000001,
+            "gross_usd": -0.053820000000007084,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 555,
+              "posted": 556,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3129835000,
+            "bid_us": 1556000,
+            "ask_us": 0,
+            "idle_us": 468609000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 554,
+              "posted": 555,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3028345000,
+            "bid_us": 835000,
+            "ask_us": 3072000,
+            "idle_us": 267748000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ],
+        "refresh_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 613,
+              "posted": 628,
+              "late_fill_lots": 300,
+              "rejected": 8,
+              "ioc_orders": 5,
+              "feed_exits": 3,
+              "boundary_exits": 1
+            },
+            "peak_lots": 154,
+            "both_us": 1389797000,
+            "bid_us": 12628000,
+            "ask_us": 17899000,
+            "idle_us": 79676000,
+            "maker_usd": 380.56472,
+            "taker_usd": 129.19592,
+            "gross_usd": -0.0845600000000023,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 834,
+              "posted": 843,
+              "ioc_orders": 8,
+              "feed_exits": 8,
+              "stale_waits": 3,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 150
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 729,
+              "posted": 738,
+              "late_fill_lots": 400,
+              "ioc_orders": 10,
+              "feed_exits": 8,
+              "stale_waits": 3,
+              "rejected": 1
+            },
+            "peak_lots": 127,
+            "both_us": 3322113000,
+            "bid_us": 8357000,
+            "ask_us": 8738000,
+            "idle_us": 260792000,
+            "maker_usd": 370.83882,
+            "taker_usd": 201.45558,
+            "gross_usd": -0.021759999999986235,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 586,
+              "late_fill_lots": 100,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3452794000,
+            "bid_us": 3820000,
+            "ask_us": 3367000,
+            "idle_us": 140019000,
+            "maker_usd": 139.75143,
+            "taker_usd": 13.841520000000001,
+            "gross_usd": -0.04209000000000174,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 677,
+              "posted": 678,
+              "late_fill_lots": 100,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 150,
+            "both_us": 3259353000,
+            "bid_us": 3898000,
+            "ask_us": 0,
+            "idle_us": 336749000,
+            "maker_usd": 139.31412,
+            "taker_usd": 101.47539,
+            "gross_usd": -0.054870000000006414,
+            "filled_orders": 7
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 408,
+              "posted": 411,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 554,
+              "posted": 555,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3030010000,
+            "bid_us": 835000,
+            "ask_us": 2754000,
+            "idle_us": 266401000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ],
+        "separate_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 528,
+              "posted": 552,
+              "late_fill_lots": 200,
+              "rejected": 15,
+              "ioc_orders": 7,
+              "feed_exits": 6,
+              "boundary_exits": 1
+            },
+            "peak_lots": 154,
+            "both_us": 1079013000,
+            "bid_us": 37374000,
+            "ask_us": 41662000,
+            "idle_us": 341951000,
+            "maker_usd": 359.16156,
+            "taker_usd": 192.97438,
+            "gross_usd": -0.15893999999999409,
+            "filled_orders": 17
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 858,
+              "posted": 865,
+              "rejected": 3,
+              "ioc_orders": 5,
+              "feed_exits": 5,
+              "late_fill_lots": 102,
+              "stale_waits": 1
+            },
+            "peak_lots": 100,
+            "both_us": 2970815000,
+            "bid_us": 51927000,
+            "ask_us": 54529000,
+            "idle_us": 522729000,
+            "maker_usd": 274.8375,
+            "taker_usd": 105.57300000000001,
+            "gross_usd": -0.08550000000000235,
+            "filled_orders": 13
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 702,
+              "posted": 711,
+              "stale_waits": 5,
+              "ioc_orders": 9,
+              "feed_exits": 9,
+              "late_fill_lots": 350,
+              "rejected": 4
+            },
+            "peak_lots": 50,
+            "both_us": 2980616000,
+            "bid_us": 55428000,
+            "ask_us": 62756000,
+            "idle_us": 501200000,
+            "maker_usd": 274.5625,
+            "taker_usd": 189.9455,
+            "gross_usd": -0.0189999999999948,
+            "filled_orders": 13
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 561,
+              "posted": 564,
+              "late_fill_lots": 100,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "stale_waits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3145161000,
+            "bid_us": 49990000,
+            "ask_us": 43119000,
+            "idle_us": 361730000,
+            "maker_usd": 125.9595,
+            "taker_usd": 42.085,
+            "gross_usd": -0.07250000000000156,
+            "filled_orders": 6
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 637,
+              "posted": 639,
+              "late_fill_lots": 100,
+              "ioc_orders": 4,
+              "feed_exits": 4,
+              "stale_waits": 1,
+              "rejected": 1
+            },
+            "peak_lots": 100,
+            "both_us": 2995654000,
+            "bid_us": 54240000,
+            "ask_us": 51519000,
+            "idle_us": 498587000,
+            "maker_usd": 99.31432,
+            "taker_usd": 99.34514000000001,
+            "gross_usd": -0.030820000000007397,
+            "filled_orders": 5
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 546,
+              "posted": 547,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 2998974000,
+            "bid_us": 24635000,
+            "ask_us": 21810000,
+            "idle_us": 554581000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 535,
+              "posted": 536,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 2797980000,
+            "bid_us": 40217000,
+            "ask_us": 44071000,
+            "idle_us": 417732000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ],
+        "unskewed_500": [
+          {
+            "start": 1780320900000000,
+            "stop": 1780322400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 602,
+              "posted": 614,
+              "late_fill_lots": 250,
+              "rejected": 4,
+              "ioc_orders": 8,
+              "feed_exits": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1391688000,
+            "bid_us": 16255000,
+            "ask_us": 8090000,
+            "idle_us": 83967000,
+            "maker_usd": 382.255,
+            "taker_usd": 255.01742000000002,
+            "gross_usd": -0.09946000000001332,
+            "filled_orders": 18
+          },
+          {
+            "start": 1780322400000000,
+            "stop": 1780326000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 895,
+              "posted": 903,
+              "stale_waits": 3,
+              "ioc_orders": 10,
+              "feed_exits": 9,
+              "rejected": 1,
+              "late_fill_lots": 100,
+              "boundary_exits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3428083000,
+            "bid_us": 6557000,
+            "ask_us": 16260000,
+            "idle_us": 149100000,
+            "maker_usd": 401.221,
+            "taker_usd": 231.9075,
+            "gross_usd": -0.06949999999999434,
+            "filled_orders": 19
+          },
+          {
+            "start": 1780326000000000,
+            "stop": 1780329600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 722,
+              "posted": 729,
+              "late_fill_lots": 350,
+              "stale_waits": 4,
+              "ioc_orders": 9,
+              "feed_exits": 7,
+              "rejected": 1
+            },
+            "peak_lots": 127,
+            "both_us": 3326853000,
+            "bid_us": 5302000,
+            "ask_us": 7951000,
+            "idle_us": 259894000,
+            "maker_usd": 328.48674,
+            "taker_usd": 201.50558,
+            "gross_usd": -0.03583999999998966,
+            "filled_orders": 16
+          },
+          {
+            "start": 1780329600000000,
+            "stop": 1780333200000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 585,
+              "late_fill_lots": 150
+            },
+            "peak_lots": 100,
+            "both_us": 3454190000,
+            "bid_us": 2100000,
+            "ask_us": 3138000,
+            "idle_us": 140572000,
+            "maker_usd": 125.8965,
+            "taker_usd": 0.0,
+            "gross_usd": -0.060499999999997556,
+            "filled_orders": 6
+          },
+          {
+            "start": 1780333200000000,
+            "stop": 1780336800000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 675,
+              "posted": 677,
+              "late_fill_lots": 50,
+              "ioc_orders": 4,
+              "feed_exits": 4,
+              "rejected": 1
+            },
+            "peak_lots": 100,
+            "both_us": 3258639000,
+            "bid_us": 5309000,
+            "ask_us": 0,
+            "idle_us": 336052000,
+            "maker_usd": 99.31332,
+            "taker_usd": 99.37014,
+            "gross_usd": -0.05682000000001075,
+            "filled_orders": 5
+          },
+          {
+            "start": 1780336800000000,
+            "stop": 1780340400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 556,
+              "posted": 557,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50,
+            "both_us": 3129928000,
+            "bid_us": 1478000,
+            "ask_us": 0,
+            "idle_us": 468594000,
+            "maker_usd": 21.028,
+            "taker_usd": 21.0375,
+            "gross_usd": -0.009500000000002728,
+            "filled_orders": 1
+          },
+          {
+            "start": 1780340400000000,
+            "stop": 1780343700000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 553,
+              "posted": 554,
+              "ioc_orders": 4,
+              "feed_exits": 4
+            },
+            "peak_lots": 50,
+            "both_us": 3029050000,
+            "bid_us": 696000,
+            "ask_us": 2754000,
+            "idle_us": 267500000,
+            "maker_usd": 83.625,
+            "taker_usd": 83.59450000000001,
+            "gross_usd": -0.042500000000000426,
+            "filled_orders": 4
+          }
+        ]
+      },
+      "clock_checks": [],
+      "summary": {
+        "base_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 21009361000,
+          "bid_us": 39462000,
+          "ask_us": 46546000,
+          "idle_us": 1704631000,
+          "filled_orders": 74,
+          "maker_usd": 1536.62359,
+          "taker_usd": 754.9186300000001,
+          "gross_usd": -0.2835199999999939,
+          "counts": {
+            "cancel_requests": 4628,
+            "posted": 4668,
+            "late_fill_lots": 950,
+            "rejected": 11,
+            "ioc_orders": 35,
+            "feed_exits": 30,
+            "boundary_exits": 2,
+            "stale_waits": 8
+          },
+          "peak_lots": 154,
+          "both_share": 0.921463201754386,
+          "one_share": 0.0037722807017543858,
+          "idle_share": 0.07476451754385965,
+          "turnover_usd": 2291.5422200000003,
+          "fees_usd": 0.11404138440000001,
+          "slippage_usd": 0.11457711100000001,
+          "net_usd": -0.5121384953999939,
+          "net_double_usd": -0.6267156063999939,
+          "net_bps": -2.2349075261637283
+        },
+        "base_1000": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20906207000,
+          "bid_us": 68915000,
+          "ask_us": 72921000,
+          "idle_us": 1751957000,
+          "filled_orders": 96,
+          "maker_usd": 2017.72854,
+          "taker_usd": 967.4255800000001,
+          "gross_usd": -0.36647999999997216,
+          "counts": {
+            "cancel_requests": 4605,
+            "posted": 4654,
+            "late_fill_lots": 2252,
+            "rejected": 22,
+            "ioc_orders": 40,
+            "feed_exits": 36,
+            "inventory_exits": 1,
+            "boundary_exits": 2,
+            "stale_waits": 5
+          },
+          "peak_lots": 202,
+          "both_share": 0.9169389035087719,
+          "one_share": 0.006220877192982456,
+          "idle_share": 0.07684021929824561,
+          "turnover_usd": 2985.15412,
+          "fees_usd": 0.14760015840000001,
+          "slippage_usd": 0.14925770600000002,
+          "net_usd": -0.6633378643999721,
+          "net_double_usd": -0.8125955703999721,
+          "net_bps": -2.2221226701687753
+        },
+        "base_2000": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 20445426000,
+          "bid_us": 144026000,
+          "ask_us": 120204000,
+          "idle_us": 2090344000,
+          "filled_orders": 114,
+          "maker_usd": 2390.62494,
+          "taker_usd": 1208.1982400000002,
+          "gross_usd": -0.6333400000000051,
+          "counts": {
+            "cancel_requests": 4181,
+            "posted": 4234,
+            "late_fill_lots": 3782,
+            "rejected": 30,
+            "ioc_orders": 47,
+            "feed_exits": 44,
+            "inventory_exits": 1,
+            "boundary_exits": 2,
+            "stale_waits": 4
+          },
+          "peak_lots": 200,
+          "both_share": 0.8967292105263158,
+          "one_share": 0.011589035087719298,
+          "idle_share": 0.09168175438596492,
+          "turnover_usd": 3598.8231800000003,
+          "fees_usd": 0.18045658980000004,
+          "slippage_usd": 0.17994115900000002,
+          "net_usd": -0.9937377488000052,
+          "net_double_usd": -1.1736789078000052,
+          "net_bps": -2.761285284374558
+        },
+        "strict_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 21009361000,
+          "bid_us": 39462000,
+          "ask_us": 46546000,
+          "idle_us": 1704631000,
+          "filled_orders": 74,
+          "maker_usd": 1536.62359,
+          "taker_usd": 754.9186300000001,
+          "gross_usd": -0.2835199999999939,
+          "counts": {
+            "cancel_requests": 4628,
+            "posted": 4668,
+            "late_fill_lots": 950,
+            "rejected": 11,
+            "ioc_orders": 35,
+            "feed_exits": 30,
+            "boundary_exits": 2,
+            "stale_waits": 8
+          },
+          "peak_lots": 154,
+          "both_share": 0.921463201754386,
+          "one_share": 0.0037722807017543858,
+          "idle_share": 0.07476451754385965,
+          "turnover_usd": 2291.5422200000003,
+          "fees_usd": 0.11404138440000001,
+          "slippage_usd": 0.11457711100000001,
+          "net_usd": -0.5121384953999939,
+          "net_double_usd": -0.6267156063999939,
+          "net_bps": -2.2349075261637283
+        },
+        "cancel_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 21011688000,
+          "bid_us": 39335000,
+          "ask_us": 39381000,
+          "idle_us": 1709596000,
+          "filled_orders": 77,
+          "maker_usd": 1599.8534300000001,
+          "taker_usd": 818.8057100000001,
+          "gross_usd": -0.47243999999998965,
+          "counts": {
+            "cancel_requests": 4629,
+            "posted": 4665,
+            "late_fill_lots": 1150,
+            "rejected": 8,
+            "ioc_orders": 36,
+            "inventory_exits": 1,
+            "feed_exits": 30,
+            "boundary_exits": 2,
+            "stale_waits": 8
+          },
+          "peak_lots": 204,
+          "both_share": 0.9215652631578948,
+          "one_share": 0.003452456140350877,
+          "idle_share": 0.07498228070175439,
+          "turnover_usd": 2418.65914,
+          "fees_usd": 0.12168811680000001,
+          "slippage_usd": 0.12093295700000001,
+          "net_usd": -0.7150610737999896,
+          "net_double_usd": -0.8359940307999896,
+          "net_bps": -2.9564359110146854
+        },
+        "extra_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 21007241000,
+          "bid_us": 41703000,
+          "ask_us": 40457000,
+          "idle_us": 1710599000,
+          "filled_orders": 78,
+          "maker_usd": 1620.81543,
+          "taker_usd": 825.51737,
+          "gross_usd": -0.479579999999992,
+          "counts": {
+            "cancel_requests": 4627,
+            "posted": 4662,
+            "late_fill_lots": 1150,
+            "rejected": 6,
+            "ioc_orders": 36,
+            "inventory_exits": 1,
+            "feed_exits": 30,
+            "boundary_exits": 2,
+            "stale_waits": 8
+          },
+          "peak_lots": 204,
+          "both_share": 0.9213702192982456,
+          "one_share": 0.0036035087719298244,
+          "idle_share": 0.07502627192982456,
+          "turnover_usd": 2446.3328,
+          "fees_usd": 0.1229210262,
+          "slippage_usd": 0.12231664,
+          "net_usd": -0.724817666199992,
+          "net_double_usd": -0.847134306199992,
+          "net_bps": -2.9628743325519404
+        },
+        "refresh_500": {
+          "scoreable": false,
+          "failures": [
+            "missing_refresh",
+            "missing_refresh"
+          ],
+          "intervals": 7
+        },
+        "separate_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 18968213000,
+          "bid_us": 313811000,
+          "ask_us": 319466000,
+          "idle_us": 3198510000,
+          "filled_orders": 59,
+          "maker_usd": 1238.48838,
+          "taker_usd": 734.55502,
+          "gross_usd": -0.41876000000000335,
+          "counts": {
+            "cancel_requests": 4367,
+            "posted": 4414,
+            "late_fill_lots": 852,
+            "rejected": 23,
+            "ioc_orders": 32,
+            "feed_exits": 31,
+            "boundary_exits": 1,
+            "stale_waits": 8
+          },
+          "peak_lots": 154,
+          "both_share": 0.8319391666666667,
+          "one_share": 0.02777530701754386,
+          "idle_share": 0.14028552631578947,
+          "turnover_usd": 1973.0434,
+          "fees_usd": 0.10326460320000001,
+          "slippage_usd": 0.09865217,
+          "net_usd": -0.6206767732000034,
+          "net_double_usd": -0.7193289432000034,
+          "net_bps": -3.145783682203865
+        },
+        "unskewed_500": {
+          "scoreable": true,
+          "failures": [],
+          "intervals": 7,
+          "both_us": 21018431000,
+          "bid_us": 37697000,
+          "ask_us": 38193000,
+          "idle_us": 1705679000,
+          "filled_orders": 69,
+          "maker_usd": 1441.82556,
+          "taker_usd": 892.43264,
+          "gross_usd": -0.3741200000000088,
+          "counts": {
+            "cancel_requests": 4585,
+            "posted": 4619,
+            "late_fill_lots": 900,
+            "rejected": 7,
+            "ioc_orders": 36,
+            "feed_exits": 29,
+            "inventory_exits": 1,
+            "boundary_exits": 2,
+            "stale_waits": 7
+          },
+          "peak_lots": 200,
+          "both_share": 0.9218610087719298,
+          "one_share": 0.0033285087719298247,
+          "idle_share": 0.07481048245614035,
+          "turnover_usd": 2334.2582,
+          "fees_usd": 0.1235737044,
+          "slippage_usd": 0.11671291000000002,
+          "net_usd": -0.6144066144000088,
+          "net_double_usd": -0.7311195244000088,
+          "net_bps": -2.632127904273866
+        }
+      },
+      "books_sha256": {
+        "hyperliquid_futures/2026-06-01/13/xyz:TSLA_orderbook.parquet": "0ee45cd3157b3f47374605a3c33cc6133ff6f2644330095c543bddb0585c624f",
+        "hyperliquid_futures/2026-06-01/14/xyz:TSLA_orderbook.parquet": "98a2d2caddd3c77527c5b88364ac8b221f5b3147db7f474fae362df252d6452a",
+        "hyperliquid_futures/2026-06-01/15/xyz:TSLA_orderbook.parquet": "d81bd9c9f4406bf35cb69e508238cb995910a0a5fe6f00b4e809a8c1315f6206",
+        "hyperliquid_futures/2026-06-01/16/xyz:TSLA_orderbook.parquet": "1b6c919418eaf3386da86a67ed1f057b278df75aab5d49319cddc0dbd22c3960",
+        "hyperliquid_futures/2026-06-01/17/xyz:TSLA_orderbook.parquet": "a41461b12e07019d699ab8fe7068f53140ee04068defe434536a235bbaf40189",
+        "hyperliquid_futures/2026-06-01/18/xyz:TSLA_orderbook.parquet": "2e2dbe7b13d7dd5c88451aad8801e4cc15e2600f4624b88496760745d71124bc",
+        "hyperliquid_futures/2026-06-01/19/xyz:TSLA_orderbook.parquet": "0eeed0ea164a6d1d4f12941af6d109371cd57da8768a6b6f8a2696ebb25dbd35"
+      },
+      "ledger_sha256": "9850382d364066b91a81c3427143bdd8daaff3bd203a3bb6b31775e9c4e6f906"
+    },
+    "2026-07-01": {
+      "intervals": {
+        "base_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 741,
+              "posted": 787,
+              "late_fill_lots": 1015,
+              "ioc_orders": 17,
+              "feed_exits": 16,
+              "rejected": 9,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1283474000,
+            "bid_us": 45579000,
+            "ask_us": 44019000,
+            "idle_us": 126928000,
+            "maker_usd": 1589.59756,
+            "taker_usd": 546.60904,
+            "gross_usd": -0.4993599999999886,
+            "filled_orders": 77
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1362,
+              "posted": 1403,
+              "ioc_orders": 28,
+              "feed_exits": 24,
+              "late_fill_lots": 1352,
+              "rejected": 4,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3300455000,
+            "bid_us": 40897000,
+            "ask_us": 52299000,
+            "idle_us": 206349000,
+            "maker_usd": 1947.6803300000001,
+            "taker_usd": 715.36423,
+            "gross_usd": -0.016640000000009536,
+            "filled_orders": 93
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1139,
+              "posted": 1152,
+              "ioc_orders": 15,
+              "feed_exits": 14,
+              "late_fill_lots": 524,
+              "rejected": 1,
+              "stale_waits": 3
+            },
+            "peak_lots": 100,
+            "both_us": 3294438000,
+            "bid_us": 18498000,
+            "ask_us": 9914000,
+            "idle_us": 277150000,
+            "maker_usd": 623.077,
+            "taker_usd": 322.52200000000005,
+            "gross_usd": 0.06599999999999895,
+            "filled_orders": 29
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 187,
+              "posted": 189,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 308,
+              "posted": 312,
+              "ioc_orders": 3,
+              "feed_exits": 3
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 150,
+              "posted": 151
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 226,
+              "posted": 227
+            },
+            "peak_lots": 0
+          }
+        ],
+        "base_1000": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 724,
+              "posted": 772,
+              "late_fill_lots": 2062,
+              "rejected": 24,
+              "ioc_orders": 17,
+              "feed_exits": 17,
+              "stale_waits": 1
+            },
+            "peak_lots": 198,
+            "both_us": 1232446000,
+            "bid_us": 69395000,
+            "ask_us": 58669000,
+            "idle_us": 139490000,
+            "maker_usd": 1715.43957,
+            "taker_usd": 583.55062,
+            "gross_usd": -0.48692999999999687,
+            "filled_orders": 84
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1337,
+              "posted": 1374,
+              "ioc_orders": 30,
+              "feed_exits": 27,
+              "late_fill_lots": 2757,
+              "rejected": 14,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3230527000,
+            "bid_us": 67753000,
+            "ask_us": 66696000,
+            "idle_us": 235024000,
+            "maker_usd": 2185.8888500000003,
+            "taker_usd": 757.2080000000001,
+            "gross_usd": -0.22361000000001297,
+            "filled_orders": 105
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 773,
+              "posted": 784,
+              "rejected": 2,
+              "late_fill_lots": 1050,
+              "ioc_orders": 12,
+              "feed_exits": 11
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 188,
+              "posted": 189,
+              "late_fill_lots": 125,
+              "ioc_orders": 2,
+              "feed_exits": 2
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 80,
+              "posted": 81
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 152,
+              "posted": 153,
+              "late_fill_lots": 50,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 84,
+              "posted": 85
+            },
+            "peak_lots": 0
+          }
+        ],
+        "base_2000": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 582,
+              "posted": 637,
+              "late_fill_lots": 2512,
+              "ioc_orders": 15,
+              "feed_exits": 10,
+              "rejected": 40,
+              "inventory_exits": 4
+            },
+            "peak_lots": 250,
+            "both_us": 1089026000,
+            "bid_us": 127162000,
+            "ask_us": 126443000,
+            "idle_us": 157369000,
+            "maker_usd": 1735.63794,
+            "taker_usd": 710.69519,
+            "gross_usd": -1.0017500000000075,
+            "filled_orders": 85
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1167,
+              "posted": 1224,
+              "late_fill_lots": 4025,
+              "rejected": 32,
+              "ioc_orders": 19,
+              "feed_exits": 15,
+              "inventory_exits": 2
+            },
+            "peak_lots": 250,
+            "both_us": 3043680000,
+            "bid_us": 160619000,
+            "ask_us": 145170000,
+            "idle_us": 250531000,
+            "maker_usd": 2670.03912,
+            "taker_usd": 525.07546,
+            "gross_usd": -0.2224200000000226,
+            "filled_orders": 126
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 473,
+              "posted": 482,
+              "late_fill_lots": 1050,
+              "ioc_orders": 5,
+              "feed_exits": 5,
+              "rejected": 4
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 180,
+              "posted": 182,
+              "ioc_orders": 1,
+              "feed_exits": 1,
+              "rejected": 1
+            },
+            "peak_lots": 25
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 101,
+              "posted": 103,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 90,
+              "posted": 91,
+              "late_fill_lots": 50,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 58,
+              "posted": 59,
+              "late_fill_lots": 76,
+              "ioc_orders": 2,
+              "feed_exits": 2
+            },
+            "peak_lots": 50
+          }
+        ],
+        "strict_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 743,
+              "posted": 788,
+              "late_fill_lots": 1015,
+              "ioc_orders": 17,
+              "feed_exits": 16,
+              "rejected": 9,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1284555000,
+            "bid_us": 44498000,
+            "ask_us": 44019000,
+            "idle_us": 126928000,
+            "maker_usd": 1568.47556,
+            "taker_usd": 567.69604,
+            "gross_usd": -0.5253600000000023,
+            "filled_orders": 76
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1362,
+              "posted": 1403,
+              "ioc_orders": 28,
+              "feed_exits": 24,
+              "late_fill_lots": 1352,
+              "rejected": 4,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3300455000,
+            "bid_us": 40897000,
+            "ask_us": 52299000,
+            "idle_us": 206349000,
+            "maker_usd": 1947.6803300000001,
+            "taker_usd": 715.36423,
+            "gross_usd": -0.016640000000009536,
+            "filled_orders": 93
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1139,
+              "posted": 1152,
+              "ioc_orders": 15,
+              "feed_exits": 14,
+              "late_fill_lots": 524,
+              "rejected": 1,
+              "stale_waits": 3
+            },
+            "peak_lots": 100,
+            "both_us": 3294438000,
+            "bid_us": 18498000,
+            "ask_us": 9914000,
+            "idle_us": 277150000,
+            "maker_usd": 623.077,
+            "taker_usd": 322.52200000000005,
+            "gross_usd": 0.06599999999999895,
+            "filled_orders": 29
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 187,
+              "posted": 189,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 308,
+              "posted": 312,
+              "ioc_orders": 3,
+              "feed_exits": 3
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 150,
+              "posted": 151
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 226,
+              "posted": 227
+            },
+            "peak_lots": 0
+          }
+        ],
+        "cancel_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 745,
+              "posted": 793,
+              "late_fill_lots": 1137,
+              "ioc_orders": 17,
+              "feed_exits": 16,
+              "rejected": 10,
+              "inventory_exits": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1283532000,
+            "bid_us": 49805000,
+            "ask_us": 41881000,
+            "idle_us": 124782000,
+            "maker_usd": 1662.3788,
+            "taker_usd": 536.4490400000001,
+            "gross_usd": -0.5610799999999838,
+            "filled_orders": 80
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1358,
+              "posted": 1399,
+              "ioc_orders": 28,
+              "feed_exits": 24,
+              "late_fill_lots": 1552,
+              "rejected": 4,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3301895000,
+            "bid_us": 40897000,
+            "ask_us": 52811000,
+            "idle_us": 204397000,
+            "maker_usd": 2032.99133,
+            "taker_usd": 758.0307300000001,
+            "gross_usd": -0.06814000000001386,
+            "filled_orders": 97
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1143,
+              "posted": 1155,
+              "ioc_orders": 18,
+              "feed_exits": 17,
+              "late_fill_lots": 824,
+              "rejected": 1,
+              "stale_waits": 3
+            },
+            "peak_lots": 150,
+            "both_us": 3292138000,
+            "bid_us": 16345000,
+            "ask_us": 11428000,
+            "idle_us": 280089000,
+            "maker_usd": 730.798,
+            "taker_usd": 387.072,
+            "gross_usd": 0.007999999999995566,
+            "filled_orders": 34
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 187,
+              "posted": 189,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 308,
+              "posted": 312,
+              "ioc_orders": 3,
+              "feed_exits": 3
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 150,
+              "posted": 151
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 226,
+              "posted": 227
+            },
+            "peak_lots": 0
+          }
+        ],
+        "extra_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 735,
+              "posted": 781,
+              "late_fill_lots": 1137,
+              "ioc_orders": 20,
+              "feed_exits": 18,
+              "rejected": 12,
+              "inventory_exits": 2,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1270373000,
+            "bid_us": 47315000,
+            "ask_us": 48560000,
+            "idle_us": 133752000,
+            "maker_usd": 1577.9678000000001,
+            "taker_usd": 663.08604,
+            "gross_usd": -0.6880799999999756,
+            "filled_orders": 76
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1356,
+              "posted": 1395,
+              "ioc_orders": 25,
+              "feed_exits": 22,
+              "rejected": 6,
+              "late_fill_lots": 1602,
+              "stale_waits": 2,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3301236000,
+            "bid_us": 38945000,
+            "ask_us": 57418000,
+            "idle_us": 202401000,
+            "maker_usd": 1969.31789,
+            "taker_usd": 694.44726,
+            "gross_usd": -0.08005000000002249,
+            "filled_orders": 94
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1139,
+              "posted": 1152,
+              "ioc_orders": 17,
+              "feed_exits": 16,
+              "late_fill_lots": 824,
+              "rejected": 1,
+              "stale_waits": 1
+            },
+            "peak_lots": 150,
+            "both_us": 3288914000,
+            "bid_us": 18986000,
+            "ask_us": 11842000,
+            "idle_us": 280258000,
+            "maker_usd": 730.7865,
+            "taker_usd": 387.08747000000005,
+            "gross_usd": 0.03202999999998912,
+            "filled_orders": 34
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 185,
+              "posted": 187,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 306,
+              "posted": 310,
+              "ioc_orders": 3,
+              "feed_exits": 3
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 150,
+              "posted": 151
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 164,
+              "posted": 165
+            },
+            "peak_lots": 0
+          }
+        ],
+        "refresh_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 263,
+              "posted": 287,
+              "late_fill_lots": 477,
+              "ioc_orders": 5,
+              "feed_exits": 5,
+              "rejected": 7
+            },
+            "peak_lots": 150
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 71,
+              "posted": 76,
+              "ioc_orders": 1,
+              "feed_exits": 1,
+              "late_fill_lots": 50,
+              "rejected": 1
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 12,
+              "posted": 14
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 6,
+              "posted": 8
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 6,
+              "posted": 8
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 28,
+              "posted": 28
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "missing_refresh",
+            "counts": {
+              "cancel_requests": 24,
+              "posted": 26
+            },
+            "peak_lots": 0
+          }
+        ],
+        "separate_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 609,
+              "posted": 663,
+              "late_fill_lots": 1085,
+              "ioc_orders": 16,
+              "feed_exits": 16,
+              "rejected": 28
+            },
+            "peak_lots": 150,
+            "both_us": 945128000,
+            "bid_us": 52132000,
+            "ask_us": 70216000,
+            "idle_us": 432524000,
+            "maker_usd": 1410.01934,
+            "taker_usd": 466.17227,
+            "gross_usd": -0.4286699999999828,
+            "filled_orders": 69
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 100,
+              "posted": 108,
+              "rejected": 4,
+              "late_fill_lots": 100,
+              "ioc_orders": 1,
+              "feed_exits": 1
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 432,
+              "posted": 438,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 150,
+              "rejected": 1
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 182,
+              "posted": 183,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 27,
+              "posted": 28
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 147,
+              "posted": 148
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 65,
+              "posted": 67
+            },
+            "peak_lots": 0
+          }
+        ],
+        "unskewed_500": [
+          {
+            "start": 1782912900000000,
+            "stop": 1782914400000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 733,
+              "posted": 775,
+              "late_fill_lots": 913,
+              "ioc_orders": 17,
+              "feed_exits": 14,
+              "rejected": 7,
+              "inventory_exits": 3,
+              "stale_waits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 1288006000,
+            "bid_us": 38249000,
+            "ask_us": 44895000,
+            "idle_us": 128850000,
+            "maker_usd": 1546.19246,
+            "taker_usd": 713.7275800000001,
+            "gross_usd": -0.5417199999999802,
+            "filled_orders": 75
+          },
+          {
+            "start": 1782914400000000,
+            "stop": 1782918000000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1342,
+              "posted": 1378,
+              "stale_waits": 3,
+              "ioc_orders": 31,
+              "feed_exits": 28,
+              "late_fill_lots": 1252,
+              "rejected": 4,
+              "inventory_exits": 1,
+              "boundary_exits": 1
+            },
+            "peak_lots": 200,
+            "both_us": 3308152000,
+            "bid_us": 40677000,
+            "ask_us": 39737000,
+            "idle_us": 211434000,
+            "maker_usd": 1692.12491,
+            "taker_usd": 1014.12726,
+            "gross_usd": 0.09797000000001388,
+            "filled_orders": 81
+          },
+          {
+            "start": 1782918000000000,
+            "stop": 1782921600000000,
+            "failure": null,
+            "counts": {
+              "cancel_requests": 1121,
+              "posted": 1135,
+              "ioc_orders": 15,
+              "feed_exits": 14,
+              "late_fill_lots": 424,
+              "stale_waits": 2
+            },
+            "peak_lots": 150,
+            "both_us": 3295326000,
+            "bid_us": 18649000,
+            "ask_us": 9914000,
+            "idle_us": 276111000,
+            "maker_usd": 644.5675,
+            "taker_usd": 386.9345,
+            "gross_usd": 0.04100000000000037,
+            "filled_orders": 30
+          },
+          {
+            "start": 1782921600000000,
+            "stop": 1782925200000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 187,
+              "posted": 189,
+              "ioc_orders": 2,
+              "feed_exits": 2,
+              "late_fill_lots": 50
+            },
+            "peak_lots": 50
+          },
+          {
+            "start": 1782925200000000,
+            "stop": 1782928800000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 305,
+              "posted": 309,
+              "ioc_orders": 3,
+              "feed_exits": 3
+            },
+            "peak_lots": 100
+          },
+          {
+            "start": 1782928800000000,
+            "stop": 1782932400000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 150,
+              "posted": 151
+            },
+            "peak_lots": 0
+          },
+          {
+            "start": 1782932400000000,
+            "stop": 1782935700000000,
+            "failure": "unknown_book",
+            "counts": {
+              "cancel_requests": 226,
+              "posted": 227
+            },
+            "peak_lots": 0
+          }
+        ]
+      },
+      "clock_checks": [],
+      "summary": {
+        "base_500": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "base_1000": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "base_2000": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "strict_500": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "cancel_500": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "extra_500": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "refresh_500": {
+          "scoreable": false,
+          "failures": [
+            "missing_refresh",
+            "missing_refresh",
+            "missing_refresh",
+            "missing_refresh",
+            "missing_refresh",
+            "missing_refresh",
+            "missing_refresh"
+          ],
+          "intervals": 7
+        },
+        "separate_500": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        },
+        "unskewed_500": {
+          "scoreable": false,
+          "failures": [
+            "unknown_book",
+            "unknown_book",
+            "unknown_book",
+            "unknown_book"
+          ],
+          "intervals": 7
+        }
+      },
+      "books_sha256": {
+        "hyperliquid_futures/2026-07-01/13/xyz:TSLA_orderbook.parquet": "c33819d863f7009bf362ec135e0959e8eb1f38a82e6bf8d9b125ba8bba3a59b6",
+        "hyperliquid_futures/2026-07-01/14/xyz:TSLA_orderbook.parquet": "5531a71b5d76b1275895316fe332efeb7bdf2fc64049e76e901489e82cc55cfe",
+        "hyperliquid_futures/2026-07-01/15/xyz:TSLA_orderbook.parquet": "e966239f2e4ba2887aa575d2b353050e34fa24e4da2ec005d535db8e9d139236",
+        "hyperliquid_futures/2026-07-01/16/xyz:TSLA_orderbook.parquet": "a26bf700ed1f0aff539c0527417f37f2271aa292d9c7eddd5db4789f9fd5d2dc",
+        "hyperliquid_futures/2026-07-01/17/xyz:TSLA_orderbook.parquet": "023feb2fb5404fbf0d0861b81ba113dfb7db045217edadcbc83661474b694804",
+        "hyperliquid_futures/2026-07-01/18/xyz:TSLA_orderbook.parquet": "ec25c84f9092a94c5a26c4e9221b591d51449f4bb6d3bf6bf41fc9caf6c78f13",
+        "hyperliquid_futures/2026-07-01/19/xyz:TSLA_orderbook.parquet": "e6660b61b121af6eeffba3b6f9ad8ad1414ce36c7559558b8aae29cb15ebea3e"
+      },
+      "ledger_sha256": "d723029dbb4f4d5e673fe3e20af81f5f398186e4ef0a174cac64e45beb9628ec"
+    }
+  },
+  "summary": {
+    "base_500": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "base_1000": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "base_2000": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "strict_500": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "cancel_500": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "extra_500": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "refresh_500": {
+      "scoreable": false,
+      "failures": [
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh",
+        "missing_refresh"
+      ],
+      "intervals": 21
+    },
+    "separate_500": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    },
+    "unskewed_500": {
+      "scoreable": false,
+      "failures": [
+        "unknown_book",
+        "unknown_book",
+        "unknown_book",
+        "unknown_book"
+      ],
+      "intervals": 21
+    }
+  }
+}
