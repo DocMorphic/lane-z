@@ -1,0 +1,26 @@
+# V14 test plan for gaps between TSLA markets
+
+December 26, 2026. Historical paper replay only. The [V13](tsla-v13.md) trend rule survived slower order travel and still lost money. Test whether a persistent, unusually large difference between two TSLA perpetuals predicts a move we can capture on Hyperliquid. [Albers and colleagues](https://arxiv.org/abs/2108.09750) studied price discovery and trading costs on fragmented Bitcoin markets. Their evidence motivates the question. The rule here is a separate hypothesis about TSLA.
+
+## One rule fixed before profit measurement
+
+* Work from 09:35 to 15:55 New York time. Check once per second using only locally available prices. Compare [Hyperliquid](https://www.cryptohftdata.com/exchanges/hyperliquid) xyz:TSLA with [Binance](https://www.binance.com/en/support/announcement/detail/40c76b4deaa247f09774e5d1ee747cb8) TSLAUSDT. Test [Bybit](https://announcements.bybit.com/en/article/new-listing-tslausdt-perpetual-contract-with-up-to-10x-leverage-bltff9b7a4be833242b/) TSLAUSDT separately. Only Hyperliquid gets a paper order. The other market is a price signal. There is no hedge or locked-in profit.
+* Require valid quotes, positive sizes, spreads at most 5 basis points on each market, and ages no greater than 1.5 seconds on Hyperliquid and one second on the reference. One basis point is 0.01%.
+* Estimate the normal ratio of the reference midpoint to the Hyperliquid midpoint. Take the median of 300 one-second observations ending five seconds ago, requiring at least 240 valid pairs. This allows for persistent contract and settlement currency differences. It cannot remove a sudden currency move.
+* Divide the other market's bid and ask by that ratio. Buy if its adjusted bid exceeds the Hyperliquid ask by at least 8 bp of that ask. Sell short if its adjusted ask is at least 8 bp below the Hyperliquid bid, measured against that bid. Require the same condition on two successive seconds with newer venue timestamps on **both** markets. Before settling on 8 bp we inspected quote frequencies on December 7, without using trade outcomes. This threshold leaves about 5 bp above assumed fees and slippage for movement before a fill and the exit spread.
+* Issue one signal. Require a later valid gap below 2.8 bp in both directions and at least 30 seconds between signals. A missed or suppressed signal consumes the opportunity too. Submit a 100 USDC immediate-or-cancel order with up to 5 bp of price movement. Try to close after **30 seconds from the fill**. A narrowing gap can reflect the other venue reversing, so measure each market's contribution separately after the simulation.
+
+## Pricing, timing and checks
+
+Use [V13 execution](tsla-v13-protocol.md#simulating-a-slow-order) unchanged, including the 39-second reserve, first eligible observed block, depth, intervening trades, partial fills, retries and failure handling. Keep one position or pending attempt. Apply the 500, 1,000 or 2,000 ms transport assumption to both legs. Retain the 10 bp exit cushion, 0.9 bp assumed [taker fee](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees) and 0.5 bp slippage per leg. Use 200 USDC paper capital without leverage or compounding.
+
+Use the November 25 median receipt floors of 419 ms for Hyperliquid and 156 ms for Binance, preserving any later receipts. Repeat with the eight V13 shifts. Bybit has publication times but no local receipt clock. Add the Binance delay as a proxy **after** publication, never before engine time. Also stress an extra 500 ms of reference delay on both venues separately.
+
+The main entry must beat the 4% effective annual cash comparison in **each** full week at **every** order speed, including after dropping the best day, doubling slippage, waiting for a book refresh, skipping one block and delaying the reference. Require ten completed trades per week at each speed, complete timing runs and their median above cash. Withhold P&L on unresolved paths. Compare a 2 bp entry cushion, 180- and 600-second exits, the opposite direction and tenfold fees as diagnostics. No substitution of variants based on outcomes.
+
+## Evidence
+
+* Binance comparisons use the [three previously studied weeks](tsla-v11.md) starting November 30, December 7 and December 14. The December 7 quote inspection makes this a development sample.
+* Reserve the April 27–May 1 and June 1–5 weeks for the Bybit comparison. Eight dates are additional sessions. May 1 and June 1 have appeared in earlier work. These weeks predate the Binance comparisons and test transfer to a different price source. They are historical, with periodic execution snapshots.
+* Separately compare the two price sources on the same three dates with finer Hyperliquid updates, September 1, October 1 and December 1. Do not double-count December 1. For May 1, June 1 and December 1 also add best-price updates to the weekly execution book while keeping the original decisions and block clock. Report any changed fills.
+* The cash hurdle uses seven days per week or three days for the three-date control. A positive aggregate cannot override a failed week. Even a full pass requires further independent confirmation with finer data. No watchers, forward jobs or live orders.
