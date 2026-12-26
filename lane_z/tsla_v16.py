@@ -75,10 +75,11 @@ def totals(intervals):
     return result
 
 
-def evaluate(states, prints, blocks, local, start, stop):
+def evaluate_cases(states, prints, blocks, local, start, stop, cases, keep):
+    """Use one timing implementation for the original replay and paired warning tests."""
     cuts = [start, *range((start // US_PER_HOUR + 1) * US_PER_HOUR, stop, US_PER_HOUR), stop]
-    books, intervals, failures, ledger = {}, {}, {}, []
-    for case, (delay, timing, policy) in CASES.items():
+    books, intervals, failures, ledger = {}, {}, {}, {name: [] for name in keep}
+    for case, (delay, timing, policy) in cases.items():
         key = (delay, tuple(timing.items()))
         if key not in books:
             books[key] = TimedBook(states, prints, blocks, outbound_ms=delay, **timing)
@@ -93,9 +94,14 @@ def evaluate(states, prints, blocks, local, start, stop):
             if book.missing_refresh and path["failure"]:
                 path["failure"] = "missing_refresh"
             intervals[case].append(summarize(path))
-            if case == "base_500":
-                ledger.append(path)
+            if case in ledger:
+                ledger[case].append(path)
     return intervals, ledger, failures
+
+
+def evaluate(states, prints, blocks, local, start, stop):
+    paths, ledger, failures = evaluate_cases(states, prints, blocks, local, start, stop, CASES, ("base_500",))
+    return paths, ledger["base_500"], failures
 
 
 def session(day, root, capture, download, *, extra=None):

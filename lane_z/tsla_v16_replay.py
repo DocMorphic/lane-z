@@ -34,6 +34,17 @@ def targets(bid, ask, inventory, skew=True):
     return {1: min(low, bid), -1: max(high, ask)}
 
 
+def widen_target(desired, mid, side):
+    """Move one rounded quote an extra half-width away, keeping both sides."""
+    if side not in SIDES:
+        raise ValueError("invalid warning side")
+    price = desired[side] - side * mid * HALF_WIDTH / BPS
+    widened = (floor(price * 100 + 1e-8) if side > 0 else ceil(price * 100 - 1e-8)) / 100
+    if widened * SIZE * EXEC.lot_size < EXEC.min_order_usd:
+        raise ValueError("quote below minimum order value")
+    desired[side] = widened
+
+
 def coverage(orders, start, stop):
     """Integrate actual resting time. Same-side intervals cannot overlap."""
     times = {1: [], -1: []}
@@ -130,7 +141,7 @@ class _Portfolio:
         return when + ACK
 
 
-def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False):
+def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False, widen=None):
     """Replay one independent interval between funding boundaries, initially and finally flat."""
     if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
         raise ValueError("split at hourly funding boundaries")
@@ -168,6 +179,12 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             changes = {side: None for side in live}
         else:
             desired = targets(bid, ask, account.inventory, skew)
+            if widen is not None:
+                counts["eligible_checks"] += 1
+                side = widen.get(t, 0)
+                if side != 0:
+                    widen_target(desired, (bid + ask) / 2, side)
+                    counts["widen_bid" if side > 0 else "widen_ask"] += 1
             changes = {side: price for side, price in desired.items() if side not in live or
                        abs(live[side].price - price) * BPS > TOLERANCE * (bid + ask) / 2 + 1e-8}
         if changes:
