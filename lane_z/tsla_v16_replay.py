@@ -1,6 +1,7 @@
 """Full-session paired maker quotes with delayed reports, inventory limits and real print queues."""
 
 from collections import Counter
+from copy import copy
 from itertools import groupby
 from math import ceil, floor
 
@@ -141,13 +142,22 @@ class _Portfolio:
         return when + ACK
 
 
+def reported(live):
+    """Only acknowledged orders. Execution-only queue estimates stay inside the matcher."""
+    return {side: (q.price, q.remaining, q.placed) for side, q in live.items()}
+
+
 def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False,
-        widen=None, keep_exit=False, audit_warnings=False):
+        widen=None, keep_exit=False, audit_warnings=False, choose=None, samples=None, branch=None):
     """Replay one independent interval between funding boundaries, initially and finally flat."""
     if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
         raise ValueError("split at hourly funding boundaries")
     account = _Portfolio(book, start, through_only)
     counts, live = account.counts, account.live
+    if branch is not None:
+        inventory, initial, pull = branch
+        account.inventory, account.peak = inventory, abs(inventory)
+        live.update({side: copy(q) for side, q in initial.items()})
     ready = start
     grid = np.arange(start, stop, SECOND, dtype=np.int64)
     rows, valid = local.book.asof(grid, MAX_AGE)
@@ -158,7 +168,8 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
         if not failure:
             if live or account.inventory:
                 raise ValueError("open position at session boundary")
-            data.update(coverage(account.orders, start, stop))
+            if branch is None:
+                data.update(coverage(account.orders, start, stop))
         return data
 
     for idx, t in enumerate(range(start, stop, SECOND)):
@@ -180,6 +191,14 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             changes = {side: None for side in live}
         else:
             desired = targets(bid, ask, account.inventory, skew)
+            if samples is not None:
+                samples.append((t, bid, ask, account.inventory, {s: copy(q) for s, q in live.items()}))
+            if choose is not None:
+                counts["eligible_checks"] += 1
+                sides = choose(t, bid, ask, account.inventory, reported(live))
+                for side in sides:
+                    widen_target(desired, (bid + ask) / 2, side)
+                    counts["widen_bid" if side > 0 else "widen_ask"] += 1
             if widen is not None:
                 counts["eligible_checks"] += 1
                 side = widen.get(t, 0)
@@ -193,6 +212,11 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                     counts["widen_bid" if side > 0 else "widen_ask"] += 1
             changes = {side: price for side, price in desired.items() if side not in live or
                        abs(live[side].price - price) * BPS > TOLERANCE * (bid + ask) / 2 + 1e-8}
+            if branch is not None and t == start and pull:
+                # A pull cancels an existing order or skips an initial post, just at this check.
+                changes.pop(pull, None)
+                if pull in live:
+                    changes[pull] = None
         if changes:
             try:
                 ready = account.send(t, changes, separate, include_cancel)
