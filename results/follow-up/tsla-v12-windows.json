@@ -1,0 +1,3616 @@
+{
+  "mode": "paper_only_archive_replay",
+  "symbol": "xyz:TSLA",
+  "group": "windows",
+  "recording": {
+    "quote_sha256": {
+      "2026-11-25-XYZ-TSLA.csv.gz": "93668a924ec4339cdfbf25cc0fcc2faf25e0c68f0861a953b2140e13e68bbc3d",
+      "2026-11-25-XYZ-XYZ100.csv.gz": "af300c57839400ad3624ce9f1b7d70dd89b85e2ab7cfb6d9875aadd48f645b7f",
+      "2026-11-25-XYZ-AAPL.csv.gz": "8ddb4f50cb39e35b5df2f462ad3576a347597266749747ae6ced8aeca63d04d0",
+      "2026-11-25-XYZ-MSFT.csv.gz": "0fca77df76ead9c3a9567e6be91808ee81f14fc4a3a946a7efce1789dce0fba9",
+      "2026-11-25-TSLAUSDT.csv.gz": "7e36eac0c34b1f1e2aa733edc00f692dbeda3d5ac32e7cc4fb7eac7780835d85"
+    },
+    "quotes": {
+      "TSLA": {
+        "rows": 4194,
+        "max_receipt_gap_ms": 1242.0,
+        "max_venue_gap_ms": 1214.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 419.0
+      },
+      "XYZ100": {
+        "rows": 5616,
+        "max_receipt_gap_ms": 1104.0,
+        "max_venue_gap_ms": 602.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 415.0
+      },
+      "AAPL": {
+        "rows": 2261,
+        "max_receipt_gap_ms": 6724.0,
+        "max_venue_gap_ms": 6703.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 425.0
+      },
+      "MSFT": {
+        "rows": 3196,
+        "max_receipt_gap_ms": 2914.0,
+        "max_venue_gap_ms": 3198.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 422.0
+      },
+      "TSLAUSDT": {
+        "rows": 74933,
+        "max_receipt_gap_ms": 4783.0,
+        "max_venue_gap_ms": 41772.0,
+        "stale_at_receipt": 14198,
+        "median_age_ms": 156.0
+      }
+    },
+    "cycle_us": 553000000
+  },
+  "v1_model_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "phases": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "paper_balance_usd": 200,
+  "entry_notional_usd": 100.0,
+  "fee_bps": 0.9,
+  "slippage_bps": 0.5,
+  "windows": {
+    "pre": {
+      "days": 3,
+      "cash_usd": 0.06448279802775403,
+      "summary": {
+        "original_250": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "extra_250": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "original_500": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "extra_500": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        }
+      },
+      "timing": {
+        "original_250": {
+          "paths": 8,
+          "scoreable": 8,
+          "positive": 0,
+          "beat_cash": 0,
+          "min_net_usd": 0,
+          "median_net_usd": 0.0,
+          "max_net_usd": 0
+        },
+        "original_500": {
+          "paths": 8,
+          "scoreable": 8,
+          "positive": 0,
+          "beat_cash": 0,
+          "min_net_usd": 0,
+          "median_net_usd": 0.0,
+          "max_net_usd": 0
+        }
+      },
+      "by_day": {
+        "2026-09-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-09-01-XYZ-TSLA.csv.gz": "15509ded6844e9bf652160e83ba517e69fede2b929da2347a7a381f02132c7e2",
+              "tardis/2026-09-01-XYZ-XYZ100.csv.gz": "993933be54fc5d9859f66a7a14277b2d7ba5e7358c05180596e3e1e436dbb3e4",
+              "tardis/2026-09-01-XYZ-AAPL.csv.gz": "f13a549db6eedbe849ea7d8855549d7b66ca4f55f77afe017ef0dbfa8e7f9785",
+              "tardis/2026-09-01-XYZ-MSFT.csv.gz": "5485ee9f83054ec0c17b57e726d88a20563f51c38b4e07b239a10662a0822f75",
+              "tardis/2026-09-01-TSLAUSDT.csv.gz": "64db714cbb3df2a5f521c6b02196996ae53ca765f37454b021919f2f63b2fc0b",
+              "tsla-depth/2026-09-01-XYZ-TSLA-incremental_book_L2.csv.gz": "03a45d029fc9682400d711579c9ec0ae465f722a65308289896e75ec2e24ff8d",
+              "tsla-depth/2026-09-01-XYZ-TSLA-book_snapshot_5.csv.gz": "13a52d0516fc5d1aa88d4ec3a53c99424574b22ac4d49d9acf04e1d09204d91d",
+              "tsla-depth/2026-09-01-XYZ-TSLA-trades.csv.gz": "881d713f9ee7ec69fc1070a612c954479e5e18f66157141182b1de47e86b3c35"
+            },
+            "v6_sha256": "5cb159792b9976397d1a652199234eecb100237944a4fc467af1a77aa41d393c",
+            "window": "pre",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 28662,
+                "max_receipt_gap_ms": 31527.947
+              },
+              "XYZ100": {
+                "decision_window_receipts": 58276,
+                "max_receipt_gap_ms": 10056.693
+              },
+              "AAPL": {
+                "decision_window_receipts": 12051,
+                "max_receipt_gap_ms": 61107.954
+              },
+              "MSFT": {
+                "decision_window_receipts": 14905,
+                "max_receipt_gap_ms": 42439.563
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 188948,
+                "max_receipt_gap_ms": 13196.536
+              }
+            },
+            "aws": {
+              "day": "2026-09-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-09-01/node_fills_by_block-08.parquet",
+                  "etag": "\"8a04b1d072f1c717e07c680126058052\"",
+                  "object_bytes": 54080875,
+                  "column_bytes": 1389529,
+                  "column_sha256": "6ab4b924df3b0e55185e9cb796c54a0e24eb35912acd57eab0f5dc1164bf25de",
+                  "footer_sha256": "abcec62f6187d4fc0263a1909c990e641cf18c482259c90038ed0ecc59dc516c",
+                  "count": 39871,
+                  "first_us": 1788249599819000,
+                  "last_us": 1788253199802000,
+                  "max_gap_ms": 469,
+                  "gaps_above_500ms": 0,
+                  "file": "2026-09-01-08.i64",
+                  "sha256": "043f8000dd7a4b379c67ae4c3c96788570e724c9f9a8c956c849903a6ed024ac"
+                },
+                {
+                  "key": "date=2026-09-01/node_fills_by_block-09.parquet",
+                  "etag": "\"2bef3cd46476034014c2e985c5913ab8\"",
+                  "object_bytes": 32538502,
+                  "column_bytes": 918611,
+                  "column_sha256": "820c0b700f8f59d30ce622c0beed5b3cc7e337ef5af36cb24b3bb9ef66594beb",
+                  "footer_sha256": "8e139ffedf5bcfb12bf0eda8cb22af2510229d6301a9e33582faa7ea442d2689",
+                  "count": 35863,
+                  "first_us": 1788253199869000,
+                  "last_us": 1788256799781000,
+                  "max_gap_ms": 604,
+                  "gaps_above_500ms": 2,
+                  "file": "2026-09-01-09.i64",
+                  "sha256": "6f586c38ac40f0ece07549e259a8b8afbad2ae8487ecaedb94a3cd24dd65d057"
+                },
+                {
+                  "key": "date=2026-09-01/node_fills_by_block-10.parquet",
+                  "etag": "\"84aef8344a462eb64d4b13d20c628414\"",
+                  "object_bytes": 29035141,
+                  "column_bytes": 826096,
+                  "column_sha256": "8073010684910252ce83b8144cc2c58b1e0676dc9a60ad5baa113474dab8be50",
+                  "footer_sha256": "170053795655f3eb164e6fe722de876c8c0def7486bd3b8ddc2949d55c235a2e",
+                  "count": 35242,
+                  "first_us": 1788256799981000,
+                  "last_us": 1788260399718000,
+                  "max_gap_ms": 629,
+                  "gaps_above_500ms": 6,
+                  "file": "2026-09-01-10.i64",
+                  "sha256": "86ef01988f2253f618505d020a928dab16952ddca84e3defa72300c4b32cdd72"
+                },
+                {
+                  "key": "date=2026-09-01/node_fills_by_block-11.parquet",
+                  "etag": "\"8a03a37303b78e9aad54a79979f1ecb6\"",
+                  "object_bytes": 29408281,
+                  "column_bytes": 842946,
+                  "column_sha256": "2ef09a3c7e58df2022c10669ee55e564d7d1356409aeff10b81fd1ae5de3e950",
+                  "footer_sha256": "49b4c24dd4798601034f6d49e55e0da1799910a0a387d8a4cf92830145e369b9",
+                  "count": 35497,
+                  "first_us": 1788260399853000,
+                  "last_us": 1788263999743000,
+                  "max_gap_ms": 611,
+                  "gaps_above_500ms": 5,
+                  "file": "2026-09-01-11.i64",
+                  "sha256": "be891a1a16c03a6317e610ae821156a02db89bf7df2724c54e82c4423c9097be"
+                }
+              ],
+              "manifest": "2026-09-01.json",
+              "manifest_sha256": "8f30433064aebe83ade6d292c9b05247b943454f6febd23da56576e2c7704de7",
+              "sha256": "d72a4658fc70d54412de6450636844b774ab3e038c70c44a7370d95c3fd70425",
+              "count": 146473,
+              "max_gap_ms": 629,
+              "gaps_above_500ms": 13
+            },
+            "utc_us": {
+              "warm": 1788249600000000,
+              "start": 1788249660000000,
+              "stop": 1788263940000000,
+              "flat_by": 1788263940000000
+            },
+            "old_gaps_over_500ms": 3504,
+            "combined_gaps_over_500ms": 3,
+            "max_block_gap_ms": 629.0,
+            "book_updates": 51405,
+            "depth_snapshots": 26465,
+            "trade_prints": 4023,
+            "decision_window_prints": 3992
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 285600,
+              "usable": 6324,
+              "signals": 0
+            },
+            "0": {
+              "polls": 285600,
+              "usable": 3063,
+              "signals": 0
+            },
+            "4": {
+              "polls": 285600,
+              "usable": 2205,
+              "signals": 0
+            },
+            "8": {
+              "polls": 285600,
+              "usable": 1981,
+              "signals": 0
+            },
+            "12": {
+              "polls": 285600,
+              "usable": 2661,
+              "signals": 0
+            },
+            "16": {
+              "polls": 285600,
+              "usable": 2999,
+              "signals": 0
+            },
+            "20": {
+              "polls": 285600,
+              "usable": 2145,
+              "signals": 0
+            },
+            "24": {
+              "polls": 285600,
+              "usable": 1464,
+              "signals": 0
+            },
+            "28": {
+              "polls": 285600,
+              "usable": 2538,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        },
+        "2026-10-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-10-01-XYZ-TSLA.csv.gz": "4eb95b1d08a19e728d59028748f00d65c16e364f77ad8de104efbe6b14acf219",
+              "tardis/2026-10-01-XYZ-XYZ100.csv.gz": "6251cd84db731a5d7ac1d1aa7860f16f2d65d2c8aefda837658f1d250c226ce2",
+              "tardis/2026-10-01-XYZ-AAPL.csv.gz": "4053a748af03949d63f4a91676ee3d3dfcc0d5803423d06e92c59b9b0d58823f",
+              "tardis/2026-10-01-XYZ-MSFT.csv.gz": "a64982c471cc27d6dc8f3ea947ee5fc0cd5f17142e9ae9252e9c2e155398fd1f",
+              "tardis/2026-10-01-TSLAUSDT.csv.gz": "9fa053f6a41e139e056a500dc6c9caad5adfe7148f89248c323582a9c4fb627b",
+              "tsla-depth/2026-10-01-XYZ-TSLA-incremental_book_L2.csv.gz": "feaed4e71abc1059541a018beef4cb660c0ecacb2077e50ef91687f1750d7912",
+              "tsla-depth/2026-10-01-XYZ-TSLA-book_snapshot_5.csv.gz": "647448d3dfe2c6b3a0db87a3b2bd8e9e5c6aaf4bdc6c91c9b7cf12536334d165",
+              "tsla-depth/2026-10-01-XYZ-TSLA-trades.csv.gz": "5b0ce2efef406c8553a38e644f64693e041e437126145ced5821adb2ba03e149"
+            },
+            "v6_sha256": "5cb159792b9976397d1a652199234eecb100237944a4fc467af1a77aa41d393c",
+            "window": "pre",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 24255,
+                "max_receipt_gap_ms": 26097.243
+              },
+              "XYZ100": {
+                "decision_window_receipts": 80842,
+                "max_receipt_gap_ms": 5476.272
+              },
+              "AAPL": {
+                "decision_window_receipts": 11327,
+                "max_receipt_gap_ms": 133350.72
+              },
+              "MSFT": {
+                "decision_window_receipts": 21463,
+                "max_receipt_gap_ms": 42891.719
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 297654,
+                "max_receipt_gap_ms": 3397.594
+              }
+            },
+            "aws": {
+              "day": "2026-10-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-10-01/node_fills_by_block-08.parquet",
+                  "etag": "\"c82a57b146c4551403c5cf5d3f06b466\"",
+                  "object_bytes": 39849625,
+                  "column_bytes": 1054479,
+                  "column_sha256": "23802a8801abc018ca008ffd4218a4d939ac1afce29c11b0de10f370ed93e254",
+                  "footer_sha256": "5eb7c34a44b9a4e77e90d8768c31ab5cdf2e8ba30869923b1d0b2a23f8dba5e3",
+                  "count": 36980,
+                  "first_us": 1790841599900000,
+                  "last_us": 1790845199708000,
+                  "max_gap_ms": 549,
+                  "gaps_above_500ms": 6,
+                  "file": "2026-10-01-08.i64",
+                  "sha256": "cfcf2cd580d10b3efc0f09210bf18a262b856d4ab89f164479566470138e8e82"
+                },
+                {
+                  "key": "date=2026-10-01/node_fills_by_block-09.parquet",
+                  "etag": "\"3bbfe20b61a45411dd9cb58ceebd1b27\"",
+                  "object_bytes": 28447269,
+                  "column_bytes": 769431,
+                  "column_sha256": "1392cd6f463fa222c918bd42c7037037599e5760e8285811352ee3793c9c1b4a",
+                  "footer_sha256": "c9aa37bf020ba670ee4691b2b770503fed11105f12a2ff6cc5e9b9e1705156bb",
+                  "count": 33955,
+                  "first_us": 1790845199909000,
+                  "last_us": 1790848799758000,
+                  "max_gap_ms": 671,
+                  "gaps_above_500ms": 18,
+                  "file": "2026-10-01-09.i64",
+                  "sha256": "dbc3513564757b1c475203d76f2e44138b1f9511810cd377cd4c6d253ceeb90c"
+                },
+                {
+                  "key": "date=2026-10-01/node_fills_by_block-10.parquet",
+                  "etag": "\"2be7157d92edb5e2ab85e964734a0c2e\"",
+                  "object_bytes": 36440288,
+                  "column_bytes": 945008,
+                  "column_sha256": "3f13d2ed168784e8a2818dd3a071031f703b67059fba6124621faa82eb5c20af",
+                  "footer_sha256": "1dcf8f289b17c5cbb7dc055e221b26483616bf7a4a19765ebc0871293f9589e4",
+                  "count": 35487,
+                  "first_us": 1790848799877000,
+                  "last_us": 1790852399742000,
+                  "max_gap_ms": 743,
+                  "gaps_above_500ms": 20,
+                  "file": "2026-10-01-10.i64",
+                  "sha256": "1e0a3f80b8b9a5ad8fd9f77a401e48e7f8d319819e8b729ea0f3e0d6f78861d8"
+                },
+                {
+                  "key": "date=2026-10-01/node_fills_by_block-11.parquet",
+                  "etag": "\"f39e2c97c7104a57bf53ad4efc0e93e7\"",
+                  "object_bytes": 29387636,
+                  "column_bytes": 814451,
+                  "column_sha256": "d7cc8851ac06bdc3f94225962da194773ec47288238e6dbf6e1e293c44a6757a",
+                  "footer_sha256": "8a264bdbcc07488927c5d537819c5075897960d39fc23ca1b060e3ddf5f189e9",
+                  "count": 34628,
+                  "first_us": 1790852400010000,
+                  "last_us": 1790855999750000,
+                  "max_gap_ms": 749,
+                  "gaps_above_500ms": 16,
+                  "file": "2026-10-01-11.i64",
+                  "sha256": "2ea99dd735cb553a06450cb6c60ac9516b98c01931fce4824e19b870d41af826"
+                }
+              ],
+              "manifest": "2026-10-01.json",
+              "manifest_sha256": "6aaec2bd71301ecf093bc609b21e2120d3340b2853b7a01d4ede03fba3d771aa",
+              "sha256": "a2cb70b4fb43b3bdf2c16d1f7676a536de705754f702f477df4d962778683c4d",
+              "count": 141050,
+              "max_gap_ms": 749,
+              "gaps_above_500ms": 60
+            },
+            "utc_us": {
+              "warm": 1790841600000000,
+              "start": 1790841660000000,
+              "stop": 1790855940000000,
+              "flat_by": 1790855940000000
+            },
+            "old_gaps_over_500ms": 2256,
+            "combined_gaps_over_500ms": 13,
+            "max_block_gap_ms": 743.0,
+            "book_updates": 47870,
+            "depth_snapshots": 26464,
+            "trade_prints": 2836,
+            "decision_window_prints": 2795
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 285600,
+              "usable": 5218,
+              "signals": 0
+            },
+            "0": {
+              "polls": 285600,
+              "usable": 2027,
+              "signals": 0
+            },
+            "4": {
+              "polls": 285600,
+              "usable": 1429,
+              "signals": 0
+            },
+            "8": {
+              "polls": 285600,
+              "usable": 1905,
+              "signals": 0
+            },
+            "12": {
+              "polls": 285600,
+              "usable": 2132,
+              "signals": 0
+            },
+            "16": {
+              "polls": 285600,
+              "usable": 2206,
+              "signals": 0
+            },
+            "20": {
+              "polls": 285600,
+              "usable": 1900,
+              "signals": 0
+            },
+            "24": {
+              "polls": 285600,
+              "usable": 1977,
+              "signals": 0
+            },
+            "28": {
+              "polls": 285600,
+              "usable": 2253,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        },
+        "2026-12-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+              "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+              "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+              "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+              "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+              "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+              "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+              "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+            },
+            "v6_sha256": "5cb159792b9976397d1a652199234eecb100237944a4fc467af1a77aa41d393c",
+            "window": "pre",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 31752,
+                "max_receipt_gap_ms": 23245.299
+              },
+              "XYZ100": {
+                "decision_window_receipts": 77638,
+                "max_receipt_gap_ms": 10284.721
+              },
+              "AAPL": {
+                "decision_window_receipts": 9552,
+                "max_receipt_gap_ms": 49244.362
+              },
+              "MSFT": {
+                "decision_window_receipts": 17262,
+                "max_receipt_gap_ms": 33801.433
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 397813,
+                "max_receipt_gap_ms": 12702.972
+              }
+            },
+            "aws": {
+              "day": "2026-12-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-12-01/node_fills_by_block-09.parquet",
+                  "etag": "\"cec40ab91e8a76ee39a9060a9f126871\"",
+                  "object_bytes": 39792621,
+                  "column_bytes": 1040995,
+                  "column_sha256": "4259de87ca0bce91d29f5aecb7de2a1cf1a21d48aa55c2420524afb71131489f",
+                  "footer_sha256": "224f71b83fcc853c65caae25e53073e78b61478426bdba8e952db0fd0a9f1736",
+                  "count": 37295,
+                  "first_us": 1796115599807000,
+                  "last_us": 1796119199731000,
+                  "max_gap_ms": 609,
+                  "gaps_above_500ms": 4,
+                  "file": "2026-12-01-09.i64",
+                  "sha256": "d0700622d67d54806b5cf2961af85a39993f353ceac26fee8649113afe355423"
+                },
+                {
+                  "key": "date=2026-12-01/node_fills_by_block-10.parquet",
+                  "etag": "\"d6ddcfaf3714ae7debe7020392f2c9d8\"",
+                  "object_bytes": 36943541,
+                  "column_bytes": 987526,
+                  "column_sha256": "8c309b264d8d39f5633feabb12bf89ca87e9078b3819b5b9dddc3d462932c2e9",
+                  "footer_sha256": "ff39c55dad512bb50d150c4a475657938e053d9ac2dbe4a4fd598a06d79d0130",
+                  "count": 37172,
+                  "first_us": 1796119199791000,
+                  "last_us": 1796122799759000,
+                  "max_gap_ms": 619,
+                  "gaps_above_500ms": 3,
+                  "file": "2026-12-01-10.i64",
+                  "sha256": "34fcacfbab3d42cfd7e4fe3932d76bb63b8b3c3b3fc1173a7e135a5018cd2b40"
+                },
+                {
+                  "key": "date=2026-12-01/node_fills_by_block-11.parquet",
+                  "etag": "\"b36726b3e6593314050f7d965647aaf7\"",
+                  "object_bytes": 39515295,
+                  "column_bytes": 1056791,
+                  "column_sha256": "c7aa8b29f1cf7493dfb235947ce4a1fe683f2a8db50b0f8ffe6492e7737799a2",
+                  "footer_sha256": "6fb4b3b6e73aa00bccaf7c73dab567621efa3af7558fadfe7644ad0e754638ae",
+                  "count": 37932,
+                  "first_us": 1796122799825000,
+                  "last_us": 1796126399708000,
+                  "max_gap_ms": 536,
+                  "gaps_above_500ms": 2,
+                  "file": "2026-12-01-11.i64",
+                  "sha256": "238340ec9e01dbf3125151f786bb5a6ce63211c86a6cba4b78a70b8283417458"
+                },
+                {
+                  "key": "date=2026-12-01/node_fills_by_block-12.parquet",
+                  "etag": "\"41a8f6c2a2ff161e8e3c9da62a48e758\"",
+                  "object_bytes": 35144307,
+                  "column_bytes": 925045,
+                  "column_sha256": "a527d89913add7ae22322bffa7dca722cb1a0baf527c3adc9aa1d7d18901ce97",
+                  "footer_sha256": "fc309781348c31f5e58ff94e413ee0e9b4eb15b43bde9f92bbf026e26ea31293",
+                  "count": 36808,
+                  "first_us": 1796126399836000,
+                  "last_us": 1796129999676000,
+                  "max_gap_ms": 672,
+                  "gaps_above_500ms": 5,
+                  "file": "2026-12-01-12.i64",
+                  "sha256": "6806c4ac6d6abd8197659ec6d13c63810446af7bbbb4a6aac37b064d0f4e52cc"
+                }
+              ],
+              "manifest": "2026-12-01.json",
+              "manifest_sha256": "b26440acd9bef82318aca9675d159a380225af30f9639ed914aba23ffae9913b",
+              "sha256": "454a41254f4b3c3f4c4801f19e989a32b4b236a20d1c48e8c0c312406b9875e8",
+              "count": 149207,
+              "max_gap_ms": 672,
+              "gaps_above_500ms": 14
+            },
+            "utc_us": {
+              "warm": 1796115600000000,
+              "start": 1796115660000000,
+              "stop": 1796129940000000,
+              "flat_by": 1796129940000000
+            },
+            "old_gaps_over_500ms": 2485,
+            "combined_gaps_over_500ms": 3,
+            "max_block_gap_ms": 609.0,
+            "book_updates": 54156,
+            "depth_snapshots": 26483,
+            "trade_prints": 2294,
+            "decision_window_prints": 2256
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 285600,
+              "usable": 7768,
+              "signals": 0
+            },
+            "0": {
+              "polls": 285600,
+              "usable": 3470,
+              "signals": 0
+            },
+            "4": {
+              "polls": 285600,
+              "usable": 3475,
+              "signals": 0
+            },
+            "8": {
+              "polls": 285600,
+              "usable": 2664,
+              "signals": 0
+            },
+            "12": {
+              "polls": 285600,
+              "usable": 2910,
+              "signals": 0
+            },
+            "16": {
+              "polls": 285600,
+              "usable": 3047,
+              "signals": 0
+            },
+            "20": {
+              "polls": 285600,
+              "usable": 2932,
+              "signals": 0
+            },
+            "24": {
+              "polls": 285600,
+              "usable": 2959,
+              "signals": 0
+            },
+            "28": {
+              "polls": 285600,
+              "usable": 2949,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        }
+      }
+    },
+    "post": {
+      "days": 3,
+      "cash_usd": 0.06448279802775403,
+      "summary": {
+        "original_250": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "extra_250": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "original_500": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "extra_500": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 3,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        }
+      },
+      "timing": {
+        "original_250": {
+          "paths": 8,
+          "scoreable": 8,
+          "positive": 0,
+          "beat_cash": 0,
+          "min_net_usd": 0,
+          "median_net_usd": 0.0,
+          "max_net_usd": 0
+        },
+        "original_500": {
+          "paths": 8,
+          "scoreable": 8,
+          "positive": 0,
+          "beat_cash": 0,
+          "min_net_usd": 0,
+          "median_net_usd": 0.0,
+          "max_net_usd": 0
+        }
+      },
+      "by_day": {
+        "2026-09-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-09-01-XYZ-TSLA.csv.gz": "15509ded6844e9bf652160e83ba517e69fede2b929da2347a7a381f02132c7e2",
+              "tardis/2026-09-01-XYZ-XYZ100.csv.gz": "993933be54fc5d9859f66a7a14277b2d7ba5e7358c05180596e3e1e436dbb3e4",
+              "tardis/2026-09-01-XYZ-AAPL.csv.gz": "f13a549db6eedbe849ea7d8855549d7b66ca4f55f77afe017ef0dbfa8e7f9785",
+              "tardis/2026-09-01-XYZ-MSFT.csv.gz": "5485ee9f83054ec0c17b57e726d88a20563f51c38b4e07b239a10662a0822f75",
+              "tardis/2026-09-01-TSLAUSDT.csv.gz": "64db714cbb3df2a5f521c6b02196996ae53ca765f37454b021919f2f63b2fc0b",
+              "tsla-depth/2026-09-01-XYZ-TSLA-incremental_book_L2.csv.gz": "03a45d029fc9682400d711579c9ec0ae465f722a65308289896e75ec2e24ff8d",
+              "tsla-depth/2026-09-01-XYZ-TSLA-book_snapshot_5.csv.gz": "13a52d0516fc5d1aa88d4ec3a53c99424574b22ac4d49d9acf04e1d09204d91d",
+              "tsla-depth/2026-09-01-XYZ-TSLA-trades.csv.gz": "881d713f9ee7ec69fc1070a612c954479e5e18f66157141182b1de47e86b3c35"
+            },
+            "v6_sha256": "5cb159792b9976397d1a652199234eecb100237944a4fc467af1a77aa41d393c",
+            "window": "post",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 2621,
+                "max_receipt_gap_ms": 59502.806
+              },
+              "XYZ100": {
+                "decision_window_receipts": 6960,
+                "max_receipt_gap_ms": 12599.531
+              },
+              "AAPL": {
+                "decision_window_receipts": 1299,
+                "max_receipt_gap_ms": 77953.022
+              },
+              "MSFT": {
+                "decision_window_receipts": 1864,
+                "max_receipt_gap_ms": 55067.608
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 17842,
+                "max_receipt_gap_ms": 12264.923
+              }
+            },
+            "aws": {
+              "day": "2026-09-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-09-01/node_fills_by_block-22.parquet",
+                  "etag": "\"afc89d35c09751025b4c8006d20edae2\"",
+                  "object_bytes": 22156826,
+                  "column_bytes": 657753,
+                  "column_sha256": "caa13c9309b6080b628974d8cf37a7d6509247c771a9a3a2e03d017608a7e2ca",
+                  "footer_sha256": "ad4fc312e8d59efbee905bb18952219258bfc8388dd83f5fbdd7d28986bd304f",
+                  "count": 32211,
+                  "first_us": 1788300000006000,
+                  "last_us": 1788303599693000,
+                  "max_gap_ms": 878,
+                  "gaps_above_500ms": 26,
+                  "file": "2026-09-01-22.i64",
+                  "sha256": "2e57b23587b54144ae5cd3a2eb85247fb29603c3d80a7b18bd8800f420165cf1"
+                }
+              ],
+              "manifest": "2026-09-01.json",
+              "manifest_sha256": "397a42c7754a0d69854c26434c0659f2f5ebd7015a50d894c4b7462c09ca2eb8",
+              "sha256": "2e57b23587b54144ae5cd3a2eb85247fb29603c3d80a7b18bd8800f420165cf1",
+              "count": 32211,
+              "max_gap_ms": 878,
+              "gaps_above_500ms": 26
+            },
+            "utc_us": {
+              "warm": 1788300000000000,
+              "start": 1788300060000000,
+              "stop": 1788303540000000,
+              "flat_by": 1788303540000000
+            },
+            "old_gaps_over_500ms": 1632,
+            "combined_gaps_over_500ms": 14,
+            "max_block_gap_ms": 675.0,
+            "book_updates": 8887,
+            "depth_snapshots": 6553,
+            "trade_prints": 284,
+            "decision_window_prints": 271
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "0": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "4": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "8": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "12": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "16": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "20": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "24": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "28": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        },
+        "2026-10-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-10-01-XYZ-TSLA.csv.gz": "4eb95b1d08a19e728d59028748f00d65c16e364f77ad8de104efbe6b14acf219",
+              "tardis/2026-10-01-XYZ-XYZ100.csv.gz": "6251cd84db731a5d7ac1d1aa7860f16f2d65d2c8aefda837658f1d250c226ce2",
+              "tardis/2026-10-01-XYZ-AAPL.csv.gz": "4053a748af03949d63f4a91676ee3d3dfcc0d5803423d06e92c59b9b0d58823f",
+              "tardis/2026-10-01-XYZ-MSFT.csv.gz": "a64982c471cc27d6dc8f3ea947ee5fc0cd5f17142e9ae9252e9c2e155398fd1f",
+              "tardis/2026-10-01-TSLAUSDT.csv.gz": "9fa053f6a41e139e056a500dc6c9caad5adfe7148f89248c323582a9c4fb627b",
+              "tsla-depth/2026-10-01-XYZ-TSLA-incremental_book_L2.csv.gz": "feaed4e71abc1059541a018beef4cb660c0ecacb2077e50ef91687f1750d7912",
+              "tsla-depth/2026-10-01-XYZ-TSLA-book_snapshot_5.csv.gz": "647448d3dfe2c6b3a0db87a3b2bd8e9e5c6aaf4bdc6c91c9b7cf12536334d165",
+              "tsla-depth/2026-10-01-XYZ-TSLA-trades.csv.gz": "5b0ce2efef406c8553a38e644f64693e041e437126145ced5821adb2ba03e149"
+            },
+            "v6_sha256": "5cb159792b9976397d1a652199234eecb100237944a4fc467af1a77aa41d393c",
+            "window": "post",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 2096,
+                "max_receipt_gap_ms": 63495.643
+              },
+              "XYZ100": {
+                "decision_window_receipts": 7668,
+                "max_receipt_gap_ms": 11183.528
+              },
+              "AAPL": {
+                "decision_window_receipts": 688,
+                "max_receipt_gap_ms": 125455.983
+              },
+              "MSFT": {
+                "decision_window_receipts": 2205,
+                "max_receipt_gap_ms": 38353.366
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 26321,
+                "max_receipt_gap_ms": 1023.06
+              }
+            },
+            "aws": {
+              "day": "2026-10-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-10-01/node_fills_by_block-22.parquet",
+                  "etag": "\"bf8dd464aa6c0b08988e30c126bc5b87\"",
+                  "object_bytes": 23524902,
+                  "column_bytes": 674916,
+                  "column_sha256": "1812ee0760e8fab2a18f80fa2162348123be21622bb6f1be47825f4c7649e99c",
+                  "footer_sha256": "646fe69be0a3f021fedc4162158d32f505de1ac2b407b06bcf6be166754c61ab",
+                  "count": 31480,
+                  "first_us": 1790891999851000,
+                  "last_us": 1790895599711000,
+                  "max_gap_ms": 806,
+                  "gaps_above_500ms": 47,
+                  "file": "2026-10-01-22.i64",
+                  "sha256": "77d20aed3104620c5885a7b4c3cdf495cefdd7ce5795d00793aec69f401cc78f"
+                }
+              ],
+              "manifest": "2026-10-01.json",
+              "manifest_sha256": "b8e34bf357a5681e0b6b3b69837c6feb27ddf5bb902a8042fd2f1f4dbee0238a",
+              "sha256": "77d20aed3104620c5885a7b4c3cdf495cefdd7ce5795d00793aec69f401cc78f",
+              "count": 31480,
+              "max_gap_ms": 806,
+              "gaps_above_500ms": 47
+            },
+            "utc_us": {
+              "warm": 1790892000000000,
+              "start": 1790892060000000,
+              "stop": 1790895540000000,
+              "flat_by": 1790895540000000
+            },
+            "old_gaps_over_500ms": 1665,
+            "combined_gaps_over_500ms": 26,
+            "max_block_gap_ms": 806.0,
+            "book_updates": 8473,
+            "depth_snapshots": 6562,
+            "trade_prints": 617,
+            "decision_window_prints": 570
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "0": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "4": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "8": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "12": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "16": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "20": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "24": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            },
+            "28": {
+              "polls": 69600,
+              "usable": 0,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        },
+        "2026-12-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+              "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+              "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+              "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+              "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+              "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+              "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+              "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+            },
+            "v6_sha256": "5cb159792b9976397d1a652199234eecb100237944a4fc467af1a77aa41d393c",
+            "window": "post",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 5306,
+                "max_receipt_gap_ms": 20741.889
+              },
+              "XYZ100": {
+                "decision_window_receipts": 16043,
+                "max_receipt_gap_ms": 8809.983
+              },
+              "AAPL": {
+                "decision_window_receipts": 3333,
+                "max_receipt_gap_ms": 29885.246
+              },
+              "MSFT": {
+                "decision_window_receipts": 3590,
+                "max_receipt_gap_ms": 27664.467
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 60933,
+                "max_receipt_gap_ms": 8426.697
+              }
+            },
+            "aws": {
+              "day": "2026-12-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-12-01/node_fills_by_block-23.parquet",
+                  "etag": "\"f20e4e077c64497bb9819d561b4f757e\"",
+                  "object_bytes": 34210024,
+                  "column_bytes": 889370,
+                  "column_sha256": "4aa34cd679baa7f52ef14faa7a6f949954ed1969910309d9c4a91da15f9969f0",
+                  "footer_sha256": "1b337497b22c6c123088db6af7bbdf3ce63518ccdb33c75293508ae230e1047c",
+                  "count": 36143,
+                  "first_us": 1796165999862000,
+                  "last_us": 1796169599674000,
+                  "max_gap_ms": 706,
+                  "gaps_above_500ms": 9,
+                  "file": "2026-12-01-23.i64",
+                  "sha256": "c8bc6b5fcf0545fe145a4d3b9cb3e1e83e4636d5a0564b051bb3f29b55e51e6d"
+                }
+              ],
+              "manifest": "2026-12-01.json",
+              "manifest_sha256": "91aab4a060c3fcb889ea2defea221e608dfa986e67da23de0e7973a60e794660",
+              "sha256": "c8bc6b5fcf0545fe145a4d3b9cb3e1e83e4636d5a0564b051bb3f29b55e51e6d",
+              "count": 36143,
+              "max_gap_ms": 706,
+              "gaps_above_500ms": 9
+            },
+            "utc_us": {
+              "warm": 1796166000000000,
+              "start": 1796166060000000,
+              "stop": 1796169540000000,
+              "flat_by": 1796169540000000
+            },
+            "old_gaps_over_500ms": 826,
+            "combined_gaps_over_500ms": 2,
+            "max_block_gap_ms": 706.0,
+            "book_updates": 11326,
+            "depth_snapshots": 6559,
+            "trade_prints": 649,
+            "decision_window_prints": 587
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 69600,
+              "usable": 393,
+              "signals": 0
+            },
+            "0": {
+              "polls": 69600,
+              "usable": 65,
+              "signals": 0
+            },
+            "4": {
+              "polls": 69600,
+              "usable": 48,
+              "signals": 0
+            },
+            "8": {
+              "polls": 69600,
+              "usable": 233,
+              "signals": 0
+            },
+            "12": {
+              "polls": 69600,
+              "usable": 154,
+              "signals": 0
+            },
+            "16": {
+              "polls": 69600,
+              "usable": 66,
+              "signals": 0
+            },
+            "20": {
+              "polls": 69600,
+              "usable": 227,
+              "signals": 0
+            },
+            "24": {
+              "polls": 69600,
+              "usable": 234,
+              "signals": 0
+            },
+            "28": {
+              "polls": 69600,
+              "usable": 79,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        }
+      }
+    },
+    "weekend": {
+      "days": 2,
+      "cash_usd": 0.042986222332119794,
+      "summary": {
+        "original_250": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 2,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "extra_250": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 2,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "original_500": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 2,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        },
+        "extra_500": {
+          "scoreable": true,
+          "failures": [],
+          "counts": {
+            "entry_orders": 0,
+            "entry_misses": 0,
+            "entry_partial": 0,
+            "entry_filled": 0,
+            "ioc_orders": 0,
+            "stale_waits": 0,
+            "exit_recoveries": 0
+          },
+          "round_trips": 0,
+          "entry_usd": 0,
+          "exit_usd": 0,
+          "gross_usd": 0,
+          "fees_usd": 0,
+          "slippage_usd": 0,
+          "net_usd": 0,
+          "wins": 0,
+          "positive_days": 0,
+          "losing_days": 0,
+          "flat_days": 2,
+          "drawdown_closed_usd": 0.0,
+          "net_at_1bp_slippage_usd": 0.0,
+          "net_at_10x_fees_usd": 0,
+          "net_without_best_trade_usd": 0,
+          "net_without_best_day_usd": 0
+        }
+      },
+      "timing": {
+        "original_250": {
+          "paths": 8,
+          "scoreable": 8,
+          "positive": 0,
+          "beat_cash": 0,
+          "min_net_usd": 0,
+          "median_net_usd": 0.0,
+          "max_net_usd": 0
+        },
+        "original_500": {
+          "paths": 8,
+          "scoreable": 8,
+          "positive": 0,
+          "beat_cash": 0,
+          "min_net_usd": 0,
+          "median_net_usd": 0.0,
+          "max_net_usd": 0
+        }
+      },
+      "by_day": {
+        "2026-08-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-08-01-XYZ-TSLA.csv.gz": "27ec57cd843188736a72084f7711b4bb9f6d36ad12144c98712c14b8c69ed678",
+              "tardis/2026-08-01-XYZ-XYZ100.csv.gz": "dec865638c0fafd81c76940e9dedec0d27f5c9bf0f17d8c561bbba5353354c83",
+              "tardis/2026-08-01-XYZ-AAPL.csv.gz": "3bd993dc6c8abefb9daf7d526b8c5ad9f5aae60d05a06bfb103b6a0e094087e8",
+              "tardis/2026-08-01-XYZ-MSFT.csv.gz": "d1f0b9ada48bb885078a4be24832f8d50db1e7ae17c26d13dc740431d7997957",
+              "tardis/2026-08-01-TSLAUSDT.csv.gz": "b48a0bb904c10e9f49ab463b4ce6d00d6ed2560e266159a05a9eb1b03127bbda",
+              "tsla-depth/2026-08-01-XYZ-TSLA-incremental_book_L2.csv.gz": "9b63b8d2a3899fdbfd9fb6265b31b7436f69de0e6d5acc4c542164f9dea34e05",
+              "tsla-depth/2026-08-01-XYZ-TSLA-book_snapshot_5.csv.gz": "75642458a427e6d8628721a124ec6e71aac9de78f087436d429e4f4c50ecb0c0",
+              "tsla-depth/2026-08-01-XYZ-TSLA-trades.csv.gz": "03dac52d652d57ad7ec51b13b2b0a74c975385677a7f2d2ccdc03cf2c24e7fc7"
+            },
+            "weekend_files_sha256": "783cc1c55fb7405d09f3165c260a91a224f85f3cb5b857162e4f85eb2eac01ab",
+            "window": "weekend",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 13860,
+                "max_receipt_gap_ms": 82808.161
+              },
+              "XYZ100": {
+                "decision_window_receipts": 10926,
+                "max_receipt_gap_ms": 40372.156
+              },
+              "AAPL": {
+                "decision_window_receipts": 22425,
+                "max_receipt_gap_ms": 169445.45
+              },
+              "MSFT": {
+                "decision_window_receipts": 12773,
+                "max_receipt_gap_ms": 140322.108
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 91933,
+                "max_receipt_gap_ms": 29967.01
+              }
+            },
+            "aws": {
+              "day": "2026-08-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-13.parquet",
+                  "etag": "\"bdddaa13376758dbacbba7308e60288e\"",
+                  "object_bytes": 10740101,
+                  "column_bytes": 349009,
+                  "column_sha256": "d9fd8313993e90b674eb2435272276438b73c5c3e29497cb0c5b7894b5ce520d",
+                  "footer_sha256": "aaed1cf0704774d78d947417b413af8feb0f732eb30760d7804e6dcb4dbbe3c4",
+                  "count": 24995,
+                  "first_us": 1785589199835000,
+                  "last_us": 1785592799672000,
+                  "max_gap_ms": 1075,
+                  "gaps_above_500ms": 272,
+                  "file": "2026-08-01-13.i64",
+                  "sha256": "82b53e6b70790f34f82cc118bd59427c8797c55cb510b3316cef0b8eba1b2ca6"
+                },
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-14.parquet",
+                  "etag": "\"ab28c5b1e53435e5e46ee890ce3f96f0\"",
+                  "object_bytes": 11633299,
+                  "column_bytes": 373990,
+                  "column_sha256": "771153a309c677f24aa43e15c26c8eb45d771f60dc7cbb75d1c691f0658d37d6",
+                  "footer_sha256": "0de953c1ebc491c26431572e2e415cc8bf63dbbee35e035d6d32ec8377adab3d",
+                  "count": 25614,
+                  "first_us": 1785592799873000,
+                  "last_us": 1785596399687000,
+                  "max_gap_ms": 1024,
+                  "gaps_above_500ms": 219,
+                  "file": "2026-08-01-14.i64",
+                  "sha256": "f6214c593645096535b356924fdc4944a50f6d3be66934636d9a799f75897987"
+                },
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-15.parquet",
+                  "etag": "\"500645193270399e7ea88d6d952f2e1d\"",
+                  "object_bytes": 11456034,
+                  "column_bytes": 371876,
+                  "column_sha256": "f7a8f3736761ac56f101a42eb2942e1eb8de70b5400e49685389f1cc34f5f0b9",
+                  "footer_sha256": "946748e71532ff330cb7f8ba5802bba464552e7402eb23e6c3717b954631dde0",
+                  "count": 25238,
+                  "first_us": 1785596399887000,
+                  "last_us": 1785599999577000,
+                  "max_gap_ms": 1013,
+                  "gaps_above_500ms": 229,
+                  "file": "2026-08-01-15.i64",
+                  "sha256": "42f7423caab4fa396aa499c6e3ed5d29c3beb77e4ae14df100d2daaf950d6bef"
+                },
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-16.parquet",
+                  "etag": "\"51906219fc36e27fdbfaf05c4946c251\"",
+                  "object_bytes": 13476533,
+                  "column_bytes": 429544,
+                  "column_sha256": "004968b5d51a3f595e8d2e3f7f41f4067d71b5b9f15746a4e57acb7ba1ec2499",
+                  "footer_sha256": "2190d6f8f113ffea868beeb68181f7a10443d1ee8391926bcf8eba07abc3ad62",
+                  "count": 27395,
+                  "first_us": 1785600000043000,
+                  "last_us": 1785603599696000,
+                  "max_gap_ms": 878,
+                  "gaps_above_500ms": 138,
+                  "file": "2026-08-01-16.i64",
+                  "sha256": "61110f5ab321197f31e50def7a54ed8a9d25d74ac0208ec3837c8f1fc1494807"
+                },
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-17.parquet",
+                  "etag": "\"5b0bcc487e758c1a6b54b7d5cdccd7d1\"",
+                  "object_bytes": 16007826,
+                  "column_bytes": 465494,
+                  "column_sha256": "eca7c6c98a7b5d73c0af8a4f8b087fb21fd15a6ef253031fc12681e1c9fa28bf",
+                  "footer_sha256": "97eca5b960eb83adf3137e1f861cc98a6629c2277e7f513d1548b77c7362bdf9",
+                  "count": 27871,
+                  "first_us": 1785603599821000,
+                  "last_us": 1785607199693000,
+                  "max_gap_ms": 1013,
+                  "gaps_above_500ms": 147,
+                  "file": "2026-08-01-17.i64",
+                  "sha256": "ec314f4999db76dfb8d2b4014deb34a40221874819ff97503ef4572b40e5b806"
+                },
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-18.parquet",
+                  "etag": "\"1ab05d9be27f73b7fcd604d31fbd53a6\"",
+                  "object_bytes": 28552382,
+                  "column_bytes": 737928,
+                  "column_sha256": "f1a4ae240f7f5a265804aa32087b31c45e1b5e1ae3029b6bfb79641a6cc2aa67",
+                  "footer_sha256": "714b600d225e399d4dedb949ea83f13c0247883988f6ae803d2b90f2990945fc",
+                  "count": 32899,
+                  "first_us": 1785607199830000,
+                  "last_us": 1785610799691000,
+                  "max_gap_ms": 879,
+                  "gaps_above_500ms": 31,
+                  "file": "2026-08-01-18.i64",
+                  "sha256": "9b7a15dce9a090537838c6d596afe80e3e316288ade023ed6a869557364e7e62"
+                },
+                {
+                  "key": "date=2026-08-01/node_fills_by_block-19.parquet",
+                  "etag": "\"5d0ee31a50bd26d3fc1cc9bcbca2780c\"",
+                  "object_bytes": 15836163,
+                  "column_bytes": 478146,
+                  "column_sha256": "6edf395f36294a004056352b63d9fae1863fc9d2f0e0083e4af014600cdeae2d",
+                  "footer_sha256": "52bb1c9f7ef28df49928fd135bf9e50ff06594e588c87af6a8e416e5f9ea2aae",
+                  "count": 28475,
+                  "first_us": 1785610799898000,
+                  "last_us": 1785614399709000,
+                  "max_gap_ms": 1005,
+                  "gaps_above_500ms": 103,
+                  "file": "2026-08-01-19.i64",
+                  "sha256": "96d61a16942c927499ed6e898ffe8e4b7e17a96633266d896a434cc703a62271"
+                }
+              ],
+              "manifest": "2026-08-01.json",
+              "manifest_sha256": "39972395ac6e55ca10763a89470c73044a9ac99563a3f3724782ef85499fa329",
+              "sha256": "37288a24a97005e6f9d9f6b232ea7d3fd7c2d14a0b675c40e062aa028fccdbcb",
+              "count": 192487,
+              "max_gap_ms": 1075,
+              "gaps_above_500ms": 1139
+            },
+            "utc_us": {
+              "warm": 1785591300000000,
+              "start": 1785591300000000,
+              "stop": 1785614100000000,
+              "flat_by": 1785614100000000
+            },
+            "old_gaps_over_500ms": 10431,
+            "combined_gaps_over_500ms": 499,
+            "max_block_gap_ms": 945.0,
+            "book_updates": 53825,
+            "depth_snapshots": 41941,
+            "trade_prints": 3519,
+            "decision_window_prints": 3519
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 456000,
+              "usable": 177,
+              "signals": 0
+            },
+            "0": {
+              "polls": 456000,
+              "usable": 37,
+              "signals": 0
+            },
+            "4": {
+              "polls": 456000,
+              "usable": 28,
+              "signals": 0
+            },
+            "8": {
+              "polls": 456000,
+              "usable": 6,
+              "signals": 0
+            },
+            "12": {
+              "polls": 456000,
+              "usable": 111,
+              "signals": 0
+            },
+            "16": {
+              "polls": 456000,
+              "usable": 99,
+              "signals": 0
+            },
+            "20": {
+              "polls": 456000,
+              "usable": 48,
+              "signals": 0
+            },
+            "24": {
+              "polls": 456000,
+              "usable": 51,
+              "signals": 0
+            },
+            "28": {
+              "polls": 456000,
+              "usable": 119,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        },
+        "2026-11-01": {
+          "inputs": {
+            "sha256": {
+              "tardis/2026-11-01-XYZ-TSLA.csv.gz": "6d06071ccf3a52fb71e8d15b2caf252b0f188655774c736c282e790afd914e07",
+              "tardis/2026-11-01-XYZ-XYZ100.csv.gz": "66246f6ad7bc36855cb0509399124c684eb1314941d42cef28286385eb610325",
+              "tardis/2026-11-01-XYZ-AAPL.csv.gz": "7c6eba2ee809c217d6cefbfa565b7dade986b6eb7d2efde127e2492be911d509",
+              "tardis/2026-11-01-XYZ-MSFT.csv.gz": "d21f1194c2dd92d4bcb478c24ece9702a63a53093e0df171e52be3687a68e487",
+              "tardis/2026-11-01-TSLAUSDT.csv.gz": "9cdeacea79222a3d67042b706e01ceb1843b60b8b7f515617f98b1d57d54f9b5",
+              "tsla-depth/2026-11-01-XYZ-TSLA-incremental_book_L2.csv.gz": "880756f60d6d8acfa02a88f0689029d821b5c79be939ffe8bfdcf5f29b38c6d6",
+              "tsla-depth/2026-11-01-XYZ-TSLA-book_snapshot_5.csv.gz": "3d97b54503fa9e033a9207d62be49b8a7559c6448fb705d7539c3a6b5c028416",
+              "tsla-depth/2026-11-01-XYZ-TSLA-trades.csv.gz": "8013fb4ea93fffccc841eb6eb9590ce314bf89c6b83763152f1d4d20f3279182"
+            },
+            "weekend_files_sha256": "6ced1bf90dda8a6d63b4bd5e8cc0f0cb781d7d503305dba5a8813deab7c08611",
+            "window": "weekend",
+            "quotes": {
+              "TSLA": {
+                "decision_window_receipts": 4188,
+                "max_receipt_gap_ms": 159817.544
+              },
+              "XYZ100": {
+                "decision_window_receipts": 16851,
+                "max_receipt_gap_ms": 15237.559
+              },
+              "AAPL": {
+                "decision_window_receipts": 4304,
+                "max_receipt_gap_ms": 147415.962
+              },
+              "MSFT": {
+                "decision_window_receipts": 5989,
+                "max_receipt_gap_ms": 128559.422
+              },
+              "TSLAUSDT": {
+                "decision_window_receipts": 87824,
+                "max_receipt_gap_ms": 14025.769
+              }
+            },
+            "aws": {
+              "day": "2026-11-01",
+              "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+              "sources": [
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-14.parquet",
+                  "etag": "\"88e85fdfdf90222cf08bdd78d5c44256\"",
+                  "object_bytes": 19147774,
+                  "column_bytes": 590324,
+                  "column_sha256": "3cd7cbb236c8030276cd6b06c634b40f0c6ceca3dd4e4bfad5890720a9333050",
+                  "footer_sha256": "1de015becdf4df1796d3fdf2d8e36df4fbceea6868830a8773bed4012955f0a8",
+                  "count": 31208,
+                  "first_us": 1793541599804000,
+                  "last_us": 1793545199525000,
+                  "max_gap_ms": 832,
+                  "gaps_above_500ms": 37,
+                  "file": "2026-11-01-14.i64",
+                  "sha256": "ac3c10edf9395900c0cd798775572b6d7cc522d23943aad8f7cae408d43b217f"
+                },
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-15.parquet",
+                  "etag": "\"3b63b1408281d4b0554ec1d9b5f475a0\"",
+                  "object_bytes": 18142312,
+                  "column_bytes": 574337,
+                  "column_sha256": "6e550305fd683f33e68c5c68aba4b863063e78e91c03f3d29d975b4c2e7b054f",
+                  "footer_sha256": "f296fe81c38a3ffe20a68479d3f0f29f85276e7554a8a4fbf105e78ea06bea4c",
+                  "count": 30606,
+                  "first_us": 1793545199861000,
+                  "last_us": 1793548799792000,
+                  "max_gap_ms": 805,
+                  "gaps_above_500ms": 53,
+                  "file": "2026-11-01-15.i64",
+                  "sha256": "ed5ac79e99d9456b3c4f8845f8c1b4804d5d6dfedf3a8b026176847d66fc1ca0"
+                },
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-16.parquet",
+                  "etag": "\"96898023eb03355ddeeb6a87d5af87aa\"",
+                  "object_bytes": 17536328,
+                  "column_bytes": 550805,
+                  "column_sha256": "77a6b52bd21c70f0f737b545c71644872ba08ec7c677f31bb039c786e78a7be4",
+                  "footer_sha256": "2ad8acbf1b0445a04e48dd0bc529fe1d6bf560ef1616ca5488b620bfdfa4bac6",
+                  "count": 30073,
+                  "first_us": 1793548799860000,
+                  "last_us": 1793552399561000,
+                  "max_gap_ms": 879,
+                  "gaps_above_500ms": 67,
+                  "file": "2026-11-01-16.i64",
+                  "sha256": "da31342a85becc97d7e4f5fa4bfa2fd808901e71c6d2aa67d3af6b1a6257583c"
+                },
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-17.parquet",
+                  "etag": "\"eda7f5a37475c63dfb818b46f682f136\"",
+                  "object_bytes": 15738170,
+                  "column_bytes": 495826,
+                  "column_sha256": "4290a846470581a4f10ff201523b929cc28a5d1c2f897ce1c5d2c1eff5fedbf5",
+                  "footer_sha256": "cec4a1e9e757df88aa5d57367cc31c3db4c52b0a63dbea2c73b2b62829fff850",
+                  "count": 28485,
+                  "first_us": 1793552399887000,
+                  "last_us": 1793555999760000,
+                  "max_gap_ms": 818,
+                  "gaps_above_500ms": 94,
+                  "file": "2026-11-01-17.i64",
+                  "sha256": "3aa0c9377a443a573dae1e144c115f76cdec0733026294c4ce179ed70739dd11"
+                },
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-18.parquet",
+                  "etag": "\"7fd82dfa4382710de93ae5085d537dbc\"",
+                  "object_bytes": 21234847,
+                  "column_bytes": 629473,
+                  "column_sha256": "81c306f7c747016c826128d78f48171632fdba06d2677d4db9f415264863ccdf",
+                  "footer_sha256": "99076ef5c089fb34c598fb5b46b27bd1e14fe717e6e1d0fd6f63a3eb54acd4c5",
+                  "count": 31862,
+                  "first_us": 1793555999816000,
+                  "last_us": 1793559599797000,
+                  "max_gap_ms": 754,
+                  "gaps_above_500ms": 29,
+                  "file": "2026-11-01-18.i64",
+                  "sha256": "3d84a10d4cf46da245ad561472024ec326d2a05c2462c5c9e1edbe4251c7cfa6"
+                },
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-19.parquet",
+                  "etag": "\"e2b18e3b7b54b5ab12c9c6f573fa46a3\"",
+                  "object_bytes": 24570017,
+                  "column_bytes": 698286,
+                  "column_sha256": "3881958b912fae6a9916a91a1e4fed371c80a0171086f19bb3e8995e88bf6bdb",
+                  "footer_sha256": "31704a58bb5fa7f69f38cb4ff7fd26049252568a75ed0f22cb5fb9657e0f91f1",
+                  "count": 32544,
+                  "first_us": 1793559599929000,
+                  "last_us": 1793563199712000,
+                  "max_gap_ms": 717,
+                  "gaps_above_500ms": 27,
+                  "file": "2026-11-01-19.i64",
+                  "sha256": "8720e6ce98aca0cf6aa8d40877afb2b3a9d3d0b61f04c90455cbcaa2a76aa3ec"
+                },
+                {
+                  "key": "date=2026-11-01/node_fills_by_block-20.parquet",
+                  "etag": "\"0f4758a6e99d72d0010308114b4e8c6b\"",
+                  "object_bytes": 17021641,
+                  "column_bytes": 518737,
+                  "column_sha256": "45ce4de6461addf2f789aebd444d504fdb281103dfe52c0e23dd915d8b1a41d0",
+                  "footer_sha256": "d166d8ec79ccd18a466e2694a6db27b077d53e82e1398144b48b942e79bce2e8",
+                  "count": 28785,
+                  "first_us": 1793563199912000,
+                  "last_us": 1793566799730000,
+                  "max_gap_ms": 940,
+                  "gaps_above_500ms": 85,
+                  "file": "2026-11-01-20.i64",
+                  "sha256": "211eed140a4cffc81829726803f7d166181f72058fcb01f5f6ff82be82cadd57"
+                }
+              ],
+              "manifest": "2026-11-01.json",
+              "manifest_sha256": "0785c8b94d36ea102cf34433ee7aeda44ea010cfdcd7a9ec78b5503807bac0e4",
+              "sha256": "7a087503355e71fb31c3e40f9b2fae2961e275c38e0eb75caac784637b0f49b0",
+              "count": 213563,
+              "max_gap_ms": 940,
+              "gaps_above_500ms": 392
+            },
+            "utc_us": {
+              "warm": 1793543700000000,
+              "start": 1793543700000000,
+              "stop": 1793566500000000,
+              "flat_by": 1793566500000000
+            },
+            "old_gaps_over_500ms": 10854,
+            "combined_gaps_over_500ms": 271,
+            "max_block_gap_ms": 940.0,
+            "book_updates": 45659,
+            "depth_snapshots": 42060,
+            "trade_prints": 1535,
+            "decision_window_prints": 1532
+          },
+          "clock_checks": [],
+          "signals": {
+            "median": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "0": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "4": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "8": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "12": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "16": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "20": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "24": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            },
+            "28": {
+              "polls": 456000,
+              "usable": 0,
+              "signals": 0
+            }
+          },
+          "trace": {
+            "original_250": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ],
+            "original_500": [
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              },
+              {
+                "scoreable": true,
+                "failures": [],
+                "round_trips": 0,
+                "net_usd": 0
+              }
+            ]
+          },
+          "runs": {
+            "original_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_250": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "original_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            },
+            "extra_500": {
+              "scoreable": true,
+              "failures": [],
+              "counts": {
+                "entry_orders": 0,
+                "entry_misses": 0,
+                "entry_partial": 0,
+                "entry_filled": 0,
+                "ioc_orders": 0,
+                "stale_waits": 0,
+                "exit_recoveries": 0
+              },
+              "round_trips": 0,
+              "entry_usd": 0,
+              "exit_usd": 0,
+              "gross_usd": 0,
+              "fees_usd": 0,
+              "slippage_usd": 0,
+              "net_usd": 0,
+              "wins": 0,
+              "positive_days": 0,
+              "losing_days": 0,
+              "flat_days": 1,
+              "drawdown_closed_usd": 0.0,
+              "net_at_1bp_slippage_usd": 0.0,
+              "net_at_10x_fees_usd": 0,
+              "net_without_best_trade_usd": 0,
+              "net_without_best_day_usd": 0,
+              "trades": []
+            }
+          }
+        }
+      }
+    }
+  }
+}

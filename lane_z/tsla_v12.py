@@ -111,6 +111,9 @@ def study(root, group, workers=1, download=False):
     }
     if group == "overlap":
         result.update(cash_usd=cash(1), **overlap(root, capture, cash(1)))
+    elif group == "feeds":
+        from .tsla_v12_feeds import TARDIS_CHECK, study as cross_feeds
+        result.update(cross_feeds(root, capture, workers, cash(len(TARDIS_CHECK))))
     elif group == "windows":
         result["windows"] = windows(root, capture, workers, download)
     else:
@@ -121,7 +124,7 @@ def study(root, group, workers=1, download=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("data"))
-    parser.add_argument("--group", choices=("overlap", "windows"), required=True)
+    parser.add_argument("--group", choices=("overlap", "windows", "feeds"), required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=1)
     parser.add_argument("--download", action="store_true", help="retrieve missing public block evidence for windows")
     parser.add_argument("--output", type=Path, required=True)

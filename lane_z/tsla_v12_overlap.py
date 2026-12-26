@@ -60,7 +60,7 @@ def audit_entries(log, alternative, trades):
     return {"attempts": len(log), "outcomes": dict(sorted(matrix.items())), "fills_and_changes": examples}
 
 
-def comparison(books, clocks, prints, phase, prepared, prior):
+def comparison(books, clocks, prints, phase, prepared, *, day=DAY, prior=None):
     target, leader, candidates = prepared
     runs, matched = {}, {}
     for speed in DELAYS:
@@ -70,13 +70,13 @@ def comparison(books, clocks, prints, phase, prepared, prior):
                 key = f"{name}_{clock}_{speed}"
                 book = GapBook(books[name], prints, ticks, outbound_ms=speed)
                 base = name == "snapshots"
-                path = replay(book, target, candidates, hold_s=30, flat_by=window_bounds(DAY, "regular")[2],
+                path = replay(book, target, candidates, hold_s=30, flat_by=window_bounds(day, "regular")[2],
                               v1_leader=leader, entry_log=log if base else None)
                 if phase is None:
                     runs[key] = {**summary([path]), "trades": path["trades"]}
                 else:
                     runs[key] = pack_phase(path)
-                if base and clock == "original":
+                if base and clock == "original" and prior is not None:
                     ref = f"original_{speed}"
                     old = prior["runs"][ref] if phase is None else prior["trace"][ref][PHASES.index(phase)]
                     if runs[key] != old:
@@ -115,7 +115,7 @@ def overlap(root: Path, capture, cash):
     timing, changes = {}, {}
     for phase in (None, *PHASES):
         prepared = phase_inputs(rows, DAY, capture, model, phase)
-        scores, matched = comparison(books, clocks, prints, phase, prepared, prior)
+        scores, matched = comparison(books, clocks, prints, phase, prepared, prior=prior)
         if phase is None:
             runs, pairs = scores, matched
         else:

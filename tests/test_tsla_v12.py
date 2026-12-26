@@ -1,14 +1,24 @@
 """V12 pairing, clock and position checks on synthetic tapes."""
 
 import unittest
+from dataclasses import replace
 
 from lane_z.tsla_v11_replay import replay
 from lane_z.tsla_v12 import cash, evaluate
+from lane_z.tsla_v12_feeds import execution_states
 from lane_z.tsla_v12_overlap import audit_entries
 from test_tsla_v11_replay import T, U, state, tape
 
 
 class ComparisonTests(unittest.TestCase):
+    def test_repeated_delivery_is_one_exchange_state(self):
+        first = state(T)
+        repeated = replace(first, receipt=T + 100_000)
+        last = state(T + 500_000)
+        self.assertEqual(execution_states([first, repeated, last]), [first, last])
+        with self.assertRaises(ValueError):
+            execution_states([first, replace(repeated, bids=first.bids + ((249, 4),))])
+
     def test_exact_v11_terms_and_newer_quotes(self):
         log = []
         book, local = tape()
