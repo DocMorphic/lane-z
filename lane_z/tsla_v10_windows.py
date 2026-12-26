@@ -102,8 +102,9 @@ def _sources(day, audit, clocks):
     return {"v6_sha256": V6_SHA256, "sha256": hashes, "clock_sha256": clocks}
 
 
-def _window(day, name, quotes, depth, trades, native, clock, source):
-    warm, start, stop, flat_by = limits = bounds(day, name)
+def _window(day, name, quotes, depth, trades, native, clock, source, *, limits=None):
+    limits = bounds(day, name) if limits is None else limits
+    warm, start, stop, flat_by = limits
     rows, quality = {}, {}
     for symbol in (*HL_SYMBOLS, BN_SYMBOL):
         q = quotes[symbol]

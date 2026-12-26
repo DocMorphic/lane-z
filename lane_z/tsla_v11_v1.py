@@ -58,11 +58,15 @@ def paired(old, new):
     }
 
 
-def phase_inputs(rows, day, capture, model, phase):
-    bounds = window_bounds(day, "regular")
+def prepare(rows, day, capture, model, phase, bounds):
     local = capture.receipts(rows, bounds[0], phase or 0, "median" if phase is None else "trace")
     poll = polling_signals(day, local, model, EXEC, *bounds[:3])
     target, leader = (LocalQuotes(Book.observed(local[k])) for k in (SYMBOL, BN_SYMBOL))
+    return target, leader, poll
+
+
+def phase_inputs(rows, day, capture, model, phase):
+    target, leader, poll = prepare(rows, day, capture, model, phase, window_bounds(day, "regular"))
     return target, leader, list(zip(poll.times, poll.direction, strict=True))
 
 

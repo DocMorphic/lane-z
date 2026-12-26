@@ -138,8 +138,9 @@ def _quality(times, start):
             "gaps_above_500ms": int((gaps > 500_000).sum())}
 
 
-def _download_day(root, day):
-    hours = _hours(day)
+def _download_day(root, day, *, hours=None):
+    """Use a separate directory for each custom hour range within a day."""
+    hours = _hours(day) if hours is None else hours
     manifest = root / f"{day}.json"
     if not manifest.exists():
         sources = []
@@ -158,13 +159,13 @@ def _download_day(root, day):
         with manifest.open("x") as stream:
             json.dump({"day": day, "base": BASE, "sources": sources}, stream, indent=2)
             stream.write("\n")
-    times, audit = aws_clock(root, day)
+    times, audit = aws_clock(root, day, hours=hours)
     print(day, len(times), "distinct block times,", audit["max_gap_ms"], "ms max gap", flush=True)
 
 
-def aws_clock(root, day):
+def aws_clock(root, day, *, hours=None):
     """Load and verify locally archived clock columns. This never goes online."""
-    hours = _hours(day)
+    hours = _hours(day) if hours is None else hours
     manifest = Path(root) / f"{day}.json"
     raw = manifest.read_bytes()
     info = json.loads(raw)

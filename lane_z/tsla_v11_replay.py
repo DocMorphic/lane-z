@@ -35,13 +35,15 @@ def _entry(book, match, side, limit, requested):
     return sweep_depth(state, book.prints[lo:hi], side, limit, requested)
 
 
-def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LIMIT_BPS, v1_leader=None):
+def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LIMIT_BPS, v1_leader=None,
+           entry_log=None):
     """Run ordered (decision_us, side) pairs on a V10 MakerBook and LocalQuotes.
 
     The decision window is supplied by the caller. flat_by is an exclusive UTC
     microsecond deadline, or None to use the tape and hourly funding guards.
     Passing v1_leader enables only the historical five-second reversal
     check on the 30-second exit. All other comparisons keep fixed timers.
+    Optional entry_log records every submitted attempt for a separate, paired audit.
     A nonempty failure invalidates the run even if earlier positions closed.
     """
     if not _integer(hold_s) or hold_s not in HOLD_SECONDS:
@@ -91,6 +93,8 @@ def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LI
         counts["entry_orders"] += 1
         match = book.arrival(decision)
         result = _entry(book, match, side, limit, requested)
+        if entry_log is not None:
+            entry_log.append((decision, side, limit, requested, match, result))
         if result is None:
             failure = "unknown_entry"
             break
