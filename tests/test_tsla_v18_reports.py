@@ -146,3 +146,40 @@ class ValueReports(unittest.TestCase):
         self.assertEqual(report["paired_intervals_only"], paired(daily))
         for key in expected:
             self.assertEqual(report["summary"][key], totals([p for r in daily.values() for p in r["intervals"][key]]))
+
+    def test_one_second_later_dates_and_print_comparison(self):
+        from lane_z.tsla_v18_confirmation import HASH, WIDE, evaluate
+
+        folder = MODEL.parent / "confirmation"
+        report = json.loads((folder / "summary.json").read_bytes())
+        self.assertTrue(report["exploratory"])
+        self.assertEqual(report["wide_sha256"], HASH)
+        frozen(WIDE / "summary.json", HASH)
+        daily = report["daily"]
+        self.assertEqual(tuple(daily), DAYS)
+        for day, row in daily.items():
+            runs = read_ledger(folder / f"{day}.json.gz", row["ledger_sha256"])
+            self.assertEqual(set(runs), {"wide_500", "wide_1000"} if day in TARDIS_CHECK else {"wide_1000"})
+            audit = row["trade_comparison"]
+            self.assertEqual(bool(audit), day in TARDIS_CHECK)
+            if audit:
+                self.assertLessEqual(audit["identical"], min(audit["original"], audit["alternate"]))
+            for name, paths in runs.items():
+                intervals = [summarize(path) for path in paths]
+                self.assertEqual(intervals, row["intervals"][name])
+                self.assertEqual(totals(intervals), row["summary"][name])
+                for path, part in zip(paths, intervals, strict=True):
+                    if not path["failure"]:
+                        self.check_interval(path, part)
+        for k, v in evaluate(daily).items():
+            self.assertEqual(v, report[k])
+
+    def test_review(self):
+        from lane_z.tsla_v18_review import review
+
+        result = review(self.folder)
+        self.assertEqual(len(result["full_day_net_usdc"]) + len(result["incomplete"]), len(DAYS))
+        self.assertEqual(result["primary_shadows"]["complete"], self.report["shadow"]["complete"])
+        closed = result["primary_closes"]
+        value = self.report["groups"]["comparison"]["summary"]["value_500"]
+        self.assertAlmostEqual(closed["resting_net_usd"] + closed["forced_net_usd"], value["net_usd"])
