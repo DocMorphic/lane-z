@@ -1,4 +1,4 @@
-"""Fixed-hold TSLA paper positions with one IOC entry and receipt-driven IOC exits."""
+"""Timed TSLA paper positions with one IOC entry and receipt-driven IOC exits."""
 
 from bisect import bisect_right
 from collections import Counter
@@ -35,11 +35,13 @@ def _entry(book, match, side, limit, requested):
     return sweep_depth(state, book.prints[lo:hi], side, limit, requested)
 
 
-def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LIMIT_BPS):
+def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LIMIT_BPS, v1_leader=None):
     """Run ordered (decision_us, side) pairs on a V10 MakerBook and LocalQuotes.
 
     The decision window is supplied by the caller. flat_by is an exclusive UTC
     microsecond deadline, or None to use the tape and hourly funding guards.
+    Passing v1_leader enables only the historical five-second reversal
+    check on the 30-second exit. All other comparisons keep fixed timers.
     A nonempty failure invalidates the run even if earlier positions closed.
     """
     if not _integer(hold_s) or hold_s not in HOLD_SECONDS:
@@ -49,6 +51,8 @@ def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LI
     if not isfinite(entry_limit_bps) or not 0 <= entry_limit_bps < BPS:
         raise ValueError("invalid entry cushion")
 
+    if v1_leader is not None and hold_s != 30:
+        raise ValueError("the V1 early check only applies to the 30-second baseline")
     hold = int(hold_s) * 1_000_000
     reserve = hold + BUFFER
     counts = Counter(entry_orders=0, entry_misses=0, entry_partial=0, entry_filled=0,
@@ -100,7 +104,15 @@ def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LI
         # All supported holds exceed the acknowledgment delay. The hold clock
         # starts at the actual entry match, independent of the block wait.
         waits, orders = counts["stale_waits"], counts["ioc_orders"]
-        closed = aggressive(book, local, match + hold, -side, lots, counts)
+        exit_at = match + hold
+        if v1_leader is not None:
+            initial, current = v1_leader.at(match), v1_leader.at(match + 5_000_000)
+            if initial is not None and current is not None:
+                move = (current["bid"] + current["ask"]) - (initial["bid"] + initial["ask"])
+                if side * move < 0:
+                    exit_at = match + 5_000_000
+                    counts["early_exits"] += 1
+        closed = aggressive(book, local, exit_at, -side, lots, counts)
         if closed is None:
             failure = "unresolved_position"
             break
