@@ -1,6 +1,8 @@
 """Plan quote windows from earlier dates and replay two-sided TSLA orders offline."""
 
 import argparse
+import gzip
+import hashlib
 import json
 from collections import Counter
 from copy import copy
@@ -126,6 +128,22 @@ def assess(daily):
             "decision": "needs_confirmation" if timing and checks["planned"] else "failed"}
 
 
+def save_ledger(path, runs):
+    """Compress the verbose per-cycle audit. Hash the original JSON for portability."""
+    raw = (json.dumps(runs, indent=2, allow_nan=False) + "\n").encode()
+    with path.open("xb") as file:
+        with gzip.GzipFile(filename="", fileobj=file, mode="wb", mtime=0) as stream:
+            stream.write(raw)
+    return hashlib.sha256(raw).hexdigest()
+
+
+def read_ledger(path, digest):
+    raw = gzip.decompress(path.read_bytes())
+    if hashlib.sha256(raw).hexdigest() != digest:
+        raise ValueError(f"{path.name} changed")
+    return json.loads(raw)
+
+
 def study(root, output, workers, download):
     capture = recordings(root)[MEDIAN]
     training, selected = plan(root, capture)
@@ -136,7 +154,7 @@ def study(root, output, workers, download):
     summary = {k: totals([r["runs"][k] for r in daily.values()]) for k in daily[TARDIS_CHECK[0]]["runs"]}
     output.mkdir(parents=True, exist_ok=False)
     for day, record in daily.items():
-        record["ledger_sha256"] = save(output / f"{day}.json", record.pop("runs"))
+        record["ledger_sha256"] = save_ledger(output / f"{day}.json.gz", record.pop("runs"))
     save(output / "summary.json", {
         "mode": "paper_only_archive_replay", "version": 15, "symbol": "xyz:TSLA",
         "assumptions": {"capital_usd": PAPER_BALANCE, "per_side_usd": EXEC.notional_usd,

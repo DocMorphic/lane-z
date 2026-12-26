@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V15 paper result.** A schedule fixed before the open found wide spreads about four times as often as the rest of the session. Only 32 of 562 attempts with fills ended balanced at 500 ms. Closing leftover positions helped turn 1.46 USDC of gross spread into a 29.75 USDC net loss over three days. Quoting throughout the session lost 49.88 USDC. [Forecast, two-sided orders and inventory costs](docs/tsla-v15.md)
+
 **TSLA V14 paper result.** The cross-market gap rule lost 0.94 USDC over five weeks at 500 ms. None of the 33 orders based on Binance prices filled. In the two Bybit weeks, 12 trades filled and only one earned money. Nine gaps narrowed, seven mainly because Bybit moved back. Run `python -m lane_z.tsla_v14_review` to check the results offline. [Order audit, costs and trade examples](docs/tsla-v14.md)
 
 **TSLA V13 paper result.** A ten-minute pullback trade kept 45 of 46 fills when order travel increased from 500 ms to two seconds. Across both reserved weeks the strategy lost 2.07 USDC at 500 ms and 2.54 USDC at two seconds. Even before fees and extra slippage, the trades lost money at 500 ms. Run `python -m lane_z.tsla_v13_review` for the offline comparison. [Slower execution, matched trades and all six periods](docs/tsla-v13.md)
