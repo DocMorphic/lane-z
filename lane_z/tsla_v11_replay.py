@@ -56,7 +56,8 @@ def replay(book, local, candidates, *, hold_s, flat_by, entry_limit_bps=ENTRY_LI
     if v1_leader is not None and hold_s != 30:
         raise ValueError("the V1 early check only applies to the 30-second baseline")
     hold = int(hold_s) * 1_000_000
-    reserve = hold + BUFFER
+    # A slower transport can require more headroom on both legs.
+    reserve = hold + max(BUFFER, getattr(book, 'exit_buffer_us', BUFFER))
     counts = Counter(entry_orders=0, entry_misses=0, entry_partial=0, entry_filled=0,
                      ioc_orders=0, stale_waits=0, exit_recoveries=0)
     previous, free, failure, trades = -1, 0, None, []
