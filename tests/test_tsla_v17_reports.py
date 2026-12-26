@@ -94,3 +94,32 @@ class WarningReports(unittest.TestCase):
             for key in ("gross_usd", "net_usd"):
                 self.assertAlmostEqual(result[key], paired["resting_" + key] + paired["forced_" + key])
             self.assertAlmostEqual(result["net_double_usd"], result["net_usd"] - .00005 * result["turnover_usd"])
+
+    def test_inventory_diagnostic(self):
+        from lane_z.tsla_v17_inventory import ORIGINAL, SHA256, grouped as inventory_groups
+
+        self.assertEqual(frozen(ORIGINAL / "summary.json", SHA256), self.report)
+        folder = MODEL.parent / "inventory"
+        diagnostic = json.loads((folder / "summary.json").read_bytes())
+        self.assertTrue(diagnostic["exploratory"])
+        self.assertEqual(diagnostic["replay_sha256"], SHA256)
+        daily = diagnostic["daily"]
+        self.assertEqual(tuple(daily), DAYS)
+        for day, row in daily.items():
+            paths = read_ledger(folder / f"{day}.json.gz", row["ledger_sha256"])
+            self.assertEqual(row["summary"], totals([summarize(path) for path in paths]))
+            self.check_profit(paths, row["summary"])
+            reference = self.daily[day]["intervals"]["warning_500"]
+            for prior, count, new in zip(reference, row["reducing"], paths, strict=True):
+                c = prior["counts"]
+                self.assertTrue(0 <= count <= c.get("widen_ask", 0) + c.get("widen_bid", 0))
+                if not count:
+                    self.assertEqual(summarize(new), prior)
+            row["paths"] = paths
+        for key, days in GROUPS.items():
+            group = diagnostic["groups"][key]
+            self.assertEqual(inventory_groups(self.report, daily, days), group)
+            for record in group["paired_intervals_only"].values():
+                paired = record["paired"]
+                self.assertAlmostEqual(record["totals"]["net_usd"], paired["resting_net_usd"] +
+                                       paired["forced_net_usd"])

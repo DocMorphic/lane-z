@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V17 paper result.** On the three V16 comparison dates the warned side experienced an adverse move 2.2 times as often as the opposite side. Moving that quote farther away lost 2.37 USDC at 500 ms, compared with 2.26 USDC lost without warnings. All nine complete dates lost money. Four more had incomplete execution evidence. [Forecast, trading costs and inventory follow-up](docs/tsla-v17.md)
+
 **TSLA V16 paper result.** Keeping bids and offers open through the session achieved 88.27% two-sided coverage on three dates at 500 ms. It lost 2.26 USDC after costs. Closing leftover positions accounted for 79% of that loss. Two more dates checked with a second archive also lost money. April and July remained incomplete. [Quote coverage, trade example and costs](docs/tsla-v16.md)
 
 **TSLA V15 paper result.** A schedule fixed before the open found wide spreads about four times as often as the rest of the session. Only 32 of 562 attempts with fills ended balanced at 500 ms. Closing leftover positions helped turn 1.46 USDC of gross spread into a 29.75 USDC net loss over three days. Quoting throughout the session lost 49.88 USDC. [Forecast, two-sided orders and inventory costs](docs/tsla-v15.md)
