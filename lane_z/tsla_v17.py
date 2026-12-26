@@ -55,17 +55,11 @@ def cases(alerts, stress):
     return result
 
 
-def session(day, root, capture, model, download):
-    rows, states, prints, blocks, source = market(root, day, capture)
-    _, start, stop, _ = window_bounds(day, "regular")
-    local = LocalQuotes(observe(rows[SYMBOL], capture, start))
-    grid, matrix, prices = features(local.book, prints, start, stop, capture.clocks[SYMBOL].median_age)
-    probs = predict(model, matrix)
-    alerts = warnings(grid, probs, model["threshold"])
-    policies = cases(alerts, day in TARDIS_CHECK)
+def replay_cases(root, data, local, start, stop, policies, keep, download):
+    _, states, prints, blocks, source = data
     checks = []
     for _ in range(10):
-        paths, ledger, failures = evaluate_cases(states, prints, blocks, local, start, stop, policies, PAIRED)
+        paths, ledger, failures = evaluate_cases(states, prints, blocks, local, start, stop, policies, keep)
         if not failures:
             break
         updated, audit_clock = resolve(root, blocks, source["aws"], failures, download=download)
@@ -75,6 +69,19 @@ def session(day, root, capture, model, download):
         blocks = updated
     else:
         raise ValueError("clock repair did not converge")
+    return paths, ledger, checks
+
+
+def session(day, root, capture, model, download):
+    data = market(root, day, capture)
+    rows, states, prints, _, _ = data
+    _, start, stop, _ = window_bounds(day, "regular")
+    local = LocalQuotes(observe(rows[SYMBOL], capture, start))
+    grid, matrix, prices = features(local.book, prints, start, stop, capture.clocks[SYMBOL].median_age)
+    probs = predict(model, matrix)
+    alerts = warnings(grid, probs, model["threshold"])
+    policies = cases(alerts, day in TARDIS_CHECK)
+    paths, ledger, checks = replay_cases(root, data, local, start, stop, policies, PAIRED, download)
     if day in TARDIS_CHECK:
         folder = REPORTS / "tsla-v16"
         reference = frozen(folder / "summary.json", PRIMARY)["daily"][day]

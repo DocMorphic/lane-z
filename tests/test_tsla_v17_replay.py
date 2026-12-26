@@ -72,3 +72,20 @@ class WarningReplayTests(unittest.TestCase):
                 replay(widen={T: side})
         with self.assertRaises(ValueError):
             replay(feed=local((T, T, 200.15, 200.17)), widen={T: 1})
+
+    def test_inventory_diagnostic_waits_for_confirmed_position(self):
+        for side in (-1, 1):
+            # A trade at 750 ms is unknown at 1s, so both versions widen.
+            tape = [trade(750, -side, 20)]
+            first = {T + U: -side}
+            self.assertEqual(replay(tape, widen=first, keep_exit=True), replay(tape, widen=first))
+            later = {T + 2*U: -side}
+            baseline = replay(tape, widen=later)
+            audited = replay(tape, widen=later, audit_warnings=True)
+            self.assertEqual(audited["counts"].pop("reducing_warnings"), 1)
+            self.assertEqual(audited, baseline)
+            protected = replay(tape, widen=later, keep_exit=True)
+            self.assertEqual(protected, replay(tape, widen={}))
+            self.assertNotEqual(protected["orders"], baseline["orders"])
+            risk = {T + 2*U: side}
+            self.assertEqual(replay(tape, widen=risk, keep_exit=True), replay(tape, widen=risk))

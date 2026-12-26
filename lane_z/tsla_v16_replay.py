@@ -141,7 +141,8 @@ class _Portfolio:
         return when + ACK
 
 
-def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False, widen=None):
+def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False,
+        widen=None, keep_exit=False, audit_warnings=False):
     """Replay one independent interval between funding boundaries, initially and finally flat."""
     if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
         raise ValueError("split at hourly funding boundaries")
@@ -182,6 +183,11 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             if widen is not None:
                 counts["eligible_checks"] += 1
                 side = widen.get(t, 0)
+                if side * account.inventory < 0:
+                    if audit_warnings:
+                        counts["reducing_warnings"] += 1
+                    if keep_exit:
+                        side = 0
                 if side != 0:
                     widen_target(desired, (bid + ask) / 2, side)
                     counts["widen_bid" if side > 0 else "widen_ask"] += 1
