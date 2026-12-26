@@ -1,0 +1,184 @@
+{
+  "mode": "paper_only_overlapping_fill_probes",
+  "coin": "xyz:TSLA",
+  "order_book": {
+    "verified_endpoints": 2,
+    "blocks_with_updates": 1354,
+    "updates": 30953,
+    "sha256": {
+      "l4_checkpoints": "4d3f2de6c409fe189d5c1af330102988374d09fbcc7641199cdc19800ed9d18f",
+      "l4_orderbook": "1a366caca550d7cd1c40fb3b0482f4ecefe4dbf3c093649148e7cc99bb98d24c",
+      "trades": "ddc1da7d7985c8fca6f115c56519ea9e347510c312fb0f97b3d2508b1d84ffb7"
+    },
+    "start_us": 1794322895730000,
+    "last_us": 1794323015739000,
+    "trades": 208
+  },
+  "binance": {
+    "raw_rows": 1160331,
+    "snapshots": 1,
+    "seed_snapshots_removed": 1,
+    "pre_bridge_updates_discarded": 0,
+    "sequence_bridges": 1,
+    "file_venue_reversals": 0,
+    "file": "venue/hours/binance_futures_2026-11-10_15_TSLAUSDT.parquet",
+    "sha256": "0acc269be2ffa01ea74f9182ee3b2e2738ec1bcc6d49d93d29b5dcd104c70fb9",
+    "updates_inside_window": 3789
+  },
+  "aws": {
+    "day": "2026-11-10",
+    "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+    "sources": [
+      {
+        "key": "date=2026-11-10/node_fills_by_block-15.parquet",
+        "etag": "\"e3b89a88fac858fc9397f9f593a6f99c-2\"",
+        "object_bytes": 123743615,
+        "column_bytes": 2824692,
+        "column_sha256": "940e6f3b352ec9b2fa22f5eeb0c22b58a7e34d0dc55fa5182d20d21ea41ca0b1",
+        "footer_sha256": "cb47dabf79f79ffbe392d905fc6a56934f7ca00cbdd7a891fbde5a6545ca5c04",
+        "count": 41935,
+        "first_us": 1794322799868000,
+        "last_us": 1794326399738000,
+        "max_gap_ms": 784,
+        "gaps_above_500ms": 5,
+        "file": "2026-11-10-15.i64",
+        "sha256": "844c6b6efba198965d8263ee8c302a6c17823b55f03d4db8943f79931d175505"
+      }
+    ],
+    "manifest": "2026-11-10.json",
+    "manifest_sha256": "c41b487027f3c059e482c55c18a44d47cab64a0cfe60e9947309daf8861db9c1",
+    "sha256": "844c6b6efba198965d8263ee8c302a6c17823b55f03d4db8943f79931d175505",
+    "count": 41935,
+    "max_gap_ms": 784,
+    "gaps_above_500ms": 5
+  },
+  "aws_times_in_window": 1427,
+  "union_times": 1446,
+  "max_gap_ms": 176,
+  "assumptions": {
+    "sample_ms": 500,
+    "sample_levels": 5,
+    "samples": 240,
+    "hl_delivery_ms": 419,
+    "binance_floor_ms": 156,
+    "poll_ms": 50,
+    "move_interval_ms": 1000,
+    "max_age_ms": 2000,
+    "subset_min_bps": 3,
+    "spread_cap_bps": 5.0,
+    "entry_limit_bps": 2.0,
+    "notional_usd": 100.0,
+    "lot_size": 0.001,
+    "block_wait_cap_ms": 500
+  },
+  "runs": {
+    "250": {
+      "all": {
+        "probes": 2147,
+        "unknown": 5,
+        "sampled_lots": 411848,
+        "l4_lots": 377567,
+        "overstated": 196,
+        "understated": 64,
+        "equal_size_different_price": 750,
+        "sample_rows_l4_columns": {
+          "miss": {
+            "miss": 513,
+            "partial": 0,
+            "full": 52
+          },
+          "partial": {
+            "miss": 5,
+            "partial": 19,
+            "full": 12
+          },
+          "full": {
+            "miss": 161,
+            "partial": 30,
+            "full": 1350
+          }
+        }
+      },
+      "at_least_3bp": {
+        "probes": 314,
+        "unknown": 3,
+        "sampled_lots": 25467,
+        "l4_lots": 19489,
+        "overstated": 38,
+        "understated": 12,
+        "equal_size_different_price": 22,
+        "sample_rows_l4_columns": {
+          "miss": {
+            "miss": 200,
+            "partial": 0,
+            "full": 8
+          },
+          "partial": {
+            "miss": 5,
+            "partial": 5,
+            "full": 4
+          },
+          "full": {
+            "miss": 24,
+            "partial": 9,
+            "full": 56
+          }
+        }
+      }
+    },
+    "500": {
+      "all": {
+        "probes": 2147,
+        "unknown": 10,
+        "sampled_lots": 375105,
+        "l4_lots": 354608,
+        "overstated": 168,
+        "understated": 93,
+        "equal_size_different_price": 725,
+        "sample_rows_l4_columns": {
+          "miss": {
+            "miss": 619,
+            "partial": 0,
+            "full": 77
+          },
+          "partial": {
+            "miss": 10,
+            "partial": 19,
+            "full": 16
+          },
+          "full": {
+            "miss": 138,
+            "partial": 20,
+            "full": 1238
+          }
+        }
+      },
+      "at_least_3bp": {
+        "probes": 314,
+        "unknown": 3,
+        "sampled_lots": 17247,
+        "l4_lots": 19739,
+        "overstated": 12,
+        "understated": 23,
+        "equal_size_different_price": 27,
+        "sample_rows_l4_columns": {
+          "miss": {
+            "miss": 221,
+            "partial": 0,
+            "full": 16
+          },
+          "partial": {
+            "miss": 10,
+            "partial": 5,
+            "full": 7
+          },
+          "full": {
+            "miss": 1,
+            "partial": 1,
+            "full": 50
+          }
+        }
+      }
+    }
+  }
+}

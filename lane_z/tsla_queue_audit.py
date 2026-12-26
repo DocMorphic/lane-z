@@ -173,7 +173,7 @@ def ioc_audit(snapshots, arrivals, prints):
     return result
 
 
-def audit(checkpoints, changes, prints=()):
+def audit(checkpoints, changes, prints=(), *, on_state=None):
     """Use complete blocks at or before each grid time. Checkpoints verify all order IDs."""
     if len(checkpoints) < 2:
         raise ValueError("two order checkpoints required")
@@ -185,6 +185,9 @@ def audit(checkpoints, changes, prints=()):
     pending = iter(checkpoints[1:])
     expected = next(pending)
     first, last = begin["timestamp"], end["timestamp"]
+    if on_state is not None:
+        # Borrow the live levels only until the callback returns.
+        on_state(first, levels)
     start = ((first + SAMPLE_MS - 1) // SAMPLE_MS) * SAMPLE_MS
     grid = start
     by_age = {age: Counter(queue_beyond_five_levels=0) for age in range(0, SAMPLE_MS, POLL_MS)}
@@ -222,6 +225,8 @@ def audit(checkpoints, changes, prints=()):
                 raise ValueError("order checkpoint mismatch")
             verified += 1
             expected = next(pending, None)
+        if on_state is not None:
+            on_state(now, levels)
         previous_time, previous_block = now, block
         count += len(rows)
         blocks += 1
@@ -243,7 +248,7 @@ def audit(checkpoints, changes, prints=()):
     }
 
 
-def study(root):
+def load_sample(root):
     import pyarrow.parquet as pq
 
     def read(name, columns):
@@ -263,6 +268,11 @@ def study(root):
                                     "oid", "side", "price", "diff_type", "new_size"])
     trades = read("trades", ["timestamp", "coin", "side", "price", "size", "trade_id", "order_id", "crossed"])
     prints = paired_prints(trades, changes, checkpoints[0]["timestamp"], checkpoints[-1]["timestamp"])
+    return checkpoints, changes, prints
+
+
+def study(root):
+    checkpoints, changes, prints = load_sample(root)
     return {**audit(checkpoints, changes, prints), "sha256": DIGESTS,
             "source": "https://0xarchive.io/samples/evaluation/manifest.json"}
 

@@ -70,6 +70,7 @@ def _market(root, days):
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(download_one, tasks))
 
+
 def windows(day):
     if day not in DAYS:
         raise ValueError("use August through December 1, 2026")

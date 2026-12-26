@@ -1,0 +1,1886 @@
+{
+  "mode": "paper_only_archive_replay",
+  "symbol": "xyz:TSLA",
+  "group": "overlap",
+  "recording": {
+    "quote_sha256": {
+      "2026-11-25-XYZ-TSLA.csv.gz": "93668a924ec4339cdfbf25cc0fcc2faf25e0c68f0861a953b2140e13e68bbc3d",
+      "2026-11-25-XYZ-XYZ100.csv.gz": "af300c57839400ad3624ce9f1b7d70dd89b85e2ab7cfb6d9875aadd48f645b7f",
+      "2026-11-25-XYZ-AAPL.csv.gz": "8ddb4f50cb39e35b5df2f462ad3576a347597266749747ae6ced8aeca63d04d0",
+      "2026-11-25-XYZ-MSFT.csv.gz": "0fca77df76ead9c3a9567e6be91808ee81f14fc4a3a946a7efce1789dce0fba9",
+      "2026-11-25-TSLAUSDT.csv.gz": "7e36eac0c34b1f1e2aa733edc00f692dbeda3d5ac32e7cc4fb7eac7780835d85"
+    },
+    "quotes": {
+      "TSLA": {
+        "rows": 4194,
+        "max_receipt_gap_ms": 1242.0,
+        "max_venue_gap_ms": 1214.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 419.0
+      },
+      "XYZ100": {
+        "rows": 5616,
+        "max_receipt_gap_ms": 1104.0,
+        "max_venue_gap_ms": 602.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 415.0
+      },
+      "AAPL": {
+        "rows": 2261,
+        "max_receipt_gap_ms": 6724.0,
+        "max_venue_gap_ms": 6703.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 425.0
+      },
+      "MSFT": {
+        "rows": 3196,
+        "max_receipt_gap_ms": 2914.0,
+        "max_venue_gap_ms": 3198.0,
+        "stale_at_receipt": 0,
+        "median_age_ms": 422.0
+      },
+      "TSLAUSDT": {
+        "rows": 74933,
+        "max_receipt_gap_ms": 4783.0,
+        "max_venue_gap_ms": 41772.0,
+        "stale_at_receipt": 14198,
+        "median_age_ms": 156.0
+      }
+    },
+    "cycle_us": 553000000
+  },
+  "v1_model_sha256": "7a017a06844c95c0422ce97bcd15a32a953cbba7b4dde8378f650e1e8c0a2526",
+  "phases": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "paper_balance_usd": 200,
+  "entry_notional_usd": 100.0,
+  "fee_bps": 0.9,
+  "slippage_bps": 0.5,
+  "cash_usd": 0.021491956405572665,
+  "day": "2026-12-01",
+  "v11_reference_sha256": "bfb6e9eb072a8504faa342faff111c3d94967ae16c340a97d33acf37de523135",
+  "book_audit": {
+    "snapshots": {
+      "updates": 40816,
+      "median_spacing_ms": 539.0,
+      "venue_clock_sha256": "db2e6424d044d8970ec2b91b7dc462b4cdd7f8f4c978580aa15257a4f6ed96b8"
+    },
+    "finer": {
+      "updates": 132882,
+      "median_spacing_ms": 128.0,
+      "venue_clock_sha256": "5268b2a5f36f27d3a4d58d34e2796c3a240df6aa8d833ebdab175384fc297a27"
+    },
+    "conflicting_or_empty_states": 0
+  },
+  "inputs": {
+    "day": "2026-12-01",
+    "symbol": "xyz:TSLA",
+    "source": "CryptoHFTData",
+    "receipt_rounding": "ceil_us",
+    "v4_group": "development",
+    "v4_sha256": "907c6dac8f3d0d7d7214f8c4180ee74a00ae7831890466cc548539fceebdf455",
+    "sha256": {
+      "hyperliquid_futures/2026-12-01/14/xyz:TSLA_orderbook.parquet": "c64a40c22336af2ca485f564ba093ba50900c77fffc9cad56094ed9d44ae4d16",
+      "hyperliquid_futures/2026-12-01/14/xyz:XYZ100_orderbook.parquet": "683e317f93cc44695d64fdd5ed1dc24b6f40bade1e0a895c94f73eba65c90e33",
+      "hyperliquid_futures/2026-12-01/14/xyz:AAPL_orderbook.parquet": "577eb3045ed3d3d623e9d766db1c3cfba374aeb2d72a87f9b013b5664756a915",
+      "hyperliquid_futures/2026-12-01/14/xyz:MSFT_orderbook.parquet": "4f42e653ee46f94fd1e45f20de2c660e2229d5f2539c26b22496a61683553b00",
+      "binance_futures/2026-12-01/14/TSLAUSDT_orderbook.parquet": "6575bf2a1eaf1e188721f1fd3ffecf5a69275dab81cb31cf1c2abeafcbeaec20",
+      "hyperliquid_futures/2026-12-01/14/xyz:TSLA_trades.parquet": "c06bdf72e12f426e479a91c1f4ca03a99d8bc7996b58a1f2665fba8cf3f4ea20",
+      "hyperliquid_futures/2026-12-01/15/xyz:TSLA_orderbook.parquet": "f9d73a7cc75aa513b645b4e2c7ed0d3fed35e8bf0cf049139946ad10a418bc63",
+      "hyperliquid_futures/2026-12-01/15/xyz:XYZ100_orderbook.parquet": "eab8761c128d8de87b5ea1f0efbb32875e7e8d60eb45cebe6f4a22dcabe8b1ee",
+      "hyperliquid_futures/2026-12-01/15/xyz:AAPL_orderbook.parquet": "1ca80569bfc44d8d0e7c198c47da57e33736cfcc43f0ac365bba09c23146b0e9",
+      "hyperliquid_futures/2026-12-01/15/xyz:MSFT_orderbook.parquet": "9a9b3fa19eb27dc42af52eb080f8c615c6334641833511c75d054f1b8c595510",
+      "binance_futures/2026-12-01/15/TSLAUSDT_orderbook.parquet": "47cdc80a7873bfd3663496e77d840a61a574a817aa141f9d11f67466b6a604f1",
+      "hyperliquid_futures/2026-12-01/15/xyz:TSLA_trades.parquet": "349d61c7b81638d034dcdd3e3a129591407c4bc36cf45044faa1ce804dffc555",
+      "hyperliquid_futures/2026-12-01/16/xyz:TSLA_orderbook.parquet": "a712b203a36e50dbf8fe35fea53e618185aa6864afa04d809a50b258806927ca",
+      "hyperliquid_futures/2026-12-01/16/xyz:XYZ100_orderbook.parquet": "f93939fba639da7efd29e72d7f6d96ac6b500de5251920773a89b6a8ac38f908",
+      "hyperliquid_futures/2026-12-01/16/xyz:AAPL_orderbook.parquet": "704127a0344911bd6e115af7918309f82108db16e41a2308fc2c482339faaa51",
+      "hyperliquid_futures/2026-12-01/16/xyz:MSFT_orderbook.parquet": "4f8a15f64088a1c0a1afac0bdbbbd297a12ce84330e0a7e84b3997e7e8024494",
+      "binance_futures/2026-12-01/16/TSLAUSDT_orderbook.parquet": "a78116b57cc94fc2bccb143384390f8e7e3edc4d8788d4169f0b1d2f236d184b",
+      "hyperliquid_futures/2026-12-01/16/xyz:TSLA_trades.parquet": "2dc6a0ec5c19b578491b506f49cd5e0780928a1dae4c99901128b3057bf66db9",
+      "hyperliquid_futures/2026-12-01/17/xyz:TSLA_orderbook.parquet": "a4622be3bcab53bca3b316c99c1257129d47f630465b381c072949f8dadfcf22",
+      "hyperliquid_futures/2026-12-01/17/xyz:XYZ100_orderbook.parquet": "93b38298d266529fccbaaa4b1cce60c29297d578c1b92bd08e0ba046ee189187",
+      "hyperliquid_futures/2026-12-01/17/xyz:AAPL_orderbook.parquet": "d5bd72b1f2b432f91d5c3ca288396e08e92982a5cc6f8d8e006991cb1ec0b050",
+      "hyperliquid_futures/2026-12-01/17/xyz:MSFT_orderbook.parquet": "04de471bee6e1360359acf10fd10e9bb81d599a5ced9cfa6dd99c9dac943a74e",
+      "binance_futures/2026-12-01/17/TSLAUSDT_orderbook.parquet": "c38803406585c81974dea82e2212277cb4c8dcc32b283295eca1b0e34d594856",
+      "hyperliquid_futures/2026-12-01/17/xyz:TSLA_trades.parquet": "dd92c78dd29d06a3be08a44cc677565a1ee79cadcede401b2208d024057f7b07",
+      "hyperliquid_futures/2026-12-01/18/xyz:TSLA_orderbook.parquet": "7f03e9cbb094e66144d4f7efb7ac03892cfb787a4c97f57a1395e8da4ccb1f7e",
+      "hyperliquid_futures/2026-12-01/18/xyz:XYZ100_orderbook.parquet": "71a365e5b4be2e707e77e8f037a64d822624c996ef602bafbce1d674fc0ad1fb",
+      "hyperliquid_futures/2026-12-01/18/xyz:AAPL_orderbook.parquet": "b9956f7e4ecfeecec99672b2f484d630e9ccac36d145b211adac110568aa6db6",
+      "hyperliquid_futures/2026-12-01/18/xyz:MSFT_orderbook.parquet": "e1773e64287bbc20f69a7932edaa254fe56e9214c3590e07430b2d5036f21041",
+      "binance_futures/2026-12-01/18/TSLAUSDT_orderbook.parquet": "26aa44bda304d813d0165f39e6ce918b63113f5158a26c7e41b3b61bacdddafb",
+      "hyperliquid_futures/2026-12-01/18/xyz:TSLA_trades.parquet": "a57f5b98fb527f59b9d84b0116614b70e441cb9245ad19a350de95cb207f6f40",
+      "hyperliquid_futures/2026-12-01/19/xyz:TSLA_orderbook.parquet": "9718db2bc3d22ad4cae78e76f11a493de354759e031a44559b8727e7622e1141",
+      "hyperliquid_futures/2026-12-01/19/xyz:XYZ100_orderbook.parquet": "c70b3a10f5efbca41d012e4714d0491d8072d6edd63ea17968eac798923fa64d",
+      "hyperliquid_futures/2026-12-01/19/xyz:AAPL_orderbook.parquet": "fe6cebc86ff1c61617be37789812ee232ea764a7b1dc7f02de7be917525aa424",
+      "hyperliquid_futures/2026-12-01/19/xyz:MSFT_orderbook.parquet": "dcecfd3f04b9abe5fdd7b625694799ac366aee659c1de2bf82737b672fe6b4d9",
+      "binance_futures/2026-12-01/19/TSLAUSDT_orderbook.parquet": "503a6984b1d5e4f02a17f011f5d815d92a2da4999070d2c5a75be3ce4c2795e8",
+      "hyperliquid_futures/2026-12-01/19/xyz:TSLA_trades.parquet": "bb066963610f58d9e53a32afc81b0ebe752b730013f4837bc7cc43620a0e091e",
+      "hyperliquid_futures/2026-12-01/20/xyz:TSLA_orderbook.parquet": "953cf73b12bee9410345d13c541f4b7e0d971e5502d7dfa012485e75102b34dc",
+      "hyperliquid_futures/2026-12-01/20/xyz:XYZ100_orderbook.parquet": "afed5a91469a1a80866beb00baac623b7fdc4a82f41c8ed601490cd641f856a0",
+      "hyperliquid_futures/2026-12-01/20/xyz:AAPL_orderbook.parquet": "9b838a228b6e84d545ffff0bb5f3ddba67ee20aac392165c979e724292ec9317",
+      "hyperliquid_futures/2026-12-01/20/xyz:MSFT_orderbook.parquet": "24204754fd10170e2710988c8d14a081b6644468f17ce3e8c42a86ffc22f88a6",
+      "binance_futures/2026-12-01/20/TSLAUSDT_orderbook.parquet": "3e9d738b2b12b420b501890014a3ed93255c6c55bdb6f7c7f218ebe408b5ead1",
+      "hyperliquid_futures/2026-12-01/20/xyz:TSLA_trades.parquet": "06e8fc459be42cac9ffcd5b17f1a5b30115dc9ad955558f9db1c4ec4a1f963eb"
+    },
+    "execution_book": "periodic_snapshots_top_5",
+    "clock": "AWS fill blocks and TSLA trade times",
+    "aws": {
+      "day": "2026-12-01",
+      "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+      "sources": [
+        {
+          "key": "date=2026-12-01/node_fills_by_block-14.parquet",
+          "etag": "\"bb9476da20f917069eb2dedf67a5aac1-2\"",
+          "object_bytes": 87849180,
+          "column_bytes": 1970799,
+          "column_sha256": "f42e05e5212e874bdbc2d3626b2ecac19808117830422af2de54dd3ca27c1d08",
+          "footer_sha256": "5b7a2db249e7938226161f022f4f6971b40de699e8103cfd53155f45a17808a8",
+          "count": 40956,
+          "first_us": 1796133599834000,
+          "last_us": 1796137199773000,
+          "max_gap_ms": 519,
+          "gaps_above_500ms": 1,
+          "file": "2026-12-01-14.i64",
+          "sha256": "898fe29e363ed692cd3c1ad2b2fad5dd7116333f056f44307f6d0f1d49b8a0cb"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-15.parquet",
+          "etag": "\"21149f67c0aed9beecbfded19fbed165-2\"",
+          "object_bytes": 77239820,
+          "column_bytes": 1845135,
+          "column_sha256": "a805d3e1ac7960f4bac1a7fe2323e8bb1a5efdbb5b1182e7119a67adcd89abf2",
+          "footer_sha256": "0378df086d1fdfdb40a31ddc499b7c9e6cd5f720f393ceb3041ba29bec7b33c7",
+          "count": 41356,
+          "first_us": 1796137199861000,
+          "last_us": 1796140799792000,
+          "max_gap_ms": 487,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-15.i64",
+          "sha256": "17619ccb3ab486eb16888e8b24123db706747c65b5c483c488cb62bfd860cac4"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-16.parquet",
+          "etag": "\"f71bc835f5a9b9d3651cac0f5c58a669\"",
+          "object_bytes": 56918101,
+          "column_bytes": 1408297,
+          "column_sha256": "2bd1c362ef507f30d5c5c145eed7b7c2c4fcf521c1cfe854b96fcbeabf4d3b48",
+          "footer_sha256": "2aebf213c2f6821e73a85c86649d491148dec3d45853ae992903eaf74dfada09",
+          "count": 40367,
+          "first_us": 1796140799859000,
+          "last_us": 1796144399762000,
+          "max_gap_ms": 418,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-16.i64",
+          "sha256": "5aa88ae1b7a758f87aa413b8e538c719fcd753a947ffea4504dd671d7744ea02"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-17.parquet",
+          "etag": "\"57adbca07f71c73d48846d27df2e9359\"",
+          "object_bytes": 39307009,
+          "column_bytes": 1021335,
+          "column_sha256": "f70fcede0048a838db5b8937d5dd9711955eb67cd266bb25389870b879151c5c",
+          "footer_sha256": "89112adac8ca584c3bf0e9bf3951fae083dc75b4ccd209d7436a94f8ea1e9fe0",
+          "count": 37856,
+          "first_us": 1796144399857000,
+          "last_us": 1796147999798000,
+          "max_gap_ms": 487,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-17.i64",
+          "sha256": "b208ff77d830685f997bfae694c6c1d11774dd038f0647151768099e197e4652"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-18.parquet",
+          "etag": "\"798a06ffd002013c61a78a62bf087913\"",
+          "object_bytes": 36084537,
+          "column_bytes": 945898,
+          "column_sha256": "a37be53e4394d9c003efe30754e24d8528eda634a5c9b703f215e44a392f21de",
+          "footer_sha256": "480a2983cef2b21f6427d8f04d55cda3715019e25b6257cab09cbe485e5e91c8",
+          "count": 37499,
+          "first_us": 1796147999920000,
+          "last_us": 1796151599800000,
+          "max_gap_ms": 604,
+          "gaps_above_500ms": 3,
+          "file": "2026-12-01-18.i64",
+          "sha256": "e9ad9e5a639ab6943cdb256bb16d6091fda50c7f90e7b07d1b9abf51c608a01e"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-19.parquet",
+          "etag": "\"29aade25a9f4794ad4a338884e1d8d06\"",
+          "object_bytes": 27483614,
+          "column_bytes": 751520,
+          "column_sha256": "e7a6d4946678d7b9567b5f10382d86363d18b4859b8f5b3ee46b33eea2750387",
+          "footer_sha256": "ce085f98290ebbbff70a76a2b2e9b333aed0dd0f4d52b4c74ef42b7179f26713",
+          "count": 35106,
+          "first_us": 1796151599863000,
+          "last_us": 1796155199784000,
+          "max_gap_ms": 685,
+          "gaps_above_500ms": 10,
+          "file": "2026-12-01-19.i64",
+          "sha256": "db0f7459933adf60ddf65871ab1de47ba4d21f130965581eb693fa8a97d19a3f"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-20.parquet",
+          "etag": "\"f1a3f46c62928bdd64ca6097bc5b5c21\"",
+          "object_bytes": 31468134,
+          "column_bytes": 836037,
+          "column_sha256": "06e0bcf01d0d340178557a224405c566aa822630de631a90e14615d08916460c",
+          "footer_sha256": "b83af925d4eca6527a587f62ec48dbaa1f43cee3ca20f8c732075ab85504c12b",
+          "count": 36259,
+          "first_us": 1796155199847000,
+          "last_us": 1796158799658000,
+          "max_gap_ms": 747,
+          "gaps_above_500ms": 6,
+          "file": "2026-12-01-20.i64",
+          "sha256": "f66756f763c0a1ea81f46b501116474696803af621f001d4175ebb6bf0d1c9bd"
+        }
+      ],
+      "manifest": "2026-12-01.json",
+      "manifest_sha256": "b230722ead7e18b503d9c057e0814c7a4708ed090d002f9de5b313acd7c165e7",
+      "sha256": "f7df38a4193e0ab7acf90193a778f5e6c294f92a99ca9f55d4e8a5f772ec44d7",
+      "count": 269399,
+      "max_gap_ms": 747,
+      "gaps_above_500ms": 20
+    },
+    "feed_valid_fraction_500ms": {
+      "TSLA": 0.9952412280701755,
+      "XYZ100": 0.9990570175438597,
+      "AAPL": 0.9957017543859649,
+      "MSFT": 0.9945394736842105,
+      "TSLAUSDT": 1.0
+    },
+    "quotes": {
+      "quote_messages": 40669,
+      "first_receipt_unix_us": 1796135700341740,
+      "last_receipt_unix_us": 1796158499835951,
+      "median_receipt_spacing_ms": 538.9145000000001,
+      "p90_receipt_spacing_ms": 769.8945,
+      "median_observed_age_ms": 397.195,
+      "p90_observed_age_ms": 595.0812000000006
+    },
+    "valid_fraction_500ms": 0.9952412280701755,
+    "passes_v4_coverage": true,
+    "quote_age_limit_ms": 2000,
+    "max_receipt_gap_ms": 11098.527,
+    "snapshots": 40816,
+    "trade_prints": 14038,
+    "max_book_gap_ms": 10776.0,
+    "book_gaps_above_10s": 1,
+    "trade_times_outside_aws": 0,
+    "combined_gaps_over_500ms": 19,
+    "max_block_gap_ms": 747.0,
+    "regular_trades": {
+      "aggressive_buys": 7885,
+      "aggressive_sells": 6046,
+      "median_receipt_delay_ms": 406.513,
+      "p90_receipt_delay_ms": 575.667,
+      "max_receipt_delay_ms": 8433.035,
+      "reordered_receipts": 0,
+      "received_after_stop": 0
+    }
+  },
+  "additional_source": {
+    "block_evidence_sha256": "c701d45d2bf218fd365fd0978aa30064a36028a65735bd583e984af0c48e4ee5",
+    "additional_execution_sha256": {
+      "hyperliquid_futures/2026-12-01/14/xyz:TSLA_orderbook.parquet": "c64a40c22336af2ca485f564ba093ba50900c77fffc9cad56094ed9d44ae4d16",
+      "hyperliquid_futures/2026-12-01/15/xyz:TSLA_orderbook.parquet": "f9d73a7cc75aa513b645b4e2c7ed0d3fed35e8bf0cf049139946ad10a418bc63",
+      "hyperliquid_futures/2026-12-01/16/xyz:TSLA_orderbook.parquet": "a712b203a36e50dbf8fe35fea53e618185aa6864afa04d809a50b258806927ca",
+      "hyperliquid_futures/2026-12-01/17/xyz:TSLA_orderbook.parquet": "a4622be3bcab53bca3b316c99c1257129d47f630465b381c072949f8dadfcf22",
+      "hyperliquid_futures/2026-12-01/18/xyz:TSLA_orderbook.parquet": "7f03e9cbb094e66144d4f7efb7ac03892cfb787a4c97f57a1395e8da4ccb1f7e",
+      "hyperliquid_futures/2026-12-01/19/xyz:TSLA_orderbook.parquet": "9718db2bc3d22ad4cae78e76f11a493de354759e031a44559b8727e7622e1141",
+      "hyperliquid_futures/2026-12-01/20/xyz:TSLA_orderbook.parquet": "953cf73b12bee9410345d13c541f4b7e0d971e5502d7dfa012485e75102b34dc"
+    },
+    "aws": {
+      "day": "2026-12-01",
+      "base": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/parquet/fills",
+      "sources": [
+        {
+          "key": "date=2026-12-01/node_fills_by_block-14.parquet",
+          "etag": "\"bb9476da20f917069eb2dedf67a5aac1-2\"",
+          "object_bytes": 87849180,
+          "column_bytes": 1970799,
+          "column_sha256": "f42e05e5212e874bdbc2d3626b2ecac19808117830422af2de54dd3ca27c1d08",
+          "footer_sha256": "5b7a2db249e7938226161f022f4f6971b40de699e8103cfd53155f45a17808a8",
+          "count": 40956,
+          "first_us": 1796133599834000,
+          "last_us": 1796137199773000,
+          "max_gap_ms": 519,
+          "gaps_above_500ms": 1,
+          "file": "2026-12-01-14.i64",
+          "sha256": "898fe29e363ed692cd3c1ad2b2fad5dd7116333f056f44307f6d0f1d49b8a0cb"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-15.parquet",
+          "etag": "\"21149f67c0aed9beecbfded19fbed165-2\"",
+          "object_bytes": 77239820,
+          "column_bytes": 1845135,
+          "column_sha256": "a805d3e1ac7960f4bac1a7fe2323e8bb1a5efdbb5b1182e7119a67adcd89abf2",
+          "footer_sha256": "0378df086d1fdfdb40a31ddc499b7c9e6cd5f720f393ceb3041ba29bec7b33c7",
+          "count": 41356,
+          "first_us": 1796137199861000,
+          "last_us": 1796140799792000,
+          "max_gap_ms": 487,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-15.i64",
+          "sha256": "17619ccb3ab486eb16888e8b24123db706747c65b5c483c488cb62bfd860cac4"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-16.parquet",
+          "etag": "\"f71bc835f5a9b9d3651cac0f5c58a669\"",
+          "object_bytes": 56918101,
+          "column_bytes": 1408297,
+          "column_sha256": "2bd1c362ef507f30d5c5c145eed7b7c2c4fcf521c1cfe854b96fcbeabf4d3b48",
+          "footer_sha256": "2aebf213c2f6821e73a85c86649d491148dec3d45853ae992903eaf74dfada09",
+          "count": 40367,
+          "first_us": 1796140799859000,
+          "last_us": 1796144399762000,
+          "max_gap_ms": 418,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-16.i64",
+          "sha256": "5aa88ae1b7a758f87aa413b8e538c719fcd753a947ffea4504dd671d7744ea02"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-17.parquet",
+          "etag": "\"57adbca07f71c73d48846d27df2e9359\"",
+          "object_bytes": 39307009,
+          "column_bytes": 1021335,
+          "column_sha256": "f70fcede0048a838db5b8937d5dd9711955eb67cd266bb25389870b879151c5c",
+          "footer_sha256": "89112adac8ca584c3bf0e9bf3951fae083dc75b4ccd209d7436a94f8ea1e9fe0",
+          "count": 37856,
+          "first_us": 1796144399857000,
+          "last_us": 1796147999798000,
+          "max_gap_ms": 487,
+          "gaps_above_500ms": 0,
+          "file": "2026-12-01-17.i64",
+          "sha256": "b208ff77d830685f997bfae694c6c1d11774dd038f0647151768099e197e4652"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-18.parquet",
+          "etag": "\"798a06ffd002013c61a78a62bf087913\"",
+          "object_bytes": 36084537,
+          "column_bytes": 945898,
+          "column_sha256": "a37be53e4394d9c003efe30754e24d8528eda634a5c9b703f215e44a392f21de",
+          "footer_sha256": "480a2983cef2b21f6427d8f04d55cda3715019e25b6257cab09cbe485e5e91c8",
+          "count": 37499,
+          "first_us": 1796147999920000,
+          "last_us": 1796151599800000,
+          "max_gap_ms": 604,
+          "gaps_above_500ms": 3,
+          "file": "2026-12-01-18.i64",
+          "sha256": "e9ad9e5a639ab6943cdb256bb16d6091fda50c7f90e7b07d1b9abf51c608a01e"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-19.parquet",
+          "etag": "\"29aade25a9f4794ad4a338884e1d8d06\"",
+          "object_bytes": 27483614,
+          "column_bytes": 751520,
+          "column_sha256": "e7a6d4946678d7b9567b5f10382d86363d18b4859b8f5b3ee46b33eea2750387",
+          "footer_sha256": "ce085f98290ebbbff70a76a2b2e9b333aed0dd0f4d52b4c74ef42b7179f26713",
+          "count": 35106,
+          "first_us": 1796151599863000,
+          "last_us": 1796155199784000,
+          "max_gap_ms": 685,
+          "gaps_above_500ms": 10,
+          "file": "2026-12-01-19.i64",
+          "sha256": "db0f7459933adf60ddf65871ab1de47ba4d21f130965581eb693fa8a97d19a3f"
+        },
+        {
+          "key": "date=2026-12-01/node_fills_by_block-20.parquet",
+          "etag": "\"f1a3f46c62928bdd64ca6097bc5b5c21\"",
+          "object_bytes": 31468134,
+          "column_bytes": 836037,
+          "column_sha256": "06e0bcf01d0d340178557a224405c566aa822630de631a90e14615d08916460c",
+          "footer_sha256": "b83af925d4eca6527a587f62ec48dbaa1f43cee3ca20f8c732075ab85504c12b",
+          "count": 36259,
+          "first_us": 1796155199847000,
+          "last_us": 1796158799658000,
+          "max_gap_ms": 747,
+          "gaps_above_500ms": 6,
+          "file": "2026-12-01-20.i64",
+          "sha256": "f66756f763c0a1ea81f46b501116474696803af621f001d4175ebb6bf0d1c9bd"
+        }
+      ],
+      "manifest": "2026-12-01.json",
+      "manifest_sha256": "b230722ead7e18b503d9c057e0814c7a4708ed090d002f9de5b313acd7c165e7",
+      "sha256": "f7df38a4193e0ab7acf90193a778f5e6c294f92a99ca9f55d4e8a5f772ec44d7",
+      "count": 269399,
+      "max_gap_ms": 747,
+      "gaps_above_500ms": 20
+    },
+    "sha256": {
+      "tardis/2026-12-01-XYZ-TSLA.csv.gz": "eaaf6da360f19f9b6325901f52b9c0dabf7efb21d62b3bc0f669256afe465c61",
+      "tardis/2026-12-01-XYZ-XYZ100.csv.gz": "238f9f75857962de8f5789ef3eab5a8a50a229d0b042e437b3b752efe4cab79b",
+      "tardis/2026-12-01-XYZ-AAPL.csv.gz": "68c51b3a5c26fc2cd42279019d0c2d2352963eb30b9511d026ef062f541b0c3f",
+      "tardis/2026-12-01-XYZ-MSFT.csv.gz": "73720b86dcfe4f8279633a4bd68daa32c0c6fce5daf1184fb441bab1526ba5c7",
+      "tardis/2026-12-01-TSLAUSDT.csv.gz": "606cda229a10f884d6a9e712426fd1710e49a36d146a608bfae50a4e03662035",
+      "tsla-depth/2026-12-01-XYZ-TSLA-incremental_book_L2.csv.gz": "3e87a034e7db2e188c2e722b57aba07a97b4c3d25a014dbfa6bcc0053e99e892",
+      "tsla-depth/2026-12-01-XYZ-TSLA-book_snapshot_5.csv.gz": "d6a6f08e6b165f533faf40ffe7e9b2fc335967e6fc3b4b56c9f24151b559ff45",
+      "tsla-depth/2026-12-01-XYZ-TSLA-trades.csv.gz": "a3920f170323d587b9ccf44977b17328182e1b490d418f9be70cb522ecd2091b"
+    },
+    "clock_sha256": {
+      "2026-12-01-BTC.csv.gz": "cb7b5e0c919462e3567f16af5969fff09a5b52b73e9b5aee7fa5ee1065d7304d",
+      "2026-12-01-ETH.csv.gz": "35bac410792bee99f1ca24407d16710bd9c0ade74480691dafb044395f3b3cd4"
+    },
+    "old_gaps_over_500ms": 12,
+    "combined_gaps_over_500ms": 0
+  },
+  "clock_counts": {
+    "original": 269399,
+    "wide": 312552
+  },
+  "runs": {
+    "snapshots_original_250": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 101,
+        "entry_misses": 97,
+        "entry_partial": 0,
+        "entry_filled": 4,
+        "ioc_orders": 4,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 377,
+        "early_exits": 2,
+        "guarded": 37
+      },
+      "round_trips": 4,
+      "entry_usd": 399.33618,
+      "exit_usd": 399.01727000000005,
+      "gross_usd": 0.31890999999998826,
+      "fees_usd": 0.0718518105,
+      "slippage_usd": 0.0399176725,
+      "net_usd": 0.20714051699998826,
+      "wins": 3,
+      "positive_days": 1,
+      "losing_days": 0,
+      "flat_days": 0,
+      "drawdown_closed_usd": 0.0638128566000106,
+      "net_at_1bp_slippage_usd": 0.16722284449998825,
+      "net_at_10x_fees_usd": -0.43952577750001176,
+      "net_without_best_trade_usd": 0.054898352999985967,
+      "net_without_best_day_usd": 0.0,
+      "trades": [
+        {
+          "decision": 1796135810200000,
+          "side": -1,
+          "first_fill": 1796135810499000,
+          "exit_time": 1796135815882000,
+          "entry_lots": 239,
+          "entry_price": 417.78,
+          "exit_price": 417.93,
+          "entry_usd": 99.84942,
+          "exit_usd": 99.88527,
+          "gross_usd": -0.035850000000010596,
+          "fees_usd": 0.017976122100000002,
+          "slippage_usd": 0.0099867345,
+          "net_usd": -0.0638128566000106
+        },
+        {
+          "decision": 1796137000700000,
+          "side": -1,
+          "first_fill": 1796137001000000,
+          "exit_time": 1796137031255000,
+          "entry_lots": 237,
+          "entry_price": 420.48,
+          "exit_price": 419.71999999999997,
+          "entry_usd": 99.65376,
+          "exit_usd": 99.47364,
+          "gross_usd": 0.18012000000000228,
+          "fees_usd": 0.017921466000000004,
+          "slippage_usd": 0.00995637,
+          "net_usd": 0.1522421640000023
+        },
+        {
+          "decision": 1796141097950000,
+          "side": -1,
+          "first_fill": 1796141098234000,
+          "exit_time": 1796141103532000,
+          "entry_lots": 236,
+          "entry_price": 423.45,
+          "exit_price": 423.21,
+          "entry_usd": 99.9342,
+          "exit_usd": 99.87756,
+          "gross_usd": 0.05664000000000158,
+          "fees_usd": 0.017983058399999998,
+          "slippage_usd": 0.009990588,
+          "net_usd": 0.028666353600001575
+        },
+        {
+          "decision": 1796143395600000,
+          "side": -1,
+          "first_fill": 1796143395850000,
+          "exit_time": 1796143426154000,
+          "entry_lots": 236,
+          "entry_price": 423.3,
+          "exit_price": 422.8,
+          "entry_usd": 99.89880000000001,
+          "exit_usd": 99.78080000000001,
+          "gross_usd": 0.117999999999995,
+          "fees_usd": 0.017971164,
+          "slippage_usd": 0.009983980000000002,
+          "net_usd": 0.090044855999995
+        }
+      ]
+    },
+    "finer_original_250": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 101,
+        "entry_misses": 101,
+        "entry_partial": 0,
+        "entry_filled": 0,
+        "ioc_orders": 0,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 377,
+        "guarded": 37
+      },
+      "round_trips": 0,
+      "entry_usd": 0,
+      "exit_usd": 0,
+      "gross_usd": 0,
+      "fees_usd": 0,
+      "slippage_usd": 0,
+      "net_usd": 0,
+      "wins": 0,
+      "positive_days": 0,
+      "losing_days": 0,
+      "flat_days": 1,
+      "drawdown_closed_usd": 0.0,
+      "net_at_1bp_slippage_usd": 0.0,
+      "net_at_10x_fees_usd": 0,
+      "net_without_best_trade_usd": 0,
+      "net_without_best_day_usd": 0,
+      "trades": []
+    },
+    "snapshots_wide_250": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 101,
+        "entry_misses": 96,
+        "entry_partial": 0,
+        "entry_filled": 5,
+        "ioc_orders": 5,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 377,
+        "early_exits": 2,
+        "guarded": 37
+      },
+      "round_trips": 5,
+      "entry_usd": 499.29380000000003,
+      "exit_usd": 498.79163000000005,
+      "gross_usd": 0.502169999999964,
+      "fees_usd": 0.0898276887,
+      "slippage_usd": 0.0499042715,
+      "net_usd": 0.36243803979996403,
+      "wins": 4,
+      "positive_days": 1,
+      "losing_days": 0,
+      "flat_days": 0,
+      "drawdown_closed_usd": 0.0638128566000106,
+      "net_at_1bp_slippage_usd": 0.312533768299964,
+      "net_at_10x_fees_usd": -0.44601115850003603,
+      "net_without_best_trade_usd": 0.20714051699998828,
+      "net_without_best_day_usd": 0.0,
+      "trades": [
+        {
+          "decision": 1796135810200000,
+          "side": -1,
+          "first_fill": 1796135810499000,
+          "exit_time": 1796135815882000,
+          "entry_lots": 239,
+          "entry_price": 417.78,
+          "exit_price": 417.93,
+          "entry_usd": 99.84942,
+          "exit_usd": 99.88527,
+          "gross_usd": -0.035850000000010596,
+          "fees_usd": 0.017976122100000002,
+          "slippage_usd": 0.0099867345,
+          "net_usd": -0.0638128566000106
+        },
+        {
+          "decision": 1796137000700000,
+          "side": -1,
+          "first_fill": 1796137001000000,
+          "exit_time": 1796137031255000,
+          "entry_lots": 237,
+          "entry_price": 420.48,
+          "exit_price": 419.71999999999997,
+          "entry_usd": 99.65376,
+          "exit_usd": 99.47364,
+          "gross_usd": 0.18012000000000228,
+          "fees_usd": 0.017921466000000004,
+          "slippage_usd": 0.00995637,
+          "net_usd": 0.1522421640000023
+        },
+        {
+          "decision": 1796138903000000,
+          "side": -1,
+          "first_fill": 1796138903272000,
+          "exit_time": 1796138933613000,
+          "entry_lots": 238,
+          "entry_price": 419.98999999999995,
+          "exit_price": 419.22,
+          "entry_usd": 99.95761999999999,
+          "exit_usd": 99.77436000000002,
+          "gross_usd": 0.18325999999997578,
+          "fees_usd": 0.017975878200000003,
+          "slippage_usd": 0.009986599,
+          "net_usd": 0.15529752279997575
+        },
+        {
+          "decision": 1796141097950000,
+          "side": -1,
+          "first_fill": 1796141098234000,
+          "exit_time": 1796141103532000,
+          "entry_lots": 236,
+          "entry_price": 423.45,
+          "exit_price": 423.21,
+          "entry_usd": 99.9342,
+          "exit_usd": 99.87756,
+          "gross_usd": 0.05664000000000158,
+          "fees_usd": 0.017983058399999998,
+          "slippage_usd": 0.009990588,
+          "net_usd": 0.028666353600001575
+        },
+        {
+          "decision": 1796143395600000,
+          "side": -1,
+          "first_fill": 1796143395850000,
+          "exit_time": 1796143426154000,
+          "entry_lots": 236,
+          "entry_price": 423.3,
+          "exit_price": 422.8,
+          "entry_usd": 99.89880000000001,
+          "exit_usd": 99.78080000000001,
+          "gross_usd": 0.117999999999995,
+          "fees_usd": 0.017971164,
+          "slippage_usd": 0.009983980000000002,
+          "net_usd": 0.090044855999995
+        }
+      ]
+    },
+    "finer_wide_250": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 101,
+        "entry_misses": 101,
+        "entry_partial": 0,
+        "entry_filled": 0,
+        "ioc_orders": 0,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 377,
+        "guarded": 37
+      },
+      "round_trips": 0,
+      "entry_usd": 0,
+      "exit_usd": 0,
+      "gross_usd": 0,
+      "fees_usd": 0,
+      "slippage_usd": 0,
+      "net_usd": 0,
+      "wins": 0,
+      "positive_days": 0,
+      "losing_days": 0,
+      "flat_days": 1,
+      "drawdown_closed_usd": 0.0,
+      "net_at_1bp_slippage_usd": 0.0,
+      "net_at_10x_fees_usd": 0,
+      "net_without_best_trade_usd": 0,
+      "net_without_best_day_usd": 0,
+      "trades": []
+    },
+    "snapshots_original_500": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 94,
+        "entry_misses": 94,
+        "entry_partial": 0,
+        "entry_filled": 0,
+        "ioc_orders": 0,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 384,
+        "guarded": 37
+      },
+      "round_trips": 0,
+      "entry_usd": 0,
+      "exit_usd": 0,
+      "gross_usd": 0,
+      "fees_usd": 0,
+      "slippage_usd": 0,
+      "net_usd": 0,
+      "wins": 0,
+      "positive_days": 0,
+      "losing_days": 0,
+      "flat_days": 1,
+      "drawdown_closed_usd": 0.0,
+      "net_at_1bp_slippage_usd": 0.0,
+      "net_at_10x_fees_usd": 0,
+      "net_without_best_trade_usd": 0,
+      "net_without_best_day_usd": 0,
+      "trades": []
+    },
+    "finer_original_500": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 94,
+        "entry_misses": 93,
+        "entry_partial": 0,
+        "entry_filled": 1,
+        "ioc_orders": 1,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 384,
+        "guarded": 37
+      },
+      "round_trips": 1,
+      "entry_usd": 99.80676000000001,
+      "exit_usd": 99.78788,
+      "gross_usd": -0.01888000000001,
+      "fees_usd": 0.017963517600000003,
+      "slippage_usd": 0.009979732000000002,
+      "net_usd": -0.04682324960001001,
+      "wins": 0,
+      "positive_days": 0,
+      "losing_days": 1,
+      "flat_days": 0,
+      "drawdown_closed_usd": 0.04682324960001001,
+      "net_at_1bp_slippage_usd": -0.05680298160001001,
+      "net_at_10x_fees_usd": -0.20849490800001003,
+      "net_without_best_trade_usd": 0.0,
+      "net_without_best_day_usd": 0.0,
+      "trades": [
+        {
+          "decision": 1796141903200000,
+          "side": 1,
+          "first_fill": 1796141903723000,
+          "exit_time": 1796141934248000,
+          "entry_lots": 236,
+          "entry_price": 422.91,
+          "exit_price": 422.83,
+          "entry_usd": 99.80676000000001,
+          "exit_usd": 99.78788,
+          "gross_usd": -0.01888000000001,
+          "fees_usd": 0.017963517600000003,
+          "slippage_usd": 0.009979732000000002,
+          "net_usd": -0.04682324960001001
+        }
+      ]
+    },
+    "snapshots_wide_500": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 94,
+        "entry_misses": 93,
+        "entry_partial": 0,
+        "entry_filled": 1,
+        "ioc_orders": 1,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 384,
+        "guarded": 37
+      },
+      "round_trips": 1,
+      "entry_usd": 99.89880000000001,
+      "exit_usd": 99.78788,
+      "gross_usd": 0.11092000000000724,
+      "fees_usd": 0.0179718012,
+      "slippage_usd": 0.009984334000000001,
+      "net_usd": 0.08296386480000724,
+      "wins": 1,
+      "positive_days": 1,
+      "losing_days": 0,
+      "flat_days": 0,
+      "drawdown_closed_usd": 0.0,
+      "net_at_1bp_slippage_usd": 0.07297953080000724,
+      "net_at_10x_fees_usd": -0.07878234599999277,
+      "net_without_best_trade_usd": 0.0,
+      "net_without_best_day_usd": 0.0,
+      "trades": [
+        {
+          "decision": 1796143395600000,
+          "side": -1,
+          "first_fill": 1796143396109000,
+          "exit_time": 1796143426652000,
+          "entry_lots": 236,
+          "entry_price": 423.3,
+          "exit_price": 422.83,
+          "entry_usd": 99.89880000000001,
+          "exit_usd": 99.78788,
+          "gross_usd": 0.11092000000000724,
+          "fees_usd": 0.0179718012,
+          "slippage_usd": 0.009984334000000001,
+          "net_usd": 0.08296386480000724
+        }
+      ]
+    },
+    "finer_wide_500": {
+      "scoreable": true,
+      "failures": [],
+      "counts": {
+        "entry_orders": 94,
+        "entry_misses": 93,
+        "entry_partial": 0,
+        "entry_filled": 1,
+        "ioc_orders": 1,
+        "stale_waits": 0,
+        "exit_recoveries": 0,
+        "busy": 384,
+        "guarded": 37
+      },
+      "round_trips": 1,
+      "entry_usd": 99.80676000000001,
+      "exit_usd": 99.78788,
+      "gross_usd": -0.01888000000001,
+      "fees_usd": 0.017963517600000003,
+      "slippage_usd": 0.009979732000000002,
+      "net_usd": -0.04682324960001001,
+      "wins": 0,
+      "positive_days": 0,
+      "losing_days": 1,
+      "flat_days": 0,
+      "drawdown_closed_usd": 0.04682324960001001,
+      "net_at_1bp_slippage_usd": -0.05680298160001001,
+      "net_at_10x_fees_usd": -0.20849490800001003,
+      "net_without_best_trade_usd": 0.0,
+      "net_without_best_day_usd": 0.0,
+      "trades": [
+        {
+          "decision": 1796141903200000,
+          "side": 1,
+          "first_fill": 1796141903723000,
+          "exit_time": 1796141934248000,
+          "entry_lots": 236,
+          "entry_price": 422.91,
+          "exit_price": 422.83,
+          "entry_usd": 99.80676000000001,
+          "exit_usd": 99.78788,
+          "gross_usd": -0.01888000000001,
+          "fees_usd": 0.017963517600000003,
+          "slippage_usd": 0.009979732000000002,
+          "net_usd": -0.04682324960001001
+        }
+      ]
+    }
+  },
+  "paired": {
+    "original_250": {
+      "attempts": 101,
+      "outcomes": {
+        "full_to_miss": 4,
+        "miss_to_miss": 97
+      },
+      "fills_and_changes": [
+        {
+          "decision": 1796135810200000,
+          "side": -1,
+          "limit": 417.686446,
+          "requested_lots": 239,
+          "match": 1796135810499000,
+          "snapshot_match": [
+            239,
+            417.78
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": -0.0638128566000106,
+          "finer_book_time": 1796135810374000,
+          "finer_touch": [
+            417.61,
+            70
+          ]
+        },
+        {
+          "decision": 1796137000700000,
+          "side": -1,
+          "limit": 420.475888,
+          "requested_lots": 237,
+          "match": 1796137001000000,
+          "snapshot_match": [
+            237,
+            420.48
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.1522421640000023,
+          "finer_book_time": 1796137000903000,
+          "finer_touch": [
+            420.32,
+            4661
+          ]
+        },
+        {
+          "decision": 1796141097950000,
+          "side": -1,
+          "limit": 423.36531,
+          "requested_lots": 236,
+          "match": 1796141098234000,
+          "snapshot_match": [
+            236,
+            423.45
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.028666353600001575,
+          "finer_book_time": 1796141098234000,
+          "finer_touch": [
+            423.05,
+            43
+          ]
+        },
+        {
+          "decision": 1796143395600000,
+          "side": -1,
+          "limit": 423.235336,
+          "requested_lots": 236,
+          "match": 1796143395850000,
+          "snapshot_match": [
+            236,
+            423.3
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.090044855999995,
+          "finer_book_time": 1796143395850000,
+          "finer_touch": [
+            423.0,
+            6333
+          ]
+        }
+      ]
+    },
+    "wide_250": {
+      "attempts": 101,
+      "outcomes": {
+        "full_to_miss": 5,
+        "miss_to_miss": 96
+      },
+      "fills_and_changes": [
+        {
+          "decision": 1796135810200000,
+          "side": -1,
+          "limit": 417.686446,
+          "requested_lots": 239,
+          "match": 1796135810499000,
+          "snapshot_match": [
+            239,
+            417.78
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": -0.0638128566000106,
+          "finer_book_time": 1796135810374000,
+          "finer_touch": [
+            417.61,
+            70
+          ]
+        },
+        {
+          "decision": 1796137000700000,
+          "side": -1,
+          "limit": 420.475888,
+          "requested_lots": 237,
+          "match": 1796137001000000,
+          "snapshot_match": [
+            237,
+            420.48
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.1522421640000023,
+          "finer_book_time": 1796137000903000,
+          "finer_touch": [
+            420.32,
+            4661
+          ]
+        },
+        {
+          "decision": 1796138903000000,
+          "side": -1,
+          "limit": 419.916,
+          "requested_lots": 238,
+          "match": 1796138903272000,
+          "snapshot_match": [
+            238,
+            419.98999999999995
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.15529752279997575,
+          "finer_book_time": 1796138903272000,
+          "finer_touch": [
+            419.74,
+            2382
+          ]
+        },
+        {
+          "decision": 1796141097950000,
+          "side": -1,
+          "limit": 423.36531,
+          "requested_lots": 236,
+          "match": 1796141098234000,
+          "snapshot_match": [
+            236,
+            423.45
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.028666353600001575,
+          "finer_book_time": 1796141098234000,
+          "finer_touch": [
+            423.05,
+            43
+          ]
+        },
+        {
+          "decision": 1796143395600000,
+          "side": -1,
+          "limit": 423.235336,
+          "requested_lots": 236,
+          "match": 1796143395850000,
+          "snapshot_match": [
+            236,
+            423.3
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.090044855999995,
+          "finer_book_time": 1796143395850000,
+          "finer_touch": [
+            423.0,
+            6333
+          ]
+        }
+      ]
+    },
+    "original_500": {
+      "attempts": 94,
+      "outcomes": {
+        "miss_to_full": 1,
+        "miss_to_miss": 93
+      },
+      "fills_and_changes": [
+        {
+          "decision": 1796141903200000,
+          "side": 1,
+          "limit": 422.92456799999997,
+          "requested_lots": 236,
+          "match": 1796141903723000,
+          "snapshot_match": [
+            0,
+            0.0
+          ],
+          "finer_match": [
+            236,
+            422.91
+          ],
+          "original_net_usd": null,
+          "finer_book_time": 1796141903723000,
+          "finer_touch": [
+            422.91,
+            28648
+          ]
+        }
+      ]
+    },
+    "wide_500": {
+      "attempts": 94,
+      "outcomes": {
+        "full_to_miss": 1,
+        "miss_to_full": 1,
+        "miss_to_miss": 92
+      },
+      "fills_and_changes": [
+        {
+          "decision": 1796141903200000,
+          "side": 1,
+          "limit": 422.92456799999997,
+          "requested_lots": 236,
+          "match": 1796141903723000,
+          "snapshot_match": [
+            0,
+            0.0
+          ],
+          "finer_match": [
+            236,
+            422.91
+          ],
+          "original_net_usd": null,
+          "finer_book_time": 1796141903723000,
+          "finer_touch": [
+            422.91,
+            28648
+          ]
+        },
+        {
+          "decision": 1796143395600000,
+          "side": -1,
+          "limit": 423.235336,
+          "requested_lots": 236,
+          "match": 1796143396109000,
+          "snapshot_match": [
+            236,
+            423.3
+          ],
+          "finer_match": [
+            0,
+            0.0
+          ],
+          "original_net_usd": 0.08296386480000724,
+          "finer_book_time": 1796143396109000,
+          "finer_touch": [
+            423.0,
+            6333
+          ]
+        }
+      ]
+    }
+  },
+  "trace": {
+    "snapshots_original_250": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 3,
+        "net_usd": 0.12015101979996673
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.090044855999995
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 2,
+        "net_usd": 0.11871120959999656
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 2,
+        "net_usd": 0.18090851760000387
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.1522421640000023
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 2,
+        "net_usd": 0.4551923164000193
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 3,
+        "net_usd": 0.2740087323999723
+      }
+    ],
+    "finer_original_250": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      }
+    ],
+    "snapshots_wide_250": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 3,
+        "net_usd": 0.12015101979996673
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.090044855999995
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 3,
+        "net_usd": 0.2740087323999723
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 2,
+        "net_usd": 0.18090851760000387
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.1522421640000023
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 2,
+        "net_usd": 0.4551923164000193
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 3,
+        "net_usd": 0.2740087323999723
+      }
+    ],
+    "finer_wide_250": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      }
+    ],
+    "snapshots_original_500": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.08296386480000724
+      }
+    ],
+    "finer_original_500": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": -0.04682324960001001
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.37116513579999955
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": -0.04682324960001001
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": -0.04682324960001001
+      }
+    ],
+    "snapshots_wide_500": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.08296386480000724
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.08296386480000724
+      }
+    ],
+    "finer_wide_500": [
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": -0.04682324960001001
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": 0.37116513579999955
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": -0.04682324960001001
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 0,
+        "net_usd": 0
+      },
+      {
+        "scoreable": true,
+        "failures": [],
+        "round_trips": 1,
+        "net_usd": -0.04682324960001001
+      }
+    ]
+  },
+  "paired_trace": {
+    "0": {
+      "original_250": {
+        "attempts": 45,
+        "outcomes": {
+          "full_to_miss": 3,
+          "miss_to_miss": 42
+        }
+      },
+      "wide_250": {
+        "attempts": 45,
+        "outcomes": {
+          "full_to_miss": 3,
+          "miss_to_miss": 42
+        }
+      },
+      "original_500": {
+        "attempts": 43,
+        "outcomes": {
+          "miss_to_full": 1,
+          "miss_to_miss": 42
+        }
+      },
+      "wide_500": {
+        "attempts": 43,
+        "outcomes": {
+          "miss_to_full": 1,
+          "miss_to_miss": 42
+        }
+      }
+    },
+    "4": {
+      "original_250": {
+        "attempts": 41,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_miss": 40
+        }
+      },
+      "wide_250": {
+        "attempts": 41,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_miss": 40
+        }
+      },
+      "original_500": {
+        "attempts": 36,
+        "outcomes": {
+          "miss_to_miss": 36
+        }
+      },
+      "wide_500": {
+        "attempts": 36,
+        "outcomes": {
+          "miss_to_miss": 36
+        }
+      }
+    },
+    "8": {
+      "original_250": {
+        "attempts": 43,
+        "outcomes": {
+          "full_to_miss": 2,
+          "miss_to_miss": 41
+        }
+      },
+      "wide_250": {
+        "attempts": 43,
+        "outcomes": {
+          "full_to_miss": 3,
+          "miss_to_miss": 40
+        }
+      },
+      "original_500": {
+        "attempts": 42,
+        "outcomes": {
+          "miss_to_miss": 42
+        }
+      },
+      "wide_500": {
+        "attempts": 42,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_miss": 41
+        }
+      }
+    },
+    "12": {
+      "original_250": {
+        "attempts": 51,
+        "outcomes": {
+          "full_to_miss": 2,
+          "miss_to_miss": 49
+        }
+      },
+      "wide_250": {
+        "attempts": 51,
+        "outcomes": {
+          "full_to_miss": 2,
+          "miss_to_miss": 49
+        }
+      },
+      "original_500": {
+        "attempts": 50,
+        "outcomes": {
+          "miss_to_full": 1,
+          "miss_to_miss": 49
+        }
+      },
+      "wide_500": {
+        "attempts": 50,
+        "outcomes": {
+          "miss_to_full": 1,
+          "miss_to_miss": 49
+        }
+      }
+    },
+    "16": {
+      "original_250": {
+        "attempts": 43,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_miss": 42
+        }
+      },
+      "wide_250": {
+        "attempts": 43,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_miss": 42
+        }
+      },
+      "original_500": {
+        "attempts": 39,
+        "outcomes": {
+          "miss_to_full": 1,
+          "miss_to_miss": 38
+        }
+      },
+      "wide_500": {
+        "attempts": 39,
+        "outcomes": {
+          "miss_to_full": 1,
+          "miss_to_miss": 38
+        }
+      }
+    },
+    "20": {
+      "original_250": {
+        "attempts": 33,
+        "outcomes": {
+          "miss_to_miss": 33
+        }
+      },
+      "wide_250": {
+        "attempts": 33,
+        "outcomes": {
+          "miss_to_miss": 33
+        }
+      },
+      "original_500": {
+        "attempts": 31,
+        "outcomes": {
+          "miss_to_miss": 31
+        }
+      },
+      "wide_500": {
+        "attempts": 31,
+        "outcomes": {
+          "miss_to_miss": 31
+        }
+      }
+    },
+    "24": {
+      "original_250": {
+        "attempts": 45,
+        "outcomes": {
+          "full_to_miss": 2,
+          "miss_to_miss": 43
+        }
+      },
+      "wide_250": {
+        "attempts": 45,
+        "outcomes": {
+          "full_to_miss": 2,
+          "miss_to_miss": 43
+        }
+      },
+      "original_500": {
+        "attempts": 45,
+        "outcomes": {
+          "miss_to_miss": 45
+        }
+      },
+      "wide_500": {
+        "attempts": 45,
+        "outcomes": {
+          "miss_to_miss": 45
+        }
+      }
+    },
+    "28": {
+      "original_250": {
+        "attempts": 49,
+        "outcomes": {
+          "full_to_miss": 3,
+          "miss_to_miss": 46
+        }
+      },
+      "wide_250": {
+        "attempts": 49,
+        "outcomes": {
+          "full_to_miss": 3,
+          "miss_to_miss": 46
+        }
+      },
+      "original_500": {
+        "attempts": 47,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_full": 1,
+          "miss_to_miss": 45
+        }
+      },
+      "wide_500": {
+        "attempts": 47,
+        "outcomes": {
+          "full_to_miss": 1,
+          "miss_to_full": 1,
+          "miss_to_miss": 45
+        }
+      }
+    }
+  },
+  "timing": {
+    "snapshots_original_250": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 7,
+      "beat_cash": 7,
+      "min_net_usd": 0,
+      "median_net_usd": 0.1361965918999845,
+      "max_net_usd": 0.4551923164000193
+    },
+    "finer_original_250": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 0,
+      "beat_cash": 0,
+      "min_net_usd": 0,
+      "median_net_usd": 0.0,
+      "max_net_usd": 0
+    },
+    "snapshots_wide_250": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 7,
+      "beat_cash": 7,
+      "min_net_usd": 0,
+      "median_net_usd": 0.16657534080000308,
+      "max_net_usd": 0.4551923164000193
+    },
+    "finer_wide_250": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 0,
+      "beat_cash": 0,
+      "min_net_usd": 0,
+      "median_net_usd": 0.0,
+      "max_net_usd": 0
+    },
+    "snapshots_original_500": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 1,
+      "beat_cash": 1,
+      "min_net_usd": 0,
+      "median_net_usd": 0.0,
+      "max_net_usd": 0.08296386480000724
+    },
+    "finer_original_500": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 1,
+      "beat_cash": 1,
+      "min_net_usd": -0.04682324960001001,
+      "median_net_usd": 0.0,
+      "max_net_usd": 0.37116513579999955
+    },
+    "snapshots_wide_500": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 2,
+      "beat_cash": 2,
+      "min_net_usd": 0,
+      "median_net_usd": 0.0,
+      "max_net_usd": 0.08296386480000724
+    },
+    "finer_wide_500": {
+      "paths": 8,
+      "scoreable": 8,
+      "positive": 1,
+      "beat_cash": 1,
+      "min_net_usd": -0.04682324960001001,
+      "median_net_usd": 0.0,
+      "max_net_usd": 0.37116513579999955
+    }
+  }
+}
