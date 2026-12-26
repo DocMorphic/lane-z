@@ -1,0 +1,21 @@
+# V15 paper plan for quoting TSLA before orders arrive
+
+December 26, 2026. Can we predict *when* to offer liquidity and post on both sides before a trade reaches Hyperliquid? In [V1](tsla-v6.md), 50 ms described how often we looked for a move. In [V14](tsla-v14.md), most Binance signals came too late. [V10](tsla-v10.md) selectively posted one entry and then tried to close it. Here both prices can rest together.
+
+## Make the plan before the open
+
+Use the seven regular TSLA sessions with frequent best prices and actual prints in the [V6 archive](tsla-v6.md#reproduce). Use April, May, June and July 1 as the only dates allowed to set a schedule. Evaluate September, October and December 1. We already inspected the spread distribution on the latter dates. They are research comparisons and have appeared in earlier tests.
+
+Divide 09:35–15:55 New York time into 76 five-minute intervals. Once per second, count a possible opportunity if the locally observed bid–ask spread exceeds our assumed round-trip maker costs of 1.6 basis points, with a valid quote at most two seconds old. Missing observations contribute zero opportunities. Rank intervals by the total number of opportunities on the four early dates, with ties going to earlier intervals. Select the top 19 intervals for every evaluation day. The forecast succeeds only if selected intervals have more opportunities per scheduled second than the remainder on each date. No later-day price, volume or fill enters the schedule.
+
+## Two-sided quoting
+
+* Evaluate every 15 seconds. The primary rule quotes in the preselected intervals. Also try the same policy throughout the regular session and a full-session comparison joining the visible bid and ask. These are separate portfolios. The simulation samples the trading day and does not keep orders permanently active.
+* While flat and with no outstanding orders, require a valid quote at most one second old and a spread at most 5 bp. Post a bid 2 bp below the midpoint and an offer 2 bp above, rounded outward to cents. Never improve on the displayed best prices. Size both sides equally, up to 100 USDC per side using the higher price and whole 0.001 lots. Both orders are post-only. They can be rejected or partially filled independently.
+* Use the [V13 order clock](tsla-v13.md#data-quality-and-execution) on placements, cancellations and any forced exit. Wait 500 ms after placement for acknowledgment and then ten seconds before sending cancellations. Include adverse fills until cancellation takes effect. At cancellation confirmation, 500 ms later, close any unmatched position with the existing marketable exit and retry logic. Wait for confirmation before quoting again. Keep the first 30 seconds of each funding hour clear and leave 60 seconds before each hourly or session boundary. Any unknown order, crossing of funding, or unresolved close invalidates the portfolio for that day.
+* Charge the full visible queue with no credit for cancellations ahead. Count actual opposing prints after the placement block and before the cancel block. Outside visible depth, require trading through our limit. Respect the earlier of the fill and cancellation in the sense that filled quantity cannot be canceled. Mark historical queue priority and fillability as uncertain.
+* Use fixed paper capital of 200 USDC and [assumed fees](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees) of 0.3 bp maker and 0.9 bp taker plus 0.5 bp slippage per filled leg. Separate the spread earned on matched quantity from the realized cost of closing leftovers. Charge fees on each amount exactly once.
+
+## What counts
+
+Compare 500 ms, one second and two seconds of order travel per leg. Use the same November 25 median quote age floor as V13 and preserve later archived receipts. At 500 ms repeat with trades strictly through the posted price, cancel-block fills included, one additional block, refreshed execution quotes and double slippage separately. Show matched volume and cancellation risk. A schedule needs ten or more active cycles per date and net above one day of 4% effective annual cash interest on every date at every speed and in the 500 ms stress checks. Do not select a replacement rule based on these results. No live orders, watchers or background collection.
