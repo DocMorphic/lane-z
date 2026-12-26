@@ -59,12 +59,12 @@ def decisions(rows, capture, bounds, phase):
     return LocalQuotes(book), signals, counts
 
 
-def evaluate(states, prints, blocks, phases, flat_by):
+def evaluate(states, prints, blocks, phases, flat_by, *, cases=CASES):
     """Share only immutable input tapes. Each portfolio has separate inventory and failure state."""
     books, runs, trace, failures = {}, {}, {}, {}
     for phase, (local, signals, _) in phases.items():
         for speed in DELAYS:
-            for name, rule in CASES.items():
+            for name, rule in cases.items():
                 if phase is not None and name != "base":
                     continue
                 key = speed, rule.refresh, rule.skip
