@@ -1,0 +1,19 @@
+# Predicting the next TSLA bid and ask
+
+Offline historical paper simulation only on Hyperliquid xyz:TSLA. The archive identifies the aggregate displayed book. It cannot say which firm moved an order or distinguish every cancellation from a trade. Predict the published best prices as a proxy for where liquidity will move.
+
+## Forecast fixed before fitting
+
+Use the [V21](tsla-v21.md) split of 28 April–June sessions for fitting and 20 previously studied September–December sessions for comparison. Keep the original received quote and print clocks with the 419 ms floor, and the verified V21 block clocks. Sample each eligible second, including when a policy would be busy or holding a position.
+
+Forecast both best prices in two steps. The first target is the change from the last received price to the venue price at the first observed block at or after 500 ms. The second is the additional change from arrival to five seconds later. Use the received midpoint as the denominator for both basis-point changes. Exclude unknown blocks, uncovered or stale endpoint books, and windows crossing the closing guard from fitting and forecast scoring. No future validity, arrival block or realized book may enter the decisions.
+
+Add receipt-time order flow imbalance, size changes and price revision activity over one and five seconds to the existing V17 market inputs. Mirror the sides to share one two-output ridge model. Standardize with training statistics, clip standardized inputs to ±5 and training changes to ±25 bp. Penalize slopes at 0.1 in the mean squared objective. Score **unclipped** outcomes. Compare the bid and ask squared errors to no change both after arrival and over the full horizon. Also measure the arrival-only forecast. Report the two sides separately, signal counts, direction including stationary prices and the fraction of sessions improving. Overlapping forecast windows are dependent.
+
+## Paper orders
+
+On each eligible second, look for a predicted absolute five-second **post-arrival** midpoint move at or above the training 90th percentile. Both best prices must be forecast to move at least one cent in the same direction after arrival and finish in that direction relative to the received prices. On an up signal while flat, join the last received best bid. On a down signal, join the last received best ask. Keep V20's decision on the other side. Outside those signals follow V20. Keep the original 2 bp replacement tolerance, queue rules, protection, inventory exits and cash assumptions. Score the forecast at send time, even if a resting quote is retained or a post-only order is rejected.
+
+Compare the primary rule with unchanged V20 and V21, reversed signals, signals delayed five seconds using current received prices, and a rule quoting only the favored side on signals while flat. All policies use 500 ms order and cancellation travel followed by an observed block, plus 500 ms report delay. Reproduce the original V20 and V21 ledgers before any shared clock repairs. Measure how often new early orders actually rest and fill, and the subsequent book move on the filled subset. Keep missing marks separate from cash results.
+
+Use shared completed intervals including inactivity, and show full dates separately. No daily P&L on a day with an unresolved interval. On September 1, October 1 and December 1 also require trade-through, include cancellation-block prints, separate cancellation and reposting, and double slippage as individual stresses. Compare net cash and net per turnover to V20, V21 and the delayed rule on those three dates. Require both post-arrival quote errors to improve, and every day and stress to beat the daily equivalent of 4% cash on 200 USDC before fresh confirmation. Report the 80% two-sided coverage goal separately. No live trading or watchers.
