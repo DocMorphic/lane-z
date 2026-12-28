@@ -1,0 +1,188 @@
+{
+  "mode": "paper_only_timing_diagnostic",
+  "replay_sha256": "986c14944821c94e0c69ab7b3d5c4da3f45b23d863de408e5460b7f76cccb33e",
+  "totals": {
+    "rested": 283,
+    "already_past": 233,
+    "moved": 33,
+    "unfilled_at_move": 23,
+    "no_move": 17,
+    "filled": 27,
+    "already_past_filled": 16,
+    "filled_within_5s": 27,
+    "moved_filled": 5,
+    "fill_after": 1,
+    "retired_before_move": 5,
+    "fill_before": 4,
+    "lead_us_sum": 3249000,
+    "no_move_filled": 6
+  },
+  "daily": {
+    "2026-09-01": {
+      "rested": 20,
+      "already_past": 14,
+      "moved": 5,
+      "unfilled_at_move": 3,
+      "no_move": 1,
+      "filled": 2,
+      "already_past_filled": 1,
+      "filled_within_5s": 2,
+      "moved_filled": 1,
+      "fill_after": 1,
+      "retired_before_move": 1
+    },
+    "2026-10-01": {
+      "rested": 18,
+      "moved": 6,
+      "unfilled_at_move": 3,
+      "already_past": 10,
+      "filled": 2,
+      "moved_filled": 1,
+      "filled_within_5s": 2,
+      "fill_before": 1,
+      "lead_us_sum": 120000,
+      "no_move": 2,
+      "no_move_filled": 1,
+      "retired_before_move": 2
+    },
+    "2026-12-01": {
+      "rested": 73,
+      "already_past": 55,
+      "moved": 9,
+      "unfilled_at_move": 7,
+      "retired_before_move": 2,
+      "no_move": 9,
+      "filled": 2,
+      "no_move_filled": 2,
+      "filled_within_5s": 2
+    },
+    "2026-12-07": {
+      "rested": 13,
+      "already_past": 11,
+      "filled": 1,
+      "already_past_filled": 1,
+      "filled_within_5s": 1,
+      "moved": 2,
+      "unfilled_at_move": 2
+    },
+    "2026-12-08": {
+      "rested": 8,
+      "already_past": 7,
+      "filled": 2,
+      "already_past_filled": 2,
+      "filled_within_5s": 2,
+      "moved": 1,
+      "unfilled_at_move": 1
+    },
+    "2026-12-09": {
+      "rested": 5,
+      "already_past": 5,
+      "filled": 1,
+      "already_past_filled": 1,
+      "filled_within_5s": 1
+    },
+    "2026-12-10": {
+      "rested": 3,
+      "already_past": 2,
+      "moved": 1,
+      "unfilled_at_move": 1
+    },
+    "2026-12-11": {
+      "rested": 4,
+      "already_past": 3,
+      "moved": 1,
+      "unfilled_at_move": 1
+    },
+    "2026-12-14": {
+      "rested": 8,
+      "already_past": 7,
+      "filled": 2,
+      "already_past_filled": 1,
+      "filled_within_5s": 2,
+      "moved": 1,
+      "moved_filled": 1,
+      "fill_before": 1,
+      "lead_us_sum": 890000
+    },
+    "2026-12-15": {
+      "rested": 12,
+      "already_past": 11,
+      "moved": 1,
+      "unfilled_at_move": 1
+    },
+    "2026-12-16": {
+      "rested": 5,
+      "already_past": 5
+    },
+    "2026-12-17": {
+      "rested": 6,
+      "already_past": 6
+    },
+    "2026-12-18": {
+      "rested": 12,
+      "already_past": 10,
+      "filled": 4,
+      "already_past_filled": 3,
+      "filled_within_5s": 4,
+      "moved": 1,
+      "moved_filled": 1,
+      "fill_before": 1,
+      "lead_us_sum": 471000,
+      "no_move": 1
+    },
+    "2026-12-21": {
+      "rested": 4,
+      "already_past": 4
+    },
+    "2026-12-22": {
+      "rested": 10,
+      "already_past": 9,
+      "no_move": 1,
+      "filled": 1,
+      "already_past_filled": 1,
+      "filled_within_5s": 1
+    },
+    "2026-12-23": {
+      "rested": 2,
+      "already_past": 2
+    },
+    "2026-11-30": {
+      "rested": 19,
+      "already_past": 15,
+      "filled": 6,
+      "already_past_filled": 3,
+      "filled_within_5s": 6,
+      "moved": 2,
+      "moved_filled": 1,
+      "fill_before": 1,
+      "lead_us_sum": 1768000,
+      "unfilled_at_move": 1,
+      "no_move": 2,
+      "no_move_filled": 2
+    },
+    "2026-12-02": {
+      "rested": 13,
+      "already_past": 13
+    },
+    "2026-12-03": {
+      "rested": 20,
+      "already_past": 19,
+      "filled": 2,
+      "already_past_filled": 2,
+      "filled_within_5s": 2,
+      "moved": 1,
+      "unfilled_at_move": 1
+    },
+    "2026-12-04": {
+      "rested": 28,
+      "moved": 2,
+      "unfilled_at_move": 2,
+      "already_past": 25,
+      "filled": 2,
+      "already_past_filled": 1,
+      "filled_within_5s": 2,
+      "no_move": 1,
+      "no_move_filled": 1
+    }
+  }
+}
