@@ -180,7 +180,8 @@ def reported(live):
 
 
 def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False,
-        widen=None, keep_exit=False, audit_warnings=False, choose=None, samples=None, branch=None, protect=False):
+        widen=None, keep_exit=False, audit_warnings=False, choose=None, samples=None, branch=None, protect=False,
+        exit_events=None):
     """Replay one independent interval between funding boundaries, initially and finally flat."""
     if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
         raise ValueError("split at hourly funding boundaries")
@@ -283,7 +284,8 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             # Both sides have been canceled. The final inventory is known only after confirmation.
             side = -1 if account.inventory > 0 else 1
             lots = abs(account.inventory)
-            close = aggressive(book, local, max(t, ready), side, lots, counts)
+            requested = max(t, ready)
+            close = aggressive(book, local, requested, side, lots, counts)
             if close is None:
                 return result("unresolved_inventory")
             when, usd = close
@@ -291,6 +293,18 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                 return result("late_close")
             counts[reason + "_exits"] += 1
             account.fill(when, side, lots, float(usd), maker=False)
+            if exit_events is not None:
+                # Classify at the trigger, even if the feed recovered during cancellation.
+                cause = reason
+                if reason == "feed":
+                    if valid[idx]:
+                        cause = "spread"
+                    elif rows["receive"][idx] <= t and t - rows["venue"][idx] > MAX_AGE:
+                        cause = "stale"
+                    else:
+                        cause = "invalid"
+                exit_events.append(dict(trigger=t, requested=int(requested), time=int(when), reason=reason,
+                                        cause=cause, lots=int(lots), side=side))
             account.cursor = when
             ready = when + ACK
         if boundary:

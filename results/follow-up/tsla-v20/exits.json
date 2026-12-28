@@ -1,0 +1,868 @@
+{
+  "mode": "paper_only_archive_replay",
+  "replay_sha256": "edadcd9aea8a7b5248066d312e33541753c8a58378fa6ebb2262f34177f39d9f",
+  "complete_days": {
+    "2026-09-01": [
+      {
+        "trigger": 1788273396000000,
+        "requested": 1788273397047000,
+        "time": 1788273397566000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.010500000000002174,
+        "net_usd": -0.014446290000002174
+      },
+      {
+        "trigger": 1788273503000000,
+        "requested": 1788273504041000,
+        "time": 1788273504543000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.0005000000000005,
+        "net_usd": -0.0034441999999995
+      },
+      {
+        "trigger": 1788276251000000,
+        "requested": 1788276252033000,
+        "time": 1788276252859000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.005999999999994898,
+        "net_usd": -0.009943899999994898
+      },
+      {
+        "trigger": 1788276535000000,
+        "requested": 1788276536113000,
+        "time": 1788276537623000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.0035000000000035003,
+        "net_usd": -0.0074511400000035
+      },
+      {
+        "trigger": 1788283589000000,
+        "requested": 1788283590074000,
+        "time": 1788283590579000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.016000000000002124,
+        "net_usd": 0.012075270000002124
+      },
+      {
+        "trigger": 1788285416000000,
+        "requested": 1788285417012000,
+        "time": 1788285417519000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.0,
+        "net_usd": -0.0039187499999999995
+      }
+    ],
+    "2026-10-01": [
+      {
+        "trigger": 1790862098000000,
+        "requested": 1790862098000000,
+        "time": 1790862098546000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.02999999999999947,
+        "net_usd": 0.02607220999999947
+      },
+      {
+        "trigger": 1790866980000000,
+        "requested": 1790866981003000,
+        "time": 1790866981521000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.0015000000000015001,
+        "net_usd": -0.0024484599999985007
+      },
+      {
+        "trigger": 1790867495000000,
+        "requested": 1790867496117000,
+        "time": 1790867496650000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.023500000000001298,
+        "net_usd": -0.027432160000001298
+      },
+      {
+        "trigger": 1790868249000000,
+        "requested": 1790868250098000,
+        "time": 1790868250805000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.010499999999996623,
+        "net_usd": -0.014442139999996623
+      },
+      {
+        "trigger": 1790873225000000,
+        "requested": 1790873226027000,
+        "time": 1790873226542000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.0029999999999946736,
+        "net_usd": -0.0009153200000053263
+      },
+      {
+        "trigger": 1790876085000000,
+        "requested": 1790876086036000,
+        "time": 1790876086549000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.004000000000004,
+        "net_usd": 6.353000000400028e-05
+      },
+      {
+        "trigger": 1790877370000000,
+        "requested": 1790877371068000,
+        "time": 1790877371568000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.014999999999995572,
+        "net_usd": -0.01892038999999557
+      },
+      {
+        "trigger": 1790879747000000,
+        "requested": 1790879748021000,
+        "time": 1790879748613000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.008500000000000174,
+        "net_usd": -0.012435120000000174
+      }
+    ],
+    "2026-12-01": [
+      {
+        "trigger": 1796136067000000,
+        "requested": 1796136068003000,
+        "time": 1796136068512000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.0070000000000014495,
+        "net_usd": 0.002405950000001449
+      },
+      {
+        "trigger": 1796136135000000,
+        "requested": 1796136136058000,
+        "time": 1796136136656000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 44,
+        "side": -1,
+        "gross_usd": -0.025960000000001537,
+        "net_usd": -0.029995055200001536
+      },
+      {
+        "trigger": 1796136826000000,
+        "requested": 1796136827006000,
+        "time": 1796136827550000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 26,
+        "side": 1,
+        "gross_usd": -0.030680000000001817,
+        "net_usd": -0.03307456880000181
+      },
+      {
+        "trigger": 1796139191000000,
+        "requested": 1796139192012000,
+        "time": 1796139192517000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.022500000000003073,
+        "net_usd": 0.017884690000003072
+      },
+      {
+        "trigger": 1796141850000000,
+        "requested": 1796141851102000,
+        "time": 1796141851617000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.020000000000000573,
+        "net_usd": -0.024646230000000574
+      },
+      {
+        "trigger": 1796142519000000,
+        "requested": 1796142520003000,
+        "time": 1796142520520000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.0030000000000002247,
+        "net_usd": -0.007670910000000224
+      },
+      {
+        "trigger": 1796143178000000,
+        "requested": 1796143179050000,
+        "time": 1796143179571000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.004500000000001725,
+        "net_usd": -0.009149560000001725
+      },
+      {
+        "trigger": 1796143544000000,
+        "requested": 1796143544000000,
+        "time": 1796143544500000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.011500000000000399,
+        "net_usd": 0.006842890000000398
+      },
+      {
+        "trigger": 1796145136000000,
+        "requested": 1796145137023000,
+        "time": 1796145137610000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 43,
+        "side": -1,
+        "gross_usd": 0.002150000000004537,
+        "net_usd": -0.001856610999995463
+      },
+      {
+        "trigger": 1796148079000000,
+        "requested": 1796148080007000,
+        "time": 1796148080508000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.012000000000000899,
+        "net_usd": 0.0073505500000008986
+      }
+    ],
+    "2026-12-10": [
+      {
+        "trigger": 1796913886000000,
+        "requested": 1796913887021000,
+        "time": 1796913887663000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.019500000000000073,
+        "net_usd": 0.015576210000000073
+      },
+      {
+        "trigger": 1796916002000000,
+        "requested": 1796916003027000,
+        "time": 1796916003595000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.0030000000000030003,
+        "net_usd": -0.006907180000003
+      },
+      {
+        "trigger": 1796925540000000,
+        "requested": 1796925541139000,
+        "time": 1796925541825000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.00850000000000295,
+        "net_usd": -0.01235266000000295
+      },
+      {
+        "trigger": 1796932328000000,
+        "requested": 1796932329151000,
+        "time": 1796932332725000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 46,
+        "side": -1,
+        "gross_usd": -0.012419999999999654,
+        "net_usd": -0.015927371199999655
+      }
+    ],
+    "2026-12-11": [
+      {
+        "trigger": 1797000472000000,
+        "requested": 1797000473075000,
+        "time": 1797000473599000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.0035000000000035003,
+        "net_usd": -0.0003130999999964995
+      },
+      {
+        "trigger": 1797000622000000,
+        "requested": 1797000623137000,
+        "time": 1797000623731000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.07000000000000062,
+        "net_usd": -0.07381976000000062
+      },
+      {
+        "trigger": 1797014604000000,
+        "requested": 1797014605132000,
+        "time": 1797014609007000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 32,
+        "side": -1,
+        "gross_usd": -0.005440000000000111,
+        "net_usd": -0.00790330880000011
+      },
+      {
+        "trigger": 1797022314000000,
+        "requested": 1797022315134000,
+        "time": 1797022315645000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.027499999999999747,
+        "net_usd": -0.031332509999999744
+      },
+      {
+        "trigger": 1797022440000000,
+        "requested": 1797022441021000,
+        "time": 1797022441635000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.0065000000000009495,
+        "net_usd": 0.0026714800000009493
+      }
+    ],
+    "2026-12-14": [
+      {
+        "trigger": 1797258951000000,
+        "requested": 1797258952163000,
+        "time": 1797258952694000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.03999999999999837,
+        "net_usd": -0.04403687999999837
+      },
+      {
+        "trigger": 1797259158000000,
+        "requested": 1797259159048000,
+        "time": 1797259159557000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.004000000000001225,
+        "net_usd": -5.986999999877535e-05
+      },
+      {
+        "trigger": 1797259344000000,
+        "requested": 1797259345034000,
+        "time": 1797259345545000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.0035000000000035003,
+        "net_usd": -0.0005536599999965003
+      },
+      {
+        "trigger": 1797260585000000,
+        "requested": 1797260585000000,
+        "time": 1797260585546000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.016499999999997073,
+        "net_usd": -0.020525559999997074
+      },
+      {
+        "trigger": 1797261866000000,
+        "requested": 1797261866000000,
+        "time": 1797261866534000,
+        "reason": "residual",
+        "cause": "residual",
+        "lots": 3,
+        "side": -1,
+        "gross_usd": 0.0003300000000001635,
+        "net_usd": 8.886900000016349e-05
+      },
+      {
+        "trigger": 1797263930000000,
+        "requested": 1797263931072000,
+        "time": 1797263934876000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.024000000000001798,
+        "net_usd": -0.0280214400000018
+      },
+      {
+        "trigger": 1797267541000000,
+        "requested": 1797267542056000,
+        "time": 1797267542634000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.002000000000002,
+        "net_usd": -0.001988439999998
+      },
+      {
+        "trigger": 1797269462000000,
+        "requested": 1797269463196000,
+        "time": 1797269463787000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.07600000000000107,
+        "net_usd": 0.07201478000000107
+      },
+      {
+        "trigger": 1797271140000000,
+        "requested": 1797271141039000,
+        "time": 1797271141544000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.03150000000000097,
+        "net_usd": -0.03548199000000097
+      },
+      {
+        "trigger": 1797281640000000,
+        "requested": 1797281641094000,
+        "time": 1797281641658000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.004000000000001225,
+        "net_usd": -5.529999998774536e-06
+      }
+    ],
+    "2026-12-15": [
+      {
+        "trigger": 1797347584000000,
+        "requested": 1797347584000000,
+        "time": 1797347584512000,
+        "reason": "residual",
+        "cause": "residual",
+        "lots": 4,
+        "side": -1,
+        "gross_usd": -0.001000000000000112,
+        "net_usd": -0.0013280648000001118
+      },
+      {
+        "trigger": 1797348188000000,
+        "requested": 1797348189092000,
+        "time": 1797348189697000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 46,
+        "side": 1,
+        "gross_usd": 0.00046000000000046004,
+        "net_usd": -0.00331499919999954
+      },
+      {
+        "trigger": 1797350340000000,
+        "requested": 1797350341047000,
+        "time": 1797350341564000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 100,
+        "side": -1,
+        "gross_usd": -0.14149999999999996,
+        "net_usd": -0.14960687999999994
+      },
+      {
+        "trigger": 1797351225000000,
+        "requested": 1797351226003000,
+        "time": 1797351226514000,
+        "reason": "residual",
+        "cause": "residual",
+        "lots": 20,
+        "side": 1,
+        "gross_usd": -0.00320000000000098,
+        "net_usd": -0.0048255440000009794
+      },
+      {
+        "trigger": 1797352428000000,
+        "requested": 1797352429057000,
+        "time": 1797352429816000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.0065000000000009495,
+        "net_usd": 0.0024372900000009497
+      },
+      {
+        "trigger": 1797368040000000,
+        "requested": 1797368041033000,
+        "time": 1797368041533000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.03499999999999892,
+        "net_usd": -0.03903638999999892
+      }
+    ],
+    "2026-12-16": [
+      {
+        "trigger": 1797432374000000,
+        "requested": 1797432375003000,
+        "time": 1797432375542000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.003499999999997949,
+        "net_usd": -0.00752671999999795
+      },
+      {
+        "trigger": 1797433141000000,
+        "requested": 1797433142074000,
+        "time": 1797433142598000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.007999999999999674,
+        "net_usd": -0.011993309999999674
+      },
+      {
+        "trigger": 1797450687000000,
+        "requested": 1797450688003000,
+        "time": 1797450688572000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.02999999999999947,
+        "net_usd": 0.025966829999999472
+      }
+    ],
+    "2026-12-17": [
+      {
+        "trigger": 1797518200000000,
+        "requested": 1797518201007000,
+        "time": 1797518201591000,
+        "reason": "residual",
+        "cause": "residual",
+        "lots": 5,
+        "side": -1,
+        "gross_usd": 4.999999999977245e-05,
+        "net_usd": -0.0003599440000002276
+      },
+      {
+        "trigger": 1797523938000000,
+        "requested": 1797523939095000,
+        "time": 1797523939612000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.0014999999999987246,
+        "net_usd": -0.0026425900000012752
+      },
+      {
+        "trigger": 1797528073000000,
+        "requested": 1797528074052000,
+        "time": 1797528074676000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.010499999999999399,
+        "net_usd": 0.006363929999999398
+      },
+      {
+        "trigger": 1797531878000000,
+        "requested": 1797531879052000,
+        "time": 1797531879584000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.0070000000000014495,
+        "net_usd": -0.011149080000001449
+      },
+      {
+        "trigger": 1797532950000000,
+        "requested": 1797532951024000,
+        "time": 1797532955752000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.010499999999999399,
+        "net_usd": 0.006359419999999398
+      },
+      {
+        "trigger": 1797540229000000,
+        "requested": 1797540230001000,
+        "time": 1797540231175000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.013000000000001899,
+        "net_usd": 0.008864830000001898
+      }
+    ],
+    "2026-11-30": [
+      {
+        "trigger": 1796049405000000,
+        "requested": 1796049405000000,
+        "time": 1796049405557000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.011000000000002674,
+        "net_usd": -0.015538710000002674
+      },
+      {
+        "trigger": 1796049826000000,
+        "requested": 1796049827002000,
+        "time": 1796049827530000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.08600000000000274,
+        "net_usd": -0.09050741000000274
+      },
+      {
+        "trigger": 1796049998000000,
+        "requested": 1796049999001000,
+        "time": 1796049999521000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": -0.010999999999999899,
+        "net_usd": -0.0154865699999999
+      },
+      {
+        "trigger": 1796050101000000,
+        "requested": 1796050102026000,
+        "time": 1796050102541000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.015150000000002661,
+        "net_usd": -0.019638471000002662
+      },
+      {
+        "trigger": 1796050193000000,
+        "requested": 1796050194039000,
+        "time": 1796050194563000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 27,
+        "side": 1,
+        "gross_usd": 0.016200000000001213,
+        "net_usd": 0.013779579600001214
+      },
+      {
+        "trigger": 1796050466000000,
+        "requested": 1796050467023000,
+        "time": 1796050467542000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.006000000000000449,
+        "net_usd": 0.0015536200000004496
+      },
+      {
+        "trigger": 1796050662000000,
+        "requested": 1796050662000000,
+        "time": 1796050662620000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.003999999999998449,
+        "net_usd": -0.0004571900000015505
+      },
+      {
+        "trigger": 1796052082000000,
+        "requested": 1796052083031000,
+        "time": 1796052083619000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": -1,
+        "gross_usd": 0.045500000000001095,
+        "net_usd": 0.04101421000000109
+      },
+      {
+        "trigger": 1796053479000000,
+        "requested": 1796053480034000,
+        "time": 1796053483691000,
+        "reason": "feed",
+        "cause": "stale",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.013000000000001899,
+        "net_usd": 0.008515800000001898
+      },
+      {
+        "trigger": 1796055618000000,
+        "requested": 1796055619020000,
+        "time": 1796055619528000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.00850000000000295,
+        "net_usd": -0.01298809000000295
+      },
+      {
+        "trigger": 1796065140000000,
+        "requested": 1796065141031000,
+        "time": 1796065141548000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.0005000000000032756,
+        "net_usd": -0.005045600000003276
+      }
+    ],
+    "2026-12-04": [
+      {
+        "trigger": 1796395348000000,
+        "requested": 1796395349001000,
+        "time": 1796395349534000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 47,
+        "side": 1,
+        "gross_usd": -0.0065799999999961445,
+        "net_usd": -0.010919171599996145
+      },
+      {
+        "trigger": 1796395878000000,
+        "requested": 1796395879007000,
+        "time": 1796395879633000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.06900000000000239,
+        "net_usd": -0.0735504600000024
+      },
+      {
+        "trigger": 1796396867000000,
+        "requested": 1796396868227000,
+        "time": 1796396868788000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.022919999999998497,
+        "net_usd": -0.027446738799998496
+      },
+      {
+        "trigger": 1796397381000000,
+        "requested": 1796397382025000,
+        "time": 1796397382667000,
+        "reason": "feed",
+        "cause": "spread",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": -0.024500000000002298,
+        "net_usd": -0.029019590000002298
+      },
+      {
+        "trigger": 1796407140000000,
+        "requested": 1796407141073000,
+        "time": 1796407141580000,
+        "reason": "boundary",
+        "cause": "boundary",
+        "lots": 50,
+        "side": 1,
+        "gross_usd": 0.03999999999999837,
+        "net_usd": 0.03548217999999837
+      }
+    ]
+  },
+  "causes": {
+    "stale": {
+      "exits": 30,
+      "lots": 1471,
+      "net_usd": -0.1781000309999895,
+      "gross_usd": -0.05720999999998955
+    },
+    "spread": {
+      "exits": 30,
+      "lots": 1440,
+      "net_usd": -0.3185356149999952,
+      "gross_usd": -0.1946299999999952
+    },
+    "boundary": {
+      "exits": 10,
+      "lots": 550,
+      "net_usd": -0.21735714000000317,
+      "gross_usd": -0.1725000000000032
+    },
+    "residual": {
+      "exits": 4,
+      "lots": 32,
+      "net_usd": -0.006424683800001155,
+      "gross_usd": -0.003820000000001156
+    }
+  }
+}

@@ -1,5 +1,6 @@
 """Protect a reported position while keeping the legacy 500 ms fills and guard rules."""
 
+import json
 import unittest
 
 from lane_z.tsla_v16_replay import QuotePlan, SIZE
@@ -129,3 +130,39 @@ class ProtectionTests(unittest.TestCase):
                 return plan if inventory else QuotePlan()
             with self.assertRaisesRegex(ValueError, "protected inventory"):
                 replay([trade(750, -1, 50)], choose=wrong, protect=True)
+
+
+class ExitTraceTests(unittest.TestCase):
+    def trace(self, prints=(), **kwargs):
+        events = []
+        result = replay(prints, exit_events=events, **kwargs)
+        self.assertEqual(result, replay(prints, **kwargs))
+        self.assertEqual(json.loads(json.dumps(events)), events)
+        self.assertEqual([(e["time"], e["lots"], e["side"]) for e in events],
+                         [(f["time"], f["lots"], f["side"]) for f in result["fills"] if not f["maker"]])
+        return events
+
+    def test_feed_cause_uses_trigger_quote_before_recovery(self):
+        for cause, quote in (("spread", (249.5, 250)), ("invalid", (250, 250))):
+            feed = local((T, T, 249.98, 250), (T + 2*U, T + 2*U, *quote),
+                         (T + 3*U, T + 3*U, 249.98, 250))
+            event, = self.trace([trade(750, -1, 45), trade(2250, 1, 5)], feed=feed)
+            self.assertEqual(event, dict(trigger=T + 2*U, requested=T + 3*U, time=T + 3_500_000,
+                                         reason="feed", cause=cause, lots=40, side=-1))
+
+    def test_stale_wait_and_no_initial_receipt(self):
+        feed = local((T, T, 249.98, 250), (T + 7*U, T + 7*U, 249.98, 250))
+        event, = self.trace([trade(750, 1, 50)], feed=feed)
+        self.assertEqual(event, dict(trigger=T + 3*U, requested=T + 4*U, time=T + 7_500_000,
+                                     reason="feed", cause="stale", lots=50, side=1))
+        # The first available row is already old, but wasn't received at the trigger.
+        feed = local((T - 3*U, T + U, 249.98, 250), (T + 2*U, T + 2*U, 249.98, 250))
+        event, = self.trace(feed=feed, branch=(15, {}, 0))
+        self.assertEqual((event["trigger"], event["requested"], event["cause"]), (T, T, "invalid"))
+
+    def test_non_feed_and_unsuccessful_closes(self):
+        events = self.trace([trade(750, 1, 20), trade(19_250, 1, 30)], choose=exit_plan, protect=True)
+        self.assertEqual([(e["reason"], e["cause"]) for e in events],
+                         [("residual", "residual"), ("boundary", "boundary")])
+        self.assertFalse(self.trace([trade(750, -1, 50)], feed=local((T, T, 249.98, 250))))
+        self.assertFalse(self.trace([trade(750, -1, 50), trade(1250, 1, 50)]))
