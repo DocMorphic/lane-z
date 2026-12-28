@@ -2,6 +2,7 @@
 
 from collections import Counter
 from copy import copy
+from dataclasses import dataclass
 from itertools import groupby
 from math import ceil, floor
 
@@ -20,6 +21,19 @@ SIZE, STOP_LOTS, LIMIT = 50, 200, 300
 HALF_WIDTH, TOLERANCE = 5, 2
 GUARD, RESERVE = 30 * SECOND, 60 * SECOND
 SIDES = (1, -1)
+
+
+@dataclass(frozen=True)
+class QuotePlan:
+    """Independent decisions for the two sides. An unspecified side keeps normal pricing."""
+
+    widen: tuple = ()
+    pull: tuple = ()
+
+    def __post_init__(self):
+        sides = self.widen + self.pull
+        if any(s not in SIDES for s in sides) or len(set(sides)) != len(sides):
+            raise ValueError("choose at most one action for each quote")
 
 
 def targets(bid, ask, inventory, skew=True):
@@ -93,7 +107,7 @@ class _Portfolio:
         self.orders.append(dict(placed=order.placed, end=stamp, side=side, price=order.price,
                                 filled=SIZE-order.remaining))
 
-    def advance(self, until, cancel=(), sent=None, include_cancel=False):
+    def advance(self, until, cancel=(), sent=None, include_cancel=False, pulls=()):
         """Apply each print once. At the action block only the old canceled sides exclude ties."""
         if until < self.cursor:
             raise ValueError("cannot go back in time")
@@ -105,6 +119,8 @@ class _Portfolio:
                 events.append((stamp, side, lots, order.price * lots * EXEC.lot_size))
                 if side in cancel and stamp >= sent:
                     self.counts["late_fill_lots"] += lots
+                    if side in pulls:
+                        self.counts["pull_late_lots"] += lots
             if not order.remaining:
                 self.retire(side, hits[-1][0])
             elif side in cancel:
@@ -116,7 +132,7 @@ class _Portfolio:
                 self.fill(*event, maker=True)
         self.cursor = until
 
-    def send(self, t, changes, separate, include_cancel):
+    def send(self, t, changes, separate, include_cancel, pulls=()):
         """Send immutable instructions. No in-flight fill can alter a requested price or size."""
         cancel = tuple(s for s in changes if s in self.live)
         replacements = {s: px for s, px in changes.items() if px is not None}
@@ -124,7 +140,7 @@ class _Portfolio:
         if when is None:
             return None
         self.counts["cancel_requests"] += len(cancel)
-        self.advance(when, cancel, t, include_cancel)
+        self.advance(when, cancel, t, include_cancel, pulls)
         if separate and cancel and replacements:
             when = self.book.arrival(when + ACK)
             if when is None:
@@ -187,6 +203,7 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             reason = "feed"
         else:
             reason = None
+        pulls = ()
         if reason:
             changes = {side: None for side in live}
         else:
@@ -196,6 +213,8 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             if choose is not None:
                 counts["eligible_checks"] += 1
                 sides = choose(t, bid, ask, account.inventory, reported(live))
+                if isinstance(sides, QuotePlan):
+                    pulls, sides = sides.pull, sides.widen
                 for side in sides:
                     widen_target(desired, (bid + ask) / 2, side)
                     counts["widen_bid" if side > 0 else "widen_ask"] += 1
@@ -212,14 +231,21 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                     counts["widen_bid" if side > 0 else "widen_ask"] += 1
             changes = {side: price for side, price in desired.items() if side not in live or
                        abs(live[side].price - price) * BPS > TOLERANCE * (bid + ask) / 2 + 1e-8}
-            if branch is not None and t == start and pull:
-                # A pull cancels an existing order or skips an initial post, just at this check.
-                changes.pop(pull, None)
-                if pull in live:
-                    changes[pull] = None
+            if pulls:
+                if len(pulls) == 2:
+                    counts["pull_both"] += 1
+                for side in pulls:
+                    counts["pull_bid" if side > 0 else "pull_ask"] += 1
+                    if side in live:
+                        counts["pull_requests"] += 1
+            # Share the withdrawal mechanics with V18's one-check training alternatives.
+            for side in ((pull,) if branch is not None and t == start and pull else pulls):
+                changes.pop(side, None)
+                if side in live:
+                    changes[side] = None
         if changes:
             try:
-                ready = account.send(t, changes, separate, include_cancel)
+                ready = account.send(t, changes, separate, include_cancel, pulls)
             except UnknownBook:
                 return result("unknown_book")
             if ready is None:
