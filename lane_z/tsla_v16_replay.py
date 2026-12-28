@@ -94,6 +94,7 @@ class _Portfolio:
         self.counts = Counter()
         self.inventory = self.peak = 0
         self.live, self.orders, self.fills = {}, [], []
+        self.small_sizes = {}
 
     def fill(self, stamp, side, lots, usd, maker):
         self.inventory += side * lots
@@ -104,8 +105,11 @@ class _Portfolio:
 
     def retire(self, side, stamp):
         order = self.live.pop(side)
-        self.orders.append(dict(placed=order.placed, end=stamp, side=side, price=order.price,
-                                filled=SIZE-order.remaining))
+        size = self.small_sizes.pop(side, SIZE)
+        row = dict(placed=order.placed, end=stamp, side=side, price=order.price, filled=size-order.remaining)
+        if size != SIZE:
+            row["size"] = size
+        self.orders.append(row)
 
     def advance(self, until, cancel=(), sent=None, include_cancel=False, pulls=()):
         """Apply each print once. At the action block only the old canceled sides exclude ties."""
@@ -132,7 +136,7 @@ class _Portfolio:
                 self.fill(*event, maker=True)
         self.cursor = until
 
-    def send(self, t, changes, separate, include_cancel, pulls=()):
+    def send(self, t, changes, separate, include_cancel, pulls=(), exit_lots=None):
         """Send immutable instructions. No in-flight fill can alter a requested price or size."""
         cancel = tuple(s for s in changes if s in self.live)
         replacements = {s: px for s, px in changes.items() if px is not None}
@@ -146,13 +150,25 @@ class _Portfolio:
             if when is None:
                 return None
             self.advance(when)
+        if exit_lots is not None and replacements and (self.live or len(replacements) != 1):
+            raise ValueError("a protective replacement must be the only order")
         for side, price in replacements.items():
             self.counts["posted"] += 1
-            q = post(self.book.states, when, side, price, SIZE)
+            size = SIZE if exit_lots is None else exit_lots
+            # Only the simulated venue checks the actual position after in-flight fills.
+            # Reject the entire request if it can reverse exposure. Never resize in transit.
+            if exit_lots is not None and (size > -side * self.inventory or
+                                          price * size * EXEC.lot_size < EXEC.min_order_usd):
+                self.counts["protection_rejects"] += 1
+                self.counts["rejected"] += 1
+                continue
+            q = post(self.book.states, when, side, price, size)
             if q is None:
                 self.counts["rejected"] += 1
             else:
                 self.live[side] = q
+                if size != SIZE:
+                    self.small_sizes[side] = size
         if len(self.live) == 2 and self.live[1].price >= self.live[-1].price:
             raise ValueError("crossed own quotes")
         return when + ACK
@@ -164,7 +180,7 @@ def reported(live):
 
 
 def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False,
-        widen=None, keep_exit=False, audit_warnings=False, choose=None, samples=None, branch=None):
+        widen=None, keep_exit=False, audit_warnings=False, choose=None, samples=None, branch=None, protect=False):
     """Replay one independent interval between funding boundaries, initially and finally flat."""
     if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
         raise ValueError("split at hourly funding boundaries")
@@ -195,6 +211,7 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
         account.advance(t - ACK)
         boundary = t + RESERVE >= stop
         bid, ask = float(rows["bid"][idx]), float(rows["ask"][idx])
+        exit_lots = None
         if boundary or t % US_PER_HOUR < GUARD:
             reason = "boundary"
         elif abs(account.inventory) >= STOP_LOTS:
@@ -203,11 +220,18 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
             reason = "feed"
         else:
             reason = None
+            desired = targets(bid, ask, account.inventory, skew)
+            if protect and account.inventory:
+                adding = 1 if account.inventory > 0 else -1
+                size = min(SIZE, abs(account.inventory))
+                if min(bid, desired[-adding]) * size * EXEC.lot_size < EXEC.min_order_usd:
+                    reason = "residual"
+                else:
+                    exit_lots = size
         pulls = ()
         if reason:
             changes = {side: None for side in live}
         else:
-            desired = targets(bid, ask, account.inventory, skew)
             if samples is not None:
                 samples.append((t, bid, ask, account.inventory, {s: copy(q) for s, q in live.items()}))
             if choose is not None:
@@ -218,6 +242,10 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                 for side in sides:
                     widen_target(desired, (bid + ask) / 2, side)
                     counts["widen_bid" if side > 0 else "widen_ask"] += 1
+            if exit_lots is not None:
+                if pulls != (adding,):
+                    raise ValueError("protected inventory requires pulling only the adding side")
+                counts["protected_checks"] += 1
             if widen is not None:
                 counts["eligible_checks"] += 1
                 side = widen.get(t, 0)
@@ -230,6 +258,7 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                     widen_target(desired, (bid + ask) / 2, side)
                     counts["widen_bid" if side > 0 else "widen_ask"] += 1
             changes = {side: price for side, price in desired.items() if side not in live or
+                       (exit_lots is not None and live[side].remaining > exit_lots) or
                        abs(live[side].price - price) * BPS > TOLERANCE * (bid + ask) / 2 + 1e-8}
             if pulls:
                 if len(pulls) == 2:
@@ -245,7 +274,7 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                     changes[side] = None
         if changes:
             try:
-                ready = account.send(t, changes, separate, include_cancel, pulls)
+                ready = account.send(t, changes, separate, include_cancel, pulls, exit_lots)
             except UnknownBook:
                 return result("unknown_book")
             if ready is None:

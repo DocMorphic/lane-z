@@ -40,17 +40,17 @@ def describe(market, t, bid, ask, inventory, known):
     return np.asarray(rows, dtype=float)
 
 
-def fit(x, y):
+def fit(x, y, *, names=NAMES):
     """Both price alternatives share identical rows and the same ridge penalty."""
-    if (x.ndim != 3 or x.shape[1:] != (2, len(NAMES)) or y.shape != (len(x), 2, 2)
+    if (x.ndim != 3 or x.shape[1:] != (2, len(names)) or y.shape != (len(x), 2, 2)
             or not len(x) or not np.isfinite(x).all() or not np.isfinite(y).all()):
         raise ValueError("expected finite paired samples")
-    x, y = x.reshape(-1, len(NAMES)), y.reshape(-1, 2)
+    x, y = x.reshape(-1, len(names)), y.reshape(-1, 2)
     center, scale, intercept = x.mean(axis=0), x.std(axis=0), y.mean(axis=0)
     scale[scale < 1e-10] = 1
     z = (x - center) / scale
     slopes = np.linalg.solve(z.T @ z + PENALTY * len(z) * np.eye(z.shape[1]), z.T @ (y - intercept))
-    return dict(features=list(NAMES), columns=["normal_usd", "wider_usd"], pairs=len(x)//2,
+    return dict(features=list(names), columns=["normal_usd", "wider_usd"], pairs=len(x)//2,
                 penalty=PENALTY, center=center.tolist(), scale=scale.tolist(),
                 intercept=intercept.tolist(), slopes=slopes.tolist())
 
@@ -66,8 +66,10 @@ def select(values):
 
 
 class Policy:
+    features = NAMES
+
     def __init__(self, model, grid, matrix, record=False):
-        if tuple(model["features"]) != NAMES or model["columns"] != ["normal_usd", "wider_usd"]:
+        if tuple(model["features"]) != self.features or model["columns"] != ["normal_usd", "wider_usd"]:
             raise ValueError("unexpected quote model")
         self.market = dict(zip(grid.tolist(), matrix, strict=True))
         self.center = np.array(model["center"])
