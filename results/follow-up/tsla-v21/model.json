@@ -1,0 +1,3924 @@
+{
+  "mode": "paper_only_archive_training",
+  "version": 21,
+  "symbol": "TSLA",
+  "features": [
+    "spread_bps",
+    "age_seconds",
+    "log_depth",
+    "queue_pressure",
+    "move_1s",
+    "abs_1s",
+    "move_3s",
+    "abs_3s",
+    "move_8s",
+    "abs_8s",
+    "pressure_1s",
+    "log_volume_1s",
+    "pressure_5s",
+    "log_volume_5s",
+    "invalid_60s",
+    "wide_60s",
+    "log_seconds_to_guard",
+    "distance_bps",
+    "replacement",
+    "absent_seconds"
+  ],
+  "days": [
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+  ],
+  "v20_model_sha256": "28b74888169b7fbf8aa598ccc0d238c6bb605067906df42ae4fa6ff345b464fc",
+  "v20_summary_sha256": "edadcd9aea8a7b5248066d312e33541753c8a58378fa6ebb2262f34177f39d9f",
+  "delay_ms": 500,
+  "floor_us": 419000,
+  "assumptions": {
+    "capital_usd": 200,
+    "daily_cash_usd": 0.021491956405572665,
+    "size_lots": 50,
+    "lot_size": 0.001,
+    "stop_lots": 200,
+    "limit_lots": 300,
+    "delays_ms": [
+      500
+    ],
+    "ack_us": 500000,
+    "half_width_bps": 5,
+    "tolerance_bps": 2,
+    "maker_fee_bps": 0.3,
+    "taker_fee_bps": 0.9,
+    "slippage_bps": 0.5
+  },
+  "daily": {
+    "2026-04-20": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_1": [
+              1776696169500000,
+              0
+            ],
+            "reentry_500_3": [
+              1776702521500000,
+              0
+            ],
+            "reentry_500_4": [
+              1776706306500000,
+              0
+            ],
+            "reentry_500_5": [
+              1776708767500000,
+              0
+            ],
+            "reentry_500_6": [
+              1776714832500000,
+              0
+            ]
+          },
+          "added_blocks": 35,
+          "before_sha256": "864d4d8339df6d3b94267dc55802a4917ba27339e801dd22aa65a5f796494198",
+          "after_sha256": "ea5e70fbc5573d7afe61bd93657ff6ecdf7f20d91bb5f1b2be536991a9e9c6b0",
+          "brackets": [
+            {
+              "start_us": 1776696169494000,
+              "end_us": 1776696170022000,
+              "left": [
+                966081757,
+                1776696169494000
+              ],
+              "right": [
+                966081765,
+                1776696170022000
+              ],
+              "added": [
+                [
+                  966081758,
+                  1776696169562000
+                ],
+                [
+                  966081759,
+                  1776696169620000
+                ],
+                [
+                  966081760,
+                  1776696169701000
+                ],
+                [
+                  966081761,
+                  1776696169763000
+                ],
+                [
+                  966081762,
+                  1776696169821000
+                ],
+                [
+                  966081763,
+                  1776696169896000
+                ],
+                [
+                  966081764,
+                  1776696169964000
+                ]
+              ]
+            },
+            {
+              "start_us": 1776702521486000,
+              "end_us": 1776702522036000,
+              "left": [
+                966173606,
+                1776702521486000
+              ],
+              "right": [
+                966173614,
+                1776702522036000
+              ],
+              "added": [
+                [
+                  966173607,
+                  1776702521555000
+                ],
+                [
+                  966173608,
+                  1776702521622000
+                ],
+                [
+                  966173609,
+                  1776702521691000
+                ],
+                [
+                  966173610,
+                  1776702521759000
+                ],
+                [
+                  966173611,
+                  1776702521824000
+                ],
+                [
+                  966173612,
+                  1776702521888000
+                ],
+                [
+                  966173613,
+                  1776702521958000
+                ]
+              ]
+            },
+            {
+              "start_us": 1776706306481000,
+              "end_us": 1776706307027000,
+              "left": [
+                966228521,
+                1776706306481000
+              ],
+              "right": [
+                966228528,
+                1776706307027000
+              ],
+              "added": [
+                [
+                  966228522,
+                  1776706306536000
+                ],
+                [
+                  966228523,
+                  1776706306616000
+                ],
+                [
+                  966228524,
+                  1776706306684000
+                ],
+                [
+                  966228525,
+                  1776706306814000
+                ],
+                [
+                  966228526,
+                  1776706306885000
+                ],
+                [
+                  966228527,
+                  1776706306941000
+                ]
+              ]
+            },
+            {
+              "start_us": 1776708767398000,
+              "end_us": 1776708768067000,
+              "left": [
+                966264273,
+                1776708767398000
+              ],
+              "right": [
+                966264283,
+                1776708768067000
+              ],
+              "added": [
+                [
+                  966264274,
+                  1776708767464000
+                ],
+                [
+                  966264275,
+                  1776708767525000
+                ],
+                [
+                  966264276,
+                  1776708767594000
+                ],
+                [
+                  966264277,
+                  1776708767664000
+                ],
+                [
+                  966264278,
+                  1776708767730000
+                ],
+                [
+                  966264279,
+                  1776708767798000
+                ],
+                [
+                  966264280,
+                  1776708767865000
+                ],
+                [
+                  966264281,
+                  1776708767928000
+                ],
+                [
+                  966264282,
+                  1776708767998000
+                ]
+              ]
+            },
+            {
+              "start_us": 1776714832498000,
+              "end_us": 1776714833039000,
+              "left": [
+                966352219,
+                1776714832498000
+              ],
+              "right": [
+                966352226,
+                1776714833039000
+              ],
+              "added": [
+                [
+                  966352220,
+                  1776714832628000
+                ],
+                [
+                  966352221,
+                  1776714832706000
+                ],
+                [
+                  966352222,
+                  1776714832777000
+                ],
+                [
+                  966352223,
+                  1776714832836000
+                ],
+                [
+                  966352224,
+                  1776714832904000
+                ],
+                [
+                  966352225,
+                  1776714832973000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-20/node_fills_by_block-14.parquet",
+                "etag": "\"3d5787a1edad8f2753e0a6ece7af6712\"",
+                "object_bytes": 45037438,
+                "column_bytes": 1223086,
+                "column_sha256": "4e1a0f7a960eb233852c39083e68dc769eb93dbaede01273b7298d98abfb1ca2",
+                "footer_sha256": "695111d1a06b8b2cf22939506c59f21d69e1b67df284274b2bf32d19b94721d2",
+                "count": 39800,
+                "first_us": 1776693599912000,
+                "last_us": 1776697199768000,
+                "max_gap_ms": 801,
+                "gaps_above_500ms": 5,
+                "file": "2026-04-20-14.i64",
+                "sha256": "07fb68aebdee5e30f69c1a2ba11aa41bd85e2e4e6e6048d14c138449393b4cfd"
+              },
+              "block_number_sha256": "b0deb106770be4dcaf770ebb1dd3217cd00b32ac6daa07ea8ef161f6be9b0827",
+              "block_number_bytes": 1149476,
+              "pairs_sha256": "376468b3d38f0181ea0c5f444ceaf4bc6a0bbf0ad2a266d47aa6ad4fed176057",
+              "manifest_sha256": "6966c5434e6b5094295bb03b884df2171c9dc29fd3e7ab1afd0ff50a38715c17"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-20/node_fills_by_block-16.parquet",
+                "etag": "\"3313fe9919575fcb26bb22ed3bea7a71\"",
+                "object_bytes": 24545676,
+                "column_bytes": 715300,
+                "column_sha256": "973c48cf993513685d933cf3bef3932975c6f119448c217029ea00918dfe3f11",
+                "footer_sha256": "7e53dd9af38a65f45aed522dca43f9878213cdcf62b5ea2d72c737b91a0be655",
+                "count": 34499,
+                "first_us": 1776700799895000,
+                "last_us": 1776704399848000,
+                "max_gap_ms": 736,
+                "gaps_above_500ms": 22,
+                "file": "2026-04-20-16.i64",
+                "sha256": "a5a78f4a9d0c565f273942aeffb2753083a0d4fbf9ec8653a56e7ae90ceec735"
+              },
+              "block_number_sha256": "c87797bdba4429cf6823c71c11995a24456f4ad709f49cc184a7641f2a05109e",
+              "block_number_bytes": 672863,
+              "pairs_sha256": "0fa814efb9f633c8b4e3cc5b89c02d5cfdb7e3b81b2a85fec85d6cf239571925",
+              "manifest_sha256": "5ab01ad378e7d11f974996ca7679a1d26e397d3edb8bb4b7d939a6238ee199e9"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-20/node_fills_by_block-17.parquet",
+                "etag": "\"82c96bd5473928028a4b881c63b29a72\"",
+                "object_bytes": 27667289,
+                "column_bytes": 744247,
+                "column_sha256": "cc4f29f17cf816de5989bf9145e60f183d364871eb87e0ad28f79e09a729ccde",
+                "footer_sha256": "600feb1b7f60b9b6a0f5f30ef6848aefa2007617248d0862fe25047f61c9f544",
+                "count": 34895,
+                "first_us": 1776704399916000,
+                "last_us": 1776707999820000,
+                "max_gap_ms": 751,
+                "gaps_above_500ms": 26,
+                "file": "2026-04-20-17.i64",
+                "sha256": "11f8920056ed7e8f826bba2ff1742a1d46038340a47a567b11f08c2c0a5f929f"
+              },
+              "block_number_sha256": "80a3f1e15954256b995da6b3f07f1e6db7ff9d7fb8363ed1d4bc337c05b53238",
+              "block_number_bytes": 698370,
+              "pairs_sha256": "d84419a3ba13376ace6b43233316bafecab13a5cbb191bedf8d4f5bdce96db34",
+              "manifest_sha256": "1afbe0b80301985bccd2044453bcc420ec9a244d29cbb547444792adffc30349"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-20/node_fills_by_block-18.parquet",
+                "etag": "\"2d67c164a7e16c4c47c186d5d7210fb5\"",
+                "object_bytes": 27886931,
+                "column_bytes": 754963,
+                "column_sha256": "afbac87650dd1caaf8042e9f1f36c091bd4f9a15b79d09be05b86a7c0427f37d",
+                "footer_sha256": "06221fb5ab595d9334cb3c312ebf0fdcd2c063aafa17a25494be54366f6fa92c",
+                "count": 35309,
+                "first_us": 1776707999906000,
+                "last_us": 1776711599825000,
+                "max_gap_ms": 746,
+                "gaps_above_500ms": 19,
+                "file": "2026-04-20-18.i64",
+                "sha256": "00fc61ee7e2836510571dd3e474fbfa0c37643f96f994e6478dfd2fa554618fc"
+              },
+              "block_number_sha256": "c9a9ec9e18e9606667d4e898553e859d3c7ea94874e97a34618f58abc30cee18",
+              "block_number_bytes": 708405,
+              "pairs_sha256": "26e0076375a63a70e4ec311ca65bb5c418a7a3dbbc993782428ccc2cf02fa1fa",
+              "manifest_sha256": "e5bbd4331b07d3ce2341fde6bc01bf48d08d8aa321fd94c29a54a07e9eb18d64"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-20/node_fills_by_block-19.parquet",
+                "etag": "\"ecbd3b983b70d3c80e2696508dbe2a0a\"",
+                "object_bytes": 19184822,
+                "column_bytes": 587500,
+                "column_sha256": "9ac5edfdf363dc64e3fd0380b1555116b35103e6955666fdfa6e5dc239e4e463",
+                "footer_sha256": "a84b2afdde26e1b5c9d418fdaaa6ad788ac9264201c69acba1ab5b1dbd60af2b",
+                "count": 32350,
+                "first_us": 1776711599962000,
+                "last_us": 1776715199863000,
+                "max_gap_ms": 802,
+                "gaps_above_500ms": 40,
+                "file": "2026-04-20-19.i64",
+                "sha256": "4a0ec6f4eadebf90ce6b6d8d5c274a67dcce1ef02aa7d6a314cb12ccf1206f1a"
+              },
+              "block_number_sha256": "b6bd814a80a21884c6c3a8d5c4fcec7306b1169c4013835c68881175785e50e8",
+              "block_number_bytes": 552428,
+              "pairs_sha256": "e9f0e754f57e68955ba29bdf6b9fe96ba1c16699e1a823f4a268a554ccc872a4",
+              "manifest_sha256": "8b69e968e3684d59e884a4b528cd8b70b8caf05cef3e04da450eb28f7952223e"
+            }
+          ],
+          "shards": [
+            {
+              "file": "966081800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/966000000/966081800.rmp.lz4",
+              "sha256": "f8d981d66b6f0815be23c6617f66d264f9027153f87814a75dc988a1e9a6b754",
+              "first_height": 966081701,
+              "last_height": 966081800
+            },
+            {
+              "file": "966173700.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/966100000/966173700.rmp.lz4",
+              "sha256": "d33aa697d68aa21d600275047cb08d2c2b12898d4ea85ffeb577e12a8278bc36",
+              "first_height": 966173601,
+              "last_height": 966173700
+            },
+            {
+              "file": "966228600.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/966200000/966228600.rmp.lz4",
+              "sha256": "38a059569009220162e1c577e0f14b91d58379fcc7a14c1ebf5c247a3f9b8e8c",
+              "first_height": 966228501,
+              "last_height": 966228600
+            },
+            {
+              "file": "966264300.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/966200000/966264300.rmp.lz4",
+              "sha256": "ef75576312b19ca53e77d84257a6cf5041a57f00bc73561d15e23b59ce5b2cc6",
+              "first_height": 966264201,
+              "last_height": 966264300
+            },
+            {
+              "file": "966352300.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/966300000/966352300.rmp.lz4",
+              "sha256": "dec5acfc981c1c725155ab6d7b97050228a8b267e528a7ab12cd3250f85dd54e",
+              "first_height": 966352201,
+              "last_height": 966352300
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_6": [
+              1776714834500000,
+              0
+            ]
+          },
+          "added_blocks": 8,
+          "before_sha256": "ea5e70fbc5573d7afe61bd93657ff6ecdf7f20d91bb5f1b2be536991a9e9c6b0",
+          "after_sha256": "07703f382e1f044f4576a3dc8539bbeab39d028d6c8a9f39cad997b4257f4605",
+          "brackets": [
+            {
+              "start_us": 1776714834404000,
+              "end_us": 1776714835005000,
+              "left": [
+                966352246,
+                1776714834404000
+              ],
+              "right": [
+                966352255,
+                1776714835005000
+              ],
+              "added": [
+                [
+                  966352247,
+                  1776714834468000
+                ],
+                [
+                  966352248,
+                  1776714834536000
+                ],
+                [
+                  966352249,
+                  1776714834605000
+                ],
+                [
+                  966352250,
+                  1776714834671000
+                ],
+                [
+                  966352251,
+                  1776714834740000
+                ],
+                [
+                  966352252,
+                  1776714834805000
+                ],
+                [
+                  966352253,
+                  1776714834869000
+                ],
+                [
+                  966352254,
+                  1776714834927000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-20/node_fills_by_block-19.parquet",
+                "etag": "\"ecbd3b983b70d3c80e2696508dbe2a0a\"",
+                "object_bytes": 19184822,
+                "column_bytes": 587500,
+                "column_sha256": "9ac5edfdf363dc64e3fd0380b1555116b35103e6955666fdfa6e5dc239e4e463",
+                "footer_sha256": "a84b2afdde26e1b5c9d418fdaaa6ad788ac9264201c69acba1ab5b1dbd60af2b",
+                "count": 32350,
+                "first_us": 1776711599962000,
+                "last_us": 1776715199863000,
+                "max_gap_ms": 802,
+                "gaps_above_500ms": 40,
+                "file": "2026-04-20-19.i64",
+                "sha256": "4a0ec6f4eadebf90ce6b6d8d5c274a67dcce1ef02aa7d6a314cb12ccf1206f1a"
+              },
+              "block_number_sha256": "b6bd814a80a21884c6c3a8d5c4fcec7306b1169c4013835c68881175785e50e8",
+              "block_number_bytes": 552428,
+              "pairs_sha256": "e9f0e754f57e68955ba29bdf6b9fe96ba1c16699e1a823f4a268a554ccc872a4",
+              "manifest_sha256": "8b69e968e3684d59e884a4b528cd8b70b8caf05cef3e04da450eb28f7952223e"
+            }
+          ],
+          "shards": [
+            {
+              "file": "966352300.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/966300000/966352300.rmp.lz4",
+              "sha256": "dec5acfc981c1c725155ab6d7b97050228a8b267e528a7ab12cd3250f85dd54e",
+              "first_height": 966352201,
+              "last_height": 966352300
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "07703f382e1f044f4576a3dc8539bbeab39d028d6c8a9f39cad997b4257f4605",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3297,
+      "openings": 4,
+      "forced_openings": 1,
+      "kept": 390
+    },
+    "2026-04-21": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1776795809500000,
+              0
+            ],
+            "reentry_500_6": [
+              1776798348500000,
+              0
+            ]
+          },
+          "added_blocks": 15,
+          "before_sha256": "ea032a506375ce99561cf5e77583d13dfa2d4b672ef0df7e47a80917860a5bf7",
+          "after_sha256": "ab785a980cc7945d95e1f7186827bf3c674753491ea1ded27dc5a7aac7aeb39e",
+          "brackets": [
+            {
+              "start_us": 1776795809480000,
+              "end_us": 1776795810044000,
+              "left": [
+                967530157,
+                1776795809480000
+              ],
+              "right": [
+                967530165,
+                1776795810044000
+              ],
+              "added": [
+                [
+                  967530158,
+                  1776795809548000
+                ],
+                [
+                  967530159,
+                  1776795809614000
+                ],
+                [
+                  967530160,
+                  1776795809682000
+                ],
+                [
+                  967530161,
+                  1776795809760000
+                ],
+                [
+                  967530162,
+                  1776795809840000
+                ],
+                [
+                  967530163,
+                  1776795809917000
+                ],
+                [
+                  967530164,
+                  1776795809981000
+                ]
+              ]
+            },
+            {
+              "start_us": 1776798348399000,
+              "end_us": 1776798349026000,
+              "left": [
+                967566848,
+                1776798348399000
+              ],
+              "right": [
+                967566857,
+                1776798349026000
+              ],
+              "added": [
+                [
+                  967566849,
+                  1776798348473000
+                ],
+                [
+                  967566850,
+                  1776798348539000
+                ],
+                [
+                  967566851,
+                  1776798348603000
+                ],
+                [
+                  967566852,
+                  1776798348680000
+                ],
+                [
+                  967566853,
+                  1776798348754000
+                ],
+                [
+                  967566854,
+                  1776798348804000
+                ],
+                [
+                  967566855,
+                  1776798348897000
+                ],
+                [
+                  967566856,
+                  1776798348961000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-21/node_fills_by_block-18.parquet",
+                "etag": "\"8d8f4c56758b15e21f428fa101749b93\"",
+                "object_bytes": 28983358,
+                "column_bytes": 770437,
+                "column_sha256": "6a5f726afc670c81226d2e4844edb4e80469c4d4ff74a0b101f222b3c7aeed9d",
+                "footer_sha256": "3257d90dce80846eff6f0cbdd387f5d369ef11b1af4d91261fb3554b1aa90700",
+                "count": 34556,
+                "first_us": 1776794399997000,
+                "last_us": 1776797999705000,
+                "max_gap_ms": 779,
+                "gaps_above_500ms": 36,
+                "file": "2026-04-21-18.i64",
+                "sha256": "27866995f275f6dc28af9ff7afa2fd10d5b0515e252443e2055697ffaaae5a9c"
+              },
+              "block_number_sha256": "646ce65dd36b35058daeba019848bd0ed11666cbdb5d00f60d3cfbae6a32343e",
+              "block_number_bytes": 724070,
+              "pairs_sha256": "9c2daeef7f445813eb16d482414847a9c792d612cf79a28e32eb24303bba430f",
+              "manifest_sha256": "fc395e992e90ea60a8872d1c049e5a67c9a912a6bf2800bac58178a5d56e2fea"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-21/node_fills_by_block-19.parquet",
+                "etag": "\"96222cb0bc8f91716e5127ef6667db48\"",
+                "object_bytes": 38566023,
+                "column_bytes": 960607,
+                "column_sha256": "54175ba0fa652f70469e1036c06b21e02cf477e19d963a0a52123935fa4ac2e1",
+                "footer_sha256": "50c3099e5b287b3e9935aba406d1523163a571fa488ef4e8197bde9c251ae55c",
+                "count": 36805,
+                "first_us": 1776797999905000,
+                "last_us": 1776801599825000,
+                "max_gap_ms": 673,
+                "gaps_above_500ms": 10,
+                "file": "2026-04-21-19.i64",
+                "sha256": "e411615c879af10f90f36d8e00479ce49125f845ec91d519bd1d51cf62e7eb01"
+              },
+              "block_number_sha256": "742e929776ea5d54ba4a176fd019bd4d824d34816cdcd6a2300664cb24895850",
+              "block_number_bytes": 901540,
+              "pairs_sha256": "39bffb50ac3973356e3adaaf09554adb454067bb1eac4e58be853f470bb01c5b",
+              "manifest_sha256": "b15e004f201df22b88c0ada06a044b652c97c77fb67f9a3cd9d16e3a796b50a9"
+            }
+          ],
+          "shards": [
+            {
+              "file": "967530200.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/967500000/967530200.rmp.lz4",
+              "sha256": "94623b4ebb3a962ea90dfac0eb3db55ef6e0a74b2ef335a8ef47f0e463339f8b",
+              "first_height": 967530101,
+              "last_height": 967530200
+            },
+            {
+              "file": "967566900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/967500000/967566900.rmp.lz4",
+              "sha256": "70f631e7f1c0f81ba42e15344b342908d4b3883fa11844a3b331031830ae9d69",
+              "first_height": 967566801,
+              "last_height": 967566900
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "ab785a980cc7945d95e1f7186827bf3c674753491ea1ded27dc5a7aac7aeb39e",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3891,
+      "openings": 9,
+      "forced_openings": 1,
+      "kept": 405
+    },
+    "2026-04-22": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1776883542500000,
+              0
+            ],
+            "reentry_500_6": [
+              1776885655500000,
+              0
+            ]
+          },
+          "added_blocks": 14,
+          "before_sha256": "306fea8d39a15b47078d28e8e8c565bf397687de74a968815a54dfa3c110359a",
+          "after_sha256": "661ec1d3ceb4f2cfe540e3a1c7ad8912fe62556a2b932bee2cc56218f95d0d21",
+          "brackets": [
+            {
+              "start_us": 1776883542451000,
+              "end_us": 1776883543048000,
+              "left": [
+                968803483,
+                1776883542451000
+              ],
+              "right": [
+                968803491,
+                1776883543048000
+              ],
+              "added": [
+                [
+                  968803484,
+                  1776883542514000
+                ],
+                [
+                  968803485,
+                  1776883542579000
+                ],
+                [
+                  968803486,
+                  1776883542646000
+                ],
+                [
+                  968803487,
+                  1776883542763000
+                ],
+                [
+                  968803488,
+                  1776883542855000
+                ],
+                [
+                  968803489,
+                  1776883542913000
+                ],
+                [
+                  968803490,
+                  1776883542964000
+                ]
+              ]
+            },
+            {
+              "start_us": 1776885655496000,
+              "end_us": 1776885656023000,
+              "left": [
+                968834115,
+                1776885655496000
+              ],
+              "right": [
+                968834123,
+                1776885656023000
+              ],
+              "added": [
+                [
+                  968834116,
+                  1776885655568000
+                ],
+                [
+                  968834117,
+                  1776885655620000
+                ],
+                [
+                  968834118,
+                  1776885655701000
+                ],
+                [
+                  968834119,
+                  1776885655764000
+                ],
+                [
+                  968834120,
+                  1776885655821000
+                ],
+                [
+                  968834121,
+                  1776885655903000
+                ],
+                [
+                  968834122,
+                  1776885655963000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-22/node_fills_by_block-18.parquet",
+                "etag": "\"e051497edbbe460630aaca14cb1188b5\"",
+                "object_bytes": 20703508,
+                "column_bytes": 608930,
+                "column_sha256": "608e45a5bd718b9262fee7b48f2652df9cda7b196390bd0edc4a5b490fea67fb",
+                "footer_sha256": "007cb1f67f8378a2170e8241d8193c44caae9809fb1f65ab8b108397a5660513",
+                "count": 33131,
+                "first_us": 1776880799911000,
+                "last_us": 1776884399830000,
+                "max_gap_ms": 807,
+                "gaps_above_500ms": 26,
+                "file": "2026-04-22-18.i64",
+                "sha256": "2f26f223c9010b06e769c5a9653e09efd0ff3b017c9882dd261f881f11b5cf30"
+              },
+              "block_number_sha256": "c63511df6bb65d63fe4ec1ba5423e8f96d6c47061bf7d797e960fb7a66c29b50",
+              "block_number_bytes": 571333,
+              "pairs_sha256": "c2b60b6ce8e5292dc08b153e80fd852f10ad24e6fb326107dd8aaa387c4d51eb",
+              "manifest_sha256": "0f8a44e29a212985e4b67b910b834afe0b668c85206c9ed5e30faa12c3f8ae4c"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-22/node_fills_by_block-19.parquet",
+                "etag": "\"ce604846c0a469c926f53d5751af108f\"",
+                "object_bytes": 22573481,
+                "column_bytes": 647037,
+                "column_sha256": "c547878fb8067f019db4f0e03bf34858c2dc9a7e6a4dd80876df04c26f37d338",
+                "footer_sha256": "b10c08ec3fd3c04415e4cd16979d972a28c9f9a26af5eff16f8998d0b66a407a",
+                "count": 33440,
+                "first_us": 1776884400031000,
+                "last_us": 1776887999786000,
+                "max_gap_ms": 1025,
+                "gaps_above_500ms": 33,
+                "file": "2026-04-22-19.i64",
+                "sha256": "4881141f7b8b9533bf3dccd287dc87d2e174b219f6340cf7c26909c05c596f05"
+              },
+              "block_number_sha256": "ae7aab4b0fc8682faf2759ad9a33bb506e2a4293a0dc644ef6f182c8220a416e",
+              "block_number_bytes": 607909,
+              "pairs_sha256": "bcf835c34673c65d0d25cd5a1710f50b36d289221212466c133dca499c17a426",
+              "manifest_sha256": "1f33570fa3c174dc70fea3d1ee9660a21dbf9e208c97eccc388d3e2d5fa9df4e"
+            }
+          ],
+          "shards": [
+            {
+              "file": "968803500.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/968800000/968803500.rmp.lz4",
+              "sha256": "ac81c2e51a76bf423b2b0a91c530a63aa6388df3a1fb09bab97d4c1e8a9e3c8e",
+              "first_height": 968803401,
+              "last_height": 968803500
+            },
+            {
+              "file": "968834200.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/968800000/968834200.rmp.lz4",
+              "sha256": "32c00f9bd7b0572de16b236fb821b9ea7fa8a3b1761c82ada14d677bcf850254",
+              "first_height": 968834101,
+              "last_height": 968834200
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_6": [
+              1776886318500000,
+              0
+            ]
+          },
+          "added_blocks": 8,
+          "before_sha256": "661ec1d3ceb4f2cfe540e3a1c7ad8912fe62556a2b932bee2cc56218f95d0d21",
+          "after_sha256": "f439b51bd86d316e37fd577a70fbfd938c344fbcfb5bb85fec05c581d8ce4577",
+          "brackets": [
+            {
+              "start_us": 1776886318437000,
+              "end_us": 1776886319041000,
+              "left": [
+                968843755,
+                1776886318437000
+              ],
+              "right": [
+                968843764,
+                1776886319041000
+              ],
+              "added": [
+                [
+                  968843756,
+                  1776886318505000
+                ],
+                [
+                  968843757,
+                  1776886318571000
+                ],
+                [
+                  968843758,
+                  1776886318642000
+                ],
+                [
+                  968843759,
+                  1776886318709000
+                ],
+                [
+                  968843760,
+                  1776886318779000
+                ],
+                [
+                  968843761,
+                  1776886318843000
+                ],
+                [
+                  968843762,
+                  1776886318908000
+                ],
+                [
+                  968843763,
+                  1776886318975000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-22/node_fills_by_block-19.parquet",
+                "etag": "\"ce604846c0a469c926f53d5751af108f\"",
+                "object_bytes": 22573481,
+                "column_bytes": 647037,
+                "column_sha256": "c547878fb8067f019db4f0e03bf34858c2dc9a7e6a4dd80876df04c26f37d338",
+                "footer_sha256": "b10c08ec3fd3c04415e4cd16979d972a28c9f9a26af5eff16f8998d0b66a407a",
+                "count": 33440,
+                "first_us": 1776884400031000,
+                "last_us": 1776887999786000,
+                "max_gap_ms": 1025,
+                "gaps_above_500ms": 33,
+                "file": "2026-04-22-19.i64",
+                "sha256": "4881141f7b8b9533bf3dccd287dc87d2e174b219f6340cf7c26909c05c596f05"
+              },
+              "block_number_sha256": "ae7aab4b0fc8682faf2759ad9a33bb506e2a4293a0dc644ef6f182c8220a416e",
+              "block_number_bytes": 607909,
+              "pairs_sha256": "bcf835c34673c65d0d25cd5a1710f50b36d289221212466c133dca499c17a426",
+              "manifest_sha256": "1f33570fa3c174dc70fea3d1ee9660a21dbf9e208c97eccc388d3e2d5fa9df4e"
+            }
+          ],
+          "shards": [
+            {
+              "file": "968843800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/968800000/968843800.rmp.lz4",
+              "sha256": "aeb5d3169032e53dcedf221a3e74638cc74ce0e5c12da533949f7ec85fa1b6aa",
+              "first_height": 968843701,
+              "last_height": 968843800
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "f439b51bd86d316e37fd577a70fbfd938c344fbcfb5bb85fec05c581d8ce4577",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3750,
+      "openings": 6,
+      "forced_openings": 2,
+      "kept": 451
+    },
+    "2026-04-23": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_3": [
+              1776961594500000,
+              0
+            ]
+          },
+          "added_blocks": 10,
+          "before_sha256": "c32bf0cad0c79d500ba68fc55e0d509ec4e1e8e6be3df0831c680a3a67c51b4a",
+          "after_sha256": "b277b804e7b0fab2938e5849ac097af1b2baff039da133176ba900b1fde477fd",
+          "brackets": [
+            {
+              "start_us": 1776961594312000,
+              "end_us": 1776961595046000,
+              "left": [
+                969935762,
+                1776961594312000
+              ],
+              "right": [
+                969935773,
+                1776961595046000
+              ],
+              "added": [
+                [
+                  969935763,
+                  1776961594375000
+                ],
+                [
+                  969935764,
+                  1776961594437000
+                ],
+                [
+                  969935765,
+                  1776961594508000
+                ],
+                [
+                  969935766,
+                  1776961594574000
+                ],
+                [
+                  969935767,
+                  1776961594643000
+                ],
+                [
+                  969935768,
+                  1776961594708000
+                ],
+                [
+                  969935769,
+                  1776961594787000
+                ],
+                [
+                  969935770,
+                  1776961594842000
+                ],
+                [
+                  969935771,
+                  1776961594913000
+                ],
+                [
+                  969935772,
+                  1776961594980000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-23/node_fills_by_block-16.parquet",
+                "etag": "\"c2a44fa77a513fd93c432140b4836201\"",
+                "object_bytes": 25984173,
+                "column_bytes": 748975,
+                "column_sha256": "d9994307d37b6c212af961456bf946d0c91cb5058378ff14d4dfca91b0448c89",
+                "footer_sha256": "c8a545491c65caee977cea9642c7bd594d5a5c8f3d50ae83e5e4bd9b9891c898",
+                "count": 35414,
+                "first_us": 1776959999980000,
+                "last_us": 1776963599874000,
+                "max_gap_ms": 749,
+                "gaps_above_500ms": 13,
+                "file": "2026-04-23-16.i64",
+                "sha256": "93601011b2cb10b540a361d0f2816a4f8830b31d9b985c7a2f71f6cd6fbdaf3b"
+              },
+              "block_number_sha256": "f42442d3c20ecdbfe45ab4fe463bd2c52b7a0ff0137160a71262e55b0814bc2d",
+              "block_number_bytes": 704746,
+              "pairs_sha256": "004fd20ba7d6c56bf51b6fc896fc31068016cede31a7b1435c5ed9bc1583d150",
+              "manifest_sha256": "1fe689816685c15849566300b7023d17b506d1cac39ea2d9522465a5e95a5f77"
+            }
+          ],
+          "shards": [
+            {
+              "file": "969935800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/969900000/969935800.rmp.lz4",
+              "sha256": "e14719a75e770a20b4d446905c07813e785726f1e2b23f31ff2add5d10b641ff",
+              "first_height": 969935701,
+              "last_height": 969935800
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "b277b804e7b0fab2938e5849ac097af1b2baff039da133176ba900b1fde477fd",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 2004,
+      "openings": 14,
+      "forced_openings": 5,
+      "kept": 167
+    },
+    "2026-04-24": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1777056829500000,
+              0
+            ],
+            "reentry_500_6": [
+              1777057855500000,
+              0
+            ]
+          },
+          "added_blocks": 13,
+          "before_sha256": "af9e979ffea9cf8026bce573654e6cb12263c1ee01c6bbcfd8db31d479bf8cd4",
+          "after_sha256": "93e4e938a9a2a0c528482183f30dc50f0c2366b48d7ca22c683f0d5da965b06e",
+          "brackets": [
+            {
+              "start_us": 1777056829453000,
+              "end_us": 1777056830020000,
+              "left": [
+                971316700,
+                1777056829453000
+              ],
+              "right": [
+                971316707,
+                1777056830020000
+              ],
+              "added": [
+                [
+                  971316701,
+                  1777056829503000
+                ],
+                [
+                  971316702,
+                  1777056829588000
+                ],
+                [
+                  971316703,
+                  1777056829658000
+                ],
+                [
+                  971316704,
+                  1777056829728000
+                ],
+                [
+                  971316705,
+                  1777056829787000
+                ],
+                [
+                  971316706,
+                  1777056829854000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777057855484000,
+              "end_us": 1777057856004000,
+              "left": [
+                971331588,
+                1777057855484000
+              ],
+              "right": [
+                971331596,
+                1777057856004000
+              ],
+              "added": [
+                [
+                  971331589,
+                  1777057855552000
+                ],
+                [
+                  971331590,
+                  1777057855602000
+                ],
+                [
+                  971331591,
+                  1777057855654000
+                ],
+                [
+                  971331592,
+                  1777057855751000
+                ],
+                [
+                  971331593,
+                  1777057855803000
+                ],
+                [
+                  971331594,
+                  1777057855887000
+                ],
+                [
+                  971331595,
+                  1777057855952000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-24/node_fills_by_block-18.parquet",
+                "etag": "\"85ff61d4b5384a93f20f945adfe8551b\"",
+                "object_bytes": 22958795,
+                "column_bytes": 665355,
+                "column_sha256": "41550322c35751bc91c8a5d31784b1afb7283be0a028562dab2b184dc2176267",
+                "footer_sha256": "61d46f819386ac11150268a74f77644b6481babc46c9549876630d9047c0feaf",
+                "count": 34315,
+                "first_us": 1777053599904000,
+                "last_us": 1777057199821000,
+                "max_gap_ms": 747,
+                "gaps_above_500ms": 24,
+                "file": "2026-04-24-18.i64",
+                "sha256": "15ced6dc0794d80817c153efd27f14692e1e2ba7137cb179e72c19fa2325d51f"
+              },
+              "block_number_sha256": "516abb3e0c00e69cd9cc1a647cb76d4f7c3d5797e0c17b0e918bbffd212af4bd",
+              "block_number_bytes": 624777,
+              "pairs_sha256": "fd54c14832e8561ed288698afbd45010036b17b16f73d25bcf04bba3efbfaf33",
+              "manifest_sha256": "aee8c85aa92c262380fc46d65b2295f6bb9fdd36f39e03d9a72a0768c2ddcc8b"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-24/node_fills_by_block-19.parquet",
+                "etag": "\"4e1b2232b5455042958b3c315ed1b704\"",
+                "object_bytes": 22832075,
+                "column_bytes": 673389,
+                "column_sha256": "6788c523cc28539596db80dbfdc8e110a0729a6dc322e8586d75d5d659e8d8e8",
+                "footer_sha256": "c6169079cc166ecbfbec732bda00581519ab9c7e70b2107df972e618277856f6",
+                "count": 34888,
+                "first_us": 1777057199888000,
+                "last_us": 1777060799822000,
+                "max_gap_ms": 696,
+                "gaps_above_500ms": 17,
+                "file": "2026-04-24-19.i64",
+                "sha256": "3d4a045e8efee184ccdcc3775fce32b97eb50299c53f6d0b03492a70fb8b84df"
+              },
+              "block_number_sha256": "c03da3ee7f7329df541bc7c629ad0e4cc6bce916bdff513f8c7270d5bac374d0",
+              "block_number_bytes": 632413,
+              "pairs_sha256": "aea82eb8b5651cc5ed9326f5802da109dc1c4a4e56534d6126403534bbe48319",
+              "manifest_sha256": "58aa126ea432cb6426b4191fdd3085a67c7c32e6f9778f9faa739d150cf3d1a1"
+            }
+          ],
+          "shards": [
+            {
+              "file": "971316800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/971300000/971316800.rmp.lz4",
+              "sha256": "e447cc423c098096b75b9abe81a570df1b98bebe2a7ca424ee727eae9534235e",
+              "first_height": 971316701,
+              "last_height": 971316800
+            },
+            {
+              "file": "971331600.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/971300000/971331600.rmp.lz4",
+              "sha256": "d2884c801e599262ac4ec8c604e2c207390d886318328284f3964d50d373244b",
+              "first_height": 971331501,
+              "last_height": 971331600
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "93e4e938a9a2a0c528482183f30dc50f0c2366b48d7ca22c683f0d5da965b06e",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        "unresolved_inventory",
+        null,
+        null
+      ],
+      "proposals": 2810,
+      "openings": 13,
+      "forced_openings": 4,
+      "kept": 313
+    },
+    "2026-04-27": {
+      "clock_checks": [],
+      "clock_sha256": "5b67e32fbec9aec5451aef6984b3fd74addc0c916cf4b88e3858ce5bf15b16fa",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 1944,
+      "openings": 8,
+      "forced_openings": 3,
+      "kept": 173
+    },
+    "2026-04-28": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_3": [
+              1777395079500000,
+              0
+            ],
+            "reentry_500_5": [
+              1777401599500000,
+              0
+            ],
+            "reentry_500_6": [
+              1777404259500000,
+              0
+            ]
+          },
+          "added_blocks": 24,
+          "before_sha256": "29e23aec6ebfbeed82b803b367c644291945876f4e05ec702ff5919aecac5feb",
+          "after_sha256": "5aeab008a29054de1a459331aa126459385ab0b8d5dfdb85931004e75b726781",
+          "brackets": [
+            {
+              "start_us": 1777395079367000,
+              "end_us": 1777395080039000,
+              "left": [
+                976264458,
+                1777395079367000
+              ],
+              "right": [
+                976264467,
+                1777395080039000
+              ],
+              "added": [
+                [
+                  976264459,
+                  1777395079437000
+                ],
+                [
+                  976264460,
+                  1777395079568000
+                ],
+                [
+                  976264461,
+                  1777395079638000
+                ],
+                [
+                  976264462,
+                  1777395079704000
+                ],
+                [
+                  976264463,
+                  1777395079769000
+                ],
+                [
+                  976264464,
+                  1777395079838000
+                ],
+                [
+                  976264465,
+                  1777395079905000
+                ],
+                [
+                  976264466,
+                  1777395079956000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777401599481000,
+              "end_us": 1777401600018000,
+              "left": [
+                976359811,
+                1777401599481000
+              ],
+              "right": [
+                976359819,
+                1777401600018000
+              ],
+              "added": [
+                [
+                  976359812,
+                  1777401599548000
+                ],
+                [
+                  976359813,
+                  1777401599616000
+                ],
+                [
+                  976359814,
+                  1777401599682000
+                ],
+                [
+                  976359815,
+                  1777401599748000
+                ],
+                [
+                  976359816,
+                  1777401599815000
+                ],
+                [
+                  976359817,
+                  1777401599878000
+                ],
+                [
+                  976359818,
+                  1777401599950000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777404259486000,
+              "end_us": 1777404260175000,
+              "left": [
+                976398739,
+                1777404259486000
+              ],
+              "right": [
+                976398749,
+                1777404260175000
+              ],
+              "added": [
+                [
+                  976398740,
+                  1777404259574000
+                ],
+                [
+                  976398741,
+                  1777404259640000
+                ],
+                [
+                  976398742,
+                  1777404259692000
+                ],
+                [
+                  976398743,
+                  1777404259771000
+                ],
+                [
+                  976398744,
+                  1777404259839000
+                ],
+                [
+                  976398745,
+                  1777404259894000
+                ],
+                [
+                  976398746,
+                  1777404259972000
+                ],
+                [
+                  976398747,
+                  1777404260039000
+                ],
+                [
+                  976398748,
+                  1777404260094000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-28/node_fills_by_block-16.parquet",
+                "etag": "\"353d889e9d7484b6d4ea8b28dc82eca2\"",
+                "object_bytes": 26076890,
+                "column_bytes": 726977,
+                "column_sha256": "321b0cf7ca6d569db1cfed33c88122953cb242183912246ef5bc8c6a027cc922",
+                "footer_sha256": "4c2833e9218d98f60a0682888517aee8c28adab10f1c335fa89aad6de2f5afa3",
+                "count": 34643,
+                "first_us": 1777391999941000,
+                "last_us": 1777395599868000,
+                "max_gap_ms": 737,
+                "gaps_above_500ms": 26,
+                "file": "2026-04-28-16.i64",
+                "sha256": "3c0ccdae8cdca2004474389598612e4c48b23cce3e60b795aa2e69ccdb7161f9"
+              },
+              "block_number_sha256": "cd649f8aac9ac4e4ec8d95949e29450993dd3d63cdff75dc5ff7d49ac9e7e94a",
+              "block_number_bytes": 683812,
+              "pairs_sha256": "1b4863ba8903cac170922d79a8d93882dd0ecd1f3e04be3e2bdedd31829aac2d",
+              "manifest_sha256": "e3f36ae2af19787fa15e7b683c6414a3315eeb8c5032a9b05bb72fa4c06ae9ec"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-28/node_fills_by_block-18.parquet",
+                "etag": "\"f0c348eb8617e3ad7dda75b57a771398\"",
+                "object_bytes": 18548657,
+                "column_bytes": 552669,
+                "column_sha256": "f854e10482d5167a37afa01e00fcb7ab72b434ea0ba48ee96babe5fd2ee41bd6",
+                "footer_sha256": "1afc26a7f6ed877576c8f1d03658f00da314ce33850e788f7013a25bc9846624",
+                "count": 31399,
+                "first_us": 1777399199988000,
+                "last_us": 1777402799724000,
+                "max_gap_ms": 894,
+                "gaps_above_500ms": 64,
+                "file": "2026-04-28-18.i64",
+                "sha256": "23bf992db4e1edb07a53290fd15895c3f83db3981ad80fdfbe6f4381b425b428"
+              },
+              "block_number_sha256": "c67a792ac3375249ea9917f292d736b00c1ff39c6de15cd93ef3145554ca8380",
+              "block_number_bytes": 520831,
+              "pairs_sha256": "3d6e6d53ecd1a5edf352bfa2290a47e4b2c93880ca3faa5d4f4b894e625659dd",
+              "manifest_sha256": "2dac6d61d8f52e2d8fb9c60662ede2031e1300b605fc6a84821fdcfcf695b677"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-28/node_fills_by_block-19.parquet",
+                "etag": "\"ff02bc301588c0301768a4e8da65ec61\"",
+                "object_bytes": 18040765,
+                "column_bytes": 525800,
+                "column_sha256": "4e18b4ca0882f64ed7bfbc676cba157cbffbc4b8283e60d6fdcdb4106f398533",
+                "footer_sha256": "2c02a1570d374678a046feb9c6e1b9502d8d7a0d7c6d4eaee75c47b890e75315",
+                "count": 30719,
+                "first_us": 1777402799996000,
+                "last_us": 1777406399830000,
+                "max_gap_ms": 832,
+                "gaps_above_500ms": 80,
+                "file": "2026-04-28-19.i64",
+                "sha256": "84f65da26f560384ae516c8cc7b9d0bafc760dc97b5bfc56f85e8701acb627f2"
+              },
+              "block_number_sha256": "ee8f38e07629c2c1c4602c05f6e6ec7165bb665f0496e9c90dff0087d15550e9",
+              "block_number_bytes": 494966,
+              "pairs_sha256": "6b2ff0376190fdacaa80d2b2e30b31274197728bde080539c86c40b6b5776c3e",
+              "manifest_sha256": "413f8649156d1f43e714466150d80f25dd61bd3311fe09dbb4f41939cfdeec6c"
+            }
+          ],
+          "shards": [
+            {
+              "file": "976264500.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/976200000/976264500.rmp.lz4",
+              "sha256": "f22773a662aae7ad15adf80589c7e6d9e8ea04f87453c5e7a43bcafa15150777",
+              "first_height": 976264401,
+              "last_height": 976264500
+            },
+            {
+              "file": "976359900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/976300000/976359900.rmp.lz4",
+              "sha256": "445e389375f358e3ce780b9acf39e9319454c696bc3fda75d8841504f4e1f0ce",
+              "first_height": 976359801,
+              "last_height": 976359900
+            },
+            {
+              "file": "976398800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/976300000/976398800.rmp.lz4",
+              "sha256": "61a9873ade4f64878e2dfffc091fa1a6a349ea0f2802a2260df44e880c620367",
+              "first_height": 976398701,
+              "last_height": 976398800
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1777401890500000,
+              0
+            ],
+            "reentry_500_6": [
+              1777404407500000,
+              0
+            ]
+          },
+          "added_blocks": 17,
+          "before_sha256": "5aeab008a29054de1a459331aa126459385ab0b8d5dfdb85931004e75b726781",
+          "after_sha256": "5248d47f630a25fbdbb980a61c74273afc80ab0901f4a09b4ca38ddb9a8fb5b5",
+          "brackets": [
+            {
+              "start_us": 1777401890457000,
+              "end_us": 1777401891010000,
+              "left": [
+                976364081,
+                1777401890457000
+              ],
+              "right": [
+                976364089,
+                1777401891010000
+              ],
+              "added": [
+                [
+                  976364082,
+                  1777401890539000
+                ],
+                [
+                  976364083,
+                  1777401890589000
+                ],
+                [
+                  976364084,
+                  1777401890658000
+                ],
+                [
+                  976364085,
+                  1777401890740000
+                ],
+                [
+                  976364086,
+                  1777401890809000
+                ],
+                [
+                  976364087,
+                  1777401890860000
+                ],
+                [
+                  976364088,
+                  1777401890935000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777404407332000,
+              "end_us": 1777404408072000,
+              "left": [
+                976400907,
+                1777404407332000
+              ],
+              "right": [
+                976400918,
+                1777404408072000
+              ],
+              "added": [
+                [
+                  976400908,
+                  1777404407394000
+                ],
+                [
+                  976400909,
+                  1777404407466000
+                ],
+                [
+                  976400910,
+                  1777404407535000
+                ],
+                [
+                  976400911,
+                  1777404407595000
+                ],
+                [
+                  976400912,
+                  1777404407645000
+                ],
+                [
+                  976400913,
+                  1777404407735000
+                ],
+                [
+                  976400914,
+                  1777404407796000
+                ],
+                [
+                  976400915,
+                  1777404407870000
+                ],
+                [
+                  976400916,
+                  1777404407937000
+                ],
+                [
+                  976400917,
+                  1777404407986000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-28/node_fills_by_block-18.parquet",
+                "etag": "\"f0c348eb8617e3ad7dda75b57a771398\"",
+                "object_bytes": 18548657,
+                "column_bytes": 552669,
+                "column_sha256": "f854e10482d5167a37afa01e00fcb7ab72b434ea0ba48ee96babe5fd2ee41bd6",
+                "footer_sha256": "1afc26a7f6ed877576c8f1d03658f00da314ce33850e788f7013a25bc9846624",
+                "count": 31399,
+                "first_us": 1777399199988000,
+                "last_us": 1777402799724000,
+                "max_gap_ms": 894,
+                "gaps_above_500ms": 64,
+                "file": "2026-04-28-18.i64",
+                "sha256": "23bf992db4e1edb07a53290fd15895c3f83db3981ad80fdfbe6f4381b425b428"
+              },
+              "block_number_sha256": "c67a792ac3375249ea9917f292d736b00c1ff39c6de15cd93ef3145554ca8380",
+              "block_number_bytes": 520831,
+              "pairs_sha256": "3d6e6d53ecd1a5edf352bfa2290a47e4b2c93880ca3faa5d4f4b894e625659dd",
+              "manifest_sha256": "2dac6d61d8f52e2d8fb9c60662ede2031e1300b605fc6a84821fdcfcf695b677"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-28/node_fills_by_block-19.parquet",
+                "etag": "\"ff02bc301588c0301768a4e8da65ec61\"",
+                "object_bytes": 18040765,
+                "column_bytes": 525800,
+                "column_sha256": "4e18b4ca0882f64ed7bfbc676cba157cbffbc4b8283e60d6fdcdb4106f398533",
+                "footer_sha256": "2c02a1570d374678a046feb9c6e1b9502d8d7a0d7c6d4eaee75c47b890e75315",
+                "count": 30719,
+                "first_us": 1777402799996000,
+                "last_us": 1777406399830000,
+                "max_gap_ms": 832,
+                "gaps_above_500ms": 80,
+                "file": "2026-04-28-19.i64",
+                "sha256": "84f65da26f560384ae516c8cc7b9d0bafc760dc97b5bfc56f85e8701acb627f2"
+              },
+              "block_number_sha256": "ee8f38e07629c2c1c4602c05f6e6ec7165bb665f0496e9c90dff0087d15550e9",
+              "block_number_bytes": 494966,
+              "pairs_sha256": "6b2ff0376190fdacaa80d2b2e30b31274197728bde080539c86c40b6b5776c3e",
+              "manifest_sha256": "413f8649156d1f43e714466150d80f25dd61bd3311fe09dbb4f41939cfdeec6c"
+            }
+          ],
+          "shards": [
+            {
+              "file": "976364100.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/976300000/976364100.rmp.lz4",
+              "sha256": "15f5b7d798dd12f0284a7156c9d0a987d6341a97003b9317e97823785412d2ff",
+              "first_height": 976364001,
+              "last_height": 976364100
+            },
+            {
+              "file": "976401000.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/976400000/976401000.rmp.lz4",
+              "sha256": "179d98381bff1ac3c2fcc49b2d6b817b6b080d45631fea684ad1adb83ab3eb8c",
+              "first_height": 976400901,
+              "last_height": 976401000
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "5248d47f630a25fbdbb980a61c74273afc80ab0901f4a09b4ca38ddb9a8fb5b5",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3366,
+      "openings": 8,
+      "forced_openings": 2,
+      "kept": 408
+    },
+    "2026-04-29": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_3": [
+              1777481383500000,
+              0
+            ],
+            "reentry_500_6": [
+              1777491873500000,
+              0
+            ]
+          },
+          "added_blocks": 16,
+          "before_sha256": "b1fcab73203ec7190f9a1bd4021405106c1aec0740698be907a6780915dc1608",
+          "after_sha256": "46d3889e8591e4a356a90dacbe965a6e9049da9e4c3f243a1a1747bbe01df08c",
+          "brackets": [
+            {
+              "start_us": 1777481383372000,
+              "end_us": 1777481384040000,
+              "left": [
+                977526268,
+                1777481383372000
+              ],
+              "right": [
+                977526278,
+                1777481384040000
+              ],
+              "added": [
+                [
+                  977526269,
+                  1777481383436000
+                ],
+                [
+                  977526270,
+                  1777481383503000
+                ],
+                [
+                  977526271,
+                  1777481383568000
+                ],
+                [
+                  977526272,
+                  1777481383619000
+                ],
+                [
+                  977526273,
+                  1777481383693000
+                ],
+                [
+                  977526274,
+                  1777481383771000
+                ],
+                [
+                  977526275,
+                  1777481383836000
+                ],
+                [
+                  977526276,
+                  1777481383904000
+                ],
+                [
+                  977526277,
+                  1777481383972000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777491873457000,
+              "end_us": 1777491874003000,
+              "left": [
+                977678887,
+                1777491873457000
+              ],
+              "right": [
+                977678895,
+                1777491874003000
+              ],
+              "added": [
+                [
+                  977678888,
+                  1777491873532000
+                ],
+                [
+                  977678889,
+                  1777491873600000
+                ],
+                [
+                  977678890,
+                  1777491873656000
+                ],
+                [
+                  977678891,
+                  1777491873734000
+                ],
+                [
+                  977678892,
+                  1777491873787000
+                ],
+                [
+                  977678893,
+                  1777491873857000
+                ],
+                [
+                  977678894,
+                  1777491873935000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-29/node_fills_by_block-16.parquet",
+                "etag": "\"8ee6fe18ad58c7b8501268a1830fe36f\"",
+                "object_bytes": 29624497,
+                "column_bytes": 844511,
+                "column_sha256": "5201c30b508e51f1f50348fdd570e6ec1fa1b1c3d6f42b9d4411c122eb4cf141",
+                "footer_sha256": "5200b8741a0b5bc920cc51e2465fc08609dabbf60a2fd724db96acc63ec3b93a",
+                "count": 36526,
+                "first_us": 1777478399902000,
+                "last_us": 1777481999801000,
+                "max_gap_ms": 669,
+                "gaps_above_500ms": 8,
+                "file": "2026-04-29-16.i64",
+                "sha256": "e503e4e57020663687b2cacfafff1af267b91f5359aaf301933d1bdbdbd38d68"
+              },
+              "block_number_sha256": "5e934e35534a6b99147cf559f2e3a6c1d82a4674c4759434cc27df480e9de44f",
+              "block_number_bytes": 793545,
+              "pairs_sha256": "32331869934402cd452de143b0249de2d50e68ef083e595cec2871b892e980bb",
+              "manifest_sha256": "08bf998f7f4c779b6dddacf1718154b13e2d156dca63cfae054d88617f9cc09f"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-04-29/node_fills_by_block-19.parquet",
+                "etag": "\"41f93519d0d80550cbfe3c3268b4f2bb\"",
+                "object_bytes": 25356477,
+                "column_bytes": 708524,
+                "column_sha256": "1af733769b425a6f1a1c0154b401a3a4f62123c55a0eb5a592c18c81348ede1e",
+                "footer_sha256": "a01d22ebe7d44c92b9e0431add11abcfaf410a1aa1d37bf2a6085a2d86327a17",
+                "count": 33574,
+                "first_us": 1777489199993000,
+                "last_us": 1777492799797000,
+                "max_gap_ms": 815,
+                "gaps_above_500ms": 33,
+                "file": "2026-04-29-19.i64",
+                "sha256": "33daaca613c3dd0b8f64cd583a86070bcd30242466a84f3e3abbd0f497e26817"
+              },
+              "block_number_sha256": "643e23898fc8e755e5282abd1706a7e4f189f6499a9bd0e688040dbf0cc43367",
+              "block_number_bytes": 666726,
+              "pairs_sha256": "2756ca6110696df70640e706127c448e4a007ed60d58c8a8c88327ae30a29cd1",
+              "manifest_sha256": "e90b506873b1104b20f849a935bc5144647ffba463dbdcb9c75e9142454949ec"
+            }
+          ],
+          "shards": [
+            {
+              "file": "977526300.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/977500000/977526300.rmp.lz4",
+              "sha256": "aac12ace8df510057767742e2fec518a15090847597c7e25a7bbeea91c892dd4",
+              "first_height": 977526201,
+              "last_height": 977526300
+            },
+            {
+              "file": "977678900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/977600000/977678900.rmp.lz4",
+              "sha256": "68bbcf6e7b640d58e3ede39d1d6b9bb09f6c68ae708b727f0f48837982800440",
+              "first_height": 977678801,
+              "last_height": 977678900
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_6": [
+              1777492067500000,
+              0
+            ]
+          },
+          "added_blocks": 10,
+          "before_sha256": "46d3889e8591e4a356a90dacbe965a6e9049da9e4c3f243a1a1747bbe01df08c",
+          "after_sha256": "d257abf873bf54d35215137220655b1de6a82c681506679dcdddd3cf9d47c5d7",
+          "brackets": [
+            {
+              "start_us": 1777492067293000,
+              "end_us": 1777492068022000,
+              "left": [
+                977681692,
+                1777492067293000
+              ],
+              "right": [
+                977681703,
+                1777492068022000
+              ],
+              "added": [
+                [
+                  977681693,
+                  1777492067352000
+                ],
+                [
+                  977681694,
+                  1777492067417000
+                ],
+                [
+                  977681695,
+                  1777492067495000
+                ],
+                [
+                  977681696,
+                  1777492067563000
+                ],
+                [
+                  977681697,
+                  1777492067618000
+                ],
+                [
+                  977681698,
+                  1777492067698000
+                ],
+                [
+                  977681699,
+                  1777492067764000
+                ],
+                [
+                  977681700,
+                  1777492067817000
+                ],
+                [
+                  977681701,
+                  1777492067897000
+                ],
+                [
+                  977681702,
+                  1777492067965000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-29/node_fills_by_block-19.parquet",
+                "etag": "\"41f93519d0d80550cbfe3c3268b4f2bb\"",
+                "object_bytes": 25356477,
+                "column_bytes": 708524,
+                "column_sha256": "1af733769b425a6f1a1c0154b401a3a4f62123c55a0eb5a592c18c81348ede1e",
+                "footer_sha256": "a01d22ebe7d44c92b9e0431add11abcfaf410a1aa1d37bf2a6085a2d86327a17",
+                "count": 33574,
+                "first_us": 1777489199993000,
+                "last_us": 1777492799797000,
+                "max_gap_ms": 815,
+                "gaps_above_500ms": 33,
+                "file": "2026-04-29-19.i64",
+                "sha256": "33daaca613c3dd0b8f64cd583a86070bcd30242466a84f3e3abbd0f497e26817"
+              },
+              "block_number_sha256": "643e23898fc8e755e5282abd1706a7e4f189f6499a9bd0e688040dbf0cc43367",
+              "block_number_bytes": 666726,
+              "pairs_sha256": "2756ca6110696df70640e706127c448e4a007ed60d58c8a8c88327ae30a29cd1",
+              "manifest_sha256": "e90b506873b1104b20f849a935bc5144647ffba463dbdcb9c75e9142454949ec"
+            }
+          ],
+          "shards": [
+            {
+              "file": "977681700.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/977600000/977681700.rmp.lz4",
+              "sha256": "7fc4d65366471a1d57cf9a83501bef1a62f826fd1dba02b639cac171c47d0bb0",
+              "first_height": 977681601,
+              "last_height": 977681700
+            },
+            {
+              "file": "977681800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/977600000/977681800.rmp.lz4",
+              "sha256": "ffc9754d91487bfaa6ca39eb03411ea664ef7431288d95cc9a204fb3cb9171e9",
+              "first_height": 977681701,
+              "last_height": 977681800
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_6": [
+              1777492075500000,
+              0
+            ]
+          },
+          "added_blocks": 7,
+          "before_sha256": "d257abf873bf54d35215137220655b1de6a82c681506679dcdddd3cf9d47c5d7",
+          "after_sha256": "95a9291119f663c425dd96a40bbdf3553c49369d85a3e62b7ebe0fe0d639a2a9",
+          "brackets": [
+            {
+              "start_us": 1777492075497000,
+              "end_us": 1777492076034000,
+              "left": [
+                977681813,
+                1777492075497000
+              ],
+              "right": [
+                977681821,
+                1777492076034000
+              ],
+              "added": [
+                [
+                  977681814,
+                  1777492075568000
+                ],
+                [
+                  977681815,
+                  1777492075633000
+                ],
+                [
+                  977681816,
+                  1777492075701000
+                ],
+                [
+                  977681817,
+                  1777492075767000
+                ],
+                [
+                  977681818,
+                  1777492075835000
+                ],
+                [
+                  977681819,
+                  1777492075903000
+                ],
+                [
+                  977681820,
+                  1777492075969000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-29/node_fills_by_block-19.parquet",
+                "etag": "\"41f93519d0d80550cbfe3c3268b4f2bb\"",
+                "object_bytes": 25356477,
+                "column_bytes": 708524,
+                "column_sha256": "1af733769b425a6f1a1c0154b401a3a4f62123c55a0eb5a592c18c81348ede1e",
+                "footer_sha256": "a01d22ebe7d44c92b9e0431add11abcfaf410a1aa1d37bf2a6085a2d86327a17",
+                "count": 33574,
+                "first_us": 1777489199993000,
+                "last_us": 1777492799797000,
+                "max_gap_ms": 815,
+                "gaps_above_500ms": 33,
+                "file": "2026-04-29-19.i64",
+                "sha256": "33daaca613c3dd0b8f64cd583a86070bcd30242466a84f3e3abbd0f497e26817"
+              },
+              "block_number_sha256": "643e23898fc8e755e5282abd1706a7e4f189f6499a9bd0e688040dbf0cc43367",
+              "block_number_bytes": 666726,
+              "pairs_sha256": "2756ca6110696df70640e706127c448e4a007ed60d58c8a8c88327ae30a29cd1",
+              "manifest_sha256": "e90b506873b1104b20f849a935bc5144647ffba463dbdcb9c75e9142454949ec"
+            }
+          ],
+          "shards": [
+            {
+              "file": "977681900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/977600000/977681900.rmp.lz4",
+              "sha256": "92b3861d94c86caea46e9c9161974518462e44f4c60f7c98fafefbdd5727ad90",
+              "first_height": 977681801,
+              "last_height": 977681900
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "95a9291119f663c425dd96a40bbdf3553c49369d85a3e62b7ebe0fe0d639a2a9",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3505,
+      "openings": 11,
+      "forced_openings": 5,
+      "kept": 364
+    },
+    "2026-04-30": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1777574651500000,
+              0
+            ]
+          },
+          "added_blocks": 7,
+          "before_sha256": "29642e42168c52666fd48091be250b8ccff61a4d1afa141d5f08a35939f6e759",
+          "after_sha256": "9d79890cae4dd60b6045d97c76a58eb78475a148ba073cd8ebf09d6a1ae24c8f",
+          "brackets": [
+            {
+              "start_us": 1777574651472000,
+              "end_us": 1777574652006000,
+              "left": [
+                978887750,
+                1777574651472000
+              ],
+              "right": [
+                978887758,
+                1777574652006000
+              ],
+              "added": [
+                [
+                  978887751,
+                  1777574651524000
+                ],
+                [
+                  978887752,
+                  1777574651605000
+                ],
+                [
+                  978887753,
+                  1777574651673000
+                ],
+                [
+                  978887754,
+                  1777574651726000
+                ],
+                [
+                  978887755,
+                  1777574651806000
+                ],
+                [
+                  978887756,
+                  1777574651876000
+                ],
+                [
+                  978887757,
+                  1777574651926000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-04-30/node_fills_by_block-18.parquet",
+                "etag": "\"0b5f75930bcb220bbc7f70af32bf65c6\"",
+                "object_bytes": 24292361,
+                "column_bytes": 671530,
+                "column_sha256": "42781c6b81de9bd5dfc8cd9616156639888ff06a222a52e059b4240b53b48546",
+                "footer_sha256": "c1ad4af78f57844f4c663e73d0abaacff671c44dd8d968a0895d75553fde1077",
+                "count": 34355,
+                "first_us": 1777572000025000,
+                "last_us": 1777575599561000,
+                "max_gap_ms": 746,
+                "gaps_above_500ms": 14,
+                "file": "2026-04-30-18.i64",
+                "sha256": "c3265119e4041ac2c227c1ad082f164a544385edfec5ced66d21fc1075201d0d"
+              },
+              "block_number_sha256": "fecaa097d7918d3246d3983c8f944c80d873001d45e616dc1a0c2b1f07670192",
+              "block_number_bytes": 630397,
+              "pairs_sha256": "28111c19a19727993f72a31e7c4f7987ee31dc85262f19c5ea78ad7a51c320cc",
+              "manifest_sha256": "cd4d766be6d364a34a9ce34f06f00a2cd64faf422e1f4c2c16a4a888d425cb97"
+            }
+          ],
+          "shards": [
+            {
+              "file": "978887800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/978800000/978887800.rmp.lz4",
+              "sha256": "f647e710533e0d6ef71784df270ad460ed7a89fbf3a50d119ff5ba81356ddfb0",
+              "first_height": 978887701,
+              "last_height": 978887800
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "9d79890cae4dd60b6045d97c76a58eb78475a148ba073cd8ebf09d6a1ae24c8f",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3121,
+      "openings": 7,
+      "forced_openings": 4,
+      "kept": 262
+    },
+    "2026-05-11": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_4": [
+              1778520747500000,
+              0
+            ]
+          },
+          "added_blocks": 8,
+          "before_sha256": "d6dbcacf33f3db6eb636da7fd91965d40ebf9d2c7d3359b092c4b081634ce4a0",
+          "after_sha256": "6c2de773bd54814f1a2af4a9b5bf2ad387501ad3e89e1f1064a465dccdce09dc",
+          "brackets": [
+            {
+              "start_us": 1778520747461000,
+              "end_us": 1778520748059000,
+              "left": [
+                992694986,
+                1778520747461000
+              ],
+              "right": [
+                992694995,
+                1778520748059000
+              ],
+              "added": [
+                [
+                  992694987,
+                  1778520747517000
+                ],
+                [
+                  992694988,
+                  1778520747585000
+                ],
+                [
+                  992694989,
+                  1778520747652000
+                ],
+                [
+                  992694990,
+                  1778520747718000
+                ],
+                [
+                  992694991,
+                  1778520747789000
+                ],
+                [
+                  992694992,
+                  1778520747862000
+                ],
+                [
+                  992694993,
+                  1778520747928000
+                ],
+                [
+                  992694994,
+                  1778520747994000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-11/node_fills_by_block-17.parquet",
+                "etag": "\"ad214e47ef8011081de48eb138590963\"",
+                "object_bytes": 28610413,
+                "column_bytes": 834609,
+                "column_sha256": "52e69295920c6695601bd319fa73f41e6a21905ec00db0f715c952835f1cac16",
+                "footer_sha256": "b4dd915b18cb95fefd80b453dbb49b1f55eca3f6c0cb1cf075b949987f927363",
+                "count": 37155,
+                "first_us": 1778518799868000,
+                "last_us": 1778522399548000,
+                "max_gap_ms": 669,
+                "gaps_above_500ms": 13,
+                "file": "2026-05-11-17.i64",
+                "sha256": "9c5adffb61c4c356c37405271f86be0c8ae3da6f1c3214cc6be55079da1296d9"
+              },
+              "block_number_sha256": "5cecc680cb9b5814d55ad83d55cc9ff923195a42989fc63607d31669ef8ec225",
+              "block_number_bytes": 783768,
+              "pairs_sha256": "6005a9475c05c63d1e816d606c1ff80dde752639a4f7c7fecccafee6140d9c79",
+              "manifest_sha256": "691ddb40d51c92d20f3f32a372f9b083124d8fc3dbb853af7730c70a6470ded3"
+            }
+          ],
+          "shards": [
+            {
+              "file": "992695000.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/992600000/992695000.rmp.lz4",
+              "sha256": "ec1d09edab629baa6fcfe357462730769db80ca6f1a1c18ed49fc315e036b61e",
+              "first_height": 992694901,
+              "last_height": 992695000
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "6c2de773bd54814f1a2af4a9b5bf2ad387501ad3e89e1f1064a465dccdce09dc",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3368,
+      "openings": 17,
+      "forced_openings": 8,
+      "kept": 264
+    },
+    "2026-05-12": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1778610771500000,
+              0
+            ]
+          },
+          "added_blocks": 9,
+          "before_sha256": "a6bce0e617b2a6f0f6ab135af9ad2c389a414a904a88e1214282737523b1a75d",
+          "after_sha256": "85ffc93c50e5e6adffdf46bb82831412ddf31ddc48fb3cf0f765b0b94592d800",
+          "brackets": [
+            {
+              "start_us": 1778610771343000,
+              "end_us": 1778610772006000,
+              "left": [
+                994004487,
+                1778610771343000
+              ],
+              "right": [
+                994004497,
+                1778610772006000
+              ],
+              "added": [
+                [
+                  994004488,
+                  1778610771397000
+                ],
+                [
+                  994004489,
+                  1778610771477000
+                ],
+                [
+                  994004490,
+                  1778610771544000
+                ],
+                [
+                  994004491,
+                  1778610771596000
+                ],
+                [
+                  994004492,
+                  1778610771683000
+                ],
+                [
+                  994004493,
+                  1778610771746000
+                ],
+                [
+                  994004494,
+                  1778610771799000
+                ],
+                [
+                  994004495,
+                  1778610771877000
+                ],
+                [
+                  994004496,
+                  1778610771946000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-12/node_fills_by_block-18.parquet",
+                "etag": "\"c634ccc9bb52d0923842f176148044b7\"",
+                "object_bytes": 28176099,
+                "column_bytes": 826097,
+                "column_sha256": "55f99b627157c81919dd143ee19335d3ef91267435b01af278aa590ee6496d81",
+                "footer_sha256": "583f573d76140bdd9d9c5c011fed59e418b5f4b561c6f8c7db08768d05f324ac",
+                "count": 36715,
+                "first_us": 1778608799909000,
+                "last_us": 1778612399859000,
+                "max_gap_ms": 685,
+                "gaps_above_500ms": 8,
+                "file": "2026-05-12-18.i64",
+                "sha256": "fbe6179a85800ff399a1a7956fd1101843961e09e26c6714809eabaca46458d0"
+              },
+              "block_number_sha256": "53ba8340917ba15ca4c8014045f9bbda77713c69586cc5552826147595a0d361",
+              "block_number_bytes": 777168,
+              "pairs_sha256": "6728915a8fdcf44ee3dd0be215fe7cad7b861e2838cf774a425ed1dc3e685270",
+              "manifest_sha256": "b3d5dfab6fc3e090842ec8757980864eab2c5dd8ff47452ab61825033d946bbe"
+            }
+          ],
+          "shards": [
+            {
+              "file": "994004500.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/994000000/994004500.rmp.lz4",
+              "sha256": "6e42389349c768998d27d7cded2221dffbee42900d7428829a944e6774cf4ca5",
+              "first_height": 994004401,
+              "last_height": 994004500
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "85ffc93c50e5e6adffdf46bb82831412ddf31ddc48fb3cf0f765b0b94592d800",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3096,
+      "openings": 13,
+      "forced_openings": 8,
+      "kept": 315
+    },
+    "2026-05-13": {
+      "clock_checks": [],
+      "clock_sha256": "9d2e0e0f5f527d5524c79817f66d668c49edcbe97bf725507f714bfa80551e89",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 2773,
+      "openings": 12,
+      "forced_openings": 4,
+      "kept": 207
+    },
+    "2026-05-14": {
+      "clock_checks": [],
+      "clock_sha256": "8c9423b3703780c645a074a4cef2fb64a8d4daaa78272008b353fbe7d8154fbe",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3686,
+      "openings": 10,
+      "forced_openings": 4,
+      "kept": 373
+    },
+    "2026-05-15": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_2": [
+              1778860608500000,
+              0
+            ],
+            "reentry_500_4": [
+              1778867505500000,
+              0
+            ],
+            "reentry_500_6": [
+              1778871797500000,
+              0
+            ]
+          },
+          "added_blocks": 24,
+          "before_sha256": "ecd83780c3e34b76c01334f77ecf1a5e1bf5af877b7028c8042f35f1db181b3e",
+          "after_sha256": "3ecfdc353b50f677faa1bf541998b465d7618f3f9dd0b067845173581f58722c",
+          "brackets": [
+            {
+              "start_us": 1778860608448000,
+              "end_us": 1778860609071000,
+              "left": [
+                997644975,
+                1778860608448000
+              ],
+              "right": [
+                997644983,
+                1778860609071000
+              ],
+              "added": [
+                [
+                  997644976,
+                  1778860608569000
+                ],
+                [
+                  997644977,
+                  1778860608652000
+                ],
+                [
+                  997644978,
+                  1778860608719000
+                ],
+                [
+                  997644979,
+                  1778860608770000
+                ],
+                [
+                  997644980,
+                  1778860608850000
+                ],
+                [
+                  997644981,
+                  1778860608917000
+                ],
+                [
+                  997644982,
+                  1778860608972000
+                ]
+              ]
+            },
+            {
+              "start_us": 1778867505493000,
+              "end_us": 1778867506003000,
+              "left": [
+                997745135,
+                1778867505493000
+              ],
+              "right": [
+                997745143,
+                1778867506003000
+              ],
+              "added": [
+                [
+                  997745136,
+                  1778867505559000
+                ],
+                [
+                  997745137,
+                  1778867505620000
+                ],
+                [
+                  997745138,
+                  1778867505686000
+                ],
+                [
+                  997745139,
+                  1778867505765000
+                ],
+                [
+                  997745140,
+                  1778867505822000
+                ],
+                [
+                  997745141,
+                  1778867505895000
+                ],
+                [
+                  997745142,
+                  1778867505949000
+                ]
+              ]
+            },
+            {
+              "start_us": 1778871797316000,
+              "end_us": 1778871798053000,
+              "left": [
+                997807457,
+                1778871797316000
+              ],
+              "right": [
+                997807468,
+                1778871798053000
+              ],
+              "added": [
+                [
+                  997807458,
+                  1778871797382000
+                ],
+                [
+                  997807459,
+                  1778871797448000
+                ],
+                [
+                  997807460,
+                  1778871797517000
+                ],
+                [
+                  997807461,
+                  1778871797587000
+                ],
+                [
+                  997807462,
+                  1778871797651000
+                ],
+                [
+                  997807463,
+                  1778871797765000
+                ],
+                [
+                  997807464,
+                  1778871797775000
+                ],
+                [
+                  997807465,
+                  1778871797851000
+                ],
+                [
+                  997807466,
+                  1778871797920000
+                ],
+                [
+                  997807467,
+                  1778871797989000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-15/node_fills_by_block-15.parquet",
+                "etag": "\"99d87b64daffdcbf18c7266058053f54\"",
+                "object_bytes": 39523663,
+                "column_bytes": 1114261,
+                "column_sha256": "198840dd851426fec29c8d70c52c9cd0b9811fde51804c124d9a81233fc3f33a",
+                "footer_sha256": "aa62ca27fa92b6d56726ee7db2732a518fb8db4f8626eb4253b460d225672bf8",
+                "count": 38754,
+                "first_us": 1778857199908000,
+                "last_us": 1778860799811000,
+                "max_gap_ms": 623,
+                "gaps_above_500ms": 3,
+                "file": "2026-05-15-15.i64",
+                "sha256": "19bb64c2a9a8f771f5f16dab12a887779b1946557ff37596ebf29268f050ae20"
+              },
+              "block_number_sha256": "72ce10cf177a1893c5a7c0a4093a0216f4bfe1555cfd0798940299e34de9c9cb",
+              "block_number_bytes": 1047190,
+              "pairs_sha256": "4dd56cc5b1e8bc3afa4fc7aa622304e99772dfb443832f8af83b210effc6a1fd",
+              "manifest_sha256": "87bf25e798c0b62c4e4052633da6a2ed153edd7b10a4784e35504fd54d29cbff"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-05-15/node_fills_by_block-17.parquet",
+                "etag": "\"27d507dca2a2fb384a0a3f131e7b1b39\"",
+                "object_bytes": 27915361,
+                "column_bytes": 781703,
+                "column_sha256": "a72ce00efea26f2844f94c76a26cb9980e114a98bc3ba14d2272d7f09ee32ae2",
+                "footer_sha256": "ea6df666a36b9a8f0f40a7f15f943bfd2bde82cb39215ff2e265c4085446a27e",
+                "count": 35403,
+                "first_us": 1778864399996000,
+                "last_us": 1778867999811000,
+                "max_gap_ms": 891,
+                "gaps_above_500ms": 15,
+                "file": "2026-05-15-17.i64",
+                "sha256": "e8d413d3c11737f96ab2372fd84d31dc0836d4a2dd619ce4b7990f6ec92b1a30"
+              },
+              "block_number_sha256": "d7dd6bf3fd7e3b00d1a628937510dcb9915096fc650db551cfdc79e0025c05d9",
+              "block_number_bytes": 735890,
+              "pairs_sha256": "94e0c26f11261a48b377f667e5f8b7151b2ef76c0cd6820c0f4a62632328b8f6",
+              "manifest_sha256": "4362af61196f79880aca0c40f3b3dc8b7eff8cdff505a10ed5b26978450896d3"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-05-15/node_fills_by_block-19.parquet",
+                "etag": "\"262bbca8f4b7d21442391c2c7b15b4e4\"",
+                "object_bytes": 23263418,
+                "column_bytes": 684829,
+                "column_sha256": "e4437b40c52b848849f3cec106144c63c952548fe5d0eb5d77a78ab7f9ace719",
+                "footer_sha256": "6822311edcc66e7727a59ea9d7cce7f4df31c44cf9549b30d3de0cf5a5f63772",
+                "count": 33117,
+                "first_us": 1778871599928000,
+                "last_us": 1778875199730000,
+                "max_gap_ms": 879,
+                "gaps_above_500ms": 46,
+                "file": "2026-05-15-19.i64",
+                "sha256": "865a290596c0c309f2ca8d3c9aa38c08d9f5ce85b3abdb4c17eb1af66cb18b12"
+              },
+              "block_number_sha256": "232cec0e2653f302d24adfb7c94ee5e175b2dcfa72d631b67b359843ffdb5a87",
+              "block_number_bytes": 644552,
+              "pairs_sha256": "4ce3dddb5efad969dff340b945357f9f790f4882329f6780b1e3498186a85f79",
+              "manifest_sha256": "63d1b2210614f3da8c4669c15b9ffef6a3ea04795014c6b9b94908c3dd175f35"
+            }
+          ],
+          "shards": [
+            {
+              "file": "997645000.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/997600000/997645000.rmp.lz4",
+              "sha256": "00ffd6506d0ba6bdba904e35a5e8d8e1b292d3eec30d706496d44158f54e7e4a",
+              "first_height": 997644901,
+              "last_height": 997645000
+            },
+            {
+              "file": "997745200.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/997700000/997745200.rmp.lz4",
+              "sha256": "66d4a91b9d39be194271cad129d0187598bd31db844a5fba9849bf05c5e2075b",
+              "first_height": 997745101,
+              "last_height": 997745200
+            },
+            {
+              "file": "997807500.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/997800000/997807500.rmp.lz4",
+              "sha256": "2d22dd6d998f088acafa960e411f7456873da7904b2231a218b5443b46b0c65c",
+              "first_height": 997807401,
+              "last_height": 997807500
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_6": [
+              1778873266500000,
+              0
+            ]
+          },
+          "added_blocks": 8,
+          "before_sha256": "3ecfdc353b50f677faa1bf541998b465d7618f3f9dd0b067845173581f58722c",
+          "after_sha256": "e37d7225c7a575a0d590cb03ea093f184c3f8893e3b6fc04f9bd50fe5aee4dd3",
+          "brackets": [
+            {
+              "start_us": 1778873266437000,
+              "end_us": 1778873267044000,
+              "left": [
+                997828875,
+                1778873266437000
+              ],
+              "right": [
+                997828884,
+                1778873267044000
+              ],
+              "added": [
+                [
+                  997828876,
+                  1778873266504000
+                ],
+                [
+                  997828877,
+                  1778873266555000
+                ],
+                [
+                  997828878,
+                  1778873266617000
+                ],
+                [
+                  997828879,
+                  1778873266708000
+                ],
+                [
+                  997828880,
+                  1778873266770000
+                ],
+                [
+                  997828881,
+                  1778873266840000
+                ],
+                [
+                  997828882,
+                  1778873266903000
+                ],
+                [
+                  997828883,
+                  1778873266985000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-15/node_fills_by_block-19.parquet",
+                "etag": "\"262bbca8f4b7d21442391c2c7b15b4e4\"",
+                "object_bytes": 23263418,
+                "column_bytes": 684829,
+                "column_sha256": "e4437b40c52b848849f3cec106144c63c952548fe5d0eb5d77a78ab7f9ace719",
+                "footer_sha256": "6822311edcc66e7727a59ea9d7cce7f4df31c44cf9549b30d3de0cf5a5f63772",
+                "count": 33117,
+                "first_us": 1778871599928000,
+                "last_us": 1778875199730000,
+                "max_gap_ms": 879,
+                "gaps_above_500ms": 46,
+                "file": "2026-05-15-19.i64",
+                "sha256": "865a290596c0c309f2ca8d3c9aa38c08d9f5ce85b3abdb4c17eb1af66cb18b12"
+              },
+              "block_number_sha256": "232cec0e2653f302d24adfb7c94ee5e175b2dcfa72d631b67b359843ffdb5a87",
+              "block_number_bytes": 644552,
+              "pairs_sha256": "4ce3dddb5efad969dff340b945357f9f790f4882329f6780b1e3498186a85f79",
+              "manifest_sha256": "63d1b2210614f3da8c4669c15b9ffef6a3ea04795014c6b9b94908c3dd175f35"
+            }
+          ],
+          "shards": [
+            {
+              "file": "997828900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/997800000/997828900.rmp.lz4",
+              "sha256": "ad858db4e8712550e0496938cb1a8a0966a491f0d08e5a3e495abbaddb685e7f",
+              "first_height": 997828801,
+              "last_height": 997828900
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "e37d7225c7a575a0d590cb03ea093f184c3f8893e3b6fc04f9bd50fe5aee4dd3",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3422,
+      "openings": 5,
+      "forced_openings": 2,
+      "kept": 444
+    },
+    "2026-05-18": {
+      "clock_checks": [],
+      "clock_sha256": "e6a4d4987149ad506d2e35969210a6e50bcaeede47e0850374f93d6d7aa2a25d",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3087,
+      "openings": 10,
+      "forced_openings": 6,
+      "kept": 336
+    },
+    "2026-05-19": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_4": [
+              1779213466500000,
+              0
+            ],
+            "reentry_500_6": [
+              1779219896500000,
+              0
+            ]
+          },
+          "added_blocks": 13,
+          "before_sha256": "3b495a944400adfc64b7739b3dbb50b1587b31fe402d2af0b343f740f2947db4",
+          "after_sha256": "1768e0cd537efc4f1fd6cf011c7a6bea78182235b8f9ca3dc8413b1f54bc4321",
+          "brackets": [
+            {
+              "start_us": 1779213466488000,
+              "end_us": 1779213467028000,
+              "left": [
+                1002780158,
+                1779213466488000
+              ],
+              "right": [
+                1002780165,
+                1779213467028000
+              ],
+              "added": [
+                [
+                  1002780159,
+                  1779213466619000
+                ],
+                [
+                  1002780160,
+                  1779213466688000
+                ],
+                [
+                  1002780161,
+                  1779213466748000
+                ],
+                [
+                  1002780162,
+                  1779213466805000
+                ],
+                [
+                  1002780163,
+                  1779213466855000
+                ],
+                [
+                  1002780164,
+                  1779213466948000
+                ]
+              ]
+            },
+            {
+              "start_us": 1779219896484000,
+              "end_us": 1779219897014000,
+              "left": [
+                1002872881,
+                1779219896484000
+              ],
+              "right": [
+                1002872889,
+                1779219897014000
+              ],
+              "added": [
+                [
+                  1002872882,
+                  1779219896549000
+                ],
+                [
+                  1002872883,
+                  1779219896613000
+                ],
+                [
+                  1002872884,
+                  1779219896683000
+                ],
+                [
+                  1002872885,
+                  1779219896761000
+                ],
+                [
+                  1002872886,
+                  1779219896816000
+                ],
+                [
+                  1002872887,
+                  1779219896885000
+                ],
+                [
+                  1002872888,
+                  1779219896952000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-19/node_fills_by_block-17.parquet",
+                "etag": "\"e26b75f4265860c52e13ebbafd5d026f\"",
+                "object_bytes": 35225019,
+                "column_bytes": 1002243,
+                "column_sha256": "c541ca9b9e2fe40aa740acdf938a8b3ac46616a1e664fa1f1bb5d72f9aa9de89",
+                "footer_sha256": "b5251d5c43c663d2a9334f78e842134155e52f20c8f1203bc3d3ebfdecb23f4f",
+                "count": 38300,
+                "first_us": 1779209999877000,
+                "last_us": 1779213599776000,
+                "max_gap_ms": 540,
+                "gaps_above_500ms": 6,
+                "file": "2026-05-19-17.i64",
+                "sha256": "3f6eca781995f6e34b60b4fc1ea656d31ae1eed3f1973a6063c35bd4f508c873"
+              },
+              "block_number_sha256": "607f9eb93860c020c16ed33286b0f619b48cd03bebd157af7c2b836887a755f0",
+              "block_number_bytes": 942572,
+              "pairs_sha256": "b78cb3e9051f565baeeda985109d551d35cdf2ae6f9564cb5151530ad25ddbff",
+              "manifest_sha256": "26f9b2fbc6330f5a7fa73ab90d0b05c9d878cae6dcfcb8df84248353833873c4"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-05-19/node_fills_by_block-19.parquet",
+                "etag": "\"6944f8e6aa1a835c760afc2609cc09c2\"",
+                "object_bytes": 26668782,
+                "column_bytes": 768558,
+                "column_sha256": "bd6a1f8e7351ed4753bc3edf7a55c83dde6e9c95a6948b4ad4eeb937d40be355",
+                "footer_sha256": "e3d8765ec7524aa15dfff572f870633d4132e110ba06c512bcb73cd0ae853d3f",
+                "count": 34750,
+                "first_us": 1779217199955000,
+                "last_us": 1779220799861000,
+                "max_gap_ms": 670,
+                "gaps_above_500ms": 21,
+                "file": "2026-05-19-19.i64",
+                "sha256": "64caac3418a38abf5ce8f2f60ed0a81c1166e07bcbf0ff5c9b959690798aab5d"
+              },
+              "block_number_sha256": "97838dd4685f228cd08da4d81105975aab25b52ac4206d3a7f24d535dadeafb7",
+              "block_number_bytes": 722876,
+              "pairs_sha256": "843736e37778d0bb6b0c65eaafdf5f7f3779a9bbaff4a20db0234bc44efafff9",
+              "manifest_sha256": "2931404443593f8c2cc1bf12a87b689bbbda55b954dbdc36fdb9424d32eb633f"
+            }
+          ],
+          "shards": [
+            {
+              "file": "1002780200.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1002700000/1002780200.rmp.lz4",
+              "sha256": "a2620e33d71d22e1ca6e2f4e8e2e6d9e2607d9c56c8ce161cd777781975028ee",
+              "first_height": 1002780101,
+              "last_height": 1002780200
+            },
+            {
+              "file": "1002872900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1002800000/1002872900.rmp.lz4",
+              "sha256": "6530343f66c9c292287a1e63ce2b23e5e07b75b3b3be144945485c066bba482d",
+              "first_height": 1002872801,
+              "last_height": 1002872900
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "1768e0cd537efc4f1fd6cf011c7a6bea78182235b8f9ca3dc8413b1f54bc4321",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 2745,
+      "openings": 10,
+      "forced_openings": 4,
+      "kept": 297
+    },
+    "2026-05-20": {
+      "clock_checks": [],
+      "clock_sha256": "4b88c1af4b6e677b662a92b625a131f9ce4c099632122ad85fb15a246a2afae5",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3814,
+      "openings": 12,
+      "forced_openings": 7,
+      "kept": 573
+    },
+    "2026-05-21": {
+      "clock_checks": [],
+      "clock_sha256": "84bb7dba376a638fdc12bff1e956469fefb51bf893b03a515ad70d98ace82d25",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 2942,
+      "openings": 11,
+      "forced_openings": 4,
+      "kept": 499
+    },
+    "2026-05-22": {
+      "clock_checks": [],
+      "clock_sha256": "1108e8820640bd6cd90723bc2f9205d476090ecafbe41e787296e3e054605aec",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 4142,
+      "openings": 7,
+      "forced_openings": 4,
+      "kept": 446
+    },
+    "2026-06-02": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1780426483500000,
+              0
+            ]
+          },
+          "added_blocks": 8,
+          "before_sha256": "c85db38d58ef6e1a575124805fc8a54b7bfdd043a21635248d8783ba5c2498f2",
+          "after_sha256": "945f3e96bc044e166dde55152108ad1b2bbaf9c4b4950cc688bf8c0156e62308",
+          "brackets": [
+            {
+              "start_us": 1780426483461000,
+              "end_us": 1780426484055000,
+              "left": [
+                1020388745,
+                1780426483461000
+              ],
+              "right": [
+                1020388754,
+                1780426484055000
+              ],
+              "added": [
+                [
+                  1020388746,
+                  1780426483520000
+                ],
+                [
+                  1020388747,
+                  1780426483606000
+                ],
+                [
+                  1020388748,
+                  1780426483661000
+                ],
+                [
+                  1020388749,
+                  1780426483722000
+                ],
+                [
+                  1020388750,
+                  1780426483786000
+                ],
+                [
+                  1020388751,
+                  1780426483854000
+                ],
+                [
+                  1020388752,
+                  1780426483922000
+                ],
+                [
+                  1020388753,
+                  1780426483977000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-06-02/node_fills_by_block-18.parquet",
+                "etag": "\"3e5b32816e5f6d8d469b75a64676dde5\"",
+                "object_bytes": 38935321,
+                "column_bytes": 1086447,
+                "column_sha256": "8f0ab490f1d2f0e21aedbf620365e6952174a8e2eb695ca8aace1eee30d00914",
+                "footer_sha256": "d42c5994ecd8f76808f268ac514c8d9da51009a9db6f86582a197f3ce2b569aa",
+                "count": 38850,
+                "first_us": 1780423199884000,
+                "last_us": 1780426799892000,
+                "max_gap_ms": 594,
+                "gaps_above_500ms": 2,
+                "file": "2026-06-02-18.i64",
+                "sha256": "c15bc72b9c188adbbc5b826f19e968b432093ab99c7836afe44770eb38a2e4f7"
+              },
+              "block_number_sha256": "1839daf0b59df3ffc7fc75e444d9a3838dfc3e937ddefe475e7e635dc0c0ea54",
+              "block_number_bytes": 1020330,
+              "pairs_sha256": "cfad69b23d9d82f1842007de0212fd37c60cddac24d8427cd66187c3840b065d",
+              "manifest_sha256": "fa56cf2f0aa059a2bc27624d38c0305f7466087fdb2c464d86baeb2603a82dc6"
+            }
+          ],
+          "shards": [
+            {
+              "file": "1020388800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1020300000/1020388800.rmp.lz4",
+              "sha256": "69165e9e48a2083457d0e1d69c11de23025e18e284d92edd731c0009dc20128f",
+              "first_height": 1020388701,
+              "last_height": 1020388800
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "945f3e96bc044e166dde55152108ad1b2bbaf9c4b4950cc688bf8c0156e62308",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 4271,
+      "openings": 4,
+      "forced_openings": 3,
+      "kept": 733
+    },
+    "2026-06-03": {
+      "clock_checks": [],
+      "clock_sha256": "71a2a2688984907ad28060e68b91e01ef19a8746220ae95f915de7d840dbb4d8",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3959,
+      "openings": 7,
+      "forced_openings": 1,
+      "kept": 595
+    },
+    "2026-06-04": {
+      "clock_checks": [],
+      "clock_sha256": "fbd176ed0822730a5f607aebf65899511fb408ab67efc17eb9009b391ef25128",
+      "failures": [
+        null,
+        null,
+        "unknown_book",
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 4169,
+      "openings": 1,
+      "forced_openings": 0,
+      "kept": 619
+    },
+    "2026-06-05": {
+      "clock_checks": [],
+      "clock_sha256": "fa0606c5630ea8c0baca5a7f74e447c7dd6fd797976879243568951fc5b2ee89",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3031,
+      "openings": 1,
+      "forced_openings": 0,
+      "kept": 327
+    },
+    "2026-06-08": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1780944298500000,
+              0
+            ]
+          },
+          "added_blocks": 10,
+          "before_sha256": "8715e817961fa48e5831700b75c35a355347f4d8c2a7445c155f9fdae4943308",
+          "after_sha256": "931af8be8c7b091c00d839ac7e92b07f6e7499aa3f8bdc857bd3112f2b5303ca",
+          "brackets": [
+            {
+              "start_us": 1780944298351000,
+              "end_us": 1780944299023000,
+              "left": [
+                1027917298,
+                1780944298351000
+              ],
+              "right": [
+                1027917309,
+                1780944299023000
+              ],
+              "added": [
+                [
+                  1027917299,
+                  1780944298418000
+                ],
+                [
+                  1027917300,
+                  1780944298487000
+                ],
+                [
+                  1027917301,
+                  1780944298555000
+                ],
+                [
+                  1027917302,
+                  1780944298601000
+                ],
+                [
+                  1027917303,
+                  1780944298665000
+                ],
+                [
+                  1027917304,
+                  1780944298742000
+                ],
+                [
+                  1027917305,
+                  1780944298779000
+                ],
+                [
+                  1027917306,
+                  1780944298825000
+                ],
+                [
+                  1027917307,
+                  1780944298892000
+                ],
+                [
+                  1027917308,
+                  1780944298953000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-06-08/node_fills_by_block-18.parquet",
+                "etag": "\"2eeb7c159511127f580ba1f8fa03e200\"",
+                "object_bytes": 28144569,
+                "column_bytes": 835817,
+                "column_sha256": "41d62fc227670be8a9ccf25e5a8545412b9f7ac6fffac863dca59b2e63fd699e",
+                "footer_sha256": "40e9efc2f351708e785ea95da17804e4ca345296be7c48fb60bf2f2b2a99e013",
+                "count": 36263,
+                "first_us": 1780941599876000,
+                "last_us": 1780945199823000,
+                "max_gap_ms": 672,
+                "gaps_above_500ms": 12,
+                "file": "2026-06-08-18.i64",
+                "sha256": "215b4ea5e8dc0ea91519a18b7fea9f5e51dd47c0850d3cba76a84eb6b3181f52"
+              },
+              "block_number_sha256": "5d8c8e02f0968a3f516b914f46bb73ded236441b7cda88e7a20949be6cde1368",
+              "block_number_bytes": 786768,
+              "pairs_sha256": "0e812ada27233aa403db3c0a99f4ba7c36fbc07fd06ecb0f14e6bbeecfdf9ce3",
+              "manifest_sha256": "8036312aaef3effa4ebb4c0e1c4659900ea026888e306be8d3498adf62897349"
+            }
+          ],
+          "shards": [
+            {
+              "file": "1027917300.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1027900000/1027917300.rmp.lz4",
+              "sha256": "b4f1458b5b1f80dbb11f4d20e6e27e2049531ee23e80b11aa2610ecc2cbd5a96",
+              "first_height": 1027917201,
+              "last_height": 1027917300
+            },
+            {
+              "file": "1027917400.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1027900000/1027917400.rmp.lz4",
+              "sha256": "68645fec11c6d7a411abde7b1ef7fb13819d693bfed53a390dd532d2c9e8230f",
+              "first_height": 1027917301,
+              "last_height": 1027917400
+            }
+          ]
+        },
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1780944866500000,
+              0
+            ]
+          },
+          "added_blocks": 7,
+          "before_sha256": "931af8be8c7b091c00d839ac7e92b07f6e7499aa3f8bdc857bd3112f2b5303ca",
+          "after_sha256": "c907a94017934069f90e4031a33412a48efd3bb159d6c960578b1496918cf663",
+          "brackets": [
+            {
+              "start_us": 1780944866490000,
+              "end_us": 1780944867067000,
+              "left": [
+                1027925656,
+                1780944866490000
+              ],
+              "right": [
+                1027925664,
+                1780944867067000
+              ],
+              "added": [
+                [
+                  1027925657,
+                  1780944866552000
+                ],
+                [
+                  1027925658,
+                  1780944866620000
+                ],
+                [
+                  1027925659,
+                  1780944866687000
+                ],
+                [
+                  1027925660,
+                  1780944866774000
+                ],
+                [
+                  1027925661,
+                  1780944866831000
+                ],
+                [
+                  1027925662,
+                  1780944866920000
+                ],
+                [
+                  1027925663,
+                  1780944866975000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-06-08/node_fills_by_block-18.parquet",
+                "etag": "\"2eeb7c159511127f580ba1f8fa03e200\"",
+                "object_bytes": 28144569,
+                "column_bytes": 835817,
+                "column_sha256": "41d62fc227670be8a9ccf25e5a8545412b9f7ac6fffac863dca59b2e63fd699e",
+                "footer_sha256": "40e9efc2f351708e785ea95da17804e4ca345296be7c48fb60bf2f2b2a99e013",
+                "count": 36263,
+                "first_us": 1780941599876000,
+                "last_us": 1780945199823000,
+                "max_gap_ms": 672,
+                "gaps_above_500ms": 12,
+                "file": "2026-06-08-18.i64",
+                "sha256": "215b4ea5e8dc0ea91519a18b7fea9f5e51dd47c0850d3cba76a84eb6b3181f52"
+              },
+              "block_number_sha256": "5d8c8e02f0968a3f516b914f46bb73ded236441b7cda88e7a20949be6cde1368",
+              "block_number_bytes": 786768,
+              "pairs_sha256": "0e812ada27233aa403db3c0a99f4ba7c36fbc07fd06ecb0f14e6bbeecfdf9ce3",
+              "manifest_sha256": "8036312aaef3effa4ebb4c0e1c4659900ea026888e306be8d3498adf62897349"
+            }
+          ],
+          "shards": [
+            {
+              "file": "1027925700.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1027900000/1027925700.rmp.lz4",
+              "sha256": "e29a2b5244345c235dba21f35e1aa4cfb15f36da366caa6c91ad811cdfb548f5",
+              "first_height": 1027925601,
+              "last_height": 1027925700
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "c907a94017934069f90e4031a33412a48efd3bb159d6c960578b1496918cf663",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 3392,
+      "openings": 5,
+      "forced_openings": 4,
+      "kept": 396
+    },
+    "2026-06-09": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1781028897500000,
+              0
+            ]
+          },
+          "added_blocks": 7,
+          "before_sha256": "4ecdbf81720f0ceafa946c415393c110477545216a43f5b4270e00c510c5e836",
+          "after_sha256": "3b24c330899e467cb32fcf11d325f06de2c54bc9406e0e3a5463c7df6e8eba1e",
+          "brackets": [
+            {
+              "start_us": 1781028897459000,
+              "end_us": 1781028898006000,
+              "left": [
+                1029155711,
+                1781028897459000
+              ],
+              "right": [
+                1029155719,
+                1781028898006000
+              ],
+              "added": [
+                [
+                  1029155712,
+                  1781028897517000
+                ],
+                [
+                  1029155713,
+                  1781028897603000
+                ],
+                [
+                  1029155714,
+                  1781028897672000
+                ],
+                [
+                  1029155715,
+                  1781028897725000
+                ],
+                [
+                  1029155716,
+                  1781028897807000
+                ],
+                [
+                  1029155717,
+                  1781028897872000
+                ],
+                [
+                  1029155718,
+                  1781028897925000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-06-09/node_fills_by_block-18.parquet",
+                "etag": "\"a3349e94e7e4e1912bf70eac80c8832f\"",
+                "object_bytes": 33349159,
+                "column_bytes": 974679,
+                "column_sha256": "05c2a45d3f79e4d99068025098c0ad582d47d23a8d8c3bd426e13b131d43b5dd",
+                "footer_sha256": "de4676c8f6094637c081a3404e9cd83dbee267fc274f008b292e9b8e840def62",
+                "count": 36941,
+                "first_us": 1781027999901000,
+                "last_us": 1781031599808000,
+                "max_gap_ms": 680,
+                "gaps_above_500ms": 7,
+                "file": "2026-06-09-18.i64",
+                "sha256": "cb01e08e14a35a4b51d95046e57806636179872f1e9d26cc0944db70687e0478"
+              },
+              "block_number_sha256": "f0402517d2008d982fd0f2c511b0f7188c36fd0287773906d3f275924668bb8f",
+              "block_number_bytes": 916436,
+              "pairs_sha256": "c5520816ad24bd8f7e9706d666cff34b875a1064de8575f1bc84f89c23adef5a",
+              "manifest_sha256": "ad018d68fc8afd14824d405bb021507d785238de19a82d71d382ea42367579e8"
+            }
+          ],
+          "shards": [
+            {
+              "file": "1029155800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1029100000/1029155800.rmp.lz4",
+              "sha256": "205483445e57f09bc998eba13f2a00c76df5a82b8697a6068dd9f8cfc19af8a3",
+              "first_height": 1029155701,
+              "last_height": 1029155800
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "3b24c330899e467cb32fcf11d325f06de2c54bc9406e0e3a5463c7df6e8eba1e",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 2304,
+      "openings": 7,
+      "forced_openings": 2,
+      "kept": 244
+    },
+    "2026-06-10": {
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "reentry_500_5": [
+              1781115275500000,
+              0
+            ]
+          },
+          "added_blocks": 8,
+          "before_sha256": "65e4f3ac03efce1d114b4315483b20b685f66240f62398a0e633af9f2773b5ad",
+          "after_sha256": "2b4ee4f91c48a87da88819c55db53624eb9b20d5289c13a233e37b3d8082b063",
+          "brackets": [
+            {
+              "start_us": 1781115275400000,
+              "end_us": 1781115276002000,
+              "left": [
+                1030419348,
+                1781115275400000
+              ],
+              "right": [
+                1030419357,
+                1781115276002000
+              ],
+              "added": [
+                [
+                  1030419349,
+                  1781115275467000
+                ],
+                [
+                  1030419350,
+                  1781115275533000
+                ],
+                [
+                  1030419351,
+                  1781115275600000
+                ],
+                [
+                  1030419352,
+                  1781115275663000
+                ],
+                [
+                  1030419353,
+                  1781115275736000
+                ],
+                [
+                  1030419354,
+                  1781115275803000
+                ],
+                [
+                  1030419355,
+                  1781115275852000
+                ],
+                [
+                  1030419356,
+                  1781115275936000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-06-10/node_fills_by_block-18.parquet",
+                "etag": "\"d3a46d5f43e103ad21954fdcbccd89b9\"",
+                "object_bytes": 31856309,
+                "column_bytes": 924283,
+                "column_sha256": "ba901747b3d9415f42cf37520e2258c23f1be657e64ff574ed155641b8e0c1c8",
+                "footer_sha256": "cce1bced75096f9541e413ec34940fd69b76d3266492482bdb1e2bfd88dcd3cc",
+                "count": 36543,
+                "first_us": 1781114399899000,
+                "last_us": 1781117999777000,
+                "max_gap_ms": 677,
+                "gaps_above_500ms": 15,
+                "file": "2026-06-10-18.i64",
+                "sha256": "fc089cf4c87e3fd0e617f277e97c68cbd34c36b7aa6777bc884da384f5989dfc"
+              },
+              "block_number_sha256": "53683e3a22f0e277416004a79e2da873eb9c42b0a3412669fda2d2b4e36ffb31",
+              "block_number_bytes": 869190,
+              "pairs_sha256": "44ac7967bfd1344b9aea361abfec98c57ec404f51028c1b2c881bd12575b1100",
+              "manifest_sha256": "0cd8c9144c5462c1ae93b644c1ad3830eece088dda8ede23eb955c1906bcdaba"
+            }
+          ],
+          "shards": [
+            {
+              "file": "1030419400.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/1000000000/1030400000/1030419400.rmp.lz4",
+              "sha256": "00259fc99c02eba23471e11723b46c778d5eab1a9076ebb28f763bfc9ce3d979",
+              "first_height": 1030419301,
+              "last_height": 1030419400
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "2b4ee4f91c48a87da88819c55db53624eb9b20d5289c13a233e37b3d8082b063",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        "unknown_book",
+        null,
+        null
+      ],
+      "proposals": 2564,
+      "openings": 2,
+      "forced_openings": 2,
+      "kept": 288
+    },
+    "2026-06-11": {
+      "clock_checks": [],
+      "clock_sha256": "dc4350893bc5b8089defd787bda598eb361b57e92d04e0729767c69a8373a581",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 2878,
+      "openings": 6,
+      "forced_openings": 4,
+      "kept": 271
+    },
+    "2026-06-12": {
+      "clock_checks": [],
+      "clock_sha256": "713ab26db83360682c3ef4909ae72941a7a50fdae4609c7cc8b8dc4de4418ce3",
+      "failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "proposals": 1615,
+      "openings": 11,
+      "forced_openings": 10,
+      "kept": 142
+    }
+  },
+  "samples_sha256": "ba5f152686f4d0f1cf82b1563c88c0ea4ae32b4dc3d2ae840780e1c1a2bee651",
+  "model": {
+    "columns": [
+      "forced_probability",
+      "conditional_cost_bps",
+      "passive_bps"
+    ],
+    "openings": 231,
+    "forced_openings": 104,
+    "constant": [
+      0.45021645021645024,
+      5.806871122117192,
+      0.43168197912513984
+    ],
+    "logit_penalty": 0.1,
+    "cash_penalty": 0.5,
+    "clip": 5.0,
+    "center": [
+      0.7447371360898892,
+      0.6785584415584416,
+      2.8946231094882524,
+      -0.22672583291174278,
+      -0.4720677804567613,
+      0.7212908695641327,
+      0.4010744474216792,
+      1.0725827387110225,
+      -0.3551216617592885,
+      1.2238045980109762,
+      0.03156809127550363,
+      1.141745184385323,
+      0.05245767986185063,
+      2.8577567702366995,
+      0.8311688311688312,
+      0.42857142857142855,
+      7.153961696113095,
+      7.03361734887976,
+      0.12987012987012986,
+      9.077922077922079
+    ],
+    "scale": [
+      0.46290135785160064,
+      0.18843985756181617,
+      1.3253855549084725,
+      0.7024097887527716,
+      1.4951540817561848,
+      1.3921469746477804,
+      2.338708108949927,
+      2.1165969384514165,
+      1.634774203751157,
+      1.1405702073033905,
+      0.3758623897043168,
+      2.815456406202007,
+      0.5516700179432862,
+      3.9483805117402966,
+      3.4979372922481566,
+      1.196262991708285,
+      1.0066789805890235,
+      2.4714302535608725,
+      0.3361604962479169,
+      10.680442417226656
+    ],
+    "ignored": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "intercept": [
+      -0.2006577892443928,
+      5.018713543250226,
+      0.4479001859128097
+    ],
+    "slopes": [
+      [
+        -0.056689809100401466,
+        1.0710128289213412,
+        0.6854564657159284
+      ],
+      [
+        -0.08480291321952069,
+        0.462873207840267,
+        0.1802421294281201
+      ],
+      [
+        -0.00916877556167645,
+        0.3584677252144628,
+        -0.019120773752868848
+      ],
+      [
+        -0.061463814585154,
+        0.13730671191720242,
+        -0.5603685562031112
+      ],
+      [
+        0.014144298706074287,
+        -0.25364870300348163,
+        -0.727196082185001
+      ],
+      [
+        -0.07414564458491962,
+        -0.38749465954742485,
+        -0.018700984253298424
+      ],
+      [
+        0.07297829345979683,
+        -0.39164421993619736,
+        -0.849514643467861
+      ],
+      [
+        -0.11507985977453146,
+        0.7269893463342864,
+        0.4320940757764711
+      ],
+      [
+        -0.2250979164462406,
+        -1.357138405072937,
+        -0.23870758207654807
+      ],
+      [
+        0.01661917986139323,
+        0.31310216904442006,
+        -0.08544340953025391
+      ],
+      [
+        0.18430704079106192,
+        0.45126314352419644,
+        -0.3719112707113084
+      ],
+      [
+        0.02582223459289666,
+        0.019026194114779228,
+        0.45336226401119895
+      ],
+      [
+        -0.1005405253221397,
+        -0.30420752982469595,
+        -0.3402608521200094
+      ],
+      [
+        -0.1489382532432143,
+        -0.05594292406666259,
+        -0.36887024332224777
+      ],
+      [
+        0.21913872492432934,
+        0.7113864240030415,
+        0.5715389710173986
+      ],
+      [
+        0.25246658486391277,
+        0.689588610309059,
+        0.07146480092749037
+      ],
+      [
+        -0.2798596027920327,
+        -0.9330908107373463,
+        -0.25467260034456957
+      ],
+      [
+        0.17651123740988564,
+        0.9942717126124327,
+        -0.04833613817617182
+      ],
+      [
+        0.08049598133873555,
+        0.22583743831069467,
+        -0.17641236779917696
+      ],
+      [
+        0.05695954577607049,
+        0.6266593881622982,
+        -0.3984625234114877
+      ]
+    ]
+  },
+  "cost_q75_bps": 3.1637958512256428,
+  "keep_rate": 0.11582308366874283
+}
