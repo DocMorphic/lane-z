@@ -92,12 +92,12 @@ def session(day, root, capture, model, download):
                 clock_checks=checks, clock_sha256=_digest(blocks), reused=reused, ledger=ledger)
 
 
-def paired(daily, days, control):
+def paired(daily, days, control, *, main=MAIN):
     """Match only the two strategies in this comparison. Inactivity is valid evidence."""
     matched, complete_days = [], []
     for d in days:
         parts = daily[d]["intervals"]
-        pairs = list(zip(parts[MAIN], parts[control], strict=True))
+        pairs = list(zip(parts[main], parts[control], strict=True))
         if not pairs:
             raise ValueError("empty session")
         if all(not (a["failure"] or b["failure"]) for a, b in pairs):
@@ -109,13 +109,13 @@ def paired(daily, days, control):
                 matched.append((a, b))
     return dict(complete_days=complete_days,
                 matched_intervals={k: totals([p[i] for p in matched])
-                                   for i, k in enumerate((MAIN, control))} if matched else {})
+                                   for i, k in enumerate((main, control))} if matched else {})
 
 
-def grouped(daily, days):
+def grouped(daily, days, *, main=MAIN, controls=CONTROLS):
     names = daily[days[0]]["intervals"]
     return dict(summary={k: totals([p for day in days for p in daily[day]["intervals"][k]]) for k in names},
-                comparisons={k: paired(daily, days, k) for k in CONTROLS})
+                comparisons={k: paired(daily, days, k, main=main) for k in controls})
 
 
 def assess(daily, groups):

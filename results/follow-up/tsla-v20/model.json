@@ -1,0 +1,1249 @@
+{
+  "mode": "paper_only_archive_replay",
+  "version": 20,
+  "symbol": "TSLA",
+  "recording": "2026-11-25",
+  "floor_us": 419000,
+  "teacher_sha256": "2dd8a5a2f367abe86d55cfeed4c1e8a749dee72728d3cbc54a5ccf2b2eed831c",
+  "delay_ms": 500,
+  "days": {
+    "2026-05-01": {
+      "checks": 14202,
+      "complete": 14202,
+      "omitted": 0,
+      "reasons": {},
+      "states": {
+        "absent_flat": {
+          "rows": 19688,
+          "informative": 575
+        },
+        "live_flat": {
+          "rows": 6948,
+          "informative": 174
+        },
+        "absent_adding": {
+          "rows": 466,
+          "informative": 184
+        },
+        "absent_reducing": {
+          "rows": 467,
+          "informative": 188
+        },
+        "live_adding": {
+          "rows": 418,
+          "informative": 161
+        },
+        "live_reducing": {
+          "rows": 417,
+          "informative": 142
+        }
+      },
+      "clock_checks": [],
+      "clock_sha256": "fe68752994b6fef5f9f4adb5aaa8d05486104425bdc93f54a58b2f87936bd392",
+      "teacher_failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026-05-04": {
+      "checks": 15021,
+      "complete": 15002,
+      "omitted": 19,
+      "reasons": {
+        "unknown_book": 2,
+        "unknown_order": 15,
+        "unresolved_inventory": 2
+      },
+      "states": {
+        "absent_flat": {
+          "rows": 19848,
+          "informative": 484
+        },
+        "live_flat": {
+          "rows": 6114,
+          "informative": 109
+        },
+        "absent_reducing": {
+          "rows": 1310,
+          "informative": 463
+        },
+        "absent_adding": {
+          "rows": 904,
+          "informative": 361
+        },
+        "live_reducing": {
+          "rows": 711,
+          "informative": 262
+        },
+        "live_adding": {
+          "rows": 1117,
+          "informative": 447
+        }
+      },
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "teacher_5": [
+              1777920413500000,
+              0
+            ],
+            "teacher_6": [
+              1777921917500000,
+              0
+            ]
+          },
+          "added_blocks": 16,
+          "before_sha256": "c8abf3df705639aeb05b39582efa8285fb412e9a7d4194548afbf33252feec40",
+          "after_sha256": "8daa708aeb6b61969b338cfe386b5370c4039d8a13562d1d4b30cdbd50368f67",
+          "brackets": [
+            {
+              "start_us": 1777920413494000,
+              "end_us": 1777920414030000,
+              "left": [
+                983948254,
+                1777920413494000
+              ],
+              "right": [
+                983948262,
+                1777920414030000
+              ],
+              "added": [
+                [
+                  983948255,
+                  1777920413562000
+                ],
+                [
+                  983948256,
+                  1777920413628000
+                ],
+                [
+                  983948257,
+                  1777920413695000
+                ],
+                [
+                  983948258,
+                  1777920413762000
+                ],
+                [
+                  983948259,
+                  1777920413827000
+                ],
+                [
+                  983948260,
+                  1777920413895000
+                ],
+                [
+                  983948261,
+                  1777920413961000
+                ]
+              ]
+            },
+            {
+              "start_us": 1777921917390000,
+              "end_us": 1777921918070000,
+              "left": [
+                983970105,
+                1777921917390000
+              ],
+              "right": [
+                983970115,
+                1777921918070000
+              ],
+              "added": [
+                [
+                  983970106,
+                  1777921917455000
+                ],
+                [
+                  983970107,
+                  1777921917506000
+                ],
+                [
+                  983970108,
+                  1777921917598000
+                ],
+                [
+                  983970109,
+                  1777921917665000
+                ],
+                [
+                  983970110,
+                  1777921917729000
+                ],
+                [
+                  983970111,
+                  1777921917801000
+                ],
+                [
+                  983970112,
+                  1777921917865000
+                ],
+                [
+                  983970113,
+                  1777921917931000
+                ],
+                [
+                  983970114,
+                  1777921917999000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-04/node_fills_by_block-18.parquet",
+                "etag": "\"72f11c9f33719b4b1721ea531b13f9f5\"",
+                "object_bytes": 26028000,
+                "column_bytes": 739924,
+                "column_sha256": "9af988b663c23773c0a4d7ce5714fd798be60dc22fd973e084f99e73d2119dec",
+                "footer_sha256": "40c4db5e37830d4b4717c616ab9c7a345358fcc623d5675e6e78fe651728ffc0",
+                "count": 34708,
+                "first_us": 1777917599864000,
+                "last_us": 1777921199836000,
+                "max_gap_ms": 635,
+                "gaps_above_500ms": 8,
+                "file": "2026-05-04-18.i64",
+                "sha256": "03c6ddf8ead963502b6bfa09ad3869ee099bfb4f0633c6d13da2ba2b4780b641"
+              },
+              "block_number_sha256": "95da020a53cf9e8217290ea76e7f892cd6c13c0fe32fcdc15d0ca692ce218bce",
+              "block_number_bytes": 696609,
+              "pairs_sha256": "b459f91b3b0957bf7997bf61e8d17ae948248a3e7a35289c6b8539364f5d6422",
+              "manifest_sha256": "f206d26d317d69630fc25d16193c7669e332896dff11d221aa1440eecaadc4a2"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-05-04/node_fills_by_block-19.parquet",
+                "etag": "\"fabd38bfaf195dfd54433fcfe3f644da\"",
+                "object_bytes": 26575443,
+                "column_bytes": 782602,
+                "column_sha256": "197c1ad1b4a5f39efed4fdf07bc9dc2525934a135e35863c71e241343c9fc841",
+                "footer_sha256": "d40578f1d64c5bf5084dced6240edacf9a715ce801d18382b533bb83e17e25fb",
+                "count": 35820,
+                "first_us": 1777921199902000,
+                "last_us": 1777924799850000,
+                "max_gap_ms": 731,
+                "gaps_above_500ms": 26,
+                "file": "2026-05-04-19.i64",
+                "sha256": "ed3537664efb48f2a8728371ff6919dacb64c672d5ba2d6cfa7766366f3fd651"
+              },
+              "block_number_sha256": "2c0efbc64682e6499cfa2736561fe2a75f020c4d081f0b88d6bd6b2d91447616",
+              "block_number_bytes": 738456,
+              "pairs_sha256": "93de91e49c24181b51ccdf258bbade5e618c16a5479bf2a3edbf6bc35b3def20",
+              "manifest_sha256": "6db8739b3ecf147d73da8369a1ce43a55d6786e448ead9fa3e51357e8b072ea3"
+            }
+          ],
+          "shards": [
+            {
+              "file": "983948300.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/983900000/983948300.rmp.lz4",
+              "sha256": "6c5eb256c3a77401c85755d73ad9b0c860fd7f41ee3dd9e241d3b3b6b7d71181",
+              "first_height": 983948201,
+              "last_height": 983948300
+            },
+            {
+              "file": "983970200.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/983900000/983970200.rmp.lz4",
+              "sha256": "4b1d9b4630ee64db77130be42d40d18df1a9810b306e497dae133e3aa01fc893",
+              "first_height": 983970101,
+              "last_height": 983970200
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "8daa708aeb6b61969b338cfe386b5370c4039d8a13562d1d4b30cdbd50368f67",
+      "teacher_failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026-05-05": {
+      "checks": 14626,
+      "complete": 14608,
+      "omitted": 18,
+      "reasons": {
+        "unknown_book": 5,
+        "unknown_order": 11,
+        "unresolved_inventory": 3
+      },
+      "states": {
+        "absent_flat": {
+          "rows": 16946,
+          "informative": 482
+        },
+        "live_flat": {
+          "rows": 5288,
+          "informative": 116
+        },
+        "absent_adding": {
+          "rows": 1904,
+          "informative": 655
+        },
+        "absent_reducing": {
+          "rows": 1666,
+          "informative": 607
+        },
+        "live_adding": {
+          "rows": 1587,
+          "informative": 659
+        },
+        "live_reducing": {
+          "rows": 1825,
+          "informative": 616
+        }
+      },
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "teacher_4": [
+              1778001238500000,
+              0
+            ]
+          },
+          "added_blocks": 9,
+          "before_sha256": "7b02bd5d26e4a417f59663708e52c5db534d179b1ec9a815850cfc2a48a49fbe",
+          "after_sha256": "2f0658a1b5b165dcdf5e9b888799d27170bef7dab87749997f80fa5e517761d7",
+          "brackets": [
+            {
+              "start_us": 1778001238358000,
+              "end_us": 1778001239028000,
+              "left": [
+                985126123,
+                1778001238358000
+              ],
+              "right": [
+                985126133,
+                1778001239028000
+              ],
+              "added": [
+                [
+                  985126124,
+                  1778001238427000
+                ],
+                [
+                  985126125,
+                  1778001238492000
+                ],
+                [
+                  985126126,
+                  1778001238558000
+                ],
+                [
+                  985126127,
+                  1778001238624000
+                ],
+                [
+                  985126128,
+                  1778001238694000
+                ],
+                [
+                  985126129,
+                  1778001238751000
+                ],
+                [
+                  985126130,
+                  1778001238826000
+                ],
+                [
+                  985126131,
+                  1778001238894000
+                ],
+                [
+                  985126132,
+                  1778001238961000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-05/node_fills_by_block-17.parquet",
+                "etag": "\"f47e55bf2a3d478e7237fdd8c75fc1be\"",
+                "object_bytes": 24321205,
+                "column_bytes": 722544,
+                "column_sha256": "1c4efc0f1fc9c55c2ab246d6239727c2fa70b4c388cda97df8ad99f585f84e57",
+                "footer_sha256": "84df9cd141b15981469ff2b330e7d4a5a938ffa7205484a9cf106f0ef5565df6",
+                "count": 35211,
+                "first_us": 1778000399870000,
+                "last_us": 1778003999780000,
+                "max_gap_ms": 716,
+                "gaps_above_500ms": 10,
+                "file": "2026-05-05-17.i64",
+                "sha256": "57ba079733dd8d083ae3b6064fa75c07fe35529696f9b4934d2911eeb638c825"
+              },
+              "block_number_sha256": "bc01b6331afc674f39fe410be32d9984075dda58088b8d116529b362e7026228",
+              "block_number_bytes": 679329,
+              "pairs_sha256": "7dbe0e10bc11bea4f000a9092d9a3ca5347b39caa7dbc53701e1665fde06ca7f",
+              "manifest_sha256": "e5556b529cbe28768046bdf0d5f6a132209c8cc435a4deed31bbc1bbd9cab6f7"
+            }
+          ],
+          "shards": [
+            {
+              "file": "985126200.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/985100000/985126200.rmp.lz4",
+              "sha256": "f99e16485ecfab209a09d24769c4b7f175a8b5cf496dcde1ab8a7265797df8e5",
+              "first_height": 985126101,
+              "last_height": 985126200
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "2f0658a1b5b165dcdf5e9b888799d27170bef7dab87749997f80fa5e517761d7",
+      "teacher_failures": [
+        null,
+        "unknown_book",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026-05-06": {
+      "checks": 14808,
+      "complete": 14801,
+      "omitted": 7,
+      "reasons": {
+        "unknown_book": 2,
+        "unknown_order": 5
+      },
+      "states": {
+        "absent_flat": {
+          "rows": 17029,
+          "informative": 274
+        },
+        "live_flat": {
+          "rows": 6267,
+          "informative": 98
+        },
+        "absent_reducing": {
+          "rows": 1472,
+          "informative": 615
+        },
+        "absent_adding": {
+          "rows": 1541,
+          "informative": 638
+        },
+        "live_adding": {
+          "rows": 1612,
+          "informative": 694
+        },
+        "live_reducing": {
+          "rows": 1681,
+          "informative": 569
+        }
+      },
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "teacher_4": [
+              1778090126500000,
+              0
+            ],
+            "teacher_5": [
+              1778093433500000,
+              0
+            ]
+          },
+          "added_blocks": 15,
+          "before_sha256": "806d4108277eb6247d4137d1900d58de1c159032eb5e0d486f3ca3192adc9051",
+          "after_sha256": "74be119c7e3adb0390348b572a5154ff00a0e0651ef1631f7a3cb5a1199c5e1f",
+          "brackets": [
+            {
+              "start_us": 1778090126470000,
+              "end_us": 1778090127005000,
+              "left": [
+                986416833,
+                1778090126470000
+              ],
+              "right": [
+                986416841,
+                1778090127005000
+              ],
+              "added": [
+                [
+                  986416834,
+                  1778090126523000
+                ],
+                [
+                  986416835,
+                  1778090126603000
+                ],
+                [
+                  986416836,
+                  1778090126671000
+                ],
+                [
+                  986416837,
+                  1778090126723000
+                ],
+                [
+                  986416838,
+                  1778090126803000
+                ],
+                [
+                  986416839,
+                  1778090126873000
+                ],
+                [
+                  986416840,
+                  1778090126926000
+                ]
+              ]
+            },
+            {
+              "start_us": 1778093433492000,
+              "end_us": 1778093434054000,
+              "left": [
+                986464746,
+                1778093433492000
+              ],
+              "right": [
+                986464755,
+                1778093434054000
+              ],
+              "added": [
+                [
+                  986464747,
+                  1778093433554000
+                ],
+                [
+                  986464748,
+                  1778093433625000
+                ],
+                [
+                  986464749,
+                  1778093433679000
+                ],
+                [
+                  986464750,
+                  1778093433744000
+                ],
+                [
+                  986464751,
+                  1778093433815000
+                ],
+                [
+                  986464752,
+                  1778093433881000
+                ],
+                [
+                  986464753,
+                  1778093433949000
+                ],
+                [
+                  986464754,
+                  1778093433999000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-06/node_fills_by_block-17.parquet",
+                "etag": "\"850308b7dda9273c991d22f54aa788ef\"",
+                "object_bytes": 27408830,
+                "column_bytes": 798635,
+                "column_sha256": "55484ae7f039e41a690cad37ef26e36fd8134f2e56b47d9d32ced86c7de0b6c1",
+                "footer_sha256": "03416a2bd1e254f256055c22ec045df581132ce25b24075185fbd2508615c77d",
+                "count": 36316,
+                "first_us": 1778086799877000,
+                "last_us": 1778090399797000,
+                "max_gap_ms": 558,
+                "gaps_above_500ms": 4,
+                "file": "2026-05-06-17.i64",
+                "sha256": "811a45bce8fa8db7928c7d7d3f98b671fd416071d3844bc1e1536928bac72226"
+              },
+              "block_number_sha256": "b4dd141d3849845dc35314f9217f3cf6614d9daf45fafe1393e9ecb9812f4701",
+              "block_number_bytes": 750499,
+              "pairs_sha256": "7136d2c84b6e678abf0215ab287d5566c6e0584b5b3442846fc05308b6d24e6e",
+              "manifest_sha256": "c6f6f130b30f314b53f03a1114e3fed3894588db5c60a22625c819eb0f9ffd40"
+            },
+            {
+              "clock_source": {
+                "key": "date=2026-05-06/node_fills_by_block-18.parquet",
+                "etag": "\"4b61151ee31ba4275d4bcd42dfa16704\"",
+                "object_bytes": 25270466,
+                "column_bytes": 743794,
+                "column_sha256": "01c48e831219b680559ff433fb88762b678d1a03ae2600fffa27ed1668839e7b",
+                "footer_sha256": "526028a1ac106d194fd6f405eca94f00e2b24bf44227fdc41bcb38f3ff138ec6",
+                "count": 35634,
+                "first_us": 1778090399998000,
+                "last_us": 1778093999729000,
+                "max_gap_ms": 589,
+                "gaps_above_500ms": 12,
+                "file": "2026-05-06-18.i64",
+                "sha256": "2c8ba8db3be8a5cb5d2c3a7a4c163067df03a7c95b86c9e5a7a7ca5bcd6030a1"
+              },
+              "block_number_sha256": "eb6b90aaca0dcb5b7bd80e0ab1d586753a11c653e0329bd437ce89a992594bd3",
+              "block_number_bytes": 698872,
+              "pairs_sha256": "0ab246c7d62ef12809e21009c98252dd3d087fc29246eeb40a21426ca439c721",
+              "manifest_sha256": "c4554c0df08c7d11ab7dab88ecc2a41123d31170c418de03017f5876a395bec7"
+            }
+          ],
+          "shards": [
+            {
+              "file": "986416900.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/986400000/986416900.rmp.lz4",
+              "sha256": "146ebb8224981d37e35aa54aa3d633049514aa36b0a3ce7437a6ea6df0880e36",
+              "first_height": 986416801,
+              "last_height": 986416900
+            },
+            {
+              "file": "986464800.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/986400000/986464800.rmp.lz4",
+              "sha256": "3c8585c0d6f621096329f6e8b00f1bb7f043c0dcbe38c9396605a875a5ae7ab4",
+              "first_height": 986464701,
+              "last_height": 986464800
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "74be119c7e3adb0390348b572a5154ff00a0e0651ef1631f7a3cb5a1199c5e1f",
+      "teacher_failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026-05-07": {
+      "checks": 14930,
+      "complete": 14915,
+      "omitted": 15,
+      "reasons": {
+        "unknown_order": 13,
+        "unresolved_inventory": 2
+      },
+      "states": {
+        "absent_flat": {
+          "rows": 17241,
+          "informative": 675
+        },
+        "absent_reducing": {
+          "rows": 2081,
+          "informative": 769
+        },
+        "absent_adding": {
+          "rows": 1998,
+          "informative": 769
+        },
+        "live_adding": {
+          "rows": 1850,
+          "informative": 781
+        },
+        "live_flat": {
+          "rows": 4893,
+          "informative": 138
+        },
+        "live_reducing": {
+          "rows": 1767,
+          "informative": 636
+        }
+      },
+      "clock_checks": [],
+      "clock_sha256": "6fd3f301c2e5775b8286732237c3214a98c9875014c56eb0690ce61fa7b69e6f",
+      "teacher_failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026-05-08": {
+      "checks": 14942,
+      "complete": 14940,
+      "omitted": 2,
+      "reasons": {
+        "unknown_order": 2
+      },
+      "states": {
+        "absent_flat": {
+          "rows": 15210,
+          "informative": 493
+        },
+        "live_flat": {
+          "rows": 5016,
+          "informative": 90
+        },
+        "absent_reducing": {
+          "rows": 1992,
+          "informative": 719
+        },
+        "absent_adding": {
+          "rows": 2481,
+          "informative": 868
+        },
+        "live_adding": {
+          "rows": 2346,
+          "informative": 833
+        },
+        "live_reducing": {
+          "rows": 2835,
+          "informative": 1012
+        }
+      },
+      "clock_checks": [
+        {
+          "failed_nominal_us_and_skips": {
+            "teacher_6": [
+              1778269130500000,
+              0
+            ]
+          },
+          "added_blocks": 9,
+          "before_sha256": "7e2ed9cef6b0b86112a8268a50f0834dc88bf680d85357c70d85b457b611feb3",
+          "after_sha256": "c573d6a0bd859fbf0a18ba6d815f98eabeea72d503c56a491fd08afa2a3ff9ad",
+          "brackets": [
+            {
+              "start_us": 1778269130375000,
+              "end_us": 1778269131054000,
+              "left": [
+                989020027,
+                1778269130375000
+              ],
+              "right": [
+                989020037,
+                1778269131054000
+              ],
+              "added": [
+                [
+                  989020028,
+                  1778269130439000
+                ],
+                [
+                  989020029,
+                  1778269130501000
+                ],
+                [
+                  989020030,
+                  1778269130583000
+                ],
+                [
+                  989020031,
+                  1778269130661000
+                ],
+                [
+                  989020032,
+                  1778269130719000
+                ],
+                [
+                  989020033,
+                  1778269130783000
+                ],
+                [
+                  989020034,
+                  1778269130849000
+                ],
+                [
+                  989020035,
+                  1778269130919000
+                ],
+                [
+                  989020036,
+                  1778269130985000
+                ]
+              ]
+            }
+          ],
+          "columns": [
+            {
+              "clock_source": {
+                "key": "date=2026-05-08/node_fills_by_block-19.parquet",
+                "etag": "\"91673e5ddea028286e9ef91a185a5619\"",
+                "object_bytes": 28995532,
+                "column_bytes": 847026,
+                "column_sha256": "78df1459fb2e9b748400836cec29de280dd96ffc9d3db3bf476faebe3f262da2",
+                "footer_sha256": "18e2e35a53eca753ca9c83dba0a7d7855449740e35730c67c18d816a6ae299a5",
+                "count": 36886,
+                "first_us": 1778266799903000,
+                "last_us": 1778270399777000,
+                "max_gap_ms": 701,
+                "gaps_above_500ms": 10,
+                "file": "2026-05-08-19.i64",
+                "sha256": "8f4b59ac9b05d38bdbcda2a25640a2e896a4ee2d6fae7041145fcea2d9902be7"
+              },
+              "block_number_sha256": "fc3ebf865f4db2626679450eb321524d5f4b90a5f8720dc6590395b79926a54a",
+              "block_number_bytes": 794058,
+              "pairs_sha256": "9da914a395d6b8970102ca82630666938fb5be5273e64dabb30c9cc44a186869",
+              "manifest_sha256": "08b3605a44c6735db76874d251b2d4b762418b89f12563ca3b7c970d02111141"
+            }
+          ],
+          "shards": [
+            {
+              "file": "989020100.rmp.lz4",
+              "url": "https://aws-public-blockchain.s3.amazonaws.com/v1.1/hyperliquid/mainnet/explorer_blocks/900000000/989000000/989020100.rmp.lz4",
+              "sha256": "d943e5278423a43a5ff736a962a021525ecbed811d6a3aaa379ed71933db0564",
+              "first_height": 989020001,
+              "last_height": 989020100
+            }
+          ]
+        }
+      ],
+      "clock_sha256": "c573d6a0bd859fbf0a18ba6d815f98eabeea72d503c56a491fd08afa2a3ff9ad",
+      "teacher_failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "2026-06-01": {
+      "checks": 12662,
+      "complete": 12659,
+      "omitted": 3,
+      "reasons": {
+        "unknown_book": 3
+      },
+      "states": {
+        "absent_flat": {
+          "rows": 16319,
+          "informative": 72
+        },
+        "live_flat": {
+          "rows": 8985,
+          "informative": 22
+        },
+        "live_adding": {
+          "rows": 3,
+          "informative": 1
+        },
+        "live_reducing": {
+          "rows": 6,
+          "informative": 2
+        },
+        "absent_adding": {
+          "rows": 4,
+          "informative": 1
+        },
+        "absent_reducing": {
+          "rows": 1,
+          "informative": 0
+        }
+      },
+      "clock_checks": [],
+      "clock_sha256": "18f198a38ad94688d71cc0d64265aed3007be0a5f0be390ac10c1a665122aeff",
+      "teacher_failures": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "unknown_book",
+        null
+      ]
+    }
+  },
+  "model": {
+    "features": [
+      "spread_bps",
+      "age_seconds",
+      "log_depth",
+      "queue_pressure",
+      "move_1s",
+      "abs_1s",
+      "move_3s",
+      "abs_3s",
+      "move_8s",
+      "abs_8s",
+      "pressure_1s",
+      "log_volume_1s",
+      "pressure_5s",
+      "log_volume_5s",
+      "signed_inventory",
+      "abs_inventory",
+      "target_distance",
+      "live",
+      "remaining",
+      "age",
+      "live_distance",
+      "retain_normal",
+      "retain_wide",
+      "other_live",
+      "other_remaining",
+      "inventory_activity",
+      "inventory_move",
+      "priority_activity",
+      "priority_pressure",
+      "absent_seconds",
+      "both_absent",
+      "adding",
+      "reducing",
+      "absent_adding",
+      "absent_reducing",
+      "absent_spread_bps",
+      "absent_queue_pressure",
+      "absent_move_1s",
+      "absent_abs_3s",
+      "absent_pressure_5s",
+      "absent_log_volume_5s",
+      "adding_spread_bps",
+      "adding_queue_pressure",
+      "adding_move_1s",
+      "adding_abs_3s",
+      "adding_pressure_5s",
+      "adding_log_volume_5s",
+      "reducing_spread_bps",
+      "reducing_queue_pressure",
+      "reducing_move_1s",
+      "reducing_abs_3s",
+      "reducing_pressure_5s",
+      "reducing_log_volume_5s"
+    ],
+    "columns": [
+      "normal_usd",
+      "wider_usd"
+    ],
+    "pairs": 101127,
+    "penalty": 0.01,
+    "center": [
+      1.119927101635047,
+      0.7371038990576225,
+      2.5783830233959493,
+      0.0,
+      0.0,
+      0.5672428242851834,
+      0.0,
+      1.297103534946942,
+      0.0,
+      2.5247034471011043,
+      0.0,
+      1.9174968485156623,
+      0.0,
+      5.556548779746683,
+      0.0,
+      0.19372709563222484,
+      5.131851445990801,
+      0.304992731911359,
+      0.3049879854044914,
+      0.9341974695185236,
+      2.363791903122812,
+      0.15308473503614267,
+      0.12133752608106638,
+      0.304992731911359,
+      0.3049879854044914,
+      0.0,
+      0.00693386764453199,
+      0.7419995682518001,
+      -0.04121966489365131,
+      6.1021784488811095,
+      0.4436599523371602,
+      0.09013913198255659,
+      0.09013913198255659,
+      0.04597189672392141,
+      0.04444411482591197,
+      0.8023911345003629,
+      0.06494507132832825,
+      0.021358944311689148,
+      0.9690373405788757,
+      0.025698259286201248,
+      3.8913448843487437,
+      0.09305338541640963,
+      -0.0025290741740697123,
+      0.002261765415325063,
+      0.1121635876642258,
+      0.0026892902094913795,
+      0.52352643366391,
+      0.09305338541640963,
+      0.0025290741740697123,
+      -0.002261765415325063,
+      0.1121635876642258,
+      -0.0026892902094913795,
+      0.52352643366391
+    ],
+    "scale": [
+      0.68227853760257,
+      0.2527507837161907,
+      1.0372543842660418,
+      0.6641382597107348,
+      1.0264449567437537,
+      0.8554676075235897,
+      2.0674546722388607,
+      1.609935166828554,
+      3.6980896281485967,
+      2.7021730888334283,
+      0.5209574868171148,
+      3.227700051828968,
+      0.7869741929428775,
+      3.721626868172274,
+      0.47044295952228965,
+      0.4287031497228509,
+      0.4766282053813718,
+      0.46040434988477086,
+      0.4604021332527622,
+      2.416364376561986,
+      3.9127849751912898,
+      0.36006915854492727,
+      0.3265191125272993,
+      0.46040434988477086,
+      0.4604021332527622,
+      3.3338875445246265,
+      0.528226182360637,
+      2.2561830882022393,
+      0.2606753474753018,
+      8.610468753833361,
+      0.49681565900151803,
+      0.28638098552086966,
+      0.28638098552086966,
+      0.2094241663122601,
+      0.2060796823639923,
+      0.7872223565935157,
+      0.5453751751214202,
+      0.8980272180423684,
+      1.5694139832382468,
+      0.656745723274156,
+      4.030659629280316,
+      0.36182317100034395,
+      0.19496835743621097,
+      0.317823286298167,
+      0.6188708747512941,
+      0.23828131499001803,
+      1.9953349600790082,
+      0.36182317100034395,
+      0.19496835743621097,
+      0.317823286298167,
+      0.618870874751294,
+      0.23828131499001803,
+      1.9953349600790082
+    ],
+    "intercept": [
+      -0.0001270518688263399,
+      -4.1754803540107364e-05
+    ],
+    "slopes": [
+      [
+        -2.5614703444408523e-05,
+        -1.1803919307256966e-05
+      ],
+      [
+        -2.6840306000304123e-05,
+        -1.1281069330398987e-05
+      ],
+      [
+        1.5687138779592826e-05,
+        6.552216493883719e-06
+      ],
+      [
+        -2.0637052193913592e-05,
+        8.406322716270055e-06
+      ],
+      [
+        -1.357640948355406e-05,
+        -1.946784076343925e-06
+      ],
+      [
+        -2.6850922127308138e-05,
+        -2.8631125342115e-06
+      ],
+      [
+        8.945777045258238e-06,
+        2.652689700771241e-05
+      ],
+      [
+        -1.0313931316738558e-05,
+        -9.610951547964822e-06
+      ],
+      [
+        -2.717209614714314e-05,
+        -4.805042166594523e-06
+      ],
+      [
+        -5.9844014437288514e-05,
+        -2.1777269792076224e-05
+      ],
+      [
+        -7.939304031297894e-06,
+        2.410033525628147e-06
+      ],
+      [
+        -1.05548303346955e-05,
+        2.077641724333176e-06
+      ],
+      [
+        -6.949682820838555e-06,
+        -9.870782430831878e-06
+      ],
+      [
+        -3.565118606446177e-05,
+        -1.3854079304992449e-05
+      ],
+      [
+        2.6267100016174187e-05,
+        6.190396277946747e-06
+      ],
+      [
+        -1.9862052657974424e-05,
+        1.7313465434542912e-05
+      ],
+      [
+        2.1349788786007565e-05,
+        9.843109431300713e-06
+      ],
+      [
+        -2.5726645010916478e-05,
+        -8.561603205934227e-06
+      ],
+      [
+        -2.577462180984983e-05,
+        -8.569478618448673e-06
+      ],
+      [
+        7.531407068577891e-06,
+        3.5423264211242203e-06
+      ],
+      [
+        1.5003948773394962e-05,
+        2.489484844665831e-05
+      ],
+      [
+        -4.608911359500941e-06,
+        -1.5604348401348805e-05
+      ],
+      [
+        -2.0429441241244227e-06,
+        -1.5904607056933356e-05
+      ],
+      [
+        -6.213769032211159e-06,
+        -2.28896463483553e-06
+      ],
+      [
+        -5.4909554779184715e-06,
+        -1.4387147360196122e-06
+      ],
+      [
+        -4.0622173071185555e-05,
+        -3.851406971027958e-05
+      ],
+      [
+        -3.848109347444062e-05,
+        -6.233131577041057e-06
+      ],
+      [
+        2.2024173408658992e-05,
+        1.2719423668653106e-05
+      ],
+      [
+        1.2097868851715881e-05,
+        8.32265703836133e-06
+      ],
+      [
+        8.051361822627383e-07,
+        3.968021438646787e-06
+      ],
+      [
+        -1.8973853832780428e-05,
+        -8.705663919158032e-06
+      ],
+      [
+        3.277934370323418e-05,
+        8.360811600945225e-07
+      ],
+      [
+        1.8507336514401726e-05,
+        -9.264011205928077e-06
+      ],
+      [
+        -3.6973982538947347e-06,
+        1.791703370067036e-06
+      ],
+      [
+        9.59280390268104e-06,
+        9.570566285648244e-07
+      ],
+      [
+        -2.4518743161765638e-05,
+        -6.139107072780272e-06
+      ],
+      [
+        8.24455910673656e-06,
+        -6.096018965526767e-06
+      ],
+      [
+        -2.403746385454148e-05,
+        -1.369768818545453e-05
+      ],
+      [
+        -1.831331604353043e-05,
+        -3.0689825232700095e-06
+      ],
+      [
+        8.990011529109776e-06,
+        5.843517353852964e-06
+      ],
+      [
+        -1.0733563925000823e-06,
+        1.5243258904617597e-06
+      ],
+      [
+        -4.085788241066847e-05,
+        -3.191771642104283e-05
+      ],
+      [
+        -1.6920031641485433e-05,
+        -1.560316267658341e-05
+      ],
+      [
+        1.428219248131028e-05,
+        5.510872007310518e-06
+      ],
+      [
+        -1.3999712698562912e-05,
+        -6.808018721810636e-06
+      ],
+      [
+        1.3038832766170824e-05,
+        9.102946723103409e-06
+      ],
+      [
+        -2.075842731525048e-07,
+        8.292344930076998e-06
+      ],
+      [
+        3.0640830613392795e-05,
+        1.0519990313783684e-05
+      ],
+      [
+        7.0461567762662e-06,
+        2.4374399451263627e-07
+      ],
+      [
+        -1.562202835666446e-05,
+        -3.4763179676221827e-06
+      ],
+      [
+        9.155509284415073e-07,
+        -7.663934566020242e-06
+      ],
+      [
+        7.576719087151366e-06,
+        4.27609435556657e-06
+      ],
+      [
+        -4.906482025922436e-06,
+        -1.7820133834270742e-05
+      ]
+    ]
+  }
+}
