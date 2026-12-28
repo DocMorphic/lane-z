@@ -29,9 +29,10 @@ class QuotePlan:
 
     widen: tuple = ()
     pull: tuple = ()
+    join: tuple = ()
 
     def __post_init__(self):
-        sides = self.widen + self.pull
+        sides = self.widen + self.pull + self.join
         if any(s not in SIDES for s in sides) or len(set(sides)) != len(sides):
             raise ValueError("choose at most one action for each quote")
 
@@ -239,6 +240,14 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                 counts["eligible_checks"] += 1
                 sides = choose(t, bid, ask, account.inventory, reported(live))
                 if isinstance(sides, QuotePlan):
+                    if sides.join and account.inventory:
+                        raise ValueError("joining the received best price requires confirmed flat inventory")
+                    for side in sides.join:
+                        price = bid if side > 0 else ask
+                        if price * SIZE * EXEC.lot_size < EXEC.min_order_usd:
+                            raise ValueError("join below minimum order value")
+                        desired[side] = price
+                        counts["join_bid" if side > 0 else "join_ask"] += 1
                     pulls, sides = sides.pull, sides.widen
                 for side in sides:
                     widen_target(desired, (bid + ask) / 2, side)
