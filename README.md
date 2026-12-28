@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V21 paper result.** At 500 ms, the model estimated a 44% average chance of a forced exit on V20 opening orders. The observed rate was 58%. On 11 shared complete dates the loss fell from 0.612 to 0.0047 USDC, largely because the filter rarely traded. Across all 19 complete V21 dates it opened seven positions and lost 0.0236 USDC after costs. [Forecast accuracy, one trade and matched results](docs/tsla-v21.md)
+
 **TSLA V20 paper result.** Retraining on missing quotes and protecting open positions cut the loss from 2.605 to 0.503 USDC on the nine dates shared with V19 at 500 ms. Across all 11 complete dates, V20 lost 0.612 USDC. Positions closed with resting orders earned 0.109, while forced closes lost 0.720. Nine dates had incomplete books. [Re-entry rules, matched periods and exit audit](docs/tsla-v20.md)
 
 **TSLA V19 paper result.** Temporarily withdrawing quotes when both price choices looked unprofitable lost 4.227 USDC across 12 complete dates at 500 ms. Three days made money. Four more dates had incomplete books. On the original three dates, withdrawals cut turnover by 59% and left both prices resting only 7.48% of the time. [Quote withdrawals, late fills and net results](docs/tsla-v19.md)
