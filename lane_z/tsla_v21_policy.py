@@ -55,6 +55,15 @@ class Entry(Reentry):
             raise ValueError("unexpected entry features")
         self.forecast = Predictor(fitted["model"]) if fitted is not None else None
 
+    def consider(self, t, side, price, x):
+        prediction = self.forecast(x) if self.forecast else None
+        keep = self.rule is None or accept(self.rule, self.fitted, prediction, t, side)
+        self.attempted += 1
+        self.allowed += int(keep)
+        if self.proposals is not None:
+            self.proposals[t, side] = (price, x, prediction, keep)
+        return keep
+
     def __call__(self, t, bid, ask, inventory, known):
         plan = super().__call__(t, bid, ask, inventory, known)
         if inventory:
@@ -71,13 +80,7 @@ class Entry(Reentry):
                 continue
             absent = min(30., (t - self.history.since.get(side, t)) / SECOND)
             x = (*market, *self.recent[t], side * (mid - price) * BPS / mid, side in known, absent)
-            prediction = self.forecast(x) if self.forecast else None
-            keep = self.rule is None or accept(self.rule, self.fitted, prediction, t, side)
-            self.attempted += 1
-            self.allowed += int(keep)
-            if self.proposals is not None:
-                self.proposals[t, side] = (price, x, prediction, keep)
-            if not keep:
+            if not self.consider(t, side, price, x):
                 veto.append(side)
         if not veto:
             return plan
