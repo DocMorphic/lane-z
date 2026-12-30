@@ -1,0 +1,53 @@
+{
+  "mode": "paper_only_archive_example",
+  "model_sha256": "4d1810edbff6d66d023052ff8fa3e751f8672a3a1fbaaf97e1b6f19662227d60",
+  "day": "2026-09-01",
+  "path": "entries",
+  "index": 0,
+  "sent_utc": "2026-09-01T13:35:03+00:00",
+  "side": "buy",
+  "limit": 355.72,
+  "proposed_usd": 17.786,
+  "post_arrival_forecast": {
+    "30": {
+      "bid": {
+        "move_bps": 0.307280835662914,
+        "size_multiplier": 0.5306984449481452
+      },
+      "ask": {
+        "move_bps": 0.2195480733348422,
+        "size_multiplier": 1.7745162013540812
+      }
+    },
+    "60": {
+      "bid": {
+        "move_bps": 0.3011808263041058,
+        "size_multiplier": 0.44811313107547435
+      },
+      "ask": {
+        "move_bps": 0.23773162068517975,
+        "size_multiplier": 1.68267602198872
+      }
+    },
+    "120": {
+      "bid": {
+        "move_bps": 0.4754054858970621,
+        "size_multiplier": 0.38377939420860013
+      },
+      "ask": {
+        "move_bps": 0.38147459425936325,
+        "size_multiplier": 1.4497626735759956
+      }
+    }
+  },
+  "p_open": 0.00405683978117285,
+  "p_win_given_open": 0.6757874965103778,
+  "p_profitable_open": 0.002741561599462509,
+  "conditional_net_bps": 1.1572078437748314,
+  "expected_net_usd": 8.349827682423571e-06,
+  "would_send": true,
+  "outcome": {
+    "opened": false,
+    "opening_net_usd": 0.0
+  }
+}
