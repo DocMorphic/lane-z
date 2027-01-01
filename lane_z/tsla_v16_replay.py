@@ -182,7 +182,7 @@ def reported(live):
 
 def run(book, local, start, stop, *, skew=True, through_only=False, include_cancel=False, separate=False,
         widen=None, keep_exit=False, audit_warnings=False, choose=None, samples=None, branch=None, protect=False,
-        exit_events=None):
+        exit_events=None, decide_exit=None, exit_samples=None):
     """Replay one independent interval between funding boundaries, initially and finally flat."""
     if start >= stop or start // US_PER_HOUR != (stop - 1) // US_PER_HOUR:
         raise ValueError("split at hourly funding boundaries")
@@ -230,6 +230,13 @@ def run(book, local, start, stop, *, skew=True, through_only=False, include_canc
                     reason = "residual"
                 else:
                     exit_lots = size
+        if reason is None and account.inventory and decide_exit is not None:
+            # advance() has processed only prints confirmed by t. Queue estimates
+            # belong to retrospective matching and never enter the exit callback.
+            if decide_exit(t, bid, ask, account.inventory, reported(live), tuple(map(copy, account.fills))):
+                reason = "early"
+            if exit_samples is not None:
+                exit_samples[t] = {s: copy(q) for s, q in live.items()}
         pulls = ()
         if reason:
             changes = {side: None for side in live}

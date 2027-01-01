@@ -1,0 +1,436 @@
+{
+  "mode": "paper_only_archive_training",
+  "version": 24,
+  "symbol": "TSLA",
+  "features": [
+    "spread_bps",
+    "age_seconds",
+    "log_depth",
+    "queue_pressure",
+    "move_1s",
+    "abs_1s",
+    "move_3s",
+    "abs_3s",
+    "move_8s",
+    "abs_8s",
+    "pressure_1s",
+    "log_volume_1s",
+    "pressure_5s",
+    "log_volume_5s",
+    "invalid_60s",
+    "wide_60s",
+    "log_seconds_to_guard",
+    "position_size",
+    "log_oldest_age",
+    "log_newest_age",
+    "mark_bps",
+    "marked_loss_bps",
+    "exit_live",
+    "exit_fraction",
+    "exit_distance",
+    "adding_live"
+  ],
+  "days": [
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12"
+  ],
+  "daily": {
+    "2026-04-20": {
+      "completed_checks": 1697,
+      "unresolved_exits": 2,
+      "incomplete_checks": 0
+    },
+    "2026-04-21": {
+      "completed_checks": 843,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-04-22": {
+      "completed_checks": 606,
+      "unresolved_exits": 1,
+      "incomplete_checks": 0
+    },
+    "2026-04-23": {
+      "completed_checks": 357,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-04-24": {
+      "completed_checks": 833,
+      "unresolved_exits": 0,
+      "incomplete_checks": 454
+    },
+    "2026-04-27": {
+      "completed_checks": 3484,
+      "unresolved_exits": 2,
+      "incomplete_checks": 0
+    },
+    "2026-04-28": {
+      "completed_checks": 847,
+      "unresolved_exits": 1,
+      "incomplete_checks": 0
+    },
+    "2026-04-29": {
+      "completed_checks": 924,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-04-30": {
+      "completed_checks": 830,
+      "unresolved_exits": 1,
+      "incomplete_checks": 0
+    },
+    "2026-05-11": {
+      "completed_checks": 839,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-05-12": {
+      "completed_checks": 2377,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-05-13": {
+      "completed_checks": 1029,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-05-14": {
+      "completed_checks": 1503,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-05-15": {
+      "completed_checks": 643,
+      "unresolved_exits": 1,
+      "incomplete_checks": 0
+    },
+    "2026-05-18": {
+      "completed_checks": 1677,
+      "unresolved_exits": 2,
+      "incomplete_checks": 0
+    },
+    "2026-05-19": {
+      "completed_checks": 5520,
+      "unresolved_exits": 2,
+      "incomplete_checks": 0
+    },
+    "2026-05-20": {
+      "completed_checks": 2300,
+      "unresolved_exits": 1,
+      "incomplete_checks": 0
+    },
+    "2026-05-21": {
+      "completed_checks": 4045,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-05-22": {
+      "completed_checks": 1661,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-02": {
+      "completed_checks": 1140,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-03": {
+      "completed_checks": 1196,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-04": {
+      "completed_checks": 114,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-05": {
+      "completed_checks": 17,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-08": {
+      "completed_checks": 312,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-09": {
+      "completed_checks": 599,
+      "unresolved_exits": 1,
+      "incomplete_checks": 0
+    },
+    "2026-06-10": {
+      "completed_checks": 34,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-11": {
+      "completed_checks": 483,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    },
+    "2026-06-12": {
+      "completed_checks": 219,
+      "unresolved_exits": 0,
+      "incomplete_checks": 0
+    }
+  },
+  "v21_sha256": "7d6322600f37df0f215a19bbde2ef1b3a4d35c34183546c88969615c117cc189",
+  "pairs_sha256": "59b6ac69bbaeb058a22687482257576279270c7444ccc5adfef73033f7415adf",
+  "model": {
+    "columns": [
+      "severity_bps",
+      "advantage_bps"
+    ],
+    "observations": 36115,
+    "episodes": 203,
+    "penalty": 0.5,
+    "clip": 5.0,
+    "quantile": 0.75,
+    "constant": [
+      6.511992557730759,
+      -3.344414257522277
+    ],
+    "center": [
+      1.3272219617075496,
+      0.8063120938298536,
+      2.628350149195974,
+      -0.04658488533765025,
+      0.22308840283562698,
+      0.9781203731913469,
+      0.7628152197683129,
+      2.012773060991273,
+      1.724799180544707,
+      3.791489684487631,
+      0.05737497434194488,
+      2.602790639828626,
+      0.12317077372326002,
+      6.414559526928308,
+      0.4717148478813643,
+      0.3382787913290165,
+      6.923608792149929,
+      0.9953926204771089,
+      3.678287984283431,
+      3.6778235874674987,
+      -4.7642385685319555,
+      6.965917227444778,
+      0.9516931616084978,
+      0.9495203153197245,
+      7.107754790837917,
+      0.0010301957097593366
+    ],
+    "scale": [
+      0.8756617925092265,
+      0.2710778916062972,
+      1.1315608577868312,
+      0.6906244558734127,
+      1.815385409316091,
+      1.5455332915811035,
+      3.246664984777062,
+      2.659222666087864,
+      5.3153646986908285,
+      4.105196714619194,
+      0.5678550267346665,
+      3.7209965146296224,
+      0.7669531320215206,
+      3.915073708124333,
+      2.9140308992062938,
+      0.8868354681219164,
+      1.3068818772326987,
+      0.08754259936109618,
+      1.5626217762708987,
+      1.5631562163640051,
+      11.251508492420728,
+      8.174641387975974,
+      0.21441382361247033,
+      0.2164385462035736,
+      3.8934838623074106,
+      0.03208012479026425
+    ],
+    "ignored": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "intercept": [
+      6.515218183093134,
+      -3.332906583076247
+    ],
+    "slopes": [
+      [
+        0.1770921964405408,
+        0.1835650690298756
+      ],
+      [
+        -0.008485951915520698,
+        -0.0448836287722182
+      ],
+      [
+        0.07310330784533933,
+        0.09869239186366893
+      ],
+      [
+        0.18803462857934145,
+        -0.009949515141421854
+      ],
+      [
+        0.02628018488038677,
+        -0.21626931945272296
+      ],
+      [
+        -0.05169228380353703,
+        -0.2749606495436632
+      ],
+      [
+        -0.11580468790879202,
+        -0.027224611073329828
+      ],
+      [
+        -0.027341288116828875,
+        0.046261606241652924
+      ],
+      [
+        0.21310030686616044,
+        0.08278312433617177
+      ],
+      [
+        0.3140995774880584,
+        0.07252018964593246
+      ],
+      [
+        -0.013056593733069896,
+        -0.07164052587898899
+      ],
+      [
+        -0.10785284699275748,
+        -0.10031497382172937
+      ],
+      [
+        0.10672176594378675,
+        0.0825761819468012
+      ],
+      [
+        0.0004935277435385959,
+        0.025835256161525863
+      ],
+      [
+        -0.003948894768661854,
+        0.13907758885666846
+      ],
+      [
+        0.13775911685017317,
+        0.06259011232265521
+      ],
+      [
+        -0.6645694927944847,
+        -0.5999143626339467
+      ],
+      [
+        0.10474268307356613,
+        0.3759785451169132
+      ],
+      [
+        0.019104611200160212,
+        -0.620902741411946
+      ],
+      [
+        0.018396784420397348,
+        -0.6207291544520847
+      ],
+      [
+        -1.7781317207376108,
+        0.6409733996153967
+      ],
+      [
+        2.459034359459182,
+        -0.4148136293149591
+      ],
+      [
+        0.0397103021726154,
+        0.08500484755209864
+      ],
+      [
+        0.05274725041895435,
+        -0.07274233070371505
+      ],
+      [
+        0.0031701113521599013,
+        -0.03841824457177269
+      ],
+      [
+        -0.005528925810678087,
+        -0.014622617545071954
+      ]
+    ],
+    "threshold": 8.500665339343612
+  },
+  "delay_ms": 500,
+  "floor_us": 419000,
+  "assumptions": {
+    "capital_usd": 200,
+    "daily_cash_usd": 0.021491956405572665,
+    "size_lots": 50,
+    "lot_size": 0.001,
+    "stop_lots": 200,
+    "limit_lots": 300,
+    "delays_ms": [
+      500
+    ],
+    "ack_us": 500000,
+    "half_width_bps": 5,
+    "tolerance_bps": 2,
+    "maker_fee_bps": 0.3,
+    "taker_fee_bps": 0.9,
+    "slippage_bps": 0.5
+  }
+}
