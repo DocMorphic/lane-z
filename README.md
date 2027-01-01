@@ -24,6 +24,8 @@ The Boros funding lock and funding forecast missed the cash hurdle. HyperLend an
 
 ## The millisecond strategy
 
+**TSLA V24 paper result.** At 500 ms the exit model flagged 20 risky positions. It never predicted that closing early would save money at the same time. V24 matched V23's loss of 0.057 USDC over 14 complete dates. Closing on the warning alone cut the worst loss but reduced wins from 12 to 7 and lost 0.156 USDC. [Two trades, exit timing and net results](docs/tsla-v24.md)
+
 **TSLA V23 paper result.** The 30, 60 and 120 second forecasts improved estimates of displayed size but overestimated profitable fills. On 14 complete dates at 500 ms the strategy earned 0.021 USDC before costs and lost 0.057 after fees and slippage. The same rule without the long forecasts lost 0.011. [Liquidity forecasts, entry odds and after-cost results](docs/tsla-v23.md)
 
 **TSLA V22 paper result.** At 500 ms, the market had already moved past our limit on 233 of 283 early orders that reached the book. Only four filled before a favorable quote move within five seconds. V22 lost 0.711 USDC after costs on 11 full dates, compared with 0.612 for V20 and 1.125 for waiting five seconds. [Quote forecasts, fill timing and matched results](docs/tsla-v22.md)
